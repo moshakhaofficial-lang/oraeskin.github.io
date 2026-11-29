@@ -33,6 +33,7 @@
     "faceshop-rice-cleanser",
     "fixderma-foobetik-cream",
     "fixderma-sunscreen-stick",
+    "laneige-lip-sleeping-mask",
     "lashield-fisico-mineral-spf50",
     "mcaffeine-salicylic-acne-pads",
     "minimalist-ala-glycolic-facewash",
@@ -110,6 +111,7 @@
     "best-spf-lip-balms-prevent-dark-lips-india",
     "best-sunscreen-for-bike-commuters-traffic-pollution",
     "best-sunscreen-for-rosacea-and-redness-india",
+    "best-sunscreens-post-derma-procedure-india",
     "best-tinted-lip-balms-spf-daily-college-office",
     "best-tinted-sunscreens-indian-skin-tones",
     "best-tranexamic-acid-serums-stubborn-pigmentation-india",
@@ -133,26 +135,6 @@
     "winter-smog-pollution-skincare-routine-delhi-ncr-india"
   ],
   "history": [
-    {
-      "id": "minimalist-vitc-10",
-      "type": "product",
-      "title": "10% Vitamin C Face Serum",
-      "date": "2026-09-18T09:05:33.938212+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-dewy-sunscreen-for-dry-skin-india",
-      "type": "blog",
-      "title": "Best Dewy & Hydrating Sunscreens for Dry Flaky Skin in India",
-      "date": "2026-09-18T09:05:35.271518+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "minimalist-b5-moisturizer",
       "type": "product",
@@ -1128,6 +1110,26 @@
       "type": "blog",
       "title": "Best Office Skincare Routine for 9-to-5 Workers in India: Beating AC Dehydration & Screen Fatigue",
       "date": "2026-11-28T13:21:49.736275+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "laneige-lip-sleeping-mask",
+      "type": "product",
+      "title": "Lip Sleeping Mask",
+      "date": "2026-11-29T13:38:08.639595+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-sunscreens-post-derma-procedure-india",
+      "type": "blog",
+      "title": "Best Gentle Sunscreens After Chemical Peels & Laser Treatments in India",
+      "date": "2026-11-29T13:38:09.881891+00:00",
       "channels": [
         "twitter",
         "instagram"
