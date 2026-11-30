@@ -33,6 +33,7 @@
     "faceshop-rice-cleanser",
     "fixderma-foobetik-cream",
     "fixderma-sunscreen-stick",
+    "garnier-micellar-water",
     "laneige-lip-sleeping-mask",
     "lashield-fisico-mineral-spf50",
     "mcaffeine-salicylic-acne-pads",
@@ -127,6 +128,7 @@
     "how-to-prevent-post-waxing-bumps-strawberry-skin-india",
     "how-to-treat-hereditary-dark-circles-south-asian-skin",
     "how-to-use-glycolic-acid-toner-safely-melanin-skin",
+    "loofah-vs-silicone-body-scrubber-india",
     "morning-vs-night-cleanser-should-you-wash-twice",
     "office-skincare-routine-ac-environment-india",
     "transformative-power-facewash",
@@ -135,26 +137,6 @@
     "winter-smog-pollution-skincare-routine-delhi-ncr-india"
   ],
   "history": [
-    {
-      "id": "minimalist-b5-moisturizer",
-      "type": "product",
-      "title": "Vitamin B5 10% Moisturizer",
-      "date": "2026-09-19T08:53:03.407962+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-foot-creams-cracked-heels-urea-salicylic",
-      "type": "blog",
-      "title": "Best Foot Creams for Deep Cracked Heels & Calluses in India",
-      "date": "2026-09-19T08:53:05.040633+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "cerave-eye-repair",
       "type": "product",
@@ -1130,6 +1112,26 @@
       "type": "blog",
       "title": "Best Gentle Sunscreens After Chemical Peels & Laser Treatments in India",
       "date": "2026-11-29T13:38:09.881891+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "garnier-micellar-water",
+      "type": "product",
+      "title": "Micellar Cleansing Water (Hydrating & Soothing)",
+      "date": "2026-11-30T15:53:13.922536+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "loofah-vs-silicone-body-scrubber-india",
+      "type": "blog",
+      "title": "Loofah vs Silicone Body Scrubber: Which Is Better (and More Hygienic)?",
+      "date": "2026-11-30T15:53:15.121327+00:00",
       "channels": [
         "twitter",
         "instagram"
