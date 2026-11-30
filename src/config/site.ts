@@ -267,6 +267,17 @@ export const VERIFIED_AMAZON_ASINS = new Set([
     'B0GJ6DWB4S', // Caresmith Bloom 3-in-1 Hot Air Brush with Straightener Head
     'B07W458135', // Bblunt Hot Shot Heat Protection Hair Mist (150ml)
     'B0CT3RHP5Y', // Streax Heat Protectant Spray (100ml)
+    'B00791CPWO', // Biotique Fruit Brightening Depigmentation & Tan Removal Face Pack
+    'B01BLHM0BC', // Raaga Professional De-Tan Tan Removal Cream, Kojic & Milk (6 x 12g)
+    'B076499WTV', // O3+ D-TAN Pack for Instant Tan Removal with Mint and Eucalyptus Oil
+    'B0FSY8FLCX', // Foxtale Skin Radiance Detan Face Mask with Lactic Acid & Kaolin Clay
+    'B0G5384VCG', // Foxtale 10% Vitamin C-Glutathione Brightening Face Serum
+    'B017HH9PMM', // Kozicare DE-Tan Cream, 2% Kojic Acid, 0.5% Glutathione, 2% Niacinamide & 0.5% Alpha Arbutin
+    'B0F3DGBX4T', // Be Bodywise 5% AHA BHA De-Tan Exfoliating Body Wash (3% Lactic, 1% Salicylic, 1% Glycolic Acid)
+    'B09VPM5RP4', // Chemist at Play Gentle Exfoliating Body Wash with Lactic Acid & Salicylic Acid
+    'B0GK6RLLC9', // Foxtale Hula Hoop 8% De-Tan Body Wash with Niacinamide, Glycolic Acid & Calendula
+    'B0FH2Q8PT3', // mCaffeine 1% Glycolic Acid Detan Body Wash with 2% Niacinamide, Kojic Acid & Glutathione
+    'B0BVZJPNFL', // Be Bodywise 10% De-Tan Lactic AHA Exfoliating Body Scrub with Centella & Aloe Vera
 ]);
 
 // Map of legacy/dead ASINs to verified direct ASINs

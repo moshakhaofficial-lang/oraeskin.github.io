@@ -90,6 +90,10 @@ SPF 50 PA++++ in a 400ml bottle, about ₹1.2 per ml.
 
 ---
 
+**Already tanned?** See [how to remove tan from face and body](/blog/how-to-remove-tan-face-body-india/) and our [de-tan body washes](/blog/best-de-tan-body-washes-scrubs-india/).
+
+---
+
 ## Frequently Asked Questions
 
 ### Which is the best value?

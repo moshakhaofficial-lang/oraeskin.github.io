@@ -108,6 +108,10 @@ SPF 50 PA++++ for exposed arms, which does most of the anti-tan work.
 
 ---
 
+**Fading a body tan?** Pair your lotion with a [de-tan body wash](/blog/best-de-tan-body-washes-scrubs-india/), and see our full plan on [how to remove tan from face and body](/blog/how-to-remove-tan-face-body-india/).
+
+---
+
 ## Frequently Asked Questions
 
 ### Which is the best value?

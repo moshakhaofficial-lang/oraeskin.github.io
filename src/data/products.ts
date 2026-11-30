@@ -1455,15 +1455,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08GGDRRQ8?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08GGDRRQ8?tag=oraeskin-21",
         "badge": "Best for Stubborn Dark Marks & Melasma",
-        "price": 481,
-        "priceEst": "₹481",
+        "price": 494,
+        "priceEst": "₹494",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/minimalist-alpha-arbutin.jpg",
         "amazonRating": 4,
         "rating": 4,
-        "amazonReviews": "18,000+",
-        "reviewCount": "18,000+",
+        "amazonReviews": "19,000+",
+        "reviewCount": "19,000+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8.7,
@@ -1528,7 +1528,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Combines melanin reduction with collagen boosting."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -7139,15 +7139,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0D45NXZDZ?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0D45NXZDZ?tag=oraeskin-21",
         "badge": "Best Azelaic + Tranexamic Combo",
-        "price": 382,
-        "priceEst": "₹382",
+        "price": 454,
+        "priceEst": "₹454",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/dermaco-tran-zelaic.jpg",
         "amazonRating": 3.9,
         "rating": 3.9,
-        "amazonReviews": "920+",
-        "reviewCount": "920+",
+        "amazonReviews": "950+",
+        "reviewCount": "950+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8,
@@ -7229,7 +7229,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Fewer actives, easier to tolerate."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -12378,8 +12378,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21",
         "badge": "Best Body Sunscreen",
-        "price": 381,
-        "priceEst": "₹381",
+        "price": 384,
+        "priceEst": "₹384",
         "currency": "₹",
         "size": "200ml",
         "image": "/images/products/wishcare-body-sunscreen-spf50.jpg",
@@ -12463,7 +12463,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "SPF 50+ with 5% niacinamide."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -12493,8 +12493,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/sunscoop-body-sunscreen-spf50.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "4,100+",
-        "reviewCount": "4,100+",
+        "amazonReviews": "4,200+",
+        "reviewCount": "4,200+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.2,
@@ -12552,7 +12552,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "SPF 50 PA++++ with 11,000+ ratings."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -13343,8 +13343,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21",
         "badge": "Most-Rated Glow Lotion",
-        "price": 389,
-        "priceEst": "₹389",
+        "price": 349,
+        "priceEst": "₹349",
         "currency": "₹",
         "size": "330ml",
         "image": "/images/products/vaseline-gluta-hya-dewy-lotion.jpg",
@@ -13409,7 +13409,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "5% vitamin C and 5% niacinamide with full ingredients."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -15986,15 +15986,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0FD3WNYRZ?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0FD3WNYRZ?tag=oraeskin-21",
         "badge": "Best Budget Kojic Cream",
-        "price": 99,
-        "priceEst": "₹99",
+        "price": 118,
+        "priceEst": "₹118",
         "currency": "₹",
         "size": "15g",
         "image": "/images/products/dermatouch-kojic-acid-cream.jpg",
         "amazonRating": 4,
         "rating": 4,
-        "amazonReviews": "2,200+",
-        "reviewCount": "2,200+",
+        "amazonReviews": "2,400+",
+        "reviewCount": "2,400+",
         "scoreBreakdown": {
             "formula": 8,
             "skinSuitability": 7.8,
@@ -16075,7 +16075,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Kojic acid with exfoliating acids in a roll-on."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -16870,15 +16870,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0F6444T7P?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0F6444T7P?tag=oraeskin-21",
         "badge": "Best Gentle De-Tan Wash",
-        "price": 224,
-        "priceEst": "₹224",
+        "price": 205,
+        "priceEst": "₹205",
         "currency": "₹",
         "size": "100ml",
         "image": "/images/products/foxtale-super-glow-detan-facewash.jpg",
         "amazonRating": 4.1,
         "rating": 4.1,
-        "amazonReviews": "3,900+",
-        "reviewCount": "3,900+",
+        "amazonReviews": "4,100+",
+        "reviewCount": "4,100+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.4,
@@ -16960,7 +16960,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Larger tube for less money."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -23419,6 +23419,1209 @@ export const PRODUCTS: SkincareProduct[] = [
             "texture": 8.2,
             "value": 8.8,
             "overall": 8.1
+        }
+    },
+    {
+        "id": "biotique-fruit-detan-face-pack",
+        "name": "Fruit Brightening Depigmentation & Tan Removal Face Pack",
+        "title": "Biotique Fruit Brightening Depigmentation & Tan Removal Face Pack",
+        "brand": "Biotique",
+        "category": "cleansers",
+        "subcategory": "De-Tan Face Pack",
+        "asin": "B00791CPWO",
+        "amazonUrl": "https://www.amazon.in/dp/B00791CPWO?tag=oraeskin-21",
+        "affiliateUrl": "https://www.amazon.in/dp/B00791CPWO?tag=oraeskin-21",
+        "badge": "Cheapest De-Tan Pack",
+        "price": 150,
+        "priceEst": "₹150",
+        "currency": "₹",
+        "size": "85g",
+        "image": "/images/products/biotique-fruit-detan-face-pack.jpg",
+        "amazonRating": 4,
+        "rating": 4,
+        "amazonReviews": "31,000+",
+        "reviewCount": "31,000+",
+        "scoreBreakdown": {
+            "formula": 6.5,
+            "skinSuitability": 7,
+            "evidence": 5.5,
+            "userFeedback": 8,
+            "value": 9,
+            "availability": 9
+        },
+        "skinType": [
+            "Oily",
+            "Combination",
+            "Normal"
+        ],
+        "concerns": [
+            "Tanning",
+            "Dullness",
+            "Oiliness"
+        ],
+        "keyActives": [
+            "Multani Mitti (Fuller's Earth)",
+            "Geru (Red Ochre)",
+            "Tomato Juice",
+            "Pineapple Juice"
+        ],
+        "keyIngredients": [
+            "Multani Mitti (Fuller's Earth)",
+            "Geru (Red Ochre)",
+            "Tomato Juice",
+            "Pineapple Juice"
+        ],
+        "ingredients": [
+            "Multani Mitti Powder",
+            "Geru Powder",
+            "Yashad Bhasma",
+            "Tomato Juice",
+            "Pineapple Juice",
+            "Babul Gond",
+            "Cream Base (as listed on Amazon; partial list)"
+        ],
+        "fragrance": "Not Disclosed on Listing",
+        "essentialOils": false,
+        "alcoholFree": true,
+        "texture": "Clay Cream Pack",
+        "finish": "Fresh, Matte",
+        "whiteCast": "Not Applicable",
+        "bestFor": "A cheap weekly clay pack that leaves oily skin fresh and slightly brighter for a few days.",
+        "avoidIf": "Your skin is dry or sensitive; clay packs can tighten and dry skin out.",
+        "whyWeLikeIt": "Fuller's earth and fruit juices in a simple Ayurvedic clay pack. It absorbs oil and gently polishes the surface, at the lowest price here, with more than 31,000 ratings.",
+        "pros": [
+            "Very cheap at about ₹1.8 per gram",
+            "Clay absorbs oil and leaves skin feeling clean",
+            "More than 31,000 Amazon India ratings"
+        ],
+        "cons": [
+            "No proven de-pigmenting active; brightening is mostly short-term polishing",
+            "Only a partial ingredient list on the listing",
+            "The title says 75g but the listing shows 85g for this pack"
+        ],
+        "verdict": "A pleasant, cheap weekly clay pack for oily skin. It won't fade a deep tan on its own, so pair it with daily sunscreen and a leave-on brightening active.",
+        "alternatives": [
+            {
+                "label": "Kojic Acid Option",
+                "productId": "raaga-professional-detan-cream",
+                "reason": "Adds kojic acid, a proven tyrosinase inhibitor, in single-use sachets."
+            },
+            {
+                "label": "Daily De-Tan Wash",
+                "productId": "foxtale-super-glow-detan-facewash",
+                "reason": "A daily face wash route rather than a weekly pack."
+            }
+        ],
+        "lastPriceChecked": "December 2026",
+        "lastEditorialReview": "November 2026",
+        "inStock": true,
+        "oraeSkinScore": 7.1,
+        "scores": {
+            "formula": 6.5,
+            "weatherResilience": 7,
+            "texture": 7,
+            "value": 9,
+            "overall": 7.1
+        }
+    },
+    {
+        "id": "raaga-professional-detan-cream",
+        "name": "De-Tan Tan Removal Cream with Kojic & Milk",
+        "title": "Raaga Professional De-Tan Tan Removal Cream, Kojic & Milk (6 x 12g)",
+        "brand": "Raaga Professional",
+        "category": "cleansers",
+        "subcategory": "De-Tan Face Pack",
+        "asin": "B01BLHM0BC",
+        "amazonUrl": "https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21",
+        "affiliateUrl": "https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21",
+        "badge": "Most-Rated Salon De-Tan",
+        "price": 282,
+        "priceEst": "₹282",
+        "currency": "₹",
+        "size": "72g (6 x 12g sachets)",
+        "image": "/images/products/raaga-professional-detan-cream.jpg",
+        "amazonRating": 4.1,
+        "rating": 4.1,
+        "amazonReviews": "13,000+",
+        "reviewCount": "13,000+",
+        "scoreBreakdown": {
+            "formula": 6.5,
+            "skinSuitability": 6.5,
+            "evidence": 6.5,
+            "userFeedback": 8,
+            "value": 8,
+            "availability": 9
+        },
+        "skinType": [
+            "Normal",
+            "Oily",
+            "Combination"
+        ],
+        "concerns": [
+            "Tanning",
+            "Uneven Skin Tone",
+            "Dullness"
+        ],
+        "keyActives": [
+            "Kojic Acid",
+            "Milk"
+        ],
+        "keyIngredients": [
+            "Kojic Acid",
+            "Milk"
+        ],
+        "ingredients": [
+            "Kojic Acid",
+            "Milk (only these are named on the Amazon listing; check the pack for the full list)"
+        ],
+        "fragrance": "Not Disclosed on Listing",
+        "essentialOils": false,
+        "alcoholFree": true,
+        "texture": "Cream Pack",
+        "finish": "Soft, Even",
+        "whiteCast": "Not Applicable",
+        "bestFor": "A salon-style 15-minute de-tan for face, neck, hands or feet, in pre-measured sachets.",
+        "avoidIf": "You have sensitive or broken skin, or you are already using strong acids or retinoids.",
+        "whyWeLikeIt": "The salon de-tan many parlours use, in single-use sachets. Kojic acid is a recognised brightening ingredient, though as a rinse-off it has limited contact time.",
+        "pros": [
+            "Contains kojic acid, a proven brightening active",
+            "Pre-measured sachets are hygienic and travel-friendly",
+            "More than 13,500 Amazon India ratings"
+        ],
+        "cons": [
+            "Listing names only kojic acid and milk, not the full ingredient list",
+            "Kojic acid strength is not stated",
+            "Rinse-off contact time limits how much it can do"
+        ],
+        "verdict": "A sensible occasional salon-style de-tan. Use it at most once a week, patch-test first, and rely on sunscreen and leave-on actives for lasting results.",
+        "alternatives": [
+            {
+                "label": "Leave-On Kojic Option",
+                "productId": "kozicare-detan-cream",
+                "reason": "Leave-on cream with kojic acid, arbutin and niacinamide for longer contact time."
+            },
+            {
+                "label": "Cheaper Clay Pack",
+                "productId": "biotique-fruit-detan-face-pack",
+                "reason": "A gentler, cheaper weekly clay pack for oily skin."
+            }
+        ],
+        "lastPriceChecked": "December 2026",
+        "lastEditorialReview": "November 2026",
+        "inStock": true,
+        "oraeSkinScore": 7.1,
+        "scores": {
+            "formula": 6.5,
+            "weatherResilience": 6.5,
+            "texture": 6.5,
+            "value": 8,
+            "overall": 7.1
+        }
+    },
+    {
+        "id": "o3-plus-dtan-pack",
+        "name": "D-TAN Pack for Instant Tan Removal",
+        "title": "O3+ D-TAN Pack for Instant Tan Removal with Mint and Eucalyptus Oil",
+        "brand": "O3+",
+        "category": "cleansers",
+        "subcategory": "De-Tan Face Pack",
+        "asin": "B076499WTV",
+        "amazonUrl": "https://www.amazon.in/dp/B076499WTV?tag=oraeskin-21",
+        "affiliateUrl": "https://www.amazon.in/dp/B076499WTV?tag=oraeskin-21",
+        "badge": "Salon Favourite",
+        "price": 730,
+        "priceEst": "₹730",
+        "currency": "₹",
+        "size": "50g",
+        "image": "/images/products/o3-plus-dtan-pack.jpg",
+        "amazonRating": 4.1,
+        "rating": 4.1,
+        "amazonReviews": "9,100+",
+        "reviewCount": "9,100+",
+        "scoreBreakdown": {
+            "formula": 5.5,
+            "skinSuitability": 6,
+            "evidence": 5,
+            "userFeedback": 8,
+            "value": 5.5,
+            "availability": 8
+        },
+        "skinType": [
+            "Oily",
+            "Combination",
+            "Normal"
+        ],
+        "concerns": [
+            "Tanning",
+            "Dullness"
+        ],
+        "keyActives": [
+            "Mint",
+            "Eucalyptus Oil"
+        ],
+        "keyIngredients": [
+            "Mint",
+            "Eucalyptus Oil"
+        ],
+        "ingredients": [
+            "Mint",
+            "Eucalyptus Oil (the Amazon listing does not print a full ingredient list)"
+        ],
+        "fragrance": "Essential Oils (Mint, Eucalyptus)",
+        "essentialOils": true,
+        "alcoholFree": true,
+        "texture": "Cream Pack",
+        "finish": "Cooling, Fresh",
+        "whiteCast": "Not Applicable",
+        "bestFor": "People who like the cooling salon de-tan feel and don't mind paying for the brand.",
+        "avoidIf": "You have sensitive skin; mint and eucalyptus oil can sting and irritate.",
+        "whyWeLikeIt": "A well-known parlour brand with more than 9,000 ratings, but the listing names only mint and eucalyptus oil, and no proven de-tan active.",
+        "pros": [
+            "Popular salon brand with 9,100+ ratings",
+            "Cooling feel on hot, tanned skin"
+        ],
+        "cons": [
+            "No full ingredient list on the listing",
+            "No proven de-pigmenting active named",
+            "About ₹14.6 per gram, the most expensive pack here",
+            "Essential oils can irritate sensitive skin"
+        ],
+        "verdict": "Pleasant and popular, but you pay mostly for the brand. The cheaper packs here name more useful ingredients.",
+        "alternatives": [
+            {
+                "label": "Cheaper with Kojic Acid",
+                "productId": "raaga-professional-detan-cream",
+                "reason": "Names kojic acid and costs far less per gram."
+            },
+            {
+                "label": "Cheapest Clay Pack",
+                "productId": "biotique-fruit-detan-face-pack",
+                "reason": "A basic clay pack at about an eighth of the price per gram."
+            }
+        ],
+        "lastPriceChecked": "December 2026",
+        "lastEditorialReview": "November 2026",
+        "inStock": true,
+        "oraeSkinScore": 6.1,
+        "scores": {
+            "formula": 5.5,
+            "weatherResilience": 6,
+            "texture": 6,
+            "value": 5.5,
+            "overall": 6.1
+        }
+    },
+    {
+        "id": "foxtale-detan-face-mask",
+        "name": "Skin Radiance Detan Face Mask",
+        "title": "Foxtale Skin Radiance Detan Face Mask with Lactic Acid & Kaolin Clay",
+        "brand": "Foxtale",
+        "category": "cleansers",
+        "subcategory": "De-Tan Face Pack",
+        "asin": "B0FSY8FLCX",
+        "amazonUrl": "https://www.amazon.in/dp/B0FSY8FLCX?tag=oraeskin-21",
+        "affiliateUrl": "https://www.amazon.in/dp/B0FSY8FLCX?tag=oraeskin-21",
+        "badge": "Best for Dry Skin",
+        "price": 236,
+        "priceEst": "₹236",
+        "currency": "₹",
+        "size": "12g",
+        "image": "/images/products/foxtale-detan-face-mask.jpg",
+        "amazonRating": 4.1,
+        "rating": 4.1,
+        "amazonReviews": "5,500+",
+        "reviewCount": "5,500+",
+        "scoreBreakdown": {
+            "formula": 6.5,
+            "skinSuitability": 7,
+            "evidence": 5.5,
+            "userFeedback": 8,
+            "value": 5.5,
+            "availability": 9
+        },
+        "skinType": [
+            "All"
+        ],
+        "concerns": [
+            "Tanning",
+            "Dullness",
+            "Blackheads"
+        ],
+        "keyActives": [
+            "Kaolin Clay",
+            "Lactic Acid",
+            "Glycerin",
+            "Betaine"
+        ],
+        "keyIngredients": [
+            "Kaolin Clay",
+            "Lactic Acid",
+            "Glycerin",
+            "Betaine"
+        ],
+        "ingredients": [
+            "Aqua",
+            "Kaolin",
+            "Glycerin",
+            "C15-19 Alkane",
+            "Behenyl Alcohol",
+            "Paraffinum Liquidum",
+            "Xylitylglucoside, Anhydroxylitol, Xylitol",
+            "Betaine",
+            "Silica",
+            "Titanium Dioxide",
+            "Dimethicone",
+            "Allantoin",
+            "Menthol",
+            "Lactic Acid",
+            "Allergen-Free Fragrance"
+        ],
+        "fragrance": "Added Fragrance",
+        "essentialOils": false,
+        "alcoholFree": true,
+        "texture": "Clay Mask",
+        "finish": "Soft, Not Tight",
+        "whiteCast": "Not Applicable",
+        "bestFor": "A clay de-tan mask that doesn't leave normal or dry skin tight, with the full ingredient list printed.",
+        "avoidIf": "You react to fragrance or menthol.",
+        "whyWeLikeIt": "Kaolin with humectants (glycerin, betaine, xylitol) so it cleans without the tight, dry feel of many clay packs. Lactic acid is near the end of the list, so exfoliation is mild.",
+        "pros": [
+            "Full ingredient list on the listing",
+            "Hydrating base, so it suits dry skin better than most clay packs",
+            "5,500+ Amazon India ratings"
+        ],
+        "cons": [
+            "Lactic acid is low in the list, so its de-tan effect is mild",
+            "The 12g size works out to about ₹20 per gram; a 75g size is also listed",
+            "Contains fragrance and menthol"
+        ],
+        "verdict": "The most skin-friendly clay pack here. Buy the larger size if you like it, and keep expectations to a brighter, smoother look rather than tan removal.",
+        "alternatives": [
+            {
+                "label": "Cheaper Clay Pack",
+                "productId": "biotique-fruit-detan-face-pack",
+                "reason": "Much cheaper per gram for oily skin."
+            },
+            {
+                "label": "Kojic Acid Option",
+                "productId": "raaga-professional-detan-cream",
+                "reason": "Names kojic acid as its brightening active."
+            }
+        ],
+        "lastPriceChecked": "December 2026",
+        "lastEditorialReview": "November 2026",
+        "inStock": true,
+        "oraeSkinScore": 6.8,
+        "scores": {
+            "formula": 6.5,
+            "weatherResilience": 7,
+            "texture": 7,
+            "value": 5.5,
+            "overall": 6.8
+        }
+    },
+    {
+        "id": "foxtale-vitc-glutathione-serum",
+        "name": "10% Vitamin C-Glutathione Brightening Face Serum",
+        "title": "Foxtale 10% Vitamin C-Glutathione Brightening Face Serum",
+        "brand": "Foxtale",
+        "category": "serums",
+        "subcategory": "Vitamin C Serum",
+        "asin": "B0G5384VCG",
+        "amazonUrl": "https://www.amazon.in/dp/B0G5384VCG?tag=oraeskin-21",
+        "affiliateUrl": "https://www.amazon.in/dp/B0G5384VCG?tag=oraeskin-21",
+        "badge": "Best Glutathione Serum",
+        "price": 216,
+        "priceEst": "₹216",
+        "currency": "₹",
+        "size": "10ml",
+        "image": "/images/products/foxtale-vitc-glutathione-serum.jpg",
+        "amazonRating": 4,
+        "rating": 4,
+        "amazonReviews": "1,800+",
+        "reviewCount": "1,800+",
+        "scoreBreakdown": {
+            "formula": 7.8,
+            "skinSuitability": 7.5,
+            "evidence": 7,
+            "userFeedback": 7.8,
+            "value": 7.5,
+            "availability": 9
+        },
+        "skinType": [
+            "All",
+            "Sensitive"
+        ],
+        "concerns": [
+            "Dullness",
+            "Pigmentation",
+            "Tanning",
+            "Uneven Skin Tone"
+        ],
+        "keyActives": [
+            "10% 3-O-Ethyl Ascorbic Acid (Vitamin C)",
+            "Glutathione",
+            "Squalane",
+            "Undecylenoyl Phenylalanine"
+        ],
+        "keyIngredients": [
+            "10% 3-O-Ethyl Ascorbic Acid (Vitamin C)",
+            "Glutathione",
+            "Squalane",
+            "Undecylenoyl Phenylalanine"
+        ],
+        "ingredients": [
+            "Aqua",
+            "3-O-Ethyl Ascorbic Acid",
+            "Propanediol",
+            "Propylene Glycol",
+            "Betaine",
+            "Glycerin",
+            "Glyceryl Glucoside",
+            "Glutathione",
+            "Phenoxyethanol",
+            "Squalane",
+            "Sodium Acrylates Copolymer",
+            "Lecithin",
+            "Undecylenoyl Phenylalanine",
+            "Allantoin",
+            "Tocopherol",
+            "Carbomer",
+            "Ethylhexylglycerin",
+            "Octenidine HCl",
+            "Disodium EDTA",
+            "Triethanolamine",
+            "Allergen-Free Fragrance"
+        ],
+        "fragrance": "Added Fragrance",
+        "essentialOils": false,
+        "alcoholFree": true,
+        "texture": "Light Serum",
+        "finish": "Non-Sticky",
+        "whiteCast": "Not Applicable",
+        "bestFor": "A gentle, stable vitamin C serum for tan and dullness, for people trying glutathione on a budget.",
+        "avoidIf": "You need a strictly fragrance-free serum.",
+        "whyWeLikeIt": "The real worker here is 10% ethyl ascorbic acid, a stable vitamin C derivative, plus undecylenoyl phenylalanine, a brightening ingredient. Glutathione is a supporting extra.",
+        "pros": [
+            "Stable 10% vitamin C derivative that suits beginners",
+            "Full ingredient list printed",
+            "Cheap at ₹216"
+        ],
+        "cons": [
+            "Glutathione strength not stated, and topical glutathione has limited evidence",
+            "The spec table says fragrance-free, but the ingredient list includes allergen-free fragrance",
+            "Small 10ml bottle"
+        ],
+        "verdict": "A good-value vitamin C serum that happens to contain glutathione. Buy it for the vitamin C, and use sunscreen every day.",
+        "alternatives": [
+            {
+                "label": "Leave-On Multi-Active Cream",
+                "productId": "kozicare-detan-cream",
+                "reason": "Kojic acid, arbutin, niacinamide and glutathione in a cheap cream."
+            },
+            {
+                "label": "Body Lotion with Glutathione",
+                "productId": "vaseline-gluta-hya-dewy-lotion",
+                "reason": "For tanned arms and legs rather than the face."
+            }
+        ],
+        "lastPriceChecked": "December 2026",
+        "lastEditorialReview": "November 2026",
+        "inStock": true,
+        "oraeSkinScore": 7.7,
+        "scores": {
+            "formula": 7.8,
+            "weatherResilience": 7.5,
+            "texture": 7.5,
+            "value": 7.5,
+            "overall": 7.7
+        }
+    },
+    {
+        "id": "kozicare-detan-cream",
+        "name": "DE-Tan Cream with Kojic Acid, Glutathione, Niacinamide & Arbutin",
+        "title": "Kozicare DE-Tan Cream, 2% Kojic Acid, 0.5% Glutathione, 2% Niacinamide & 0.5% Alpha Arbutin",
+        "brand": "Kozicare",
+        "category": "spot-treatments",
+        "subcategory": "Dark Spot Cream",
+        "asin": "B017HH9PMM",
+        "amazonUrl": "https://www.amazon.in/dp/B017HH9PMM?tag=oraeskin-21",
+        "affiliateUrl": "https://www.amazon.in/dp/B017HH9PMM?tag=oraeskin-21",
+        "badge": "Most Actives for the Price",
+        "price": 138,
+        "priceEst": "₹138",
+        "currency": "₹",
+        "size": "15g",
+        "image": "/images/products/kozicare-detan-cream.jpg",
+        "amazonRating": 3.7,
+        "rating": 3.7,
+        "amazonReviews": "14,000+",
+        "reviewCount": "14,000+",
+        "scoreBreakdown": {
+            "formula": 7.2,
+            "skinSuitability": 6.5,
+            "evidence": 7,
+            "userFeedback": 6.8,
+            "value": 8.5,
+            "availability": 9
+        },
+        "skinType": [
+            "Normal",
+            "Oily",
+            "Combination"
+        ],
+        "concerns": [
+            "Tanning",
+            "Dark Spots",
+            "Pigmentation"
+        ],
+        "keyActives": [
+            "2% Kojic Acid",
+            "2% Niacinamide",
+            "0.5% Alpha Arbutin",
+            "0.5% Glutathione"
+        ],
+        "keyIngredients": [
+            "2% Kojic Acid",
+            "2% Niacinamide",
+            "0.5% Alpha Arbutin",
+            "0.5% Glutathione"
+        ],
+        "ingredients": [
+            "Kojic Acid",
+            "Glutathione",
+            "Mulberry Extract",
+            "Arbutin",
+            "Liquorice Extract",
+            "Niacinamide",
+            "Allantoin (key ingredients as listed on Amazon; partial list)"
+        ],
+        "fragrance": "Not Disclosed on Listing",
+        "essentialOils": false,
+        "alcoholFree": true,
+        "texture": "Cream",
+        "finish": "Soft",
+        "whiteCast": "Not Applicable",
+        "bestFor": "A cheap leave-on cream with several proven brightening actives for tan and dark patches on face and neck.",
+        "avoidIf": "You have sensitive skin; kojic acid can irritate and cause contact allergy.",
+        "whyWeLikeIt": "Kojic acid, alpha arbutin and niacinamide all have evidence for fading pigmentation, and their strengths are printed. Glutathione is the least proven of the four.",
+        "pros": [
+            "Four brightening actives with strengths stated",
+            "Leave-on, so actives stay on the skin",
+            "Very cheap at ₹138"
+        ],
+        "cons": [
+            "3.7★ rating shows mixed results and some irritation",
+            "Only key ingredients listed, not the full formula",
+            "Kojic acid can irritate; patch-test first"
+        ],
+        "verdict": "Strong on paper for the price. Patch-test, use it at night, and expect gradual fading over 8–12 weeks with daily sunscreen.",
+        "alternatives": [
+            {
+                "label": "Kojic Acid Cream",
+                "productId": "dermatouch-kojic-acid-cream",
+                "reason": "Another budget kojic acid cream with a different base."
+            },
+            {
+                "label": "Vitamin C Serum",
+                "productId": "foxtale-vitc-glutathione-serum",
+                "reason": "A gentler serum option for sensitive skin."
+            }
+        ],
+        "lastPriceChecked": "December 2026",
+        "lastEditorialReview": "November 2026",
+        "inStock": true,
+        "oraeSkinScore": 7.3,
+        "scores": {
+            "formula": 7.2,
+            "weatherResilience": 6.5,
+            "texture": 6.5,
+            "value": 8.5,
+            "overall": 7.3
+        }
+    },
+    {
+        "id": "bebodywise-aha-bha-detan-bodywash",
+        "name": "5% AHA BHA De-Tan Exfoliating Body Wash",
+        "title": "Be Bodywise 5% AHA BHA De-Tan Exfoliating Body Wash (3% Lactic, 1% Salicylic, 1% Glycolic Acid)",
+        "brand": "Be Bodywise",
+        "category": "body-care",
+        "subcategory": "De-Tan Body Wash",
+        "asin": "B0F3DGBX4T",
+        "amazonUrl": "https://www.amazon.in/dp/B0F3DGBX4T?tag=oraeskin-21",
+        "affiliateUrl": "https://www.amazon.in/dp/B0F3DGBX4T?tag=oraeskin-21",
+        "badge": "Best Overall De-Tan Body Wash",
+        "price": 399,
+        "priceEst": "₹399",
+        "currency": "₹",
+        "size": "250ml",
+        "image": "/images/products/bebodywise-aha-bha-detan-bodywash.jpg",
+        "amazonRating": 4.2,
+        "rating": 4.2,
+        "amazonReviews": "12,000+",
+        "reviewCount": "12,000+",
+        "scoreBreakdown": {
+            "formula": 8,
+            "skinSuitability": 7.5,
+            "evidence": 8,
+            "userFeedback": 8.3,
+            "value": 7,
+            "availability": 9
+        },
+        "skinType": [
+            "Normal",
+            "Oily",
+            "Combination",
+            "Acne-Prone"
+        ],
+        "concerns": [
+            "Tanning",
+            "Body Acne",
+            "Rough Bumpy Skin",
+            "Strawberry Legs"
+        ],
+        "keyActives": [
+            "3% Lactic Acid",
+            "1% Glycolic Acid",
+            "1% Salicylic Acid",
+            "Perlite Beads"
+        ],
+        "keyIngredients": [
+            "3% Lactic Acid",
+            "1% Glycolic Acid",
+            "1% Salicylic Acid",
+            "Perlite Beads"
+        ],
+        "ingredients": [
+            "Aqua",
+            "Coco-Glucoside",
+            "Cocamidopropyl Betaine",
+            "Triethanolamine",
+            "Lactic Acid",
+            "Propanediol",
+            "Glycerin",
+            "Glycolic Acid",
+            "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+            "Aloe Barbadensis Leaf Extract",
+            "Perfume",
+            "Polysorbate 20",
+            "Salicylic Acid",
+            "Phenoxyethanol, Ethylhexylglycerin",
+            "Erythritol",
+            "Natural Perlite Beads",
+            "Encapsulated Blue Beads",
+            "Disodium EDTA",
+            "Tocopheryl Acetate",
+            "CI 42090"
+        ],
+        "fragrance": "Added Fragrance",
+        "essentialOils": false,
+        "alcoholFree": true,
+        "texture": "Gel with Fine Beads",
+        "finish": "Clean, Smooth",
+        "whiteCast": "Not Applicable",
+        "bestFor": "Tanned arms and legs with rough, bumpy skin or body acne.",
+        "avoidIf": "Your skin is very dry or eczema-prone, or freshly shaved or waxed.",
+        "whyWeLikeIt": "Lactic, glycolic and salicylic acid in a sulphate-free base, with strengths stated, plus fine beads. It tackles tan, bumps and body acne in one wash.",
+        "pros": [
+            "5% combined AHA and BHA with strengths printed",
+            "Sulphate-free base, full ingredient list",
+            "12,000+ Amazon India ratings"
+        ],
+        "cons": [
+            "Contains perfume",
+            "Beads add physical scrubbing; don't rub hard",
+            "Most expensive wash here per ml"
+        ],
+        "verdict": "The best all-round de-tan body wash here. Leave the lather on for a minute before rinsing, and moisturise after.",
+        "alternatives": [
+            {
+                "label": "Gentler, Bead-Free Feel",
+                "productId": "chemist-at-play-exfoliating-bodywash",
+                "reason": "Milder 2% lactic and 1% salicylic acid with barrier ingredients."
+            },
+            {
+                "label": "With Niacinamide",
+                "productId": "foxtale-hula-hoop-detan-bodywash",
+                "reason": "Adds niacinamide and an azelaic acid derivative for pigmentation."
+            }
+        ],
+        "lastPriceChecked": "December 2026",
+        "lastEditorialReview": "November 2026",
+        "inStock": true,
+        "oraeSkinScore": 7.9,
+        "scores": {
+            "formula": 8,
+            "weatherResilience": 7.5,
+            "texture": 7.5,
+            "value": 7,
+            "overall": 7.9
+        }
+    },
+    {
+        "id": "chemist-at-play-exfoliating-bodywash",
+        "name": "Gentle Exfoliating Body Wash",
+        "title": "Chemist at Play Gentle Exfoliating Body Wash with Lactic Acid & Salicylic Acid",
+        "brand": "Chemist at Play",
+        "category": "body-care",
+        "subcategory": "Exfoliating Body Wash",
+        "asin": "B09VPM5RP4",
+        "amazonUrl": "https://www.amazon.in/dp/B09VPM5RP4?tag=oraeskin-21",
+        "affiliateUrl": "https://www.amazon.in/dp/B09VPM5RP4?tag=oraeskin-21",
+        "badge": "Most Popular",
+        "price": 339,
+        "priceEst": "₹339",
+        "currency": "₹",
+        "size": "236ml",
+        "image": "/images/products/chemist-at-play-exfoliating-bodywash.jpg",
+        "amazonRating": 4.2,
+        "rating": 4.2,
+        "amazonReviews": "15,000+",
+        "reviewCount": "15,000+",
+        "scoreBreakdown": {
+            "formula": 8,
+            "skinSuitability": 7.8,
+            "evidence": 7.8,
+            "userFeedback": 8.4,
+            "value": 7,
+            "availability": 9
+        },
+        "skinType": [
+            "Normal",
+            "Dry",
+            "Combination"
+        ],
+        "concerns": [
+            "Tanning",
+            "Dullness",
+            "Rough Skin",
+            "Uneven Skin Tone"
+        ],
+        "keyActives": [
+            "Lactic Acid",
+            "1% Salicylic Acid",
+            "Phytoceramides",
+            "Sodium Hyaluronate"
+        ],
+        "keyIngredients": [
+            "Lactic Acid",
+            "1% Salicylic Acid",
+            "Phytoceramides",
+            "Sodium Hyaluronate"
+        ],
+        "ingredients": [
+            "Purified Water",
+            "Sodium Lauryl Sarcosinate",
+            "Cocamidopropyl Betaine",
+            "Sodium Lauroyl Methyl Isethionate",
+            "Acrylates Copolymer",
+            "Glycol Stearate",
+            "Propanediol",
+            "Lactic Acid",
+            "Cocamide MEA",
+            "Betaine",
+            "1% Salicylic Acid",
+            "Phenoxyethanol",
+            "Fragrance",
+            "Tocopheryl Acetate",
+            "Oryza Sativa (Rice) Bioscrub",
+            "Astrocaryum Murumuru Bioscrub",
+            "Sodium Hyaluronate",
+            "Rice Phytoceramides",
+            "Konjac Phytoceramide",
+            "Phospholipids",
+            "Sphingolipids",
+            "Sodium Hydroxide",
+            "Disodium EDTA"
+        ],
+        "fragrance": "Added Fragrance (Vanilla-Caramel)",
+        "essentialOils": false,
+        "alcoholFree": true,
+        "texture": "Creamy Gel",
+        "finish": "Soft, Not Stripped",
+        "whiteCast": "Not Applicable",
+        "bestFor": "Daily gentle exfoliation for dull, tanned skin that also gets dry.",
+        "avoidIf": "You react to fragrance.",
+        "whyWeLikeIt": "Lactic acid and 1% salicylic acid in a mild, sulphate-free base with ceramides and hyaluronate, so it exfoliates without leaving skin tight. The most-rated wash here.",
+        "pros": [
+            "Gentle acids plus ceramides suit drier skin",
+            "Full ingredient list printed",
+            "15,400+ Amazon India ratings"
+        ],
+        "cons": [
+            "Contains a strong vanilla-caramel fragrance",
+            "Milder than 5% washes for heavy tan",
+            "236ml is a small bottle for daily use"
+        ],
+        "verdict": "The best pick if your skin is dry or easily irritated. Expect gradual brightening, not overnight tan removal.",
+        "alternatives": [
+            {
+                "label": "Stronger Option",
+                "productId": "bebodywise-aha-bha-detan-bodywash",
+                "reason": "5% combined acids for oilier, tougher skin."
+            },
+            {
+                "label": "Cheaper per ml",
+                "productId": "mcaffeine-glycolic-detan-bodywash",
+                "reason": "A bigger 300ml bottle with glycolic acid and niacinamide."
+            }
+        ],
+        "lastPriceChecked": "December 2026",
+        "lastEditorialReview": "November 2026",
+        "inStock": true,
+        "oraeSkinScore": 8,
+        "scores": {
+            "formula": 8,
+            "weatherResilience": 7.8,
+            "texture": 7.8,
+            "value": 7,
+            "overall": 8
+        }
+    },
+    {
+        "id": "foxtale-hula-hoop-detan-bodywash",
+        "name": "Hula Hoop 8% De-Tan Body Wash",
+        "title": "Foxtale Hula Hoop 8% De-Tan Body Wash with Niacinamide, Glycolic Acid & Calendula",
+        "brand": "Foxtale",
+        "category": "body-care",
+        "subcategory": "De-Tan Body Wash",
+        "asin": "B0GK6RLLC9",
+        "amazonUrl": "https://www.amazon.in/dp/B0GK6RLLC9?tag=oraeskin-21",
+        "affiliateUrl": "https://www.amazon.in/dp/B0GK6RLLC9?tag=oraeskin-21",
+        "badge": "Best for Pigmentation",
+        "price": 319,
+        "priceEst": "₹319",
+        "currency": "₹",
+        "size": "250ml",
+        "image": "/images/products/foxtale-hula-hoop-detan-bodywash.jpg",
+        "amazonRating": 4.2,
+        "rating": 4.2,
+        "amazonReviews": "2,800+",
+        "reviewCount": "2,800+",
+        "scoreBreakdown": {
+            "formula": 7.8,
+            "skinSuitability": 7,
+            "evidence": 7.5,
+            "userFeedback": 8.2,
+            "value": 7.5,
+            "availability": 9
+        },
+        "skinType": [
+            "Normal",
+            "Oily",
+            "Combination"
+        ],
+        "concerns": [
+            "Tanning",
+            "Pigmentation",
+            "Uneven Skin Tone"
+        ],
+        "keyActives": [
+            "Glycolic Acid",
+            "Lactic Acid",
+            "Niacinamide",
+            "Potassium Azeloyl Diglycinate",
+            "Calendula Extract"
+        ],
+        "keyIngredients": [
+            "Glycolic Acid",
+            "Lactic Acid",
+            "Niacinamide",
+            "Potassium Azeloyl Diglycinate",
+            "Calendula Extract"
+        ],
+        "ingredients": [
+            "Aqua",
+            "Ammonium Lauryl Sulfate",
+            "Cocamidopropyl Betaine",
+            "Decyl Glucoside",
+            "Glycerin",
+            "Glycolic Acid",
+            "Niacinamide",
+            "Lactic Acid",
+            "Polyquaternium-7",
+            "Sodium Hydroxide",
+            "Acrylates Copolymer",
+            "Phenoxyethanol",
+            "Coco-Glucoside",
+            "Glyceryl Oleate",
+            "Potassium Azeloyl Diglycinate",
+            "Allantoin",
+            "D-Panthenol",
+            "Calendula Officinalis Extract",
+            "Punica Granatum Fruit Extract",
+            "Ethylhexylglycerin",
+            "Disodium EDTA",
+            "Fragrance",
+            "CI 15985",
+            "CI 12490"
+        ],
+        "fragrance": "Added Fragrance",
+        "essentialOils": false,
+        "alcoholFree": true,
+        "texture": "Gel",
+        "finish": "Clean",
+        "whiteCast": "Not Applicable",
+        "bestFor": "Tanned, uneven skin on arms, legs and back, where niacinamide helps with pigmentation.",
+        "avoidIf": "Your skin is dry or sensitive; the base contains a sulphate surfactant.",
+        "whyWeLikeIt": "Glycolic and lactic acid to exfoliate, plus niacinamide and an azelaic acid derivative that target pigmentation, with panthenol and calendula to soothe.",
+        "pros": [
+            "AHAs plus niacinamide and an azelaic derivative",
+            "Full ingredient list printed",
+            "2,800+ Amazon India ratings"
+        ],
+        "cons": [
+            "Ammonium lauryl sulfate base can dry sensitive skin",
+            "Individual acid strengths not stated (8% is the total complex)",
+            "Contains fragrance and colours"
+        ],
+        "verdict": "A well-built de-tan wash for normal to oily skin. Moisturise after, and skip it on freshly shaved skin.",
+        "alternatives": [
+            {
+                "label": "Sulphate-Free Option",
+                "productId": "bebodywise-aha-bha-detan-bodywash",
+                "reason": "Sulphate-free with stated acid strengths."
+            },
+            {
+                "label": "For Dry Skin",
+                "productId": "chemist-at-play-exfoliating-bodywash",
+                "reason": "A gentler base with ceramides."
+            }
+        ],
+        "lastPriceChecked": "December 2026",
+        "lastEditorialReview": "November 2026",
+        "inStock": true,
+        "oraeSkinScore": 7.7,
+        "scores": {
+            "formula": 7.8,
+            "weatherResilience": 7,
+            "texture": 7,
+            "value": 7.5,
+            "overall": 7.7
+        }
+    },
+    {
+        "id": "mcaffeine-glycolic-detan-bodywash",
+        "name": "1% Glycolic Acid Detan Body Wash with Niacinamide & Kojic Acid",
+        "title": "mCaffeine 1% Glycolic Acid Detan Body Wash with 2% Niacinamide, Kojic Acid & Glutathione",
+        "brand": "mCaffeine",
+        "category": "body-care",
+        "subcategory": "De-Tan Body Wash",
+        "asin": "B0FH2Q8PT3",
+        "amazonUrl": "https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21",
+        "affiliateUrl": "https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21",
+        "badge": "Best Value",
+        "price": 314,
+        "priceEst": "₹314",
+        "currency": "₹",
+        "size": "300ml",
+        "image": "/images/products/mcaffeine-glycolic-detan-bodywash.jpg",
+        "amazonRating": 4.2,
+        "rating": 4.2,
+        "amazonReviews": "2,700+",
+        "reviewCount": "2,700+",
+        "scoreBreakdown": {
+            "formula": 7.6,
+            "skinSuitability": 7,
+            "evidence": 7.2,
+            "userFeedback": 8.2,
+            "value": 8,
+            "availability": 9
+        },
+        "skinType": [
+            "Normal",
+            "Oily",
+            "Combination"
+        ],
+        "concerns": [
+            "Tanning",
+            "Dark Spots",
+            "Uneven Skin Tone"
+        ],
+        "keyActives": [
+            "1% Glycolic Acid",
+            "2% Niacinamide",
+            "Kojic Acid",
+            "L-Glutathione",
+            "Caffeine"
+        ],
+        "keyIngredients": [
+            "1% Glycolic Acid",
+            "2% Niacinamide",
+            "Kojic Acid",
+            "L-Glutathione",
+            "Caffeine"
+        ],
+        "ingredients": [
+            "Aqua",
+            "Cocamidopropyl Betaine",
+            "Sodium C14-16 Olefin Sulfonate",
+            "Glycerin",
+            "Acrylate Copolymer",
+            "Niacinamide",
+            "Decyl Glucoside",
+            "Propylene Glycol",
+            "Glycolic Acid",
+            "Psidium Guajava (Guava) Extract",
+            "Kojic Acid",
+            "Caffeine",
+            "Coffee Extract",
+            "L-Glutathione",
+            "Disodium Cocoyl Glutamate",
+            "Sodium Cocoyl Isethionate",
+            "Polyquaternium-7",
+            "Glycol Distearate",
+            "Sodium Lauroyl Lactylate",
+            "Sodium Gluconate",
+            "Sodium Hydroxide",
+            "Phenoxyethanol",
+            "Fragrance",
+            "CI 16035",
+            "CI 15985"
+        ],
+        "fragrance": "Added Fragrance (Guava)",
+        "essentialOils": false,
+        "alcoholFree": true,
+        "texture": "Gel",
+        "finish": "Clean, Fresh",
+        "whiteCast": "Not Applicable",
+        "bestFor": "An affordable daily de-tan wash in a large bottle, with niacinamide and kojic acid.",
+        "avoidIf": "You need a fragrance-free wash.",
+        "whyWeLikeIt": "Mild 1% glycolic acid with 2% niacinamide and kojic acid, in a 300ml bottle at about ₹1 per ml.",
+        "pros": [
+            "Niacinamide and kojic acid alongside glycolic acid",
+            "Full ingredient list printed",
+            "About ₹1 per ml, the cheapest wash here"
+        ],
+        "cons": [
+            "The spec table says fragrance-free, but the ingredient list includes fragrance",
+            "Only 1% glycolic acid, so exfoliation is mild",
+            "Glutathione adds little in a rinse-off wash"
+        ],
+        "verdict": "Good value for daily use. Leave the lather on for a minute, and use sunscreen on exposed arms.",
+        "alternatives": [
+            {
+                "label": "Stronger Acids",
+                "productId": "bebodywise-aha-bha-detan-bodywash",
+                "reason": "5% combined acids for tougher tan."
+            },
+            {
+                "label": "With Azelaic Derivative",
+                "productId": "foxtale-hula-hoop-detan-bodywash",
+                "reason": "Adds an azelaic acid derivative for pigmentation."
+            }
+        ],
+        "lastPriceChecked": "December 2026",
+        "lastEditorialReview": "November 2026",
+        "inStock": true,
+        "oraeSkinScore": 7.7,
+        "scores": {
+            "formula": 7.6,
+            "weatherResilience": 7,
+            "texture": 7,
+            "value": 8,
+            "overall": 7.7
+        }
+    },
+    {
+        "id": "bebodywise-lactic-body-scrub",
+        "name": "10% Lactic AHA De-Tan Exfoliating Body Scrub",
+        "title": "Be Bodywise 10% De-Tan Lactic AHA Exfoliating Body Scrub with Centella & Aloe Vera",
+        "brand": "Be Bodywise",
+        "category": "body-care",
+        "subcategory": "Body Scrub",
+        "asin": "B0BVZJPNFL",
+        "amazonUrl": "https://www.amazon.in/dp/B0BVZJPNFL?tag=oraeskin-21",
+        "affiliateUrl": "https://www.amazon.in/dp/B0BVZJPNFL?tag=oraeskin-21",
+        "badge": "Gentlest Scrub",
+        "price": 321,
+        "priceEst": "₹321",
+        "currency": "₹",
+        "size": "200g",
+        "image": "/images/products/bebodywise-lactic-body-scrub.jpg",
+        "amazonRating": 4.2,
+        "rating": 4.2,
+        "amazonReviews": "1,200+",
+        "reviewCount": "1,200+",
+        "scoreBreakdown": {
+            "formula": 7.2,
+            "skinSuitability": 7,
+            "evidence": 7,
+            "userFeedback": 8.2,
+            "value": 7,
+            "availability": 9
+        },
+        "skinType": [
+            "Normal",
+            "Oily",
+            "Combination"
+        ],
+        "concerns": [
+            "Tanning",
+            "Rough Skin",
+            "Strawberry Legs",
+            "Ingrown Hairs"
+        ],
+        "keyActives": [
+            "10% Lactic Acid (as claimed)",
+            "Jojoba Beads",
+            "Centella Water",
+            "Aloe Vera"
+        ],
+        "keyIngredients": [
+            "10% Lactic Acid (as claimed)",
+            "Jojoba Beads",
+            "Centella Water",
+            "Aloe Vera"
+        ],
+        "ingredients": [
+            "Aloe Vera Extract",
+            "Jojoba",
+            "Lactic Acid",
+            "Sunflower Seed Extract (key ingredients as listed on Amazon; partial list)"
+        ],
+        "fragrance": "Not Disclosed on Listing",
+        "essentialOils": false,
+        "alcoholFree": true,
+        "texture": "Cream Scrub",
+        "finish": "Soft, Smooth",
+        "whiteCast": "Not Applicable",
+        "bestFor": "A weekly scrub for tanned elbows, knees and legs, with round jojoba beads instead of shell powder.",
+        "avoidIf": "You have active body acne, eczema, or freshly shaved or waxed skin.",
+        "whyWeLikeIt": "Smooth, round jojoba beads are kinder than crushed walnut shell, and lactic acid does most of the de-tan work chemically.",
+        "pros": [
+            "Round jojoba beads instead of sharp shell powder",
+            "Lactic acid adds chemical exfoliation",
+            "Hygienic jar with centella and aloe to soothe"
+        ],
+        "cons": [
+            "Only key ingredients listed on Amazon",
+            "Fragrance not disclosed",
+            "Any scrub can darken skin if you rub hard; use light pressure"
+        ],
+        "verdict": "The gentlest scrub we found. Use it once or twice a week at most, with light pressure, and moisturise after.",
+        "alternatives": [
+            {
+                "label": "Daily Wash Instead",
+                "productId": "bebodywise-aha-bha-detan-bodywash",
+                "reason": "Chemical exfoliation every day without scrubbing."
+            },
+            {
+                "label": "Gentler Daily Wash",
+                "productId": "chemist-at-play-exfoliating-bodywash",
+                "reason": "Mild acids with ceramides for dry skin."
+            }
+        ],
+        "lastPriceChecked": "December 2026",
+        "lastEditorialReview": "November 2026",
+        "inStock": true,
+        "oraeSkinScore": 7.4,
+        "scores": {
+            "formula": 7.2,
+            "weatherResilience": 7,
+            "texture": 7,
+            "value": 7,
+            "overall": 7.4
         }
     }
 ];

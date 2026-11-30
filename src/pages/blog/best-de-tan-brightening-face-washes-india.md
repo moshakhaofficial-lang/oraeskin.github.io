@@ -11,7 +11,7 @@ topPickTitle: "Foxtale Super Glow Detan Face Wash"
 topPickBrand: "Foxtale"
 topPickAsin: "B0F6444T7P"
 topPickRating: "4.1 ★"
-topPickPrice: "~₹224"
+topPickPrice: "~₹205"
 ---
 
 "De-tan" face washes fill Amazon India's face care bestseller list. When we checked it on 19 November 2026, six of them were in the top 80. They promise to remove tan, but it helps to know what a face wash can realistically do.
@@ -31,14 +31,14 @@ We read the full ingredient list of each wash and scored it with our [formulatio
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Foxtale Super Glow Detan Face Wash](/reviews/foxtale-super-glow-detan-facewash/)** | Vitamin C, Papaya Enzyme | All Skin Types, Daily Use | ₹224 (100ml) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6444T7P?tag=oraeskin-21) |
+| **[Foxtale Super Glow Detan Face Wash](/reviews/foxtale-super-glow-detan-facewash/)** | Vitamin C, Papaya Enzyme | All Skin Types, Daily Use | ₹205 (100ml) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6444T7P?tag=oraeskin-21) |
 | **[Pond's Bright Beauty Face Wash](/reviews/ponds-bright-beauty-facewash/)** | Niacinamide | Normal to Dry, Budget | ₹180 (200g) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08NYD1GGK?tag=oraeskin-21) |
 | **[DERMATOUCH Bright & Even Tone Face Wash](/reviews/dermatouch-bright-even-facewash/)** | 0.5% Salicylic, Glycolic, Lactic, Kojic | Oily, Tanned Skin | ₹148 (70g) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BJQJCD87?tag=oraeskin-21) |
 | **[Garnier Bright Complete Vitamin C Face Wash](/reviews/garnier-bright-complete-vitc-facewash/)** | Vitamin C, Kaolin, Salicylic | Oily Skin, Budget | ₹192 (160g) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G4WQX1WR?tag=oraeskin-21) |
 | **[DERMATOUCH Bye Bye Pigmentation Face Wash](/reviews/dermatouch-bye-bye-pigmentation-facewash/)** | 2% Salicylic, Kojic, Glutathione | Oily, Acne-Prone Skin with Marks | ₹228 (70g) | 7.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BJQK51SM?tag=oraeskin-21) |
 | **[Ghar Soaps De-Tan Face Wash](/reviews/ghar-soaps-detan-facewash/)** | Lactic Acid, Saffron | Fans of Herbal Washes | ₹299 (100ml) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GYCT961V?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 19 November 2026 and change often.*
+*Prices and ratings were checked on Amazon.in on 19 November 2026 (Foxtale rechecked on 1 December 2026) and change often.*
 
 ---
 
@@ -49,7 +49,7 @@ This is the only wash here that is both sulphate-free and soap-free. It uses pap
 - **Key actives**: 3-O-Ethyl Ascorbic Acid (Vitamin C), Papain (Papaya Enzyme), Sodium Hyaluronate
 - **Texture & finish**: Gel — soft, not tight
 - **Fragrance**: Allergen-free fragrance (as stated on the listing)
-- **Price**: ₹224 for 100ml (₹2.2/ml) · 4.1★ from 3,900+ Amazon India ratings
+- **Price**: ₹205 for 100ml (₹2.05/ml) · 4.1★ from 4,100+ Amazon India ratings
 - **Skip it if**: you want a strong exfoliating wash for very oily skin.
 
 **Pros:** Cleans without stripping, and the full ingredient list is on the listing. **Cons:** Fewer ratings than the big brands, and it contains added colourants.
@@ -150,6 +150,10 @@ This wash is climbing the bestseller list quickly. It includes lactic acid, a mi
 ---
 
 **Main guide:** see our [best face washes for oily and acne-prone skin](/blog/best-cleansers-acne-oily-skin/), with eight picks compared by active and price per ml.
+
+---
+
+**More tan help:** compare [de-tan face packs](/blog/best-de-tan-face-packs-india/), or read the full plan on [how to remove tan from face and body](/blog/how-to-remove-tan-face-body-india/).
 
 ---
 

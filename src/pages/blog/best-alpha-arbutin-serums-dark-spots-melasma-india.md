@@ -99,6 +99,10 @@ Arbutin will not work without daily sun protection.
 📖 **[Read our full Minimalist SPF 50 Multi-Vitamin Sunscreen review](/reviews/minimalist-spf50/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21)**
 
 ---
+**Dealing with a sun tan?** Read [how to remove tan from face and body](/blog/how-to-remove-tan-face-body-india/).
+
+---
+
 ## Frequently Asked Questions
 
 ### Which is the best value?

@@ -134,6 +134,10 @@ This soap prints its complete ingredient list, which includes salicylic acid, ni
 
 ---
 
+**Tanned rather than spotty?** Read [how to remove tan from face and body](/blog/how-to-remove-tan-face-body-india/). Wondering about gluta products? See [do glutathione creams work?](/blog/do-glutathione-creams-work-india/)
+
+---
+
 ## Frequently Asked Questions
 
 ### Does kojic acid soap really work?

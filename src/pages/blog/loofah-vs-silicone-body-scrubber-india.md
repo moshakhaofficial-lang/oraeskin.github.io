@@ -79,6 +79,10 @@ A big, fluffy mesh loofah that makes lots of foam from a little body wash. It is
 
 ---
 
+**Scrubbing to remove tan?** Acid body washes work with less friction. See [best de-tan body washes and scrubs](/blog/best-de-tan-body-washes-scrubs-india/).
+
+---
+
 ## Frequently Asked Questions
 
 ### Are loofahs unhygienic?
