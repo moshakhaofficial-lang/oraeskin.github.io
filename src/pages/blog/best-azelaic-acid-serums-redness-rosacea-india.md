@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Azelaic Acid Serums for Acne, Redness & Dark Marks in India"
 image: "/images/products/anua-azelaic-10-serum.jpg"
 date: "2026-10-30"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Serums & Actives"
 rating: 4.8
 keywords: "azelaic acid india amazon, rosacea treatment india, azelaic acid for red acne marks"
@@ -12,7 +12,7 @@ topPickTitle: "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum"
 topPickBrand: "Anua"
 topPickAsin: "B0DG1DQ2S7"
 topPickRating: "4.5 ★"
-topPickPrice: "~₹1600"
+topPickPrice: "~₹1,781"
 ---
 
 Azelaic acid is unusual because it works on three problems at once: it is **anti-inflammatory** (calms redness), **antibacterial** (helps acne) and **slows melanin production** (fades marks). It is also considered one of the safer actives during pregnancy, though you should confirm with your doctor.
@@ -27,12 +27,12 @@ Azelaic acid is unusual because it works on three problems at once: it is **anti
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum](/reviews/anua-azelaic-10-serum/)** | Azelaic Acid (10%, brand claim) + Hyaluronic Acid | Redness, Acne | ₹1600 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DG1DQ2S7?tag=oraeskin-21) |
+| **[Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum](/reviews/anua-azelaic-10-serum/)** | Azelaic Acid (10%, brand claim) + Hyaluronic Acid | Redness, Acne | ₹1,781 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DG1DQ2S7?tag=oraeskin-21) |
 | **[The Derma Co Tran-Zelaic Pigmentation Corrector Serum](/reviews/dermaco-tran-zelaic/)** | Azelaic Acid (10%) + Tranexamic Acid (3%) | Hyperpigmentation, Acne Marks | ₹382 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D45NXZDZ?tag=oraeskin-21) |
-| **[SKIN1004 Madagascar Centella Soothing Cream](/reviews/skin1004-centella-soothing-cream/)** | Centella Asiatica Extract (72%) + 4 Ceramides | Redness, Barrier Repair | ₹1125 (75ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09B221Q7K?tag=oraeskin-21) |
+| **[SKIN1004 Madagascar Centella Soothing Cream](/reviews/skin1004-centella-soothing-cream/)** | Centella Asiatica Extract (72%) + 4 Ceramides | Redness, Barrier Repair | ₹1,125 (75ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09B221Q7K?tag=oraeskin-21) |
 | **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | ₹338 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in November 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -43,7 +43,7 @@ A smooth azelaic serum with centella and hyaluronic acid, rated 4.5★.
 - **Key actives**: Azelaic Acid (10%, brand claim), Hyaluronic Acid, Centella Asiatica
 - **Texture & finish**: Light Gel Serum — hydrated, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1600 for 30ml (₹53.3/ml) · 4.5★ from 7,400+ Amazon India ratings
+- **Price**: ₹1,781 for 30ml (₹59.4/ml) · 4.5★ from 8,100+ Amazon India ratings
 - **Skip it if**: you have diagnosed rosacea; see a dermatologist, as prescription azelaic acid (15–20%) is usually stronger.
 
 **Pros:** Highest rating in this group (4.5★). **Cons:** ₹1,600 for 30ml.
@@ -75,7 +75,7 @@ A light centella and ceramide cream to buffer azelaic acid.
 - **Key actives**: Centella Asiatica Extract (72%), 4 Ceramides, Tranexamic Acid (<2%)
 - **Texture & finish**: Light Gel-Cream — soft, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1125 for 75ml (₹15.0/ml) · 4.4★ from 3,400+ Amazon India ratings
+- **Price**: ₹1,125 for 75ml (₹15.0/ml) · 4.4★ from 3,400+ Amazon India ratings
 - **Skip it if**: you react to peppermint extract.
 
 **Pros:** 72% centella extract. **Cons:** Contains peppermint and ginger extracts, which can bother very sensitive skin.
@@ -102,7 +102,7 @@ Protects the marks you are fading from getting darker.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[The Derma Co Tran-Zelaic Pigmentation Corrector Serum](/reviews/dermaco-tran-zelaic/) works out cheapest at about ₹13 per ml (₹382 for 30ml). [SKIN1004 Madagascar Centella Soothing Cream](/reviews/skin1004-centella-soothing-cream/) is next at about ₹15 per ml. Prices were checked on Amazon.in in November 2026 and change often.
+[SKIN1004 Madagascar Centella Soothing Cream](/reviews/skin1004-centella-soothing-cream/) works out cheapest at about ₹15 per ml (₹1,125 for 75ml). [The Derma Co Tran-Zelaic Pigmentation Corrector Serum](/reviews/dermaco-tran-zelaic/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum](/reviews/anua-azelaic-10-serum/), [The Derma Co Tran-Zelaic Pigmentation Corrector Serum](/reviews/dermaco-tran-zelaic/), [SKIN1004 Madagascar Centella Soothing Cream](/reviews/skin1004-centella-soothing-cream/) and [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

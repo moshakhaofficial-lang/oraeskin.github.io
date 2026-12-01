@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Pre-Wedding Skincare Routine Timeline: 3-Month Protocol for Radiant Skin on Amazon India"
 image: "/images/products/plum-vitc-mandarin.jpg"
 date: "2026-09-14"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Routines & Guides"
 rating: 4.9
 keywords: "pre wedding skincare routine indian brides, 3 month bridal skincare timeline, wedding glow skincare amazon india, plum vitamin c bridal, the face shop rice cleanser"
@@ -12,7 +12,7 @@ topPickTitle: "Plum 15% Vitamin C Face Serum with Mandarin"
 topPickBrand: "Plum"
 topPickAsin: "B095PRGHDX"
 topPickRating: "4 ★"
-topPickPrice: "~₹440"
+topPickPrice: "~₹449"
 ---
 
 Avoid last-minute salon chemical burns and breakout panics. Follow this verified 3-month dermatologist timeline to achieve flawless bridal glass skin on Amazon India.

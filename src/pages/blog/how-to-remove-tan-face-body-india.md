@@ -11,7 +11,7 @@ topPickTitle: "Deconstruct Gel Sunscreen SPF 50 PA++++"
 topPickBrand: "Deconstruct"
 topPickAsin: "B0B45RB1RV"
 topPickRating: "4.2 ★"
-topPickPrice: "~₹379"
+topPickPrice: "~₹367"
 ---
 
 A tan is your skin's defence against sun: it makes extra melanin to shield itself. The good news is that **a sun tan fades by itself as your skin renews**. The bad news is that it takes time, and every unprotected day in the sun tops it up again.
@@ -32,7 +32,7 @@ Use **SPF 50, PA++++ sunscreen every day** on your face, neck, hands and any exp
 
 | Pick | Why | Price | Amazon Link |
 | :--- | :--- | :--- | :--- |
-| **[Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/)** | Face: four modern UV filters, fragrance-free | ₹379 (50g) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
+| **[Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/)** | Face: four modern UV filters, fragrance-free | ₹367 (50g) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
 | **[WishCare Body Sunscreen SPF 50](/reviews/wishcare-body-sunscreen-spf50/)** | Arms, legs, neck: PA++++ with Tinosorb M | ₹384 (200ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21) |
 
 More options: [sunscreens under ₹400](/blog/best-budget-sunscreens-under-400-india/), [body sunscreens](/blog/best-body-sunscreens-spf-50-india-anti-tanning/) and [sweat-resistant sunscreens](/blog/best-sweat-resistant-waterproof-sunscreens-india/). Add a cap, sunglasses and full sleeves or gloves for long rides or outdoor work.
@@ -42,7 +42,7 @@ Exfoliating acids loosen tanned surface cells so they shed faster. **Avoid hard 
 
 | Pick | Why | Price | Amazon Link |
 | :--- | :--- | :--- | :--- |
-| **[Foxtale Super Glow Detan Face Wash](/reviews/foxtale-super-glow-detan-facewash/)** | Face: gentle, sulphate-free, with vitamin C and papaya enzyme | ₹205 (100ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6444T7P?tag=oraeskin-21) |
+| **[Foxtale Super Glow Detan Face Wash](/reviews/foxtale-super-glow-detan-facewash/)** | Face: gentle, sulphate-free, with vitamin C and papaya enzyme | ₹214 (100ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6444T7P?tag=oraeskin-21) |
 | **[Be Bodywise 5% AHA BHA Body Wash](/reviews/bebodywise-aha-bha-detan-bodywash/)** | Body: lactic, glycolic and salicylic acid, strengths stated | ₹399 (250ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F3DGBX4T?tag=oraeskin-21) |
 
 More options: [de-tan face washes](/blog/best-de-tan-brightening-face-washes-india/) and [de-tan body washes and scrubs](/blog/best-de-tan-body-washes-scrubs-india/).

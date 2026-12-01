@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Office Skincare Routine for 9-to-5 Workers in India: Beating AC Dehydration & Screen Fatigue"
 image: "/images/products/dotkey-rice-ceramide-cream.jpg"
 date: "2026-09-14"
-updated: "2026-10-30"
+updated: "2026-12-01"
 category: "Routines & Guides"
 rating: 4.8
 keywords: "office skincare routine ac environment india, air conditioned office dry skin, blue light screen fatigue eyes, dot and key rice cream, the ordinary caffeine eye serum"
@@ -12,7 +12,7 @@ topPickTitle: "Dot & Key Rice Water & Ceramide Hydrating Cream"
 topPickBrand: "Dot & Key"
 topPickAsin: "B0BDVG99J5"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹328"
+topPickPrice: "~₹336"
 ---
 
 Spending 8+ hours in air-conditioned cubicles dehydrates skin while causing an afternoon oil slick. Discover the ultimate desk-side skincare protocol.

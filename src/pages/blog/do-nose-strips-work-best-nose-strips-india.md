@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Do Nose Strips Work? Best Nose Strips in India Compared (and the Better Long-Term Fix)"
 image: "/images/products/furr-charcoal-nose-strips.jpg"
 date: "2026-11-26"
-updated: "2026-11-26"
+updated: "2026-12-01"
 category: "Skincare Tools"
 keywords: "do nose strips work, best nose strips india, blackhead nose strips, charcoal nose strips, sanfe nose strips review, how to remove blackheads permanently"
 description: "What nose strips actually do to blackheads, four popular strips on Amazon India compared, and the salicylic acid routine that keeps pores clear."
@@ -33,7 +33,7 @@ We compared four popular nose strips and scored each with our [review method](/h
 | **[FURR Charcoal Nose Strips](/reviews/furr-charcoal-nose-strips/)** | 9 | About ₹21 | 4.1★ (1,700+) | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09MTB6PCB?tag=oraeskin-21) |
 | **[DR.RASHEL Vitamin C Nose Strips](/reviews/dr-rashel-vitamin-c-nose-strips/)** | 20 | About ₹10 | 3.9★ (1,700+) | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CTFLQ37M?tag=oraeskin-21) |
 | **[DR.RASHEL Charcoal Nose Strips](/reviews/dr-rashel-charcoal-nose-strips/)** | 20 | About ₹10 | 3.6★ (3,100+) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CVL4ZK4Y?tag=oraeskin-21) |
-| **[Sanfe Nose Strips](/reviews/sanfe-nose-strips/)** | 6 | About ₹17 | 3.7★ (5,100+) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09878ZR9L?tag=oraeskin-21) |
+| **[Sanfe Nose Strips](/reviews/sanfe-nose-strips/)** | 6 | About ₹17 | 3.7★ (5,100+) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09878ZR9L?tag=oraeskin-21) |
 
 *Prices and ratings were checked on Amazon.in on 26 November 2026 and change often.*
 

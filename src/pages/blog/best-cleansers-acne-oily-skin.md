@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Face Wash for Oily & Acne-Prone Skin in India (2026): 8 Picks"
 image: "/images/products/cerave-foaming-cleanser.jpg"
 date: "2026-10-29"
-updated: "2026-11-27"
+updated: "2026-12-01"
 category: "Cleansers & Facewash"
 rating: 4.8
 keywords: "best face wash for oily skin, best cleanser for oily skin india, face wash for oily skin and pimples, best face wash for acne prone skin, foaming cleanser for oily skin, salicylic acid face wash, cerave foaming cleanser review, minimalist salicylic acid face wash"
@@ -20,7 +20,7 @@ Oily skin needs a face wash that removes oil, sweat and sunscreen **without stri
 **Quick answer:**
 - **Oily skin with blackheads or pimples:** [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) (₹268).
 - **Oily skin, first acne wash or tight budget:** [The Derma Co 1% Salicylic Acid](/reviews/dermaco-1-salicylic-facewash/) (₹253).
-- **Oily and sensitive skin:** [CeraVe Foaming Cleanser](/reviews/cerave-foaming-cleanser/) (₹999 for 236ml).
+- **Oily and sensitive skin:** [CeraVe Foaming Cleanser](/reviews/cerave-foaming-cleanser/) (₹1,062 for 236ml).
 - **Red, inflamed pimples:** [The Derma Co 2.5% Benzoyl Peroxide](/reviews/dermaco-bpo-facewash/) (₹269).
 
 We compared eight popular face washes by their actives, price per ml and Amazon India ratings, and scored each with our [formulation-based method](/how-we-review/).
@@ -32,11 +32,11 @@ We compared eight popular face washes by their actives, price per ml and Amazon 
 | Face Wash | Key Active | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Minimalist 2% Salicylic Acid](/reviews/minimalist-salicylic-cleanser/)** | 2% Salicylic Acid, LHA, Zinc PCA | Blackheads, Pimples | ₹268 (100ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **[CeraVe Foaming Cleanser](/reviews/cerave-foaming-cleanser/)** | Ceramides, Niacinamide | Oily & Sensitive Skin | ₹999 (236ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
+| **[CeraVe Foaming Cleanser](/reviews/cerave-foaming-cleanser/)** | Ceramides, Niacinamide | Oily & Sensitive Skin | ₹1,062 (236ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
 | **[The Derma Co 1% Salicylic Acid](/reviews/dermaco-1-salicylic-facewash/)** | 1% Salicylic Acid, Witch Hazel | First Acne Wash, Budget | ₹253 (100ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095J52W7P?tag=oraeskin-21) |
 | **[The Derma Co 2.5% Benzoyl Peroxide](/reviews/dermaco-bpo-facewash/)** | 2.5% Benzoyl Peroxide, Ceramides | Red, Inflamed Pimples | ₹269 (100ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DZ7L2RD1?tag=oraeskin-21) |
-| **[La Roche-Posay Effaclar Gel](/reviews/lrp-effaclar-purifying-gel/)** | Zinc PCA, acid-free | Pairing with Acne Treatments | ₹1,260 (200ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B002P3L99G?tag=oraeskin-21) |
-| **[Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/)** | Glycerin, Plant Lipids | Oily Skin That Reacts Easily | ₹480 (118ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW732?tag=oraeskin-21) |
+| **[La Roche-Posay Effaclar Gel](/reviews/lrp-effaclar-purifying-gel/)** | Zinc PCA, acid-free | Pairing with Acne Treatments | ₹1,330 (200ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B002P3L99G?tag=oraeskin-21) |
+| **[Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/)** | Glycerin, Plant Lipids | Oily Skin That Reacts Easily | ₹499 (118ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW732?tag=oraeskin-21) |
 | **[Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/)** | Zinc PCA, sulphate-free | Shine Control | ₹310 (150ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GFTYW6P1?tag=oraeskin-21) |
 | **[Himalaya Purifying Neem Face Wash](/reviews/himalaya-neem-facewash/)** | Neem, Turmeric | Cheapest per ml | ₹300 (400ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07XS46Q73?tag=oraeskin-21) |
 
@@ -67,7 +67,7 @@ A gel-to-foam wash that removes oil and sunscreen but leaves ceramides and niaci
 - **Key actives**: 3 Ceramides (1, 3, 6-II), Niacinamide, Hyaluronic Acid
 - **Texture & finish**: Clear foaming gel — fresh, not tight
 - **Fragrance**: Fragrance-free
-- **Price**: ₹999 for 236ml (₹4.2/ml) · 4.4★ from 38,800+ Amazon India ratings
+- **Price**: ₹1,062 for 236ml (₹4.5/ml) · 4.4★ from 38,000+ Amazon India ratings
 - **Skip it if**: your skin is very dry; a cream cleanser suits you better.
 
 **Pros:** Gentle, barrier-friendly and the highest-rated wash here. **Cons:** A high upfront price, and no acne active.
@@ -115,7 +115,7 @@ An acid-free foaming gel with zinc PCA. Because it doesn't exfoliate, it's safe 
 - **Key actives**: Zinc PCA, thermal spring water
 - **Texture & finish**: Clear foaming gel — clean, oil-free
 - **Fragrance**: Added fragrance
-- **Price**: ₹1,260 for 200ml (₹6.3/ml) · 4.6★ from 7,300+ Amazon India ratings
+- **Price**: ₹1,330 for 200ml (₹6.7/ml) · 4.6★ from 7,300+ Amazon India ratings
 - **Skip it if**: you're on a budget or react to fragrance.
 
 **Pros:** Pairs safely with strong treatments, and is very well rated. **Cons:** Expensive, and doesn't unclog pores by itself.
@@ -131,7 +131,7 @@ An unscented, soap-free foam with glycerin, sunflower oil and shea butter. Skin 
 - **Key actives**: Glycerin, Sunflower Seed Oil, Shea Butter
 - **Texture & finish**: Soft foaming gel — clean, comfortable
 - **Fragrance**: Fragrance-free
-- **Price**: ₹480 for 118ml (₹4.1/ml) · 4.2★ from 21,000+ Amazon India ratings
+- **Price**: ₹499 for 118ml (₹4.2/ml) · 4.2★ from 21,000+ Amazon India ratings
 - **Skip it if**: you want a wash that treats acne.
 
 **Pros:** Gentle and unscented. **Cons:** No acne active, and a small bottle for the price.

@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "College Hostel & Dorm Skincare Routine: Surviving Hard Water & Mess Food Breakouts"
 image: "/images/products/simple-refreshing-wash.jpg"
 date: "2026-09-22"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Budget Skincare"
 rating: 4.8
 keywords: "hostel skincare routine india, college dorm acne hard water, simple refreshing wash hostel, minimalist b5 moisturizer college students, budget skincare under 1000 india"
@@ -11,8 +11,8 @@ description: "Moving to a college hostel or PG and breaking out from hard borewe
 topPickTitle: "Simple Kind to Skin Refreshing Facial Wash"
 topPickBrand: "Simple"
 topPickAsin: "B0FJMB2NZM"
-topPickRating: "4.2 ★"
-topPickPrice: "~₹384"
+topPickRating: "4.3 ★"
+topPickPrice: "~₹481"
 ---
 
 Transitioning to college life in a hostel or paying guest (PG) accommodation across India is an exciting milestone. But within weeks, many students find their skin spiraling: painful breakouts, sudden dullness, persistent oiliness, and rough texture. Between high-TDS hard borewell water, greasy mess food, late-night exam stress, and shared washrooms, hostel life tests your skin barrier. Here is an airtight, budget-friendly 3-step skincare survival routine under ₹1,000.

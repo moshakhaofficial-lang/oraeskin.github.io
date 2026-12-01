@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Creams for Neck Lines & \"Tech Neck\" in India (What Actually Works)"
 image: "/images/products/minimalist-granactive-retinoid-2.jpg"
 date: "2026-10-30"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Retinoids & Anti-Aging"
 rating: 4.8
 keywords: "tech neck lines treatment, neck firming cream india, smooth neck wrinkles amazon"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist Granactive Retinoid 2% (0.2% HPR)"
 topPickBrand: "Minimalist"
 topPickAsin: "B08F8W91F8"
 topPickRating: "4.1 ★"
-topPickPrice: "~₹628"
+topPickPrice: "~₹629"
 ---
 
 Horizontal neck lines come from **repeated bending (looking down at phones), sun exposure and natural ageing**. Neck skin is thinner than facial skin, so it shows lines earlier.
@@ -31,12 +31,12 @@ Horizontal neck lines come from **repeated bending (looking down at phones), sun
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/)** | 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate) + Dimethyl Isosorbide | Crow's Feet, Dull Tone | ₹628 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21) |
+| **[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/)** | 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate) + Dimethyl Isosorbide | Crow's Feet, Dull Tone | ₹629 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21) |
 | **[Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/)** | Matrixyl 3000 (7%) + Bio-Placenta (plant peptides, 3%) | Fine Lines, Firmness | ₹629 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08MVD6T8V?tag=oraeskin-21) |
 | **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | ₹338 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 | **[Mitchell USA Anti-Aging Neck Therapy Cream](/reviews/mitchell-neck-therapy-cream/)** | Lotus Seed Extract + Grape Seed Oil | Neck Lines, Crepey Skin | ₹1007 (50g) | 7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0736VCPPV?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in November 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -47,7 +47,7 @@ A gentle retinoid suitable for the thinner skin on the neck.
 - **Key actives**: 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate), Dimethyl Isosorbide
 - **Texture & finish**: Silky Emulsion Fluid — featherlight satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹628 for 30ml (₹20.9/ml) · 4.1★ from 4,700+ Amazon India ratings
+- **Price**: ₹629 for 30ml (₹21.0/ml) · 4.1★ from 4,800+ Amazon India ratings
 - **Skip it if**: you are pregnant or breastfeeding.
 
 **Pros:** Bypasses the enzymatic conversion cascade, binding directly to cellular receptors. **Cons:** Slightly higher price point than basic entry retinol serums.
@@ -63,7 +63,7 @@ A peptide serum to use on alternate nights or in the morning.
 - **Key actives**: Matrixyl 3000 (7%), Bio-Placenta (plant peptides, 3%), Hyaluronic Acid
 - **Texture & finish**: Light Serum — smooth, slightly tacky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹629 for 30ml (₹21.0/ml) · 4.3★ from 4,100+ Amazon India ratings
+- **Price**: ₹629 for 30ml (₹21.0/ml) · 4.3★ from 4,200+ Amazon India ratings
 - **Skip it if**: you expect retinoid-level results; peptide evidence is more modest.
 
 **Pros:** Non-irritating, can be used daily. **Cons:** Peptide evidence is weaker than for retinoids.
@@ -106,7 +106,7 @@ A rich neck moisturiser, though it lists no retinoid or peptide.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) works out cheapest at about ₹21 per ml (₹628 for 30ml). [Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/) works out about the same. Prices were checked on Amazon.in in November 2026 and change often.
+[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) works out cheapest at about ₹21 per ml (₹629 for 30ml). [Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/), [Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/) and [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) are fragrance-free. The listing for Mitchell USA Anti-Aging Neck Therapy Cream does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

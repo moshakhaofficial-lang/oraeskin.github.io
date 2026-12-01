@@ -3,15 +3,15 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Vitamin C Serums Under ₹350 in India: Garnier vs Pilgrim vs Chemist At Play"
 image: "/images/products/pilgrim-10-vitc-serum.jpg"
 date: "2026-11-22"
-updated: "2026-11-22"
+updated: "2026-12-01"
 category: "Serums & Actives"
 keywords: "vitamin c serum under 350, garnier vitamin c serum review, pilgrim vitamin c serum review, chemist at play vitamin c serum, cheap vitamin c serum india, best budget vitamin c serum"
 description: "Three bestselling vitamin C serums under ₹350 on Amazon India compared by vitamin C form, strength, price per ml and who each one suits."
 topPickTitle: "Pilgrim 10% Vitamin C Face Serum with Niacinamide"
 topPickBrand: "Pilgrim"
 topPickAsin: "B0D5DBMKMC"
-topPickRating: "4.0 ★"
-topPickPrice: "~₹213"
+topPickRating: "4 ★"
+topPickPrice: "~₹201"
 ---
 
 Vitamin C serums are one of the most-bought skin care products in India, and three of the bestsellers on Amazon cost under ₹350. Cheaper doesn't have to mean worse, but there are two things to check.
@@ -28,9 +28,9 @@ Vitamin C serums are one of the most-bought skin care products in India, and thr
 
 | Product | Vitamin C Form & Strength | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Pilgrim 10% Vitamin C Serum](/reviews/pilgrim-10-vitc-serum/)** | 10% Ethyl Ascorbic Acid + 5% Niacinamide | First Vitamin C, Acne Marks | ₹213 (10ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D5DBMKMC?tag=oraeskin-21) |
-| **[Chemist At Play 10% Vitamin C Serum](/reviews/chemist-at-play-10-vitc-serum/)** | 10% Ethyl Ascorbic Acid + 2% Acetyl Glucosamine | Dark Spots | ₹230 (10ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DRVVTBRP?tag=oraeskin-21) |
-| **[Garnier Bright Complete Vitamin C Serum](/reviews/garnier-vitamin-c-serum/)** | Not stated | Lowest Price per ml | ₹309 (30ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08FTQXWC7?tag=oraeskin-21) |
+| **[Pilgrim 10% Vitamin C Serum](/reviews/pilgrim-10-vitc-serum/)** | 10% Ethyl Ascorbic Acid + 5% Niacinamide | First Vitamin C, Acne Marks | ₹201 (10ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D5DBMKMC?tag=oraeskin-21) |
+| **[Chemist At Play 10% Vitamin C Serum](/reviews/chemist-at-play-10-vitc-serum/)** | 10% Ethyl Ascorbic Acid + 2% Acetyl Glucosamine | Dark Spots | ₹239 (10ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DRVVTBRP?tag=oraeskin-21) |
+| **[Garnier Bright Complete Vitamin C Serum](/reviews/garnier-vitamin-c-serum/)** | Not stated | Lowest Price per ml | ₹309 (30ml) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08FTQXWC7?tag=oraeskin-21) |
 
 *Prices and ratings were checked on Amazon.in on 22 November 2026 and change often.*
 
@@ -43,7 +43,7 @@ It states 10% ethyl ascorbic acid and 5% niacinamide, is fragrance-free, and pri
 - **Key actives**: 3-O-Ethyl Ascorbic Acid (10%), Niacinamide (5%), Centella Asiatica, Kakadu Plum Extract
 - **Texture & finish**: Watery serum — light
 - **Fragrance**: Fragrance-free
-- **Price**: ₹213 for 10ml (₹21/ml) · 4.0★ from 10,000+ Amazon India ratings
+- **Price**: ₹201 for 10ml (₹20.1/ml) · 4★ from 10,000+ Amazon India ratings
 - **Skip it if**: you want a bottle that lasts more than about a month.
 
 **Pros:** Stated strengths, niacinamide for marks and oil, and no fragrance. **Cons:** A 10ml bottle runs out in about four weeks.
@@ -59,7 +59,7 @@ It states 10% ethyl ascorbic acid and 5% niacinamide, is fragrance-free, and pri
 - **Key actives**: 3-O-Ethyl Ascorbic Acid (10%), Acetyl Glucosamine (2%), Sodium Hyaluronate, Rice Ceramide
 - **Texture & finish**: Watery serum — light
 - **Fragrance**: Fragrance-free
-- **Price**: ₹230 for 10ml (₹23/ml) · 4.0★ from 3,800+ Amazon India ratings
+- **Price**: ₹239 for 10ml (₹23.9/ml) · 4★ from 3,900+ Amazon India ratings
 - **Skip it if**: you would rather buy from a bigger brand with more reviews.
 
 **Pros:** Two pigment-targeting ingredients at stated strengths, and fragrance-free. **Cons:** Small bottle, with fewer ratings.
@@ -75,7 +75,7 @@ The most-rated vitamin C serum on Amazon India, with more than 45,000 ratings, i
 - **Key actives**: Vitamin C (form and strength not stated), Lemon Extract
 - **Texture & finish**: Light serum — non-sticky
 - **Fragrance**: Added fragrance (lemon)
-- **Price**: ₹309 for 30ml (₹10/ml) · 4.0★ from 45,000+ Amazon India ratings
+- **Price**: ₹309 for 30ml (₹10.3/ml) · 4★ from 45,000+ Amazon India ratings
 - **Skip it if**: you want to know how much vitamin C you are getting, or have fragrance-sensitive skin.
 
 **Pros:** About half the price per ml of the others, and very popular. **Cons:** The vitamin C form and percentage aren't stated, the full ingredient list isn't on the listing, and it is fragranced.
@@ -105,7 +105,7 @@ New to layering actives? See [how to layer skincare serums in the correct order]
 It can be, if it states a stable vitamin C at a useful strength. Both [Pilgrim](/reviews/pilgrim-10-vitc-serum/) and [Chemist At Play](/reviews/chemist-at-play-10-vitc-serum/) list 10% ethyl ascorbic acid, the same form and strength as many pricier serums. The main differences are bottle size and extra ingredients.
 
 ### Which is the best value?
-[Garnier](/reviews/garnier-vitamin-c-serum/) is cheapest at about ₹10 per ml, but its strength isn't stated. Of the two with stated strengths, [Pilgrim](/reviews/pilgrim-10-vitc-serum/) is slightly cheaper at about ₹21 per ml. Prices were checked on Amazon.in on 22 November 2026 and change often.
+[Garnier](/reviews/garnier-vitamin-c-serum/) is cheapest at about ₹10 per ml, but its strength isn't stated. Of the two with stated strengths, [Pilgrim](/reviews/pilgrim-10-vitc-serum/) is slightly cheaper at about ₹20 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### My vitamin C serum turned yellow. Is it still OK?
 Serums with ethyl ascorbic acid are much less likely to change colour. If any serum turns dark orange or brown, it has oxidised and is less effective, so replace it.

@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Soothing Aftershave Moisturizers for Men: Eliminating Razor Bumps & Burn"
 image: "/images/products/minimalist-b5-moisturizer.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Moisturizers"
 rating: 4.8
 keywords: "aftershave moisturizer men india, cure razor bumps burn, minimalist b5 moisturizer review, sebogel for razor bumps, men grooming skincare"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist Vitamin B5 10% Moisturizer"
 topPickBrand: "Minimalist"
 topPickAsin: "B0F6Y86BSD"
 topPickRating: "4.2 ★"
-topPickPrice: "~₹224"
+topPickPrice: "~₹237"
 ---
 
 Throw away stinging alcohol aftershaves. Find gentle, soothing moisturisers that help calm razor burn and reduce ingrown bumps.

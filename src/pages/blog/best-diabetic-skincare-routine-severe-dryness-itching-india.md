@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Diabetic Skincare Routine: Managing Severe Dryness, Itching & Barrier Loss in India"
 image: "/images/products/cerave-moisturizing-cream.jpg"
 date: "2026-09-30"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Barrier Repair"
 rating: 4.9
 keywords: "diabetic skincare routine india, severe diabetic skin dryness itching, cerave moisturizing cream diabetes, bioderma atoderm diabetic pruritus, cracked heels diabetic foot care"
@@ -12,7 +12,7 @@ topPickTitle: "CeraVe Moisturizing Cream with Ceramides"
 topPickBrand: "CeraVe"
 topPickAsin: "B07CH8F17Q"
 topPickRating: "4.2 ★"
-topPickPrice: "~₹349"
+topPickPrice: "~₹375"
 ---
 
 India is often referred to as the diabetes capital of the world, with over 100 million individuals managing Type 2 diabetes. While blood sugar monitoring and dietary management receive primary attention, diabetic cutaneous manifestations—severe generalized xerosis (dryness), relentless itching (pruritus), impaired wound healing, and cracked heel fissures—greatly diminish daily quality of life. Here is the clinical dermatological guide to soothing, repairing, and shielding diabetic skin.

@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Hand Creams in India for Dry, Washed Hands & Cracked Cuticles"
 image: "/images/products/neutrogena-norwegian-hand-cream.jpg"
 date: "2026-10-30"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Dermatological Body Care"
 rating: 4.8
 keywords: "best hand cream india, cracked cuticles cream amazon, non greasy hand moisturizer"
@@ -37,11 +37,11 @@ Itchy, blistering or persistently cracked hands may be hand eczema, which can ne
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Neutrogena Norwegian Formula Concentrated Hand Cream (Fragrance-Free)](/reviews/neutrogena-norwegian-hand-cream/)** | Glycerin (high concentration) | Dry Hands, Cracked Skin | ₹449 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0006SQ9CE?tag=oraeskin-21) |
-| **[O'Keeffe's Working Hands Hand Cream](/reviews/okeeffes-working-hands/)** | Glycerin + Protective Barrier Layer | Cracked Skin, Dry Hands | ₹1195 (100ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00121UVU0?tag=oraeskin-21) |
+| **[O'Keeffe's Working Hands Hand Cream](/reviews/okeeffes-working-hands/)** | Glycerin + Protective Barrier Layer | Cracked Skin, Dry Hands | ₹1,425 (100ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00121UVU0?tag=oraeskin-21) |
 | **[Charmis Vit C & Hyaluronic Hand Cream](/reviews/charmis-hand-cream/)** | Vitamin C + Hyaluronic Acid | Dry Hands | ₹149 (150g) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08PVDWT4Q?tag=oraeskin-21) |
-| **[Fixderma Hand Cream with Cocoa Butter](/reviews/fixderma-hand-cream/)** | Cocoa Butter + Sea Buckthorn Oil | Dry Hands, Dry Cuticles | ₹192 (30g) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CG5L3VZG?tag=oraeskin-21) |
+| **[Fixderma Hand Cream with Cocoa Butter](/reviews/fixderma-hand-cream/)** | Cocoa Butter + Sea Buckthorn Oil | Dry Hands, Dry Cuticles | ₹234 (30g) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CG5L3VZG?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in November 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -68,7 +68,7 @@ A thick barrier cream for split fingertips and knuckles, rated 4.7★ by 79,000+
 - **Key actives**: Glycerin, Protective Barrier Layer
 - **Texture & finish**: Thick Cream (jar) — non-greasy barrier
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹1195 for 100ml (₹11.9/ml) · 4.7★ from 79,000+ Amazon India ratings
+- **Price**: ₹1,425 for 100ml (₹14.3/ml) · 4.7★ from 79,000+ Amazon India ratings
 - **Skip it if**: you want a budget option; it is imported.
 
 **Pros:** 4.7★ from 79,000+ ratings. **Cons:** ₹1,195 because it is imported.
@@ -100,7 +100,7 @@ Cocoa butter and sea buckthorn oil in a small tube for knuckles and cuticles.
 - **Key actives**: Cocoa Butter, Sea Buckthorn Oil, Bakuchiol, Biotin
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹192 for 30g (₹6.4/g) · 4.1★ from 1,000+ Amazon India ratings
+- **Price**: ₹234 for 30g (₹7.8/g) · 4.1★ from 1,000+ Amazon India ratings
 - **Skip it if**: you want a large tube; this is 30g.
 
 **Pros:** Cocoa butter for richer moisture. **Cons:** Only 30g.
@@ -111,7 +111,7 @@ Cocoa butter and sea buckthorn oil in a small tube for knuckles and cuticles.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Neutrogena Norwegian Formula Concentrated Hand Cream (Fragrance-Free)](/reviews/neutrogena-norwegian-hand-cream/) works out cheapest at about ₹9 per ml (₹449 for 50ml). [O'Keeffe's Working Hands Hand Cream](/reviews/okeeffes-working-hands/) is next at about ₹12 per ml. Prices were checked on Amazon.in in November 2026 and change often.
+[O'Keeffe's Working Hands Hand Cream](/reviews/okeeffes-working-hands/) works out cheapest at about ₹14 per ml (₹1,425 for 100ml). Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Neutrogena Norwegian Formula Concentrated Hand Cream (Fragrance-Free)](/reviews/neutrogena-norwegian-hand-cream/) is fragrance-free. The listings for O'Keeffe's Working Hands Hand Cream, Charmis Vit C & Hyaluronic Hand Cream and Fixderma Hand Cream with Cocoa Butter do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "How to Prevent Post-Waxing Bumps & Strawberry Skin on Body in Indian Weather"
 image: "/images/products/minimalist-salicylic-bodywash.jpg"
 date: "2026-09-22"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Body Care"
 rating: 4.8
 keywords: "post waxing bumps body care, strawberry skin keratosis pilaris india, minimalist salicylic body wash waxing, prevent waxing folliculitis arms legs, smooth body routine"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist 2% Salicylic Acid Body Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BSN7LHC4"
 topPickRating: "4.2 ★"
-topPickPrice: "~₹314"
+topPickPrice: "~₹331"
 ---
 
 Visiting the salon for a body wax (*rica* or normal sugar wax) or shaving your legs at home is supposed to leave your limbs sleek and silky. Instead, within 24 to 48 hours, many Indian women develop angry red bumps, itchy pustules, or notice dark dotted pores resembling strawberry skin. Here is your dermatologist-backed body care guide to eliminating post-wax folliculitis and smoothing keratosis pilaris.

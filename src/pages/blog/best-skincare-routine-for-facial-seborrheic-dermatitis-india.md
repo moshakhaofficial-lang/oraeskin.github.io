@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Skincare Routine for Facial Seborrheic Dermatitis: Calming Flaking Nose Creases & Eyebrows"
 image: "/images/products/simple-refreshing-wash.jpg"
 date: "2026-09-14"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Sensitive & Compromised Skin"
 rating: 4.8
 keywords: "facial seborrheic dermatitis routine india, flaky eyebrows nose creases, simple refreshing wash seborrheic, minimalist b5 moisturizer, sebogel for seborrheic"
@@ -11,8 +11,8 @@ description: "Struggling with itchy, red, greasy flakes around your nose folds, 
 topPickTitle: "Simple Kind to Skin Refreshing Facial Wash"
 topPickBrand: "Simple"
 topPickAsin: "B0FJMB2NZM"
-topPickRating: "4.2 ★"
-topPickPrice: "~₹384"
+topPickRating: "4.3 ★"
+topPickPrice: "~₹481"
 ---
 
 Struggling with itchy, red, greasy flakes around your nose folds, eyebrows, and ears? Discover a Malassezia-safe dermatological routine for facial seborrheic dermatitis.

@@ -11,7 +11,7 @@ topPickTitle: "Raaga Professional De-Tan Cream (Kojic & Milk)"
 topPickBrand: "Raaga Professional"
 topPickAsin: "B01BLHM0BC"
 topPickRating: "4.1 ★"
-topPickPrice: "~₹282"
+topPickPrice: "~₹414"
 ---
 
 De-tan packs are a parlour favourite, and four of them have more than 5,000 ratings each on Amazon India. They can make skin look brighter and smoother the same day. **But a 15-minute pack cannot remove a real tan.**
@@ -32,10 +32,10 @@ We compared four popular packs by their ingredients, price per gram and ratings,
 
 | Pack | Key Ingredients | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Raaga Professional De-Tan](/reviews/raaga-professional-detan-cream/)** | Kojic Acid, Milk | Salon-Style De-Tan | ₹282 (6 x 12g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21) |
+| **[Raaga Professional De-Tan](/reviews/raaga-professional-detan-cream/)** | Kojic Acid, Milk | Salon-Style De-Tan | ₹414 (6 x 12g) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21) |
 | **[Biotique Fruit De-Tan Face Pack](/reviews/biotique-fruit-detan-face-pack/)** | Fuller's Earth, Red Ochre, Fruit Juices | Oily Skin, Cheapest | ₹150 (85g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00791CPWO?tag=oraeskin-21) |
 | **[Foxtale Detan Face Mask](/reviews/foxtale-detan-face-mask/)** | Kaolin, Lactic Acid, Glycerin | Dry or Normal Skin | ₹236 (12g) | 6.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FSY8FLCX?tag=oraeskin-21) |
-| **[O3+ D-TAN Pack](/reviews/o3-plus-dtan-pack/)** | Mint, Eucalyptus Oil | Cooling Salon Feel | ₹730 (50g) | 6.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B076499WTV?tag=oraeskin-21) |
+| **[O3+ D-TAN Pack](/reviews/o3-plus-dtan-pack/)** | Mint, Eucalyptus Oil | Cooling Salon Feel | ₹730 (50g) | 6.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B076499WTV?tag=oraeskin-21) |
 
 *Prices and ratings were checked on Amazon.in on 1 December 2026 and change often.*
 
@@ -48,7 +48,7 @@ The salon de-tan many parlours use, in six single-use sachets. It's the only pac
 - **Key ingredients**: Kojic Acid, Milk (only these are named on the listing)
 - **Texture**: Cream pack, left on for 10–15 minutes
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹282 for 6 x 12g sachets (₹3.9/g) · 4.1★ from 13,500+ Amazon India ratings
+- **Price**: ₹414 for 6 x 12g sachets (₹5.8/g) · 4.1★ from 13,000+ Amazon India ratings
 - **Skip it if**: your skin is sensitive or broken, or you already use strong acids or retinoids.
 
 **Pros:** Kojic acid, in hygienic sachets that also work on hands and feet. **Cons:** The kojic acid strength and full ingredient list aren't shown, and rinse-off contact time is short.
@@ -139,4 +139,4 @@ Once a week at most. Overusing packs with acids or clay can irritate skin, and i
 Yes. Hands and feet tan heavily. Raaga's sachets are easy to use there; follow with sunscreen on exposed hands.
 
 ### Which is the best value?
-[Biotique Fruit](/reviews/biotique-fruit-detan-face-pack/) at about ₹1.8 per gram. [Raaga](/reviews/raaga-professional-detan-cream/) at about ₹3.9 per gram is the best value with a proven ingredient. Prices were checked on Amazon.in on 1 December 2026 and change often.
+[Biotique Fruit](/reviews/biotique-fruit-detan-face-pack/) at about ₹1.8 per gram. [Raaga](/reviews/raaga-professional-detan-cream/) at about ₹5.8 per gram is the best value with a proven ingredient. Prices were checked on Amazon.in on 1 December 2026 and change often.

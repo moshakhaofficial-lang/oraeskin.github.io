@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Sweat-Resistant & Waterproof Sunscreens in India (2026)"
 image: "/images/products/dotkey-lime-rush-sports-spf50.jpg"
 date: "2026-10-29"
-updated: "2026-11-27"
+updated: "2026-12-01"
 category: "Sunscreens & SPF"
 rating: 4.7
 keywords: "best waterproof sunscreen india, sweat resistant sunscreen, best water resistant sunscreen, water and sweat resistant sunscreen, sunscreen for swimming india, sunscreen for gym and sports, reequil ultra matte review, dot and key lime rush review"
@@ -23,7 +23,7 @@ Every pick below states water or sweat resistance on its Amazon India listing, c
 - **Swimming and sports:** [Dot & Key Lime Rush Swim + Sports](/reviews/dotkey-lime-rush-sports-spf50/), labelled 180 minutes, ₹470.
 - **Oily skin that sweats a lot:** [Re'equil Ultra Matte Dry Touch](/reviews/reequil-ultra-matte-spf50/), with a matte finish, ₹580.
 - **Sensitive skin:** [Cetaphil Sun SPF 50+ Light Gel](/reviews/cetaphil-sun-spf50-gel/), fragrance-free with modern filters.
-- **Budget:** [Dr. Sheth's Ceramide & Vitamin C](/reviews/drsheths-ceramide-vitc-spf50/), ₹424.
+- **Budget:** [Dr. Sheth's Ceramide & Vitamin C](/reviews/drsheths-ceramide-vitc-spf50/), ₹409.
 
 We scored each with our [formulation-based method](/how-we-review/).
 
@@ -44,13 +44,13 @@ For an office day indoors, a regular sunscreen is fine. See our [best sunscreens
 
 | Sunscreen | Water / Sweat Claim on Listing | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Dot & Key Lime Rush Swim + Sports](/reviews/dotkey-lime-rush-sports-spf50/)** | Water & sweat resistant, 180 min | Swimming, Sports | ₹470 (50g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CTT91H5J?tag=oraeskin-21) |
+| **[Dot & Key Lime Rush Swim + Sports](/reviews/dotkey-lime-rush-sports-spf50/)** | Water & sweat resistant, 180 min | Swimming, Sports | ₹470 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CTT91H5J?tag=oraeskin-21) |
 | **[Re'equil Ultra Matte Dry Touch](/reviews/reequil-ultra-matte-spf50/)** | Water & sweat resistant | Oily Skin, Heavy Sweating | ₹580 (50g) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07VP5JFRB?tag=oraeskin-21) |
-| **[Cetaphil Sun SPF 50+ Light Gel](/reviews/cetaphil-sun-spf50-gel/)** | Water & sweat resistant | Sensitive Skin | ₹929 (50ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G7L7SQP?tag=oraeskin-21) |
-| **[Dr. Sheth's Ceramide & Vitamin C](/reviews/drsheths-ceramide-vitc-spf50/)** | Water-resistant | Budget, Sensitive Skin | ₹424 (50g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
+| **[Cetaphil Sun SPF 50+ Light Gel](/reviews/cetaphil-sun-spf50-gel/)** | Water & sweat resistant | Sensitive Skin | ₹899 (50ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G7L7SQP?tag=oraeskin-21) |
+| **[Dr. Sheth's Ceramide & Vitamin C](/reviews/drsheths-ceramide-vitc-spf50/)** | Water-resistant | Budget, Sensitive Skin | ₹409 (50g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
 | **[Neutrogena Ultra Sheer SPF 50+](/reviews/neutrogena-ultra-sheer-spf50/)** | Water-resistant | Most Ratings, Dry-Touch | ₹579 (80ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082PFY9S7?tag=oraeskin-21) |
 | **[La Shield Fisico Mineral SPF 50+](/reviews/lashield-fisico-mineral-spf50/)** | Water-resistant (brand claims up to 8 hours) | Mineral-Only, Reactive Skin | ₹600 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G8J6ZD4?tag=oraeskin-21) |
-| **[Fixderma Invisible Sunscreen Stick](/reviews/fixderma-sunscreen-stick/)** | Water-resistant | Reapplying on the Go | ₹319 (15g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21) |
+| **[Fixderma Invisible Sunscreen Stick](/reviews/fixderma-sunscreen-stick/)** | Water-resistant | Reapplying on the Go | ₹359 (15g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21) |
 
 *Prices and ratings were checked on Amazon.in on 27 November 2026 and change often.*
 
@@ -63,7 +63,7 @@ SPF 50+ PA++++ with modern UVA filters and the longest water-resistance claim he
 - **UV filters**: Octinoxate, Uvinul A Plus, Tinosorb M (SPF 50+ PA++++)
 - **Texture & finish**: Lotion — non-greasy
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹470 for 50g (₹9.4/g) · 4.2★ from 650+ Amazon India ratings
+- **Price**: ₹470 for 50g (₹9.4/g) · 4.2★ from 660+ Amazon India ratings
 - **Skip it if**: you only need light protection for an indoor day.
 
 **Pros:** The longest water and sweat claim, with modern filters. **Cons:** Few ratings so far, and you still need to reapply after towelling.
@@ -95,7 +95,7 @@ Five well-regarded UV filters, including Tinosorb S and M, in a fragrance-free, 
 - **UV filters**: Tinosorb S, Tinosorb M, Uvinul A Plus, Uvinul T 150, Octinoxate
 - **Texture & finish**: Light gel — non-sticky
 - **Fragrance**: Fragrance-free
-- **Price**: ₹929 for 50ml (₹18.6/ml) · 4.2★ from 5,000+ Amazon India ratings
+- **Price**: ₹899 for 50ml (₹18.0/ml) · 4.2★ from 5,000+ Amazon India ratings
 - **Skip it if**: you want the full ingredient list before buying; the listing prints only the UV filters.
 
 **Pros:** Strong modern filters, fragrance-free. **Cons:** The most expensive here, and no PA rating is shown on the listing.
@@ -111,7 +111,7 @@ A fragrance-free, oil-free lotion with ceramides and a vitamin C derivative. The
 - **Key extras**: 1% Ceramide Complex, 2% Vitamin C (Ascorbyl Glucoside), Hyaluronic Acid (SPF 50+ PA++++)
 - **Texture & finish**: Lotion — natural satin
 - **Fragrance**: Fragrance-free
-- **Price**: ₹424 for 50g (₹8.5/g) · 4.1★ from 1,000+ Amazon India ratings
+- **Price**: ₹409 for 50g (₹8.2/g) · 4.2★ from 1,000+ Amazon India ratings
 - **Skip it if**: you want a powdery matte finish.
 
 **Pros:** Gentle on sensitive skin, at the lowest price here for a full-size tube. **Cons:** The listing doesn't say how long the water resistance lasts.
@@ -143,7 +143,7 @@ Zinc oxide is the only UV filter, in a silky, fragrance-free silicone base that 
 - **UV filter**: Zinc Oxide (SPF 50+ PA++++)
 - **Texture & finish**: Silicone gel — matte
 - **Fragrance**: Fragrance-free
-- **Price**: ₹600 for 50g (₹12/g) · 3.9★ from 7,400+ Amazon India ratings
+- **Price**: ₹600 for 50g (₹12.0/g) · 3.9★ from 7,500+ Amazon India ratings
 - **Skip it if**: you have deep skin and dislike any white cast.
 
 **Pros:** Gentle, short ingredient list. **Cons:** The listing claims water resistance "up to eight hours", far beyond the standard 40- and 80-minute tests, so reapply as you would any sunscreen. It can leave a mild white cast and has the lowest rating here.
@@ -159,7 +159,7 @@ A clear, water-resistant stick to swipe on during a match, ride or day out, incl
 - **UV filters**: Uvinul A Plus, Octocrylene (SPF 50 PA+++)
 - **Texture & finish**: Clear stick — no white cast
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹319 for 15g · 4.2★ from 13,800+ Amazon India ratings
+- **Price**: ₹359 for 15g · 4.2★ from 13,000+ Amazon India ratings
 - **Skip it if**: you want it as your only layer; sticks are hard to apply thickly enough.
 
 **Pros:** Quick, mess-free top-ups. **Cons:** The listing names only some ingredients.
@@ -199,4 +199,4 @@ Yes, if you like the texture, but it can feel heavier and needs a thorough clean
 [Re'equil Ultra Matte](/reviews/reequil-ultra-matte-spf50/), [Cetaphil Sun](/reviews/cetaphil-sun-spf50-gel/), [Dr. Sheth's](/reviews/drsheths-ceramide-vitc-spf50/) and [La Shield Fisico](/reviews/lashield-fisico-mineral-spf50/). [Neutrogena Ultra Sheer](/reviews/neutrogena-ultra-sheer-spf50/) contains fragrance.
 
 ### Which is the best value?
-[Neutrogena Ultra Sheer](/reviews/neutrogena-ultra-sheer-spf50/) at about ₹7.2 per ml and [Dr. Sheth's](/reviews/drsheths-ceramide-vitc-spf50/) at about ₹8.5 per gram. Prices were checked on Amazon.in on 27 November 2026 and change often.
+[Neutrogena Ultra Sheer](/reviews/neutrogena-ultra-sheer-spf50/) at about ₹7.2 per ml and [Dr. Sheth's](/reviews/drsheths-ceramide-vitc-spf50/) at about ₹8.2 per gram. Prices were checked on Amazon.in in December 2026 and change often.

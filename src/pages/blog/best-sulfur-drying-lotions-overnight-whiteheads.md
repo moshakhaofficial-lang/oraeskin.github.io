@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Sulfur Drying Lotions & Spot Treatments for Whiteheads in India"
 image: "/images/products/pink-foundry-spot-corrector.jpg"
 date: "2026-10-30"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Acne Spot Treatments"
 rating: 4.8
 keywords: "sulfur drying lotion india, mario badescu drying lotion dupe amazon, overnight pimple shrinker"
@@ -12,7 +12,7 @@ topPickTitle: "The Pink Foundry Acne Spot Corrector"
 topPickBrand: "The Pink Foundry"
 topPickAsin: "B09S6MJRTX"
 topPickRating: "3.9 ★"
-topPickPrice: "~₹411"
+topPickPrice: "~₹465"
 ---
 
 **Sulfur** has been used on acne for a long time. It is mildly antibacterial and helps dry out and peel the surface of a pimple. Drying lotions combine it with **calamine and zinc oxide** (soothing, oil-absorbing powders) and often **salicylic acid**, in an alcohol base that evaporates fast.
@@ -32,12 +32,12 @@ The alcohol base can dry the skin around the spot, so keep it on the pimple. The
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/)** | Sulfur + Salicylic Acid | Whiteheads, Surface Pimples | ₹411 (15ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09S6MJRTX?tag=oraeskin-21) |
-| **[Mario Badescu Drying Lotion](/reviews/mario-badescu-drying-lotion/)** | Sulfur + Salicylic Acid (1%) | Whiteheads, Surface Pimples | ₹2,300 (29ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0017SWIU4?tag=oraeskin-21) |
+| **[The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/)** | Sulfur + Salicylic Acid | Whiteheads, Surface Pimples | ₹465 (15ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09S6MJRTX?tag=oraeskin-21) |
+| **[Mario Badescu Drying Lotion](/reviews/mario-badescu-drying-lotion/)** | Sulfur + Salicylic Acid (1%) | Whiteheads, Surface Pimples | ₹2,135 (29ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0017SWIU4?tag=oraeskin-21) |
 | **[De La Cruz 10% Sulfur Ointment](/reviews/de-la-cruz-sulfur-ointment/)** | Sulfur (10%) | Whiteheads, Inflamed Acne | ₹778 (6g) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07952C372?tag=oraeskin-21) |
-| **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | ₹99 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
+| **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | ₹132 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in November 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -48,7 +48,7 @@ Sulfur, calamine and salicylic acid with the full ingredient list, at about a fi
 - **Key actives**: Sulfur, Salicylic Acid, Calamine, Zinc Oxide
 - **Texture & finish**: Two-Layer Liquid (pink sediment) — dries to a pink dot
 - **Fragrance**: No Added Fragrance (contains camphor)
-- **Price**: ₹411 for 15ml (₹27.4/ml) · 3.9★ from 1,300+ Amazon India ratings
+- **Price**: ₹465 for 15ml (₹31.0/ml) · 3.9★ from 1,400+ Amazon India ratings
 - **Skip it if**: you have sensitive or dry skin, as it is alcohol-based.
 
 **Pros:** Full ingredient list on the listing. **Cons:** Isopropyl alcohol is the first ingredient, so it is drying.
@@ -64,7 +64,7 @@ The original pink drying lotion, with 30,500+ ratings on Amazon India.
 - **Key actives**: Sulfur, Salicylic Acid (1%), Calamine, Zinc Oxide
 - **Texture & finish**: Two-Layer Liquid (pink sediment) — dries to a pink dot
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹2,300 for 29ml (₹79.3/ml) · 4.5★ from 30,000+ Amazon India ratings
+- **Price**: ₹2,135 for 29ml (₹73.6/ml) · 4.5★ from 30,000+ Amazon India ratings
 - **Skip it if**: you have deep, under-the-skin pimples or very dry skin.
 
 **Pros:** 30,500+ ratings and a 4.5★ average. **Cons:** ₹2,301 for an imported 29ml bottle.
@@ -96,7 +96,7 @@ A hydrocolloid patch to cover a whitehead during the day.
 - **Key actives**: Hydrocolloid, Salicylic Acid
 - **Texture & finish**: Thin Hydrocolloid Patch — discreet
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹99 for 36 Patches · 4★ from 2,400+ Amazon India ratings
+- **Price**: ₹132 for 36 Patches · 4.1★ from 2,500+ Amazon India ratings
 - **Skip it if**: you're treating deep cysts with no visible head — patches can't reach them.
 
 **Pros:** Under ₹4 per patch — excellent value. **Cons:** Works on surface whiteheads, not deep or blind pimples.
@@ -107,7 +107,7 @@ A hydrocolloid patch to cover a whitehead during the day.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/) works out cheapest at about ₹27 per ml (₹411 for 15ml). [Mario Badescu Drying Lotion](/reviews/mario-badescu-drying-lotion/) is next at about ₹79 per ml. Prices were checked on Amazon.in in November 2026 and change often.
+[The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/) works out cheapest at about ₹31 per ml (₹465 for 15ml). [Mario Badescu Drying Lotion](/reviews/mario-badescu-drying-lotion/) is next at about ₹74 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [De La Cruz 10% Sulfur Ointment](/reviews/de-la-cruz-sulfur-ointment/) and [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) are fragrance-free. [The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/) contains added fragrance or flavour. The listing for Mario Badescu Drying Lotion does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

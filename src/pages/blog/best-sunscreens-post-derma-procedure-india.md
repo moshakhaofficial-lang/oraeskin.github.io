@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Gentle Sunscreens After Chemical Peels & Laser Treatments in India"
 image: "/images/products/drsheths-ceramide-vitc-spf50.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Sunscreens"
 rating: 4.8
 keywords: "sunscreen after chemical peel india, post laser sunscreen india, gentle healing sunscreen, dr sheths ceramide sunscreen, protect post procedure skin"
@@ -12,7 +12,7 @@ topPickTitle: "Dr. Sheth's Ceramide & Vitamin C Sunscreen"
 topPickBrand: "Dr. Sheth's"
 topPickAsin: "B0DVB9CGDS"
 topPickRating: "4.2 ★"
-topPickPrice: "~₹339"
+topPickPrice: "~₹409"
 ---
 
 Protect recovering skin from post-inflammatory hyperpigmentation after in-clinic chemical peels, microneedling, and laser toning. Gentle, non-stinging sunscreens.

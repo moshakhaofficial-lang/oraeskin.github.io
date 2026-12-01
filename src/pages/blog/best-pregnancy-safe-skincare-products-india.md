@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Pregnancy-Safe Skincare Products in India: Fighting Acne & Melasma Safely"
 image: "/images/products/minimalist-niacinamide-10.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Specialist Routines"
 rating: 4.8
 keywords: "pregnancy safe skincare india, pregnancy acne treatment safe, melasma pregnancy mask cream india, safe sunscreen pregnancy, minimalist niacinamide pregnancy"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist 10% Niacinamide Face Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08F9MF314"
 topPickRating: "4.2 ★"
-topPickPrice: "~₹475"
+topPickPrice: "~₹479"
 ---
 
 Expecting mothers face hormonal acne and chloasma (pregnancy mask) while having to avoid retinoids and high-dose salicylic acid. Here are options generally considered safe in pregnancy. Always check with your doctor before starting any new active.

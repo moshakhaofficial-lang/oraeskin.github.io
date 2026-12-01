@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Skin Fasting Guide: When & How to Reset Overwhelmed, Sensitized Indian Skin"
 image: "/images/products/cetaphil-gentle-cleanser.jpg"
 date: "2026-09-22"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Barrier Repair"
 rating: 4.9
 keywords: "skin fasting guide india, reset sensitized overwhelmed skin, damaged skin barrier from too many products, cetaphil gentle cleanser skin fasting, minimalist b5 moisturizer reset"
@@ -12,7 +12,7 @@ topPickTitle: "Cetaphil Gentle Skin Hydrating Cleanser"
 topPickBrand: "Cetaphil"
 topPickAsin: "B01CCGW4OE"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹370"
+topPickPrice: "~₹354"
 ---
 
 In today's social-media-driven skincare culture, it is remarkably easy to overdo it. Combining 10% niacinamide, 2% salicylic acid, retinol, vitamin C, and AHA peeling solutions often leaves the skin barrier stripped, burning, rough, and suddenly reactive to even basic tap water. If your skin is angry and overwhelmed, it is time for a 'Skin Fast'. Here is the clinical guide on how and when to reset your skin.

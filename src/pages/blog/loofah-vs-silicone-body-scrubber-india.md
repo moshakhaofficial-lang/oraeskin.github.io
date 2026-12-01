@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Loofah vs Silicone Body Scrubber: Which Is Better (and More Hygienic)?"
 image: "/images/products/kroywen-silicone-body-scrubber-set.jpg"
 date: "2026-11-26"
-updated: "2026-11-26"
+updated: "2026-12-01"
 category: "Skincare Tools"
 keywords: "loofah vs silicone scrubber, are loofahs hygienic, silicone back scrubber india, best body scrubber india, how often to replace loofah, bacne exfoliation"
 description: "Mesh loofahs vs silicone body scrubbers compared for hygiene, exfoliation and value, with the most popular options on Amazon India and how to exfoliate safely."
@@ -31,7 +31,7 @@ We compared the two most popular options and scored each with our [review method
 | Product | Type | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[KROYWEN Silicone Bath Brush Set](/reviews/kroywen-silicone-body-scrubber-set/)** | Silicone back, body, face & scalp brushes | Hygiene, Reaching Your Back | ₹199 (4 brushes) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FPGDNWQH?tag=oraeskin-21) |
-| **[Ross Large Bath Loofah](/reviews/ross-bath-loofah/)** | Mesh loofah | Rich Lather | ₹220 (2 loofahs) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08XX6FXC1?tag=oraeskin-21) |
+| **[Ross Large Bath Loofah](/reviews/ross-bath-loofah/)** | Mesh loofah | Rich Lather | ₹109 (2 loofahs) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08XX6FXC1?tag=oraeskin-21) |
 
 *Prices and ratings were checked on Amazon.in on 26 November 2026 and change often.*
 
@@ -56,7 +56,7 @@ A long-handled back brush, a body brush, a face brush and a scalp massager, all 
 A big, fluffy mesh loofah that makes lots of foam from a little body wash. It is one of the most-rated loofahs on Amazon India.
 
 - **What's included**: 2 large mesh loofahs (45–50g each)
-- **Price**: ₹220 · 4.3★ from 12,000+ Amazon India ratings
+- **Price**: ₹109 · 4.3★ from 12,000+ Amazon India ratings
 - **Skip it if**: you won't hang it dry and replace it every 3–4 weeks.
 
 **Pros:** Rich lather, and two in a pack. **Cons:** Holds water and bacteria, and needs replacing regularly.

@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Cica (Centella Asiatica) Serums in India for Calming Heat Rashes & Sunburn"
 image: "/images/products/minimalist-vitc-10.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Serums"
 rating: 4.7
 keywords: "cica serum india, centella asiatica serum benefits, soothe sunburn heat rash, minimalist centella serum review, calm irritated skin"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist 10% Vitamin C Face Serum with Centella"
 topPickBrand: "Minimalist"
 topPickAsin: "B08MVBF4P8"
 topPickRating: "4.1 ★"
-topPickPrice: "~₹593"
+topPickPrice: "~₹575"
 ---
 
 Soothe intense summer heat rashes, calm post-sun burning, and accelerate skin healing with high-purity Centella Asiatica (Cica) and Vitamin B5 formulations.

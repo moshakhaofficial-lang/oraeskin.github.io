@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Winter Smog & PM2.5 Pollution Skincare: Protecting Your Skin Barrier in Delhi-NCR & North India"
 image: "/images/products/plum-vitc-mandarin.jpg"
 date: "2026-09-30"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Daily Routine"
 rating: 4.8
 keywords: "winter smog skincare delhi ncr, pm2.5 air pollution skin damage india, plum vitamin c pollution defense, dot and key rice ceramide smog, protect skin toxic aqi north india"
@@ -12,7 +12,7 @@ topPickTitle: "Plum 15% Vitamin C Face Serum"
 topPickBrand: "Plum"
 topPickAsin: "B095PRGHDX"
 topPickRating: "4 ★"
-topPickPrice: "~₹440"
+topPickPrice: "~₹449"
 ---
 
 Every winter, northern India—encompassing Delhi-NCR, Haryana, Punjab, and Uttar Pradesh—is engulfed in a dense blanket of toxic smog. Air Quality Index (AQI) readings frequently breach 'Severe' and 'Hazardous' thresholds (400 to 900+). While the respiratory consequences of air pollution are widely discussed, your skin is your body's primary direct contact barrier with this toxic air. Microscopic particulate matter penetrates deep into pores, causing dullness, premature wrinkles, and severe barrier inflammation. Here is your medical survival guide for winter smog.

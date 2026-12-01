@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Serums for Fading Fresh Acne Marks (Dark Spots) in India"
 image: "/images/products/minimalist-alpha-arbutin.jpg"
 date: "2026-10-30"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Acne Spot Treatments"
 rating: 4.8
 keywords: "dark spot corrector india, fade fresh acne marks, post inflammatory hyperpigmentation spot gel"
@@ -26,11 +26,11 @@ These are the dark-spot serums on Amazon India we rate most highly.
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/)** | 2% Alpha Arbutin + 1% Hyaluronic Acid | Melasma, Post-Acne Brown Marks (PIH) | ₹481 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GGDRRQ8?tag=oraeskin-21) |
-| **[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/)** | 10% Pure Niacinamide (Vitamin B3) + 1% Zinc PCA | Enlarged Pores, Midday Greasiness | ₹475 (30ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
-| **[Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/)** | 10% Ethyl Ascorbic Acid + 1% Centella Asiatica Extract | Dark Spots, Dullness | ₹593 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21) |
-| **[The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/)** | 10% Niacinamide + Zinc PCA | Pore Texture, Acne Redness | ₹469 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TQGMWT1?tag=oraeskin-21) |
+| **[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/)** | 10% Pure Niacinamide (Vitamin B3) + 1% Zinc PCA | Enlarged Pores, Midday Greasiness | ₹479 (30ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
+| **[Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/)** | 10% Ethyl Ascorbic Acid + 1% Centella Asiatica Extract | Dark Spots, Dullness | ₹575 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21) |
+| **[The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/)** | 10% Niacinamide + Zinc PCA | Pore Texture, Acne Redness | ₹499 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TQGMWT1?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in November 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -57,7 +57,7 @@ These are the dark-spot serums on Amazon India we rate most highly.
 - **Key actives**: 10% Pure Niacinamide (Vitamin B3), 1% Zinc PCA, EUGROL G
 - **Texture & finish**: Water Gel Fluid — non-sticky clean
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹475 for 30ml (₹15.8/ml) · 4.2★ from 27,000+ Amazon India ratings
+- **Price**: ₹479 for 30ml (₹16.0/ml) · 4.2★ from 27,000+ Amazon India ratings
 - **Skip it if**: your skin experiences temporary flushing from high-strength Vitamin B3 (start with 5% if sensitive).
 
 **Pros:** Helps reduce oiliness without drying the skin. **Cons:** 10% active concentration can cause mild flushing on ultra-dry, irritated skin.
@@ -73,7 +73,7 @@ A gentle 10% vitamin C derivative under sunscreen.
 - **Key actives**: 10% Ethyl Ascorbic Acid, 1% Centella Asiatica Extract, Polyhydroxy Acid (PHA)
 - **Texture & finish**: Silky Water Fluid — fast-absorbing satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹593 for 30ml (₹19.8/ml) · 4.1★ from 25,000+ Amazon India ratings
+- **Price**: ₹575 for 30ml (₹19.2/ml) · 4.1★ from 25,000+ Amazon India ratings
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
 **Pros:** 86% pure Vitamin C content in a thermally stable, non-oxidizing molecule. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
@@ -89,7 +89,7 @@ A gentle 10% vitamin C derivative under sunscreen.
 - **Key actives**: 10% Niacinamide, Zinc PCA, Centella Asiatica
 - **Texture & finish**: Fluid Gel — smooth matte
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹469 for 30ml (₹15.6/ml) · 4.1★ from 16,000+ Amazon India ratings
+- **Price**: ₹499 for 30ml (₹16.6/ml) · 4.1★ from 17,000+ Amazon India ratings
 - **Skip it if**: you are allergic to Vitamin B3 complexes.
 
 **Pros:** Centella Asiatica calms irritation while Niacinamide balances sebum. **Cons:** Dropper can occasionally dispense too much product due to fluid viscosity.
@@ -104,7 +104,7 @@ A gentle 10% vitamin C derivative under sunscreen.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/) works out cheapest at about ₹16 per ml (₹469 for 30ml). [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out about the same. Prices were checked on Amazon.in in November 2026 and change often.
+[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out cheapest at about ₹16 per ml (₹479 for 30ml). [Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/), [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/), [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/) and [The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

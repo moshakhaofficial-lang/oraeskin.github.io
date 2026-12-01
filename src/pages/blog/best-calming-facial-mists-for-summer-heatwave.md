@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Refreshing Facial Mists for Tropical Indian Heatwaves & Travel"
 image: "/images/products/minimalist-glycolic-toner.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Toners"
 rating: 4.7
 keywords: "facial mist for summer heatwave india, cooling face spray travel, cosrx clarifying mist review, plum green tea mist, instant skin cooling"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist 8% Glycolic Acid Exfoliating Liquid"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BNBXWVY3"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹439"
+topPickPrice: "~₹449"
 ---
 
 Relieve suffocating 40°C heat, restore trans-epidermal hydration, and cool flushed skin on the go. The best refreshing facial mists and toners in India.
@@ -38,7 +38,7 @@ Formulated with small-molecule AHA at effective free-acid level buffered with so
 - **Key actives**: 8% Pure Glycolic Acid (AHA), Bamboo Water, Chamomile Extract
 - **Texture & finish**: Water Liquid — smooth glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹439 for 150ml (₹2.9/ml) · 4.3★ from 5,400+ Amazon India ratings
+- **Price**: ₹449 for 150ml (₹3.0/ml) · 4.3★ from 5,600+ Amazon India ratings
 - **Skip it if**: you have sensitive, broken, or actively stinging skin.
 
 **Pros:** 8% Glycolic Acid dissolves cemented dead skin cells on surface layer. **Cons:** Potent AHA formulation requires wearing daily sunscreen to prevent photosensitivity.

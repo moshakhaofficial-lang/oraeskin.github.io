@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "PIE vs PIH: How to Treat Red Acne Marks vs Dark Brown Spots on Indian Skin"
 image: "/images/products/minimalist-niacinamide-10.jpg"
 date: "2026-09-14"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Serums & Actives"
 rating: 4.8
 keywords: "pie vs pih acne marks india, treat red acne marks vs brown spots, post inflammatory erythema hyperpigmentation, minimalist niacinamide alpha arbutin"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist 10% Niacinamide Face Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08F9MF314"
 topPickRating: "4.2 ★"
-topPickPrice: "~₹475"
+topPickPrice: "~₹479"
 ---
 
 Are your acne scars red or dark brown? Treating them requires completely different dermatological actives. Discover the definitive guide to PIE vs PIH in India.

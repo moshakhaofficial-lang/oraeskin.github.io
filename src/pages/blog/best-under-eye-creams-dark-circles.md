@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Under-Eye Creams for Dark Circles & Puffiness in India (2026)"
 image: "/images/products/minimalist-vitk-retinal-eye-cream.jpg"
 date: "2026-10-29"
-updated: "2026-11-27"
+updated: "2026-12-01"
 category: "Under-Eye Treatments"
 rating: 4.7
 keywords: "best under eye cream for dark circles, best eye cream for dark circles india, best under eye cream, under eye cream for puffiness, minimalist vitamin k retinal eye cream review, the ordinary caffeine solution, best product for dark circles, under eye cream for women"
@@ -11,8 +11,8 @@ description: "Seven under-eye creams and serums on Amazon India compared by acti
 topPickTitle: "Minimalist Vitamin K + Retinal 0.1% Under Eye Cream"
 topPickBrand: "Minimalist"
 topPickAsin: "B0CHYR58VF"
-topPickRating: "4.0 ★"
-topPickPrice: "~₹448"
+topPickRating: "4 ★"
+topPickPrice: "~₹449"
 ---
 
 There isn't one "best under-eye cream" for everyone, because dark circles have different causes. The best cream is the one whose ingredients match **your** type of dark circle. Choose wrong and even a well-made cream will disappoint, which is why most under-eye creams on Amazon India sit around 3.8 stars.
@@ -44,12 +44,12 @@ Most people have a mix. A retinoid cream at night plus sunscreen by day covers t
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist Vitamin K + Retinal 0.1%](/reviews/minimalist-caffeine-eye-serum/)** | Retinal 0.1%, 3% Caffeine, Peptides, Vitamin K | Brown & Bluish Circles, Fine Lines | ₹448 (14g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CHYR58VF?tag=oraeskin-21) |
+| **[Minimalist Vitamin K + Retinal 0.1%](/reviews/minimalist-caffeine-eye-serum/)** | Retinal 0.1%, 3% Caffeine, Peptides, Vitamin K | Brown & Bluish Circles, Fine Lines | ₹449 (14g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CHYR58VF?tag=oraeskin-21) |
 | **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine, Green Tea EGCG | Morning Puffiness | ₹810 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
-| **[Beauty of Joseon Revive Eye Serum](/reviews/boj-revive-eye-serum/)** | Encapsulated Retinal, Niacinamide, Ginseng | Dry or Sensitive Eyes, Fine Lines | ₹1,065 (30ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45LL4DD?tag=oraeskin-21) |
-| **[The Derma Co 5% Caffeine Serum with Roller](/reviews/dermaco-5-caffeine-serum/)** | 5% Caffeine, Hyaluronic Acid, Retinol Peptide Blend | Puffiness, Roller Lovers | ₹539 (15ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TTW5RJG?tag=oraeskin-21) |
-| **[Conscious Chemist Retinol Peptide Eye Cream](/reviews/conscious-chemist-retinol-eye-cream/)** | Retinol, Caffeine, Peptides | Budget Retinoid | ₹279 (15ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CS6QCFH1?tag=oraeskin-21) |
-| **[Mamaearth Bye Bye Dark Circle](/reviews/mamaearth-bye-bye-dark-circle/)** | Peptides, Cucumber, Daisy Extract | Mild Circles, Dry Under-Eyes | ₹359 (20g) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082FL9GB6?tag=oraeskin-21) |
+| **[Beauty of Joseon Revive Eye Serum](/reviews/boj-revive-eye-serum/)** | Encapsulated Retinal, Niacinamide, Ginseng | Dry or Sensitive Eyes, Fine Lines | ₹1,278 (30ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45LL4DD?tag=oraeskin-21) |
+| **[The Derma Co 5% Caffeine Serum with Roller](/reviews/dermaco-5-caffeine-serum/)** | 5% Caffeine, Hyaluronic Acid, Retinol Peptide Blend | Puffiness, Roller Lovers | ₹509 (15ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TTW5RJG?tag=oraeskin-21) |
+| **[Conscious Chemist Retinol Peptide Eye Cream](/reviews/conscious-chemist-retinol-eye-cream/)** | Retinol, Caffeine, Peptides | Budget Retinoid | ₹327 (15ml) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CS6QCFH1?tag=oraeskin-21) |
+| **[Mamaearth Bye Bye Dark Circle](/reviews/mamaearth-bye-bye-dark-circle/)** | Peptides, Cucumber, Daisy Extract | Mild Circles, Dry Under-Eyes | ₹347 (20g) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082FL9GB6?tag=oraeskin-21) |
 | **[mCaffeine Coffee Under Eye Cream Gel](/reviews/mcaffeine-coffee-eye-cream/)** | Caffeine, Hyaluronic Acid | Cheapest Caffeine Pick | ₹261 (15ml) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDLQM45X?tag=oraeskin-21) |
 
 *Prices and ratings were checked on Amazon.in on 27 November 2026 and change often.*
@@ -63,7 +63,7 @@ The most complete formula here for under ₹500. Retinal works on pigment, thin 
 - **Key actives**: Retinal 0.1%, 3% Caffeine, Palmitoyl Tripeptide-1 & Tetrapeptide-7, Vitamin K
 - **Texture & finish**: Lightweight cream — smooth, non-greasy
 - **Fragrance**: Fragrance-free
-- **Price**: ₹448 for 14g (₹32/g) · 4.0★ from 4,200+ Amazon India ratings
+- **Price**: ₹449 for 14g (₹32.1/g) · 4★ from 4,200+ Amazon India ratings
 - **Skip it if**: you are pregnant or breastfeeding, or your under-eye skin is very sensitive or eczema-prone.
 
 **Pros:** Retinal works faster than retinol, and the strength is stated. **Cons:** Can sting or flake at first, so start every other night. Evidence for vitamin K on dark circles is limited, and the tube is small.
@@ -95,7 +95,7 @@ A low dose of encapsulated retinal in a cushioning base of ceramide, cholesterol
 - **Key actives**: Encapsulated Retinal, Niacinamide, Ginseng Root Extract, Adenosine
 - **Texture & finish**: Silky serum-cream — soft and hydrated
 - **Fragrance**: Fragrance-free
-- **Price**: ₹1,065 for 30ml (₹35.5/ml) · 4.1★ from 19,800+ Amazon India ratings
+- **Price**: ₹1,278 for 30ml (₹42.6/ml) · 4.1★ from 19,000+ Amazon India ratings
 - **Skip it if**: you are pregnant or breastfeeding, or you want fast, strong results.
 
 **Pros:** Gentle, hydrating, and has a hygienic pump. **Cons:** Retinal is low in the ingredient list, so results are gradual, and it is the most expensive here.
@@ -111,7 +111,7 @@ A low dose of encapsulated retinal in a cushioning base of ceramide, cholesterol
 - **Key actives**: 5% Caffeine, 1% Hyaluronic Acid, Retinol Peptide Blend
 - **Texture & finish**: Fluid gel — cooling
 - **Fragrance**: Fragrance-free
-- **Price**: ₹539 for 15ml (₹36/ml) · 3.8★ from 1,100+ Amazon India ratings
+- **Price**: ₹509 for 15ml (₹33.9/ml) · 3.8★ from 1,100+ Amazon India ratings
 - **Skip it if**: you have broken or irritated skin around the eye.
 
 **Pros:** The cold roller gives an instant de-puffing feel. **Cons:** Only 15ml, so the cost per ml is high, and it has fewer ratings.
@@ -127,7 +127,7 @@ Retinol, caffeine and two peptides in an unscented gel cream with a cooling roll
 - **Key actives**: Retinol, Caffeine, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7
 - **Texture & finish**: Gel cream with roller — cooling
 - **Fragrance**: Fragrance-free
-- **Price**: ₹279 for 15ml (₹18.6/ml) · 3.8★ from 1,600+ Amazon India ratings
+- **Price**: ₹327 for 15ml (₹21.8/ml) · 3.8★ from 1,600+ Amazon India ratings
 - **Skip it if**: you are pregnant or breastfeeding, or have very sensitive eyelids.
 
 **Pros:** The cheapest retinoid option here, and unscented. **Cons:** The retinol strength isn't stated.
@@ -143,7 +143,7 @@ A comfortable cream with two peptides and plant extracts, with the full ingredie
 - **Key actives**: Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Cucumber, Daisy Flower Extract
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Added fragrance (stated as allergen-free)
-- **Price**: ₹359 for 20g (₹18/g) · 3.8★ from 13,600+ Amazon India ratings
+- **Price**: ₹347 for 20g (₹17.4/g) · 3.8★ from 13,000+ Amazon India ratings
 - **Skip it if**: your circles are deep and hereditary, or fragrance irritates your eyes.
 
 **Pros:** Moisturising, and the ingredients are transparent. **Cons:** Contains fragrance, and the reviews are mixed.
@@ -215,7 +215,7 @@ Of our picks, [Beauty of Joseon Revive Eye Serum](/reviews/boj-revive-eye-serum/
 Yes. Under-eye skin works the same way regardless of gender, so choose by your type of dark circle, not by the packaging.
 
 ### Which is the best value?
-[Conscious Chemist](/reviews/conscious-chemist-retinol-eye-cream/) at ₹279 is the cheapest retinoid, and [mCaffeine](/reviews/mcaffeine-coffee-eye-cream/) at ₹261 is the cheapest caffeine option. [The Ordinary](/reviews/theordinary-caffeine-egcg/) costs more upfront but lasts longest at 30ml. Prices were checked on Amazon.in on 27 November 2026 and change often.
+[Conscious Chemist](/reviews/conscious-chemist-retinol-eye-cream/) at ₹327 is the cheapest retinoid, and [mCaffeine](/reviews/mcaffeine-coffee-eye-cream/) at ₹261 is the cheapest caffeine option. [The Ordinary](/reviews/theordinary-caffeine-egcg/) costs more upfront but lasts longest at 30ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Can I use an under-eye cream with a retinoid while pregnant?
 No. Avoid retinal and retinol during pregnancy and breastfeeding. A caffeine or peptide product is a safer choice; check with your doctor.

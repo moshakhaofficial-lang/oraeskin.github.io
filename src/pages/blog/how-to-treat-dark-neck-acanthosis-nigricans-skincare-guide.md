@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "How to Treat a Dark Neck: Acanthosis Nigricans vs Sun Tanning Skincare Guide for Indian Skin"
 image: "/images/products/minimalist-glycolic-toner.jpg"
 date: "2026-09-14"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Body Care"
 rating: 4.8
 keywords: "dark neck treatment india, acanthosis nigricans neck skincare, lighten dark neck glycolic acid, minimalist 8 glycolic acid neck, neck hyperpigmentation"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist 8% Glycolic Acid Exfoliating Liquid"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BNBXWVY3"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹439"
+topPickPrice: "~₹449"
 ---
 
 Struggling with dark velvety skin or tanning around your neck? Learn the clinical difference between Acanthosis Nigricans and sun damage, and the right treatment protocol.

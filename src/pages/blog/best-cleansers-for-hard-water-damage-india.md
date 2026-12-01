@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Cleansers for Hard Water Skin Damage in India: Combatting Calcium Buildup"
 image: "/images/products/simple-refreshing-wash.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Cleansers"
 rating: 4.7
 keywords: "hard water skin damage cleanser india, best face wash for hard tap water, chelating cleanser india, simple refreshing wash review, prevent hard water acne"
@@ -11,8 +11,8 @@ description: "Hard municipal tap water leaves mineral deposits that clog pores a
 topPickTitle: "Simple Kind to Skin Refreshing Facial Wash"
 topPickBrand: "Simple"
 topPickAsin: "B0FJMB2NZM"
-topPickRating: "4.2 ★"
-topPickPrice: "~₹384"
+topPickRating: "4.3 ★"
+topPickPrice: "~₹481"
 ---
 
 Hard municipal tap water leaves mineral deposits that clog pores and degrade skin barriers. Discover chelating, pH-balanced cleansers that neutralize hard water damage.

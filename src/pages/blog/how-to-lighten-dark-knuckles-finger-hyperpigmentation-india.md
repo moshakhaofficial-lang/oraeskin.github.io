@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "How to Lighten Dark Knuckles & Finger Hyperpigmentation: Clinical Routine for Indian Hands"
 image: "/images/products/minimalist-glycolic-toner.jpg"
 date: "2026-09-30"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Body Care"
 rating: 4.8
 keywords: "dark knuckles hyperpigmentation india, lighten dark finger joints hands, minimalist glycolic acid dark knuckles, bioderma atoderm knuckles cream, fade knuckle hypermelanosis"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist 8% Glycolic Acid Exfoliating Liquid"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BNBXWVY3"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹439"
+topPickPrice: "~₹449"
 ---
 
 Knuckle hypermelanosis—noticeable darkening of the skin over the interphalangeal joints of the fingers—is an extremely common and frustrating dermatological concern among individuals with melanin-rich South Asian skin. Many people resort to aggressive lemon rubbing, baking soda scrubs, or unregulated bleaching creams, which inevitably backfire and make knuckles even darker. Here is a scientifically backed dermatological routine to safely exfoliate thickened keratin and fade knuckle hyperpigmentation.

@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Underarm Brightening & Odor Control Routine for Indian Weather"
 image: "/images/products/minimalist-glycolic-toner.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Body Care"
 rating: 4.8
 keywords: "underarm brightening routine india, glycolic acid for dark underarms, eliminate body odor chemical exfoliation, minimalist glycolic toner review"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist 8% Glycolic Acid Exfoliating Liquid"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BNBXWVY3"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹439"
+topPickPrice: "~₹449"
 ---
 
 Banish persistent underarm odor, clear ingrown hairs, and lighten dark friction hyperpigmentation safely with evidence-based dermatological care.

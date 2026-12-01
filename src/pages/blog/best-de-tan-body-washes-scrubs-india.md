@@ -34,11 +34,11 @@ We compared these by their ingredients and price per ml, and scored each with ou
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Be Bodywise 5% AHA BHA Body Wash](/reviews/bebodywise-aha-bha-detan-bodywash/)** | 3% Lactic, 1% Glycolic, 1% Salicylic | Tan + Bumps + Body Acne | ₹399 (250ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F3DGBX4T?tag=oraeskin-21) |
-| **[Chemist at Play Exfoliating Body Wash](/reviews/chemist-at-play-exfoliating-bodywash/)** | Lactic Acid, 1% Salicylic, Ceramides | Dry or Sensitive Skin | ₹339 (236ml) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09VPM5RP4?tag=oraeskin-21) |
-| **[Foxtale Hula Hoop 8% De-Tan Body Wash](/reviews/foxtale-hula-hoop-detan-bodywash/)** | Glycolic, Lactic, Niacinamide, Azelaic Derivative | Uneven, Patchy Tan | ₹319 (250ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GK6RLLC9?tag=oraeskin-21) |
+| **[Be Bodywise 5% AHA BHA Body Wash](/reviews/bebodywise-aha-bha-detan-bodywash/)** | 3% Lactic, 1% Glycolic, 1% Salicylic | Tan + Bumps + Body Acne | ₹399 (250ml) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F3DGBX4T?tag=oraeskin-21) |
+| **[Chemist at Play Exfoliating Body Wash](/reviews/chemist-at-play-exfoliating-bodywash/)** | Lactic Acid, 1% Salicylic, Ceramides | Dry or Sensitive Skin | ₹331 (236ml) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09VPM5RP4?tag=oraeskin-21) |
+| **[Foxtale Hula Hoop 8% De-Tan Body Wash](/reviews/foxtale-hula-hoop-detan-bodywash/)** | Glycolic, Lactic, Niacinamide, Azelaic Derivative | Uneven, Patchy Tan | ₹319 (250ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GK6RLLC9?tag=oraeskin-21) |
 | **[mCaffeine Glycolic Detan Body Wash](/reviews/mcaffeine-glycolic-detan-bodywash/)** | 1% Glycolic, 2% Niacinamide, Kojic Acid | Daily Use, Best Value | ₹314 (300ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21) |
-| **[Be Bodywise 10% Lactic Body Scrub](/reviews/bebodywise-lactic-body-scrub/)** | Lactic Acid, Jojoba Beads | Weekly Scrub, Elbows & Knees | ₹321 (200g) | 7.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BVZJPNFL?tag=oraeskin-21) |
+| **[Be Bodywise 10% Lactic Body Scrub](/reviews/bebodywise-lactic-body-scrub/)** | Lactic Acid, Jojoba Beads | Weekly Scrub, Elbows & Knees | ₹321 (200g) | 7.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BVZJPNFL?tag=oraeskin-21) |
 
 *Prices and ratings were checked on Amazon.in on 1 December 2026 and change often.*
 
@@ -67,7 +67,7 @@ Lactic acid and 1% salicylic acid in a mild, sulphate-free base with ceramides a
 - **Key actives**: Lactic Acid, 1% Salicylic Acid, Rice & Konjac Phytoceramides, Sodium Hyaluronate
 - **Texture**: Creamy gel — soft, not stripped
 - **Fragrance**: Strong vanilla-caramel fragrance
-- **Price**: ₹339 for 236ml (₹1.4/ml) · 4.2★ from 15,400+ Amazon India ratings
+- **Price**: ₹331 for 236ml (₹1.4/ml) · 4.2★ from 15,000+ Amazon India ratings
 - **Skip it if**: you react to fragrance.
 
 **Pros:** Gentle, with barrier-friendly extras. **Cons:** Milder on heavy tan, and the scent is strong.

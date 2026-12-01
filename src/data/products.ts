@@ -187,7 +187,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Absorbs faster with zero dewy tackiness on sweat-prone days."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -210,8 +210,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BVWDJTHF?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BVWDJTHF?tag=oraeskin-21",
         "badge": "Best for Oily & Acne-Prone Skin",
-        "price": 479,
-        "priceEst": "₹479",
+        "price": 511,
+        "priceEst": "₹511",
         "currency": "₹",
         "size": "50g",
         "image": "/images/products/dermaco-hyaluronic-spf50.jpg",
@@ -288,7 +288,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds refreshing watermelon extract with an instant cooling sensation."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -311,8 +311,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BQN2YWN5?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BQN2YWN5?tag=oraeskin-21",
         "badge": "Best Cooling & Dewy Glow",
-        "price": 380,
-        "priceEst": "₹380",
+        "price": 387,
+        "priceEst": "₹387",
         "currency": "₹",
         "size": "50g",
         "image": "/images/products/dotkey-watermelon-spf50.jpg",
@@ -386,7 +386,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Features niacinamide and watermelon with a rich water-burst texture."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -409,8 +409,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0B3MNVPDV?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0B3MNVPDV?tag=oraeskin-21",
         "badge": "Best Luminous Glow for Dry Skin",
-        "price": 395,
-        "priceEst": "₹395",
+        "price": 371,
+        "priceEst": "₹371",
         "currency": "₹",
         "size": "50g",
         "image": "/images/products/aqualogica-radiance-spf50.jpg",
@@ -480,7 +480,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds ceramides for extra barrier strengthening."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -503,13 +503,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21",
         "badge": "Best for Weakened Moisture Barrier",
-        "price": 424,
-        "priceEst": "₹424",
+        "price": 409,
+        "priceEst": "₹409",
         "currency": "₹",
         "size": "50g",
         "image": "/images/products/drsheths-ceramide-vitc-spf50.jpg",
-        "amazonRating": 4.1,
-        "rating": 4.1,
+        "amazonRating": 4.2,
+        "rating": 4.2,
         "amazonReviews": "1,000+",
         "reviewCount": "1,000+",
         "scoreBreakdown": {
@@ -575,7 +575,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Provides similar vitamin protection at ₹399."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -670,7 +670,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Easier to wash off without needing an oil cleanser."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -693,8 +693,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21",
         "badge": "Editor's Choice — Best Daily Wash",
-        "price": 999,
-        "priceEst": "₹999",
+        "price": 1062,
+        "priceEst": "₹1062",
         "currency": "₹",
         "size": "236ml",
         "image": "/images/products/cerave-foaming-cleanser.jpg",
@@ -772,7 +772,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Zero foam formulation for severely dry or reactive skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.8,
@@ -866,7 +866,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Better for everyday maintenance when active pimples have cleared."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -889,15 +889,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21",
         "badge": "Best for Dry & Hypersensitive Skin",
-        "price": 370,
-        "priceEst": "₹370",
+        "price": 354,
+        "priceEst": "₹354",
         "currency": "₹",
         "size": "118ml",
         "image": "/images/products/cetaphil-gentle-cleanser.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "71,000+",
-        "reviewCount": "71,000+",
+        "amazonReviews": "72,000+",
+        "reviewCount": "72,000+",
         "scoreBreakdown": {
             "formula": 8.3,
             "skinSuitability": 8.5,
@@ -961,7 +961,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Light foam that still respects sensitive skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -984,15 +984,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0DRYQ6274?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0DRYQ6274?tag=oraeskin-21",
         "badge": "Best Korean Brightening Foam",
-        "price": 629,
-        "priceEst": "₹629",
+        "price": 809,
+        "priceEst": "₹809",
         "currency": "₹",
         "size": "150ml",
         "image": "/images/products/faceshop-rice-cleanser.jpg",
         "amazonRating": 4.5,
         "rating": 4.5,
-        "amazonReviews": "540+",
-        "reviewCount": "540+",
+        "amazonReviews": "570+",
+        "reviewCount": "570+",
         "scoreBreakdown": {
             "formula": 8.1,
             "skinSuitability": 8,
@@ -1053,7 +1053,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Maintains an acidic 5.5 pH with ceramides."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -1076,20 +1076,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21",
         "badge": "Best Budget Everyday Wash",
-        "price": 384,
-        "priceEst": "₹384",
+        "price": 481,
+        "priceEst": "₹481",
         "currency": "₹",
         "size": "250ml",
         "image": "/images/products/simple-refreshing-wash.jpg",
-        "amazonRating": 4.2,
-        "rating": 4.2,
-        "amazonReviews": "38,000+",
-        "reviewCount": "38,000+",
+        "amazonRating": 4.3,
+        "rating": 4.3,
+        "amazonReviews": "39,000+",
+        "reviewCount": "39,000+",
         "scoreBreakdown": {
             "formula": 8.3,
             "skinSuitability": 8.4,
             "evidence": 8.2,
-            "userFeedback": 8.4,
+            "userFeedback": 8.6,
             "value": 8.9,
             "availability": 9.3
         },
@@ -1148,7 +1148,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds 2% Salicylic Acid for breakout-prone skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -1171,8 +1171,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21",
         "badge": "Editor's Choice — Best Vitamin C",
-        "price": 593,
-        "priceEst": "₹593",
+        "price": 575,
+        "priceEst": "₹575",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/minimalist-vitc-10.jpg",
@@ -1243,7 +1243,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Features 15% concentration with Kakadu Plum for experienced users."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -1266,8 +1266,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21",
         "badge": "Best High-Potency Vitamin C",
-        "price": 440,
-        "priceEst": "₹440",
+        "price": 449,
+        "priceEst": "₹449",
         "currency": "₹",
         "size": "20ml",
         "image": "/images/products/plum-vitc-mandarin.jpg",
@@ -1336,7 +1336,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Gentler 10% dose with Centella for sensitive skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -1359,8 +1359,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21",
         "badge": "Best for Open Pores & Oil Control",
-        "price": 475,
-        "priceEst": "₹475",
+        "price": 479,
+        "priceEst": "₹479",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/minimalist-niacinamide-10.jpg",
@@ -1432,7 +1432,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds Centella Asiatica for extra redness calming."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.8,
@@ -1551,15 +1551,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08TQGMWT1?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08TQGMWT1?tag=oraeskin-21",
         "badge": "Best Soothing Texture Serum",
-        "price": 469,
-        "priceEst": "₹469",
+        "price": 499,
+        "priceEst": "₹499",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/dermaco-10-niacinamide.jpg",
         "amazonRating": 4.1,
         "rating": 4.1,
-        "amazonReviews": "16,000+",
-        "reviewCount": "16,000+",
+        "amazonReviews": "17,000+",
+        "reviewCount": "17,000+",
         "scoreBreakdown": {
             "formula": 8.3,
             "skinSuitability": 8.5,
@@ -1621,7 +1621,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Features Swiss Lonza-grade Niacinamide for ultra-sensitive skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -1644,8 +1644,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21",
         "badge": "Best Budget Barrier Repair Cream",
-        "price": 348,
-        "priceEst": "₹348",
+        "price": 336,
+        "priceEst": "₹336",
         "currency": "₹",
         "size": "100g",
         "image": "/images/products/dotkey-barrier-repair-moisturizer.jpg",
@@ -1737,7 +1737,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Thicker cream with 3 ceramides for very dry skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -1760,8 +1760,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21",
         "badge": "Best for Severely Dry & Compromised Skin",
-        "price": 352,
-        "priceEst": "₹352",
+        "price": 375,
+        "priceEst": "₹375",
         "currency": "₹",
         "size": "50ml",
         "image": "/images/products/cerave-moisturizing-cream.jpg",
@@ -1833,7 +1833,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Absorbs faster for day use."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -1856,8 +1856,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21",
         "badge": "Best for Oily & Acne-Prone Skin",
-        "price": 223,
-        "priceEst": "₹223",
+        "price": 237,
+        "priceEst": "₹237",
         "currency": "₹",
         "size": "30g",
         "image": "/images/products/minimalist-b5-moisturizer.jpg",
@@ -1931,7 +1931,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Provides a more radiant finish with ceramides."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -2027,7 +2027,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "lastPriceChecked": "November 2026",
         "lastEditorialReview": "September 2026",
-        "inStock": true,
+        "inStock": false,
         "oraeSkinScore": 8.7,
         "scores": {
             "formula": 8.9,
@@ -2048,15 +2048,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21",
         "badge": "Best for Brightening & Rough Texture",
-        "price": 439,
-        "priceEst": "₹439",
+        "price": 449,
+        "priceEst": "₹449",
         "currency": "₹",
         "size": "150ml",
         "image": "/images/products/minimalist-glycolic-toner.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "5,400+",
-        "reviewCount": "5,400+",
+        "amazonReviews": "5,600+",
+        "reviewCount": "5,600+",
         "scoreBreakdown": {
             "formula": 8.7,
             "skinSuitability": 8.3,
@@ -2118,7 +2118,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Uses large-molecule PHA for zero irritation."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -2141,8 +2141,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00OCJ5M6C?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00OCJ5M6C?tag=oraeskin-21",
         "badge": "Best Gentle Daily Pore Refiner",
-        "price": 336,
-        "priceEst": "₹336",
+        "price": 378,
+        "priceEst": "₹378",
         "currency": "₹",
         "size": "200ml",
         "image": "/images/products/plum-greentea-toner.jpg",
@@ -2210,7 +2210,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Strictly fragrance-free with balancing prebiotics."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -2233,15 +2233,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08S581RXJ?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08S581RXJ?tag=oraeskin-21",
         "badge": "Best for Sensitive Skin Exfoliation",
-        "price": 338,
-        "priceEst": "₹338",
+        "price": 358,
+        "priceEst": "₹358",
         "currency": "₹",
         "size": "150ml",
         "image": "/images/products/minimalist-pha-toner.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "9,500+",
-        "reviewCount": "9,500+",
+        "amazonReviews": "9,600+",
+        "reviewCount": "9,600+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8.8,
@@ -2303,7 +2303,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Stronger 8% AHA for resilient skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -2515,8 +2515,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CHYR58VF?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CHYR58VF?tag=oraeskin-21",
         "badge": "Best for Dark Circles & Fine Lines",
-        "price": 448,
-        "priceEst": "₹448",
+        "price": 449,
+        "priceEst": "₹449",
         "currency": "₹",
         "size": "14g",
         "image": "/images/products/minimalist-vitk-retinal-eye-cream.jpg",
@@ -2595,7 +2595,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "5% caffeine serum for puffiness if you want to skip a stronger retinoid."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -2618,8 +2618,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08TTW5RJG?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08TTW5RJG?tag=oraeskin-21",
         "badge": "Best Cooling Metal Roller Applicator",
-        "price": 539,
-        "priceEst": "₹539",
+        "price": 509,
+        "priceEst": "₹509",
         "currency": "₹",
         "size": "15ml",
         "image": "/images/products/dermaco-5-caffeine-serum.jpg",
@@ -2688,7 +2688,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Double the product (30ml) for the same price."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -2711,15 +2711,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21",
         "badge": "Editor's Choice — Best Daily Lip SPF",
-        "price": 253,
-        "priceEst": "₹253",
+        "price": 268,
+        "priceEst": "₹268",
         "currency": "₹",
         "size": "8g",
         "image": "/images/products/minimalist-spf30-lipbalm.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "3,400+",
-        "reviewCount": "3,400+",
+        "amazonReviews": "3,500+",
+        "reviewCount": "3,500+",
         "scoreBreakdown": {
             "formula": 8.7,
             "skinSuitability": 8.8,
@@ -2781,7 +2781,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Ultra-rich overnight hydration with Shea Butter and Vitamin C."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -2804,15 +2804,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08RX6S5D1?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08RX6S5D1?tag=oraeskin-21",
         "badge": "Best Budget Overnight Lip Mask",
-        "price": 194,
-        "priceEst": "₹194",
+        "price": 207,
+        "priceEst": "₹207",
         "currency": "₹",
         "size": "15ml",
         "image": "/images/products/dotkey-lip-mask.jpg",
         "amazonRating": 4.1,
         "rating": 4.1,
-        "amazonReviews": "7,200+",
-        "reviewCount": "7,200+",
+        "amazonReviews": "7,300+",
+        "reviewCount": "7,300+",
         "scoreBreakdown": {
             "formula": 8.3,
             "skinSuitability": 8.5,
@@ -2875,7 +2875,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds SPF 30 protection for daytime sunlight."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -2898,15 +2898,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21",
         "badge": "Editor's Choice — Best for Bacne",
-        "price": 314,
-        "priceEst": "₹314",
+        "price": 331,
+        "priceEst": "₹331",
         "currency": "₹",
         "size": "200ml",
         "image": "/images/products/minimalist-salicylic-bodywash.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "2,900+",
-        "reviewCount": "2,900+",
+        "amazonReviews": "3,000+",
+        "reviewCount": "3,000+",
         "scoreBreakdown": {
             "formula": 8.7,
             "skinSuitability": 8.7,
@@ -2970,7 +2970,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Deep hydration with warm vanilla scent."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -2993,15 +2993,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CJJN6XNK?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CJJN6XNK?tag=oraeskin-21",
         "badge": "Best Long-Lasting Fragrance & Hydration",
-        "price": 328,
-        "priceEst": "₹328",
+        "price": 360,
+        "priceEst": "₹360",
         "currency": "₹",
         "size": "400ml",
         "image": "/images/products/plum-bodylovin-vanilla-lotion.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "3,400+",
-        "reviewCount": "3,400+",
+        "amazonReviews": "3,500+",
+        "reviewCount": "3,500+",
         "scoreBreakdown": {
             "formula": 8.1,
             "skinSuitability": 8.3,
@@ -3061,7 +3061,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Targets acne and rough texture instead of scent."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -3084,8 +3084,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B006NVDWGE?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B006NVDWGE?tag=oraeskin-21",
         "badge": "Best Ayurvedic Botanical Value",
-        "price": 171,
-        "priceEst": "₹171",
+        "price": 182,
+        "priceEst": "₹182",
         "currency": "₹",
         "size": "190ml",
         "image": "/images/products/biotique-morning-nectar-lotion.jpg",
@@ -3152,7 +3152,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Focuses on active BHA exfoliation."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -3259,7 +3259,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Salicylic acid and nicotinamide gel for bumps without a visible head."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.6,
@@ -3351,7 +3351,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Better for ripe pus-filled pimples."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -3374,15 +3374,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B091JG3GJ5?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B091JG3GJ5?tag=oraeskin-21",
         "badge": "Editor's Choice — Best Beginner Retinol",
-        "price": 508,
-        "priceEst": "₹508",
+        "price": 545,
+        "priceEst": "₹545",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/minimalist-retinol-03.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "9,500+",
-        "reviewCount": "9,500+",
+        "amazonReviews": "9,800+",
+        "reviewCount": "9,800+",
         "scoreBreakdown": {
             "formula": 8.8,
             "skinSuitability": 8.4,
@@ -3446,7 +3446,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Next-gen HPR ester with zero peeling or irritation."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -3469,15 +3469,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21",
         "badge": "Best Gentle Retinoid for Sensitive Skin",
-        "price": 628,
-        "priceEst": "₹628",
+        "price": 629,
+        "priceEst": "₹629",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/minimalist-granactive-retinoid-2.jpg",
         "amazonRating": 4.1,
         "rating": 4.1,
-        "amazonReviews": "4,700+",
-        "reviewCount": "4,700+",
+        "amazonReviews": "4,800+",
+        "reviewCount": "4,800+",
         "scoreBreakdown": {
             "formula": 8.7,
             "skinSuitability": 8.8,
@@ -3538,7 +3538,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Proven traditional pure retinol in squalane."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "September 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -3561,8 +3561,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B002P3L99G?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B002P3L99G?tag=oraeskin-21",
         "badge": "Best Premium Gentle Wash for Oily Skin",
-        "price": 1260,
-        "priceEst": "₹1260",
+        "price": 1330,
+        "priceEst": "₹1330",
         "currency": "₹",
         "size": "200ml",
         "image": "/images/products/lrp-effaclar-purifying-gel.jpg",
@@ -3642,7 +3642,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Fragrance-free foaming cleanser with ceramides for oily skin with a weak barrier."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -3665,15 +3665,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B006LXDMCS?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B006LXDMCS?tag=oraeskin-21",
         "badge": "Classic 2% Salicylic Acne Wash",
-        "price": 681,
-        "priceEst": "₹681",
+        "price": 697,
+        "priceEst": "₹697",
         "currency": "₹",
         "size": "175ml",
         "image": "/images/products/neutrogena-oilfree-acne-wash.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "10,000+",
-        "reviewCount": "10,000+",
+        "amazonReviews": "11,000+",
+        "reviewCount": "11,000+",
         "scoreBreakdown": {
             "formula": 7.8,
             "skinSuitability": 8.5,
@@ -3740,7 +3740,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Milder 1% salicylic acid, easier to use twice daily."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -3853,7 +3853,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Zinc-based oil control without an exfoliating acid, for days your skin feels sensitised."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -3876,8 +3876,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B01CCGW732?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01CCGW732?tag=oraeskin-21",
         "badge": "Best Gentle Foam for Oily Sensitive Skin",
-        "price": 480,
-        "priceEst": "₹480",
+        "price": 499,
+        "priceEst": "₹499",
         "currency": "₹",
         "size": "118ml",
         "image": "/images/products/cetaphil-oily-skin-cleanser.jpg",
@@ -3955,7 +3955,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds 1% salicylic acid for active breakouts at a lower price."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -4048,7 +4048,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds 1% salicylic acid for active pimples at a similar price."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -4084,7 +4084,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8.6,
             "skinSuitability": 8.8,
             "evidence": 8.2,
-            "userFeedback": 8.4,
+            "userFeedback": 8.2,
             "value": 8.2,
             "availability": 9
         },
@@ -4153,7 +4153,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Retinal, vitamin K and 3% caffeine in one cream for lines and dark circles."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -4176,8 +4176,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0B45LL4DD?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0B45LL4DD?tag=oraeskin-21",
         "badge": "Best Gentle Retinal for Sensitive Eyes",
-        "price": 1065,
-        "priceEst": "₹1065",
+        "price": 1278,
+        "priceEst": "₹1278",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/boj-revive-eye-serum.jpg",
@@ -4270,7 +4270,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Light caffeine serum for puffiness, safe if you're avoiding retinoids."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -4293,15 +4293,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00PBX3L7K?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00PBX3L7K?tag=oraeskin-21",
         "badge": "Best Korean Hydrating Essence",
-        "price": 1015,
-        "priceEst": "₹1015",
+        "price": 1378,
+        "priceEst": "₹1378",
         "currency": "₹",
         "size": "100ml",
         "image": "/images/products/cosrx-snail-96-essence.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "1,03,000+",
-        "reviewCount": "1,03,000+",
+        "amazonReviews": "1,04,000+",
+        "reviewCount": "1,04,000+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8.8,
@@ -4381,7 +4381,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "PHA 3% toner for texture, if you wanted the exfoliating step instead."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -4404,8 +4404,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21",
         "badge": "Best Gel Sunscreen for Oily Skin",
-        "price": 379,
-        "priceEst": "₹379",
+        "price": 367,
+        "priceEst": "₹367",
         "currency": "₹",
         "size": "50g",
         "image": "/images/products/deconstruct-gel-sunscreen-spf50.jpg",
@@ -4496,7 +4496,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Hyaluronic aqua gel with a little more hydration."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.8,
@@ -4519,8 +4519,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0C3CP6B5Y?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0C3CP6B5Y?tag=oraeskin-21",
         "badge": "Best Dewy Glow Sunscreen Under ₹350",
-        "price": 295,
-        "priceEst": "₹295",
+        "price": 308,
+        "priceEst": "₹308",
         "currency": "₹",
         "size": "50ml",
         "image": "/images/products/foxtale-glow-sunscreen-spf50.jpg",
@@ -4609,7 +4609,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Unscented, non-greasy gel with four modern filters."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -4632,15 +4632,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08GG9M863?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08GG9M863?tag=oraeskin-21",
         "badge": "Best Overall Salicylic Acid Serum",
-        "price": 483,
-        "priceEst": "₹483",
+        "price": 475,
+        "priceEst": "₹475",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/minimalist-salicylic-serum-2.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "26,000+",
-        "reviewCount": "26,000+",
+        "amazonReviews": "27,000+",
+        "reviewCount": "27,000+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8.6,
@@ -4700,7 +4700,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Oil-based 2% solution that releases BHA more gradually."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -4723,8 +4723,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0C61Q7DM7?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0C61Q7DM7?tag=oraeskin-21",
         "badge": "Best Budget Salicylic Acid Serum",
-        "price": 133,
-        "priceEst": "₹133",
+        "price": 204,
+        "priceEst": "₹204",
         "currency": "₹",
         "size": "10ml",
         "image": "/images/products/dermaco-salicylic-serum-2.jpg",
@@ -4808,7 +4808,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Same 2% strength in a 30ml bottle."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -4831,20 +4831,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0C3PCJ6SD?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0C3PCJ6SD?tag=oraeskin-21",
         "badge": "Best Gentle, Oil-Based BHA",
-        "price": 600,
-        "priceEst": "₹600",
+        "price": 540,
+        "priceEst": "₹540",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/theordinary-salicylic-solution-2.jpg",
-        "amazonRating": 4.3,
-        "rating": 4.3,
-        "amazonReviews": "14,000+",
-        "reviewCount": "14,000+",
+        "amazonRating": 4.4,
+        "rating": 4.4,
+        "amazonReviews": "15,000+",
+        "reviewCount": "15,000+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8.4,
             "evidence": 9,
-            "userFeedback": 8.6,
+            "userFeedback": 8.8,
             "value": 7.8,
             "availability": 9
         },
@@ -4901,7 +4901,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Lighter, non-oily 2% BHA serum for very oily skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -4924,20 +4924,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21",
         "badge": "Best Budget Pimple Patch",
-        "price": 99,
-        "priceEst": "₹99",
+        "price": 132,
+        "priceEst": "₹132",
         "currency": "₹",
         "size": "36 Patches",
         "image": "/images/products/nua-pimple-patch.jpg",
-        "amazonRating": 4,
-        "rating": 4,
-        "amazonReviews": "2,400+",
-        "reviewCount": "2,400+",
+        "amazonRating": 4.1,
+        "rating": 4.1,
+        "amazonReviews": "2,500+",
+        "reviewCount": "2,500+",
         "scoreBreakdown": {
             "formula": 8,
             "skinSuitability": 8.6,
             "evidence": 8.2,
-            "userFeedback": 8,
+            "userFeedback": 8.2,
             "value": 9.6,
             "availability": 8.8
         },
@@ -4993,7 +4993,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Salicylic acid patches in three sizes with strong adhesion."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -5016,20 +5016,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0GDZJN3MK?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0GDZJN3MK?tag=oraeskin-21",
         "badge": "Best Multi-Size Pimple Patch",
-        "price": 269,
-        "priceEst": "₹269",
+        "price": 275,
+        "priceEst": "₹275",
         "currency": "₹",
         "size": "36 Patches",
         "image": "/images/products/deconstruct-pimple-patch.jpg",
-        "amazonRating": 4.3,
-        "rating": 4.3,
-        "amazonReviews": "470+",
-        "reviewCount": "470+",
+        "amazonRating": 4.2,
+        "rating": 4.2,
+        "amazonReviews": "490+",
+        "reviewCount": "490+",
         "scoreBreakdown": {
             "formula": 7.8,
             "skinSuitability": 8.4,
             "evidence": 8,
-            "userFeedback": 8.6,
+            "userFeedback": 8.4,
             "value": 8.4,
             "availability": 8.6
         },
@@ -5086,7 +5086,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Hydrocolloid and salicylic patches at under ₹4 each."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -5109,20 +5109,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BPC8KG73?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BPC8KG73?tag=oraeskin-21",
         "badge": "Best Overnight Lip Mask",
-        "price": 539,
-        "priceEst": "₹539",
+        "price": 480,
+        "priceEst": "₹480",
         "currency": "₹",
         "size": "8g",
         "image": "/images/products/laneige-lip-sleeping-mask.jpg",
-        "amazonRating": 4.5,
-        "rating": 4.5,
+        "amazonRating": 4.4,
+        "rating": 4.4,
         "amazonReviews": "16,000+",
         "reviewCount": "16,000+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.8,
             "evidence": 7.8,
-            "userFeedback": 9,
+            "userFeedback": 8.8,
             "value": 7,
             "availability": 9
         },
@@ -5183,16 +5183,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "SPF 50 balm for daytime protection."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
-        "oraeSkinScore": 8.4,
+        "oraeSkinScore": 8.3,
         "scores": {
             "formula": 8.4,
             "weatherResilience": 8.8,
             "texture": 8.8,
             "value": 7,
-            "overall": 8.4
+            "overall": 8.3
         }
     },
     {
@@ -5213,8 +5213,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/wishcare-ceramide-lip-balm-spf50.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "5,900+",
-        "reviewCount": "5,900+",
+        "amazonReviews": "6,100+",
+        "reviewCount": "6,100+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.6,
@@ -5277,7 +5277,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "SPF 50 with vitamin C and resorcinol for dark lips."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -5307,8 +5307,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/wishcare-tinted-lip-balm-spf50.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "15,000+",
-        "reviewCount": "15,000+",
+        "amazonReviews": "16,000+",
+        "reviewCount": "16,000+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.6,
@@ -5367,7 +5367,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Same SPF 50 protection without tint."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -5397,8 +5397,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/dotkey-barrier-repair-lip-balm-spf50.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "3,700+",
-        "reviewCount": "3,700+",
+        "amazonReviews": "3,800+",
+        "reviewCount": "3,800+",
         "scoreBreakdown": {
             "formula": 7.8,
             "skinSuitability": 8.4,
@@ -5473,7 +5473,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Untinted SPF 50 balm with kojic acid and niacinamide."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -5496,15 +5496,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BV34LQRP?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BV34LQRP?tag=oraeskin-21",
         "badge": "Best for Dark, Pigmented Lips",
-        "price": 189,
-        "priceEst": "₹189",
+        "price": 193,
+        "priceEst": "₹193",
         "currency": "₹",
         "size": "4.5g",
         "image": "/images/products/deconstruct-brightening-lip-balm-spf50.jpg",
         "amazonRating": 4,
         "rating": 4,
-        "amazonReviews": "9,000+",
-        "reviewCount": "9,000+",
+        "amazonReviews": "9,300+",
+        "reviewCount": "9,300+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.2,
@@ -5567,7 +5567,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "SPF 50 with milder kojic acid and niacinamide."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -5590,15 +5590,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08TMFC5BN?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08TMFC5BN?tag=oraeskin-21",
         "badge": "Best Tinted Mineral Sunscreen",
-        "price": 590,
-        "priceEst": "₹590",
+        "price": 532,
+        "priceEst": "₹532",
         "currency": "₹",
         "size": "50g",
         "image": "/images/products/reequil-sheer-zinc-tinted-spf50.jpg",
         "amazonRating": 4.1,
         "rating": 4.1,
-        "amazonReviews": "2,100+",
-        "reviewCount": "2,100+",
+        "amazonReviews": "2,200+",
+        "reviewCount": "2,200+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8.4,
@@ -5654,7 +5654,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Matte, 100% mineral zinc oxide gel."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -5684,8 +5684,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/lashield-fisico-mineral-spf50.jpg",
         "amazonRating": 3.9,
         "rating": 3.9,
-        "amazonReviews": "7,400+",
-        "reviewCount": "7,400+",
+        "amazonReviews": "7,500+",
+        "reviewCount": "7,500+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.2,
@@ -5753,7 +5753,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Tinted zinc sunscreen that hides white cast."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -5776,8 +5776,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B085T374WK?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B085T374WK?tag=oraeskin-21",
         "badge": "Best Budget Tinted Sunscreen",
-        "price": 307,
-        "priceEst": "₹307",
+        "price": 294,
+        "priceEst": "₹294",
         "currency": "₹",
         "size": "100ml",
         "image": "/images/products/lakme-tinted-sunscreen-spf50.jpg",
@@ -5855,7 +5855,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "New-gen filters with PA++++ and a beige tint."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -5878,15 +5878,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CX1YQ764?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CX1YQ764?tag=oraeskin-21",
         "badge": "Best Modern-Filter Tinted Sunscreen",
-        "price": 489,
-        "priceEst": "₹489",
+        "price": 480,
+        "priceEst": "₹480",
         "currency": "₹",
         "size": "50ml",
         "image": "/images/products/dotkey-strawberry-dew-tinted-spf50.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "5,100+",
-        "reviewCount": "5,100+",
+        "amazonReviews": "5,300+",
+        "reviewCount": "5,300+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8.4,
@@ -5959,7 +5959,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "100ml tinted sunscreen for under ₹300."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -5982,15 +5982,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B097K2HRQN?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B097K2HRQN?tag=oraeskin-21",
         "badge": "Best Gel Moisturizer for Humid Weather",
-        "price": 304,
-        "priceEst": "₹304",
+        "price": 305,
+        "priceEst": "₹305",
         "currency": "₹",
         "size": "25g",
         "image": "/images/products/dotkey-72hr-hydrating-gel.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "4,600+",
-        "reviewCount": "4,600+",
+        "amazonReviews": "4,700+",
+        "reviewCount": "4,700+",
         "scoreBreakdown": {
             "formula": 7.8,
             "skinSuitability": 8.8,
@@ -6063,7 +6063,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Fragrance-free oil-free gel with vitamin B5 and zinc."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -6086,20 +6086,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B09PV4379W?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09PV4379W?tag=oraeskin-21",
         "badge": "Best Alcohol-Free Niacinamide Toner",
-        "price": 355,
-        "priceEst": "₹355",
+        "price": 374,
+        "priceEst": "₹374",
         "currency": "₹",
         "size": "150ml",
         "image": "/images/products/plum-niacinamide-rice-toner.jpg",
-        "amazonRating": 4.2,
-        "rating": 4.2,
-        "amazonReviews": "6,400+",
-        "reviewCount": "6,400+",
+        "amazonRating": 4.3,
+        "rating": 4.3,
+        "amazonReviews": "6,600+",
+        "reviewCount": "6,600+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.6,
             "evidence": 8.2,
-            "userFeedback": 8.4,
+            "userFeedback": 8.6,
             "value": 8.6,
             "availability": 9
         },
@@ -6171,7 +6171,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "10% niacinamide serum for more visible oil control."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -6194,20 +6194,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08423CWXC?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08423CWXC?tag=oraeskin-21",
         "badge": "Best Cleansing Balm for Double Cleansing",
-        "price": 488,
-        "priceEst": "₹488",
+        "price": 518,
+        "priceEst": "₹518",
         "currency": "₹",
         "size": "90g",
         "image": "/images/products/plum-cleansing-balm.jpg",
-        "amazonRating": 4.4,
-        "rating": 4.4,
+        "amazonRating": 4.3,
+        "rating": 4.3,
         "amazonReviews": "2,000+",
         "reviewCount": "2,000+",
         "scoreBreakdown": {
             "formula": 8,
             "skinSuitability": 8.4,
             "evidence": 8.2,
-            "userFeedback": 8.8,
+            "userFeedback": 8.6,
             "value": 8.4,
             "availability": 9
         },
@@ -6276,7 +6276,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Fragrance-free micellar water for sensitive skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -6299,20 +6299,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CHJSL1KV?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CHJSL1KV?tag=oraeskin-21",
         "badge": "Best Rated Cleansing Balm",
-        "price": 424,
-        "priceEst": "₹424",
+        "price": 429,
+        "priceEst": "₹429",
         "currency": "₹",
         "size": "70g",
         "image": "/images/products/dotkey-strawberry-cleansing-balm.jpg",
-        "amazonRating": 4.5,
-        "rating": 4.5,
-        "amazonReviews": "510+",
-        "reviewCount": "510+",
+        "amazonRating": 4.4,
+        "rating": 4.4,
+        "amazonReviews": "530+",
+        "reviewCount": "530+",
         "scoreBreakdown": {
             "formula": 7.6,
             "skinSuitability": 8.2,
             "evidence": 8,
-            "userFeedback": 9,
+            "userFeedback": 8.8,
             "value": 8,
             "availability": 8.6
         },
@@ -6378,16 +6378,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Similar formula in a larger 90g pot."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
-        "oraeSkinScore": 8.2,
+        "oraeSkinScore": 8.1,
         "scores": {
             "formula": 7.6,
             "weatherResilience": 8.2,
             "texture": 8.2,
             "value": 8,
-            "overall": 8.2
+            "overall": 8.1
         }
     },
     {
@@ -6401,15 +6401,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B071CDDG3H?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B071CDDG3H?tag=oraeskin-21",
         "badge": "Best Value Micellar Water",
-        "price": 280,
-        "priceEst": "₹280",
+        "price": 307,
+        "priceEst": "₹307",
         "currency": "₹",
         "size": "400ml",
         "image": "/images/products/garnier-micellar-water.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "33,000+",
-        "reviewCount": "33,000+",
+        "amazonReviews": "34,000+",
+        "reviewCount": "34,000+",
         "scoreBreakdown": {
             "formula": 8,
             "skinSuitability": 8.6,
@@ -6465,7 +6465,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "The original micellar water, very gentle for sensitive skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -6568,7 +6568,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "lastPriceChecked": "November 2026",
         "lastEditorialReview": "October 2026",
-        "inStock": true,
+        "inStock": false,
         "oraeSkinScore": 8.7,
         "scores": {
             "formula": 8.8,
@@ -6589,15 +6589,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08FB972DT?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08FB972DT?tag=oraeskin-21",
         "badge": "Best Value Hydrating Serum",
-        "price": 508,
-        "priceEst": "₹508",
+        "price": 539,
+        "priceEst": "₹539",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/minimalist-hyaluronic-acid-2.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "8,100+",
-        "reviewCount": "8,100+",
+        "amazonReviews": "8,200+",
+        "reviewCount": "8,200+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 9,
@@ -6654,7 +6654,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds panthenol and ceramides."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -6677,15 +6677,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B01MYEZPC8?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01MYEZPC8?tag=oraeskin-21",
         "badge": "Most Popular Hyaluronic Serum",
-        "price": 1000,
-        "priceEst": "₹1000",
+        "price": 900,
+        "priceEst": "₹900",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/the-ordinary-hyaluronic-acid-b5.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "42,000+",
-        "reviewCount": "42,000+",
+        "amazonReviews": "43,000+",
+        "reviewCount": "43,000+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 9,
@@ -6745,7 +6745,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Similar hydration for less."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -6773,15 +6773,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/the-ordinary-alpha-arbutin-2.jpg",
-        "amazonRating": 4.1,
-        "rating": 4.1,
-        "amazonReviews": "8,300+",
-        "reviewCount": "8,300+",
+        "amazonRating": 4.2,
+        "rating": 4.2,
+        "amazonReviews": "8,600+",
+        "reviewCount": "8,600+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.8,
             "evidence": 8.4,
-            "userFeedback": 8.2,
+            "userFeedback": 8.4,
             "value": 8.2,
             "availability": 9.5
         },
@@ -6833,16 +6833,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Same 2% strength for less."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
-        "oraeSkinScore": 8.5,
+        "oraeSkinScore": 8.6,
         "scores": {
             "formula": 8.4,
             "weatherResilience": 8.8,
             "texture": 8.8,
             "value": 8.2,
-            "overall": 8.5
+            "overall": 8.6
         }
     },
     {
@@ -6856,15 +6856,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B09DLFCB69?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09DLFCB69?tag=oraeskin-21",
         "badge": "Best Hydrating Brightening Serum",
-        "price": 1012,
-        "priceEst": "₹1012",
+        "price": 1147,
+        "priceEst": "₹1147",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/boj-glow-deep-serum.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "9,900+",
-        "reviewCount": "9,900+",
+        "amazonReviews": "10,000+",
+        "reviewCount": "10,000+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.8,
@@ -6924,7 +6924,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Targeted 2% arbutin for less."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -6947,8 +6947,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08XC5LQ7B?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08XC5LQ7B?tag=oraeskin-21",
         "badge": "Best Tranexamic Acid Serum",
-        "price": 584,
-        "priceEst": "₹584",
+        "price": 603,
+        "priceEst": "₹603",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/minimalist-tranexamic-3.jpg",
@@ -7011,7 +7011,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds niacinamide and peptides."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -7034,8 +7034,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0C1NQRPXW?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0C1NQRPXW?tag=oraeskin-21",
         "badge": "Best Multi-Active Pigment Serum",
-        "price": 476,
-        "priceEst": "₹476",
+        "price": 452,
+        "priceEst": "₹452",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/foxtale-tranexamic-3.jpg",
@@ -7116,7 +7116,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Fragrance-free tranexamic serum."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -7252,15 +7252,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0DG1DQ2S7?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0DG1DQ2S7?tag=oraeskin-21",
         "badge": "Best Azelaic Serum for Redness",
-        "price": 1600,
-        "priceEst": "₹1600",
+        "price": 1781,
+        "priceEst": "₹1781",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/anua-azelaic-10-serum.jpg",
         "amazonRating": 4.5,
         "rating": 4.5,
-        "amazonReviews": "7,400+",
-        "reviewCount": "7,400+",
+        "amazonReviews": "8,100+",
+        "reviewCount": "8,100+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.8,
@@ -7320,7 +7320,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "10% azelaic plus tranexamic for far less."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -7350,8 +7350,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/minimalist-multi-peptide.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "4,100+",
-        "reviewCount": "4,100+",
+        "amazonReviews": "4,200+",
+        "reviewCount": "4,200+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 9,
@@ -7410,7 +7410,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds copper peptides and more peptide types."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -7433,15 +7433,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0C9DXGXZ3?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0C9DXGXZ3?tag=oraeskin-21",
         "badge": "Best Premium Peptide Serum",
-        "price": 2950,
-        "priceEst": "₹2950",
+        "price": 2655,
+        "priceEst": "₹2655",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/the-ordinary-multi-peptide-copper.jpg",
         "amazonRating": 4.6,
         "rating": 4.6,
-        "amazonReviews": "3,800+",
-        "reviewCount": "3,800+",
+        "amazonReviews": "4,000+",
+        "reviewCount": "4,000+",
         "scoreBreakdown": {
             "formula": 8.8,
             "skinSuitability": 8.6,
@@ -7501,7 +7501,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "7% Matrixyl for a fifth of the price."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -7524,20 +7524,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0D8W2W8C2?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0D8W2W8C2?tag=oraeskin-21",
         "badge": "Best Bakuchiol Serum",
-        "price": 2199,
-        "priceEst": "₹2199",
+        "price": 1999,
+        "priceEst": "₹1999",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/eqqualberry-bakuchiol-serum.jpg",
-        "amazonRating": 4.4,
-        "rating": 4.4,
-        "amazonReviews": "3,900+",
-        "reviewCount": "3,900+",
+        "amazonRating": 4.3,
+        "rating": 4.3,
+        "amazonReviews": "4,300+",
+        "reviewCount": "4,300+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.8,
             "evidence": 7.4,
-            "userFeedback": 8.8,
+            "userFeedback": 8.6,
             "value": 6.8,
             "availability": 9
         },
@@ -7594,7 +7594,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A low-irritation retinoid for much less."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -7617,15 +7617,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BW5KJGHT?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BW5KJGHT?tag=oraeskin-21",
         "badge": "Ayurvedic Bakuchiol Option",
-        "price": 657,
-        "priceEst": "₹657",
+        "price": 700,
+        "priceEst": "₹700",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/blue-nectar-bakuchiol-serum.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "650+",
-        "reviewCount": "650+",
+        "amazonReviews": "670+",
+        "reviewCount": "670+",
         "scoreBreakdown": {
             "formula": 7,
             "skinSuitability": 7.6,
@@ -7681,7 +7681,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Discloses 0.5% bakuchiol."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.6,
@@ -7704,8 +7704,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B09B221Q7K?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09B221Q7K?tag=oraeskin-21",
         "badge": "Best Cica Cream",
-        "price": 1275,
-        "priceEst": "₹1275",
+        "price": 1125,
+        "priceEst": "₹1125",
         "currency": "₹",
         "size": "75ml",
         "image": "/images/products/skin1004-centella-soothing-cream.jpg",
@@ -7794,7 +7794,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A richer, fragrance-free balm."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -7817,15 +7817,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BTRWGQNV?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BTRWGQNV?tag=oraeskin-21",
         "badge": "Best Cica Serum",
-        "price": 1537,
-        "priceEst": "₹1537",
+        "price": 1742,
+        "priceEst": "₹1742",
         "currency": "₹",
         "size": "50ml",
         "image": "/images/products/skin1004-probio-cica-ampoule.jpg",
         "amazonRating": 4.5,
         "rating": 4.5,
-        "amazonReviews": "3,500+",
-        "reviewCount": "3,500+",
+        "amazonReviews": "3,600+",
+        "reviewCount": "3,600+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.8,
@@ -7885,7 +7885,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Cica plus ceramides in a cream."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -7908,15 +7908,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B01LEJ5MSK?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01LEJ5MSK?tag=oraeskin-21",
         "badge": "Best Snail Moisturiser",
-        "price": 1225,
-        "priceEst": "₹1225",
+        "price": 1595,
+        "priceEst": "₹1595",
         "currency": "₹",
         "size": "100ml",
         "image": "/images/products/cosrx-snail-92-cream.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "62,000+",
-        "reviewCount": "62,000+",
+        "amazonReviews": "63,000+",
+        "reviewCount": "63,000+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.6,
@@ -7979,7 +7979,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "The essence version for oily skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -8075,7 +8075,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "lastPriceChecked": "November 2026",
         "lastEditorialReview": "October 2026",
-        "inStock": true,
+        "inStock": false,
         "oraeSkinScore": 8.6,
         "scores": {
             "formula": 9,
@@ -8096,20 +8096,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0B97B7GLK?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0B97B7GLK?tag=oraeskin-21",
         "badge": "Best Budget BHA Toner",
-        "price": 316,
-        "priceEst": "₹316",
+        "price": 351,
+        "priceEst": "₹351",
         "currency": "₹",
         "size": "200ml",
         "image": "/images/products/nivea-derma-skin-clear-toner.jpg",
-        "amazonRating": 4.5,
-        "rating": 4.5,
+        "amazonRating": 4.4,
+        "rating": 4.4,
         "amazonReviews": "2,000+",
         "reviewCount": "2,000+",
         "scoreBreakdown": {
             "formula": 7.6,
             "skinSuitability": 8.4,
             "evidence": 7.6,
-            "userFeedback": 9,
+            "userFeedback": 8.8,
             "value": 9,
             "availability": 9.5
         },
@@ -8161,7 +8161,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A stated 2% BHA exfoliant."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -8191,8 +8191,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/hyphen-ceramide-milky-toner.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "620+",
-        "reviewCount": "620+",
+        "amazonReviews": "670+",
+        "reviewCount": "670+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8.8,
@@ -8280,7 +8280,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A watery hydrating toner."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -8303,15 +8303,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0G5949WL1?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0G5949WL1?tag=oraeskin-21",
         "badge": "Best Lightweight Hydrating Toner",
-        "price": 359,
-        "priceEst": "₹359",
+        "price": 379,
+        "priceEst": "₹379",
         "currency": "₹",
         "size": "120ml",
         "image": "/images/products/minimalist-b12-hyaluronic-toner.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "290+",
-        "reviewCount": "290+",
+        "amazonReviews": "340+",
+        "reviewCount": "340+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.8,
@@ -8374,7 +8374,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A milky ceramide toner for dry skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -8404,8 +8404,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/dabur-gulabari-rose-water.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "23,000+",
-        "reviewCount": "23,000+",
+        "amazonReviews": "24,000+",
+        "reviewCount": "24,000+",
         "scoreBreakdown": {
             "formula": 6,
             "skinSuitability": 7.4,
@@ -8462,7 +8462,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "100% steam-distilled rose water."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.4,
@@ -8544,7 +8544,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Cheaper, but with added fragrance."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.7,
@@ -8574,8 +8574,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/forest-essentials-rosewater-mist.jpg",
         "amazonRating": 4.5,
         "rating": 4.5,
-        "amazonReviews": "800+",
-        "reviewCount": "800+",
+        "amazonReviews": "820+",
+        "reviewCount": "820+",
         "scoreBreakdown": {
             "formula": 7.2,
             "skinSuitability": 8.2,
@@ -8627,7 +8627,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Pure rose water for a fraction of the price."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.5,
@@ -8650,15 +8650,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08JLMRTZS?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08JLMRTZS?tag=oraeskin-21",
         "badge": "Best Gentle Exfoliating Pads",
-        "price": 1600,
-        "priceEst": "₹1600",
+        "price": 2000,
+        "priceEst": "₹2000",
         "currency": "₹",
         "size": "70 pads",
         "image": "/images/products/anua-heartleaf-77-clear-pad.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "3,900+",
-        "reviewCount": "3,900+",
+        "amazonReviews": "4,000+",
+        "reviewCount": "4,000+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.8,
@@ -8715,7 +8715,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A PHA toner you can use with your own cotton pads."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -8745,8 +8745,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/mcaffeine-salicylic-acne-pads.jpg",
         "amazonRating": 4,
         "rating": 4,
-        "amazonReviews": "180+",
-        "reviewCount": "180+",
+        "amazonReviews": "190+",
+        "reviewCount": "190+",
         "scoreBreakdown": {
             "formula": 7.6,
             "skinSuitability": 8,
@@ -8805,7 +8805,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "The best-known 2% BHA, used with your own pads."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -8835,8 +8835,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/minimalist-ala-glycolic-facewash.jpg",
         "amazonRating": 4,
         "rating": 4,
-        "amazonReviews": "3,800+",
-        "reviewCount": "3,800+",
+        "amazonReviews": "3,900+",
+        "reviewCount": "3,900+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.4,
@@ -8899,7 +8899,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A cheap, small glycolic cleanser to try."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -8922,8 +8922,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0B9RFCS5S?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0B9RFCS5S?tag=oraeskin-21",
         "badge": "Best Budget AHA Cleanser",
-        "price": 125,
-        "priceEst": "₹125",
+        "price": 149,
+        "priceEst": "₹149",
         "currency": "₹",
         "size": "50ml",
         "image": "/images/products/loreal-glycolic-bright-cleanser.jpg",
@@ -8986,7 +8986,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A fragrance-free, sulphate-free AHA wash."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -9009,8 +9009,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0GLGCTPRC?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0GLGCTPRC?tag=oraeskin-21",
         "badge": "Best AHA Wash for Pigmentation",
-        "price": 293,
-        "priceEst": "₹293",
+        "price": 310,
+        "priceEst": "₹310",
         "currency": "₹",
         "size": "150ml",
         "image": "/images/products/reequil-fruit-aha-facewash.jpg",
@@ -9074,7 +9074,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Lists its key actives clearly."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -9097,15 +9097,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0DMTDN158?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0DMTDN158?tag=oraeskin-21",
         "badge": "Best Glycolic Toner for Body",
-        "price": 900,
-        "priceEst": "₹900",
+        "price": 810,
+        "priceEst": "₹810",
         "currency": "₹",
         "size": "100ml",
         "image": "/images/products/the-ordinary-glycolic-7-toner.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "16,000+",
-        "reviewCount": "16,000+",
+        "amazonReviews": "17,000+",
+        "reviewCount": "17,000+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8,
@@ -9165,7 +9165,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A cheaper glycolic toner."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -9253,7 +9253,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Another 2.5% benzoyl peroxide gel, in a larger 30g tube."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -9368,8 +9368,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/dermaco-bpo-facewash.jpg",
         "amazonRating": 4.1,
         "rating": 4.1,
-        "amazonReviews": "1,600+",
-        "reviewCount": "1,600+",
+        "amazonReviews": "1,700+",
+        "reviewCount": "1,700+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.2,
@@ -9448,7 +9448,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A 5% benzoyl peroxide wash for the back and chest."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -9554,8 +9554,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0017SWIU4?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0017SWIU4?tag=oraeskin-21",
         "badge": "Best-Known Drying Lotion",
-        "price": 2300,
-        "priceEst": "₹2300",
+        "price": 2135,
+        "priceEst": "₹2135",
         "currency": "₹",
         "size": "29ml",
         "image": "/images/products/mario-badescu-drying-lotion.jpg",
@@ -9624,7 +9624,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A similar sulfur and calamine lotion for ₹411."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.8,
@@ -9647,15 +9647,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B09S6MJRTX?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09S6MJRTX?tag=oraeskin-21",
         "badge": "Best Budget Drying Lotion",
-        "price": 411,
-        "priceEst": "₹411",
+        "price": 465,
+        "priceEst": "₹465",
         "currency": "₹",
         "size": "15ml",
         "image": "/images/products/pink-foundry-spot-corrector.jpg",
         "amazonRating": 3.9,
         "rating": 3.9,
-        "amazonReviews": "1,300+",
-        "reviewCount": "1,300+",
+        "amazonReviews": "1,400+",
+        "reviewCount": "1,400+",
         "scoreBreakdown": {
             "formula": 7.6,
             "skinSuitability": 7.2,
@@ -9723,7 +9723,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "The best-known sulfur drying lotion."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.8,
@@ -9808,7 +9808,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A sulfur and calamine drying lotion."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.8,
@@ -9831,8 +9831,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B001N1SZF2?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B001N1SZF2?tag=oraeskin-21",
         "badge": "Best Tea Tree Spot Oil",
-        "price": 476,
-        "priceEst": "₹476",
+        "price": 565,
+        "priceEst": "₹565",
         "currency": "₹",
         "size": "10ml",
         "image": "/images/products/body-shop-tea-tree-oil.jpg",
@@ -9891,7 +9891,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A tea tree gel for ₹224."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.3,
@@ -9982,7 +9982,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A ready-diluted tea tree oil for dabbing on spots."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.2,
@@ -10005,8 +10005,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B075QNC39Q?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B075QNC39Q?tag=oraeskin-21",
         "badge": "Most-Rated Pimple Patch",
-        "price": 664,
-        "priceEst": "₹664",
+        "price": 689,
+        "priceEst": "₹689",
         "currency": "₹",
         "size": "40 patches",
         "image": "/images/products/avarelle-clear-cover-patch.jpg",
@@ -10071,7 +10071,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A hydrocolloid patch with salicylic acid for about ₹3 a patch."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -10094,15 +10094,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0F2277MT8?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0F2277MT8?tag=oraeskin-21",
         "badge": "Best Microneedle Patch",
-        "price": 280,
-        "priceEst": "₹280",
+        "price": 297,
+        "priceEst": "₹297",
         "currency": "₹",
         "size": "8 patches",
         "image": "/images/products/conscious-chemist-microneedle-patch.jpg",
         "amazonRating": 3.9,
         "rating": 3.9,
-        "amazonReviews": "410+",
-        "reviewCount": "410+",
+        "amazonReviews": "420+",
+        "reviewCount": "420+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 7.8,
@@ -10174,7 +10174,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Micro-tip patches with willow bark and glycolic acid, 24 per pack."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.7,
@@ -10197,15 +10197,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0FTZCWGSK?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0FTZCWGSK?tag=oraeskin-21",
         "badge": "Best Chemical Lip Exfoliant",
-        "price": 750,
-        "priceEst": "₹750",
+        "price": 675,
+        "priceEst": "₹675",
         "currency": "₹",
         "size": "15ml",
         "image": "/images/products/the-ordinary-pha-lip-serum.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "2,000+",
-        "reviewCount": "2,000+",
+        "amazonReviews": "2,300+",
+        "reviewCount": "2,300+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8.6,
@@ -10257,7 +10257,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A gentle sugar scrub if you prefer a physical exfoliant."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -10280,15 +10280,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CB23VJNH?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CB23VJNH?tag=oraeskin-21",
         "badge": "Best Gentle Lip Scrub",
-        "price": 637,
-        "priceEst": "₹637",
+        "price": 718,
+        "priceEst": "₹718",
         "currency": "₹",
         "size": "3g",
         "image": "/images/products/elf-lip-exfoliator.jpg",
         "amazonRating": 4.5,
         "rating": 4.5,
-        "amazonReviews": "890+",
-        "reviewCount": "890+",
+        "amazonReviews": "920+",
+        "reviewCount": "920+",
         "scoreBreakdown": {
             "formula": 7,
             "skinSuitability": 7.6,
@@ -10358,7 +10358,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A leave-on PHA serum that exfoliates without rubbing."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.5,
@@ -10381,8 +10381,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B004FHZKOA?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B004FHZKOA?tag=oraeskin-21",
         "badge": "Best for Cracked Lips",
-        "price": 474,
-        "priceEst": "₹474",
+        "price": 593,
+        "priceEst": "₹593",
         "currency": "₹",
         "size": "10ml",
         "image": "/images/products/aquaphor-lip-repair.jpg",
@@ -10468,7 +10468,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A ceramide lip balm with SPF 30."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -10491,15 +10491,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CMJZ8G6Y?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CMJZ8G6Y?tag=oraeskin-21",
         "badge": "Best Tinted Lip Oil",
-        "price": 875,
-        "priceEst": "₹875",
+        "price": 799,
+        "priceEst": "₹799",
         "currency": "₹",
         "size": "7.6ml",
         "image": "/images/products/elf-glow-reviver-lip-oil.jpg",
         "amazonRating": 4.5,
         "rating": 4.5,
-        "amazonReviews": "27,000+",
-        "reviewCount": "27,000+",
+        "amazonReviews": "28,000+",
+        "reviewCount": "28,000+",
         "scoreBreakdown": {
             "formula": 7.6,
             "skinSuitability": 8.2,
@@ -10559,7 +10559,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A ₹215 colour-changing lip oil."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.8,
@@ -10582,15 +10582,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0DSLX4G4Q?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0DSLX4G4Q?tag=oraeskin-21",
         "badge": "Best Treatment Lip Gloss",
-        "price": 977,
-        "priceEst": "₹977",
+        "price": 920,
+        "priceEst": "₹920",
         "currency": "₹",
         "size": "12g",
         "image": "/images/products/laneige-glaze-craze-lip-serum.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "6,100+",
-        "reviewCount": "6,100+",
+        "amazonReviews": "6,000+",
+        "reviewCount": "6,000+",
         "scoreBreakdown": {
             "formula": 8,
             "skinSuitability": 8.2,
@@ -10644,7 +10644,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A cheaper, well-rated tinted lip oil."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -10667,15 +10667,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CXXP862S?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CXXP862S?tag=oraeskin-21",
         "badge": "Best Budget Lip Oil",
-        "price": 220,
-        "priceEst": "₹220",
+        "price": 209,
+        "priceEst": "₹209",
         "currency": "₹",
         "size": "3ml",
         "image": "/images/products/swiss-beauty-dip-tint-lip-oil.jpg",
         "amazonRating": 4.1,
         "rating": 4.1,
-        "amazonReviews": "890+",
-        "reviewCount": "890+",
+        "amazonReviews": "910+",
+        "reviewCount": "910+",
         "scoreBreakdown": {
             "formula": 6.4,
             "skinSuitability": 7.4,
@@ -10742,7 +10742,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A tinted oil with jojoba, apricot and avocado oils."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.2,
@@ -10765,8 +10765,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08MC5MJ33?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08MC5MJ33?tag=oraeskin-21",
         "badge": "Best Vegan Lip Balm",
-        "price": 250,
-        "priceEst": "₹250",
+        "price": 266,
+        "priceEst": "₹266",
         "currency": "₹",
         "size": "12g",
         "image": "/images/products/plum-candy-melts-lip-balm.jpg",
@@ -10845,7 +10845,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A certified-organic balm, though it contains beeswax."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.8,
@@ -10946,7 +10946,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A vegan balm with carnauba wax instead of beeswax."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.6,
@@ -10976,8 +10976,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/forest-essentials-rose-lip-balm.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "1,100+",
-        "reviewCount": "1,100+",
+        "amazonReviews": "1,200+",
+        "reviewCount": "1,200+",
         "scoreBreakdown": {
             "formula": 7,
             "skinSuitability": 7.6,
@@ -11034,7 +11034,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A petroleum-free organic balm for ₹239."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.2,
@@ -11057,20 +11057,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0F3XJ3JTV?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0F3XJ3JTV?tag=oraeskin-21",
         "badge": "Best Tinted SPF Lip Balm",
-        "price": 224,
-        "priceEst": "₹224",
+        "price": 229,
+        "priceEst": "₹229",
         "currency": "₹",
         "size": "4g",
         "image": "/images/products/deconstruct-tinted-lip-balm-spf50.jpg",
-        "amazonRating": 4.3,
-        "rating": 4.3,
+        "amazonRating": 4.2,
+        "rating": 4.2,
         "amazonReviews": "1,500+",
         "reviewCount": "1,500+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.2,
             "evidence": 7.8,
-            "userFeedback": 8.6,
+            "userFeedback": 8.4,
             "value": 8.6,
             "availability": 9
         },
@@ -11136,16 +11136,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Another tinted SPF 50 balm with 15,000+ ratings."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
-        "oraeSkinScore": 8.4,
+        "oraeSkinScore": 8.3,
         "scores": {
             "formula": 8.4,
             "weatherResilience": 8,
             "texture": 8,
             "value": 8.6,
-            "overall": 8.4
+            "overall": 8.3
         }
     },
     {
@@ -11159,15 +11159,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0FNN8WXTM?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0FNN8WXTM?tag=oraeskin-21",
         "badge": "Best Berry Tint with SPF",
-        "price": 236,
-        "priceEst": "₹236",
+        "price": 237,
+        "priceEst": "₹237",
         "currency": "₹",
         "size": "4g",
         "image": "/images/products/dotkey-meltie-lip-balm-spf50.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "3,100+",
-        "reviewCount": "3,100+",
+        "amazonReviews": "3,500+",
+        "reviewCount": "3,500+",
         "scoreBreakdown": {
             "formula": 7.8,
             "skinSuitability": 7.8,
@@ -11225,7 +11225,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Lists its UV filters on the listing."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -11312,7 +11312,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "lastPriceChecked": "November 2026",
         "lastEditorialReview": "October 2026",
-        "inStock": true,
+        "inStock": false,
         "oraeSkinScore": 8.7,
         "scores": {
             "formula": 8.6,
@@ -11333,8 +11333,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00121UVU0?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00121UVU0?tag=oraeskin-21",
         "badge": "Best for Cracked Hands",
-        "price": 1195,
-        "priceEst": "₹1195",
+        "price": 1425,
+        "priceEst": "₹1425",
         "currency": "₹",
         "size": "100ml",
         "image": "/images/products/okeeffes-working-hands.jpg",
@@ -11397,7 +11397,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A fragrance-free concentrated hand cream for ₹449."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -11482,7 +11482,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A concentrated cream for very dry hands."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.6,
@@ -11505,8 +11505,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CG5L3VZG?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CG5L3VZG?tag=oraeskin-21",
         "badge": "Best Hand Cream for Cuticles",
-        "price": 192,
-        "priceEst": "₹192",
+        "price": 234,
+        "priceEst": "₹234",
         "currency": "₹",
         "size": "30g",
         "image": "/images/products/fixderma-hand-cream.jpg",
@@ -11574,7 +11574,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A 150g everyday hand cream."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.6,
@@ -11597,15 +11597,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B09W5Q9ZPZ?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09W5Q9ZPZ?tag=oraeskin-21",
         "badge": "Best Urea Foot Cream",
-        "price": 379,
-        "priceEst": "₹379",
+        "price": 399,
+        "priceEst": "₹399",
         "currency": "₹",
         "size": "50ml",
         "image": "/images/products/bebodywise-urea-foot-roll-on.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "2,900+",
-        "reviewCount": "2,900+",
+        "amazonReviews": "3,000+",
+        "reviewCount": "3,000+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 8.4,
@@ -11682,7 +11682,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A 10% urea foot cream for ₹145."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -11705,15 +11705,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BD4H29RJ?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BD4H29RJ?tag=oraeskin-21",
         "badge": "Most-Rated Foot Cream",
-        "price": 295,
-        "priceEst": "₹295",
+        "price": 315,
+        "priceEst": "₹315",
         "currency": "₹",
         "size": "50g",
         "image": "/images/products/fixderma-foobetik-cream.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "6,200+",
-        "reviewCount": "6,200+",
+        "amazonReviews": "6,100+",
+        "reviewCount": "6,100+",
         "scoreBreakdown": {
             "formula": 7.4,
             "skinSuitability": 8,
@@ -11774,7 +11774,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "20% urea for hard, cracked heels."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -11804,8 +11804,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/cureskin-urea-foot-cream.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "550+",
-        "reviewCount": "550+",
+        "amazonReviews": "600+",
+        "reviewCount": "600+",
         "scoreBreakdown": {
             "formula": 7.8,
             "skinSuitability": 8.2,
@@ -11866,7 +11866,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "20% urea for thicker skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -11894,15 +11894,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "currency": "₹",
         "size": "200ml",
         "image": "/images/products/bebodywise-urea-10-lotion.jpg",
-        "amazonRating": 4.4,
-        "rating": 4.4,
+        "amazonRating": 4.5,
+        "rating": 4.5,
         "amazonReviews": "1,100+",
         "reviewCount": "1,100+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.6,
             "evidence": 8.6,
-            "userFeedback": 8.8,
+            "userFeedback": 9,
             "value": 8.4,
             "availability": 9
         },
@@ -11960,7 +11960,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "20% urea for very thick, rough patches."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -11990,8 +11990,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/bebodywise-urea-20-lotion.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "320+",
-        "reviewCount": "320+",
+        "amazonReviews": "380+",
+        "reviewCount": "380+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 7.8,
@@ -12052,7 +12052,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "10% urea for everyday use."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -12075,15 +12075,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BFQX7MS9?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BFQX7MS9?tag=oraeskin-21",
         "badge": "Best Lactic Acid Body Lotion",
-        "price": 371,
-        "priceEst": "₹371",
+        "price": 399,
+        "priceEst": "₹399",
         "currency": "₹",
         "size": "200ml",
         "image": "/images/products/bebodywise-lactic-5-lotion.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "1,000+",
-        "reviewCount": "1,000+",
+        "amazonReviews": "1,100+",
+        "reviewCount": "1,100+",
         "scoreBreakdown": {
             "formula": 8,
             "skinSuitability": 8.4,
@@ -12139,7 +12139,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "10% AHA plus 1% BHA."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -12169,8 +12169,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/wishcare-aha-bha-body-lotion.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "5,200+",
-        "reviewCount": "5,200+",
+        "amazonReviews": "5,300+",
+        "reviewCount": "5,300+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 7.8,
@@ -12252,7 +12252,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "5% lactic acid only."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -12275,15 +12275,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CWPNGRR9?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CWPNGRR9?tag=oraeskin-21",
         "badge": "Best Value Salicylic Body Wash",
-        "price": 599,
-        "priceEst": "₹599",
+        "price": 699,
+        "priceEst": "₹699",
         "currency": "₹",
         "size": "700ml",
         "image": "/images/products/bebodywise-salicylic-bodywash.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "11,000+",
-        "reviewCount": "11,000+",
+        "amazonReviews": "12,000+",
+        "reviewCount": "12,000+",
         "scoreBreakdown": {
             "formula": 7.8,
             "skinSuitability": 8.2,
@@ -12355,7 +12355,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "2% salicylic acid and LHA."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -12575,15 +12575,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0GLZSD24R?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0GLZSD24R?tag=oraeskin-21",
         "badge": "Best Value Body Sunscreen",
-        "price": 439,
-        "priceEst": "₹439",
+        "price": 595,
+        "priceEst": "₹595",
         "currency": "₹",
         "size": "400ml",
         "image": "/images/products/vaseline-sun-protect-spf50.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "670+",
-        "reviewCount": "670+",
+        "amazonReviews": "720+",
+        "reviewCount": "720+",
         "scoreBreakdown": {
             "formula": 7.6,
             "skinSuitability": 8.2,
@@ -12640,7 +12640,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Lists its UV filters and full ingredients."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -12663,8 +12663,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00GMC04BK?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00GMC04BK?tag=oraeskin-21",
         "badge": "Most-Rated Body Oil",
-        "price": 400,
-        "priceEst": "₹400",
+        "price": 406,
+        "priceEst": "₹406",
         "currency": "₹",
         "size": "60ml",
         "image": "/images/products/bio-oil-skincare-oil.jpg",
@@ -12730,7 +12730,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A plant-oil body oil for half the price."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.7,
@@ -12753,15 +12753,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B09TL5SDW8?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09TL5SDW8?tag=oraeskin-21",
         "badge": "Best Budget Body Oil",
-        "price": 200,
-        "priceEst": "₹200",
+        "price": 240,
+        "priceEst": "₹240",
         "currency": "₹",
         "size": "100ml",
         "image": "/images/products/plum-vanilla-body-oil.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "6,500+",
-        "reviewCount": "6,500+",
+        "amazonReviews": "5,100+",
+        "reviewCount": "5,100+",
         "scoreBreakdown": {
             "formula": 7.4,
             "skinSuitability": 7.8,
@@ -12834,7 +12834,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A well-known light, fast-absorbing body oil."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -12864,8 +12864,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/forest-essentials-after-bath-oil.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "160+",
-        "reviewCount": "160+",
+        "amazonReviews": "170+",
+        "reviewCount": "170+",
         "scoreBreakdown": {
             "formula": 7,
             "skinSuitability": 7.4,
@@ -12922,7 +12922,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A plant-oil body oil for ₹200."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.2,
@@ -12945,20 +12945,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0FQNVY42Q?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0FQNVY42Q?tag=oraeskin-21",
         "badge": "Best for Very Dry Skin",
-        "price": 479,
-        "priceEst": "₹479",
+        "price": 463,
+        "priceEst": "₹463",
         "currency": "₹",
         "size": "200ml",
         "image": "/images/products/vaseline-cocoa-radiant-body-oil.jpg",
-        "amazonRating": 4,
-        "rating": 4,
-        "amazonReviews": "220+",
-        "reviewCount": "220+",
+        "amazonRating": 4.2,
+        "rating": 4.2,
+        "amazonReviews": "400+",
+        "reviewCount": "400+",
         "scoreBreakdown": {
             "formula": 6.6,
             "skinSuitability": 7.4,
             "evidence": 6.6,
-            "userFeedback": 8,
+            "userFeedback": 8.4,
             "value": 7.6,
             "availability": 9
         },
@@ -13018,16 +13018,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A plant-oil blend for ₹200."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
-        "oraeSkinScore": 7.3,
+        "oraeSkinScore": 7.4,
         "scores": {
             "formula": 6.6,
             "weatherResilience": 8,
             "texture": 8,
             "value": 7.6,
-            "overall": 7.3
+            "overall": 7.4
         }
     },
     {
@@ -13041,15 +13041,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0FM7VYRPW?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0FM7VYRPW?tag=oraeskin-21",
         "badge": "Best Vanilla Caramel Lotion",
-        "price": 204,
-        "priceEst": "₹204",
+        "price": 239,
+        "priceEst": "₹239",
         "currency": "₹",
         "size": "200ml",
         "image": "/images/products/plum-vanilla-caramello-lotion.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "3,400+",
-        "reviewCount": "3,400+",
+        "amazonReviews": "3,500+",
+        "reviewCount": "3,500+",
         "scoreBreakdown": {
             "formula": 7.2,
             "skinSuitability": 7.8,
@@ -13124,7 +13124,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Plum’s warm vanilla body lotion in a larger bottle."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -13147,15 +13147,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BMLY5MYH?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BMLY5MYH?tag=oraeskin-21",
         "badge": "Best Long-Lasting Vanilla Scent",
-        "price": 399,
-        "priceEst": "₹399",
+        "price": 326,
+        "priceEst": "₹326",
         "currency": "₹",
         "size": "250ml",
         "image": "/images/products/love-co-warm-vanilla-lotion.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "440+",
-        "reviewCount": "440+",
+        "amazonReviews": "480+",
+        "reviewCount": "480+",
         "scoreBreakdown": {
             "formula": 6.6,
             "skinSuitability": 7.6,
@@ -13209,7 +13209,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A vanilla lotion with its full ingredient list for ₹204."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.3,
@@ -13239,8 +13239,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/wishcare-multivitamin-body-lotion.jpg",
         "amazonRating": 4.1,
         "rating": 4.1,
-        "amazonReviews": "880+",
-        "reviewCount": "880+",
+        "amazonReviews": "900+",
+        "reviewCount": "900+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.2,
@@ -13320,7 +13320,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A popular glow lotion with 10,000+ ratings."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -13432,15 +13432,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B09ZL9QY3B?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09ZL9QY3B?tag=oraeskin-21",
         "badge": "Best Budget Brightening Lotion",
-        "price": 295,
-        "priceEst": "₹295",
+        "price": 282,
+        "priceEst": "₹282",
         "currency": "₹",
         "size": "400ml",
         "image": "/images/products/vaseline-daily-brightening-lotion.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "2,500+",
-        "reviewCount": "2,500+",
+        "amazonReviews": "2,700+",
+        "reviewCount": "2,700+",
         "scoreBreakdown": {
             "formula": 6.8,
             "skinSuitability": 7.8,
@@ -13494,7 +13494,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "5% vitamin C and 5% niacinamide."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.7,
@@ -13517,15 +13517,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BBRF8P9L?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BBRF8P9L?tag=oraeskin-21",
         "badge": "Best Niacinamide Body Lotion",
-        "price": 379,
-        "priceEst": "₹379",
+        "price": 399,
+        "priceEst": "₹399",
         "currency": "₹",
         "size": "200ml",
         "image": "/images/products/bebodywise-niacinamide-body-lotion.jpg",
         "amazonRating": 4,
         "rating": 4,
-        "amazonReviews": "720+",
-        "reviewCount": "720+",
+        "amazonReviews": "740+",
+        "reviewCount": "740+",
         "scoreBreakdown": {
             "formula": 7.6,
             "skinSuitability": 7.8,
@@ -13582,7 +13582,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Vitamin C plus niacinamide with full ingredients."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -13605,8 +13605,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21",
         "badge": "Best Sunscreen Stick",
-        "price": 319,
-        "priceEst": "₹319",
+        "price": 359,
+        "priceEst": "₹359",
         "currency": "₹",
         "size": "15g",
         "image": "/images/products/fixderma-sunscreen-stick.jpg",
@@ -13670,7 +13670,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A smaller ₹259 SPF 50+ stick."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -13693,15 +13693,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BQVTM1BJ?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BQVTM1BJ?tag=oraeskin-21",
         "badge": "Best Matte Sunscreen Stick",
-        "price": 1125,
-        "priceEst": "₹1125",
+        "price": 1350,
+        "priceEst": "₹1350",
         "currency": "₹",
         "size": "18g",
         "image": "/images/products/beauty-of-joseon-matte-sun-stick.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "6,400+",
-        "reviewCount": "6,400+",
+        "amazonReviews": "6,500+",
+        "reviewCount": "6,500+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.4,
@@ -13763,7 +13763,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A clear SPF 50 stick for ₹319."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -13786,15 +13786,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CF5PYT2S?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CF5PYT2S?tag=oraeskin-21",
         "badge": "Best Hybrid Sunscreen Stick",
-        "price": 429,
-        "priceEst": "₹429",
+        "price": 399,
+        "priceEst": "₹399",
         "currency": "₹",
         "size": "20g",
         "image": "/images/products/earth-rhythm-vitc-sunstick.jpg",
         "amazonRating": 4.1,
         "rating": 4.1,
-        "amazonReviews": "780+",
-        "reviewCount": "780+",
+        "amazonReviews": "790+",
+        "reviewCount": "790+",
         "scoreBreakdown": {
             "formula": 7.8,
             "skinSuitability": 7.8,
@@ -13853,7 +13853,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A clear SPF 50 PA+++ stick."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -13876,8 +13876,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0F1MY7LZJ?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0F1MY7LZJ?tag=oraeskin-21",
         "badge": "Best Budget Sunscreen Stick",
-        "price": 259,
-        "priceEst": "₹259",
+        "price": 279,
+        "priceEst": "₹279",
         "currency": "₹",
         "size": "8g",
         "image": "/images/products/lakme-sunstick-spf50.jpg",
@@ -13935,7 +13935,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A 15g SPF 50 stick with 13,700+ ratings."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -13965,13 +13965,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/dotkey-lime-rush-sports-spf50.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "650+",
-        "reviewCount": "650+",
+        "amazonReviews": "660+",
+        "reviewCount": "660+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.2,
             "evidence": 8.2,
-            "userFeedback": 8.6,
+            "userFeedback": 8.4,
             "value": 8,
             "availability": 9
         },
@@ -14021,16 +14021,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A long-running water-resistant SPF 50+."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
-        "oraeSkinScore": 8.4,
+        "oraeSkinScore": 8.3,
         "scores": {
             "formula": 8.4,
             "weatherResilience": 8,
             "texture": 8,
             "value": 8,
-            "overall": 8.4
+            "overall": 8.3
         }
     },
     {
@@ -14125,7 +14125,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Water-resistant with Tinosorb M and Uvinul A Plus."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -14212,7 +14212,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A gentle retinoid cream for face and neck."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7,
@@ -14321,15 +14321,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0C5HPRVP7?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0C5HPRVP7?tag=oraeskin-21",
         "badge": "Best Cooling Eye Patches",
-        "price": 623,
-        "priceEst": "₹623",
+        "price": 695,
+        "priceEst": "₹695",
         "currency": "₹",
         "size": "60 patches",
         "image": "/images/products/dotkey-watermelon-eye-patches.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "660+",
-        "reviewCount": "660+",
+        "amazonReviews": "690+",
+        "reviewCount": "690+",
         "scoreBreakdown": {
             "formula": 7.4,
             "skinSuitability": 8.2,
@@ -14386,7 +14386,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Snail mucin patches with 13,800+ ratings."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.8,
@@ -14414,15 +14414,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "currency": "₹",
         "size": "30 patches",
         "image": "/images/products/mcaffeine-coffee-eye-patches.jpg",
-        "amazonRating": 4.1,
-        "rating": 4.1,
-        "amazonReviews": "470+",
-        "reviewCount": "470+",
+        "amazonRating": 4.2,
+        "rating": 4.2,
+        "amazonReviews": "520+",
+        "reviewCount": "520+",
         "scoreBreakdown": {
             "formula": 7.4,
             "skinSuitability": 8,
             "evidence": 6.8,
-            "userFeedback": 8.2,
+            "userFeedback": 8.4,
             "value": 7.4,
             "availability": 9
         },
@@ -14471,7 +14471,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "60 patches with hyaluronic acid and niacinamide."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.7,
@@ -14494,15 +14494,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08L95888H?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08L95888H?tag=oraeskin-21",
         "badge": "Best Night Cream for Glow",
-        "price": 999,
-        "priceEst": "₹999",
+        "price": 1068,
+        "priceEst": "₹1068",
         "currency": "₹",
         "size": "50g",
         "image": "/images/products/cetaphil-brightening-night-cream.jpg",
         "amazonRating": 4.1,
         "rating": 4.1,
-        "amazonReviews": "4,500+",
-        "reviewCount": "4,500+",
+        "amazonReviews": "4,600+",
+        "reviewCount": "4,600+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.8,
@@ -14579,7 +14579,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A small glycolic acid night cream to try."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -14664,7 +14664,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A fragrance-free niacinamide night cream."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -14687,8 +14687,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08WLSGJFC?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08WLSGJFC?tag=oraeskin-21",
         "badge": "Best Budget Retinol Night Cream",
-        "price": 426,
-        "priceEst": "₹426",
+        "price": 488,
+        "priceEst": "₹488",
         "currency": "₹",
         "size": "50g",
         "image": "/images/products/pilgrim-retinol-night-cream.jpg",
@@ -14757,7 +14757,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A gentle 2% retinoid night cream."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -14780,8 +14780,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0DCVLFTVL?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0DCVLFTVL?tag=oraeskin-21",
         "badge": "Best Colloidal Oat Cream",
-        "price": 471,
-        "priceEst": "₹471",
+        "price": 475,
+        "priceEst": "₹475",
         "currency": "₹",
         "size": "100g",
         "image": "/images/products/aveeno-baby-soothing-cream.jpg",
@@ -14869,7 +14869,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A restorative balm for very dry skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.8,
@@ -14892,8 +14892,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BSLF2RXJ?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BSLF2RXJ?tag=oraeskin-21",
         "badge": "Best Budget Oat Cream",
-        "price": 409,
-        "priceEst": "₹409",
+        "price": 477,
+        "priceEst": "₹477",
         "currency": "₹",
         "size": "100g",
         "image": "/images/products/aquaoat-moisturizing-cream.jpg",
@@ -14961,7 +14961,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A fragrance-free colloidal oat cream."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -14984,15 +14984,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08KSL2QNF?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08KSL2QNF?tag=oraeskin-21",
         "badge": "Best Squalane Oil",
-        "price": 629,
-        "priceEst": "₹629",
+        "price": 648,
+        "priceEst": "₹648",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/minimalist-squalane-oil.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "1,900+",
-        "reviewCount": "1,900+",
+        "amazonReviews": "2,000+",
+        "reviewCount": "2,000+",
         "scoreBreakdown": {
             "formula": 8.6,
             "skinSuitability": 9,
@@ -15045,7 +15045,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A squalane balm cleanser."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -15068,15 +15068,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B07PSKR85S?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07PSKR85S?tag=oraeskin-21",
         "badge": "Best Squalane Cleanser",
-        "price": 1050,
-        "priceEst": "₹1050",
+        "price": 945,
+        "priceEst": "₹945",
         "currency": "₹",
         "size": "50ml",
         "image": "/images/products/the-ordinary-squalane-cleanser.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "3,800+",
-        "reviewCount": "3,800+",
+        "amazonReviews": "3,900+",
+        "reviewCount": "3,900+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.8,
@@ -15129,7 +15129,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Pure squalane to use after cleansing."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -15152,15 +15152,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0D8CXZKF3?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0D8CXZKF3?tag=oraeskin-21",
         "badge": "Best Squalane Lip Balm",
-        "price": 950,
-        "priceEst": "₹950",
+        "price": 855,
+        "priceEst": "₹855",
         "currency": "₹",
         "size": "15ml",
         "image": "/images/products/the-ordinary-squalane-lip-balm.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "2,200+",
-        "reviewCount": "2,200+",
+        "amazonReviews": "2,400+",
+        "reviewCount": "2,400+",
         "scoreBreakdown": {
             "formula": 8,
             "skinSuitability": 8.6,
@@ -15214,7 +15214,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A fragrance-free repair lip balm."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -15237,8 +15237,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B096MNYLWS?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B096MNYLWS?tag=oraeskin-21",
         "badge": "Best Vitamin C + Niacinamide Serum",
-        "price": 500,
-        "priceEst": "₹500",
+        "price": 559,
+        "priceEst": "₹559",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/dermaco-vitc-10.jpg",
@@ -15320,7 +15320,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A 10% ethyl ascorbic acid serum with centella."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -15343,15 +15343,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0DGGPFD1H?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0DGGPFD1H?tag=oraeskin-21",
         "badge": "Best Multi-Active Brightening Serum",
-        "price": 573,
-        "priceEst": "₹573",
+        "price": 570,
+        "priceEst": "₹570",
         "currency": "₹",
         "size": "30ml",
         "image": "/images/products/wishcare-c16-vitc-serum.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "1,600+",
-        "reviewCount": "1,600+",
+        "amazonReviews": "1,700+",
+        "reviewCount": "1,700+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 7.8,
@@ -15417,7 +15417,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Vitamin C and niacinamide with a full ingredient list."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "October 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -15440,8 +15440,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00NW7NTTW?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00NW7NTTW?tag=oraeskin-21",
         "badge": "Best for Very Dry Winter Skin",
-        "price": 299,
-        "priceEst": "₹299",
+        "price": 337,
+        "priceEst": "₹337",
         "currency": "₹",
         "size": "400ml",
         "image": "/images/products/nivea-cocoa-nourish-lotion.jpg",
@@ -15531,7 +15531,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Absorbs faster and costs less per ml."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -15554,15 +15554,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08M4QF7V9?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08M4QF7V9?tag=oraeskin-21",
         "badge": "Best Value Daily Lotion",
-        "price": 215,
-        "priceEst": "₹215",
+        "price": 210,
+        "priceEst": "₹210",
         "currency": "₹",
         "size": "400ml",
         "image": "/images/products/vaseline-deep-moisture-lotion.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "73,000+",
-        "reviewCount": "73,000+",
+        "amazonReviews": "74,000+",
+        "reviewCount": "74,000+",
         "scoreBreakdown": {
             "formula": 7.4,
             "skinSuitability": 8,
@@ -15627,7 +15627,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Lower price per ml with a coconut scent."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -15650,8 +15650,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00IJ72QWQ?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00IJ72QWQ?tag=oraeskin-21",
         "badge": "Most Popular Winter Lotion",
-        "price": 300,
-        "priceEst": "₹300",
+        "price": 299,
+        "priceEst": "₹299",
         "currency": "₹",
         "size": "400ml",
         "image": "/images/products/nivea-nourishing-body-milk.jpg",
@@ -15737,7 +15737,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "No fragrance, for sensitive skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -15760,8 +15760,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00CBRJ34E?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00CBRJ34E?tag=oraeskin-21",
         "badge": "Cheapest Winter Lotion",
-        "price": 136,
-        "priceEst": "₹136",
+        "price": 189,
+        "priceEst": "₹189",
         "currency": "₹",
         "size": "400ml",
         "image": "/images/products/parachute-coco-nourish-lotion.jpg",
@@ -15848,7 +15848,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A glycerin and petroleum jelly base at a similar budget."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -15871,8 +15871,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B01ER4HR4Q?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01ER4HR4Q?tag=oraeskin-21",
         "badge": "Best Fragrance-Free Lotion",
-        "price": 607,
-        "priceEst": "₹607",
+        "price": 592,
+        "priceEst": "₹592",
         "currency": "₹",
         "size": "118ml",
         "image": "/images/products/cetaphil-moisturising-lotion.jpg",
@@ -15963,7 +15963,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "More butters for very dry, non-sensitive skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -15999,7 +15999,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8,
             "skinSuitability": 7.8,
             "evidence": 7.8,
-            "userFeedback": 7.6,
+            "userFeedback": 8,
             "value": 8,
             "availability": 9
         },
@@ -16098,15 +16098,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0DVSNG7NC?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0DVSNG7NC?tag=oraeskin-21",
         "badge": "Best for Dark Underarms",
-        "price": 390,
-        "priceEst": "₹390",
+        "price": 399,
+        "priceEst": "₹399",
         "currency": "₹",
         "size": "50ml",
         "image": "/images/products/bebodywise-underarm-roll-on.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "17,000+",
-        "reviewCount": "17,000+",
+        "amazonReviews": "18,000+",
+        "reviewCount": "18,000+",
         "scoreBreakdown": {
             "formula": 8,
             "skinSuitability": 8,
@@ -16178,7 +16178,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A leave-on kojic cream meant for facial marks."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -16201,8 +16201,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00JZF78DS?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00JZF78DS?tag=oraeskin-21",
         "badge": "Most-Rated Kojic Soap",
-        "price": 169,
-        "priceEst": "₹169",
+        "price": 174,
+        "priceEst": "₹174",
         "currency": "₹",
         "size": "225g",
         "image": "/images/products/kozicare-kojic-soap.jpg",
@@ -16214,7 +16214,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.5,
             "skinSuitability": 6.8,
             "evidence": 6,
-            "userFeedback": 7.2,
+            "userFeedback": 7.6,
             "value": 9,
             "availability": 9.3
         },
@@ -16280,16 +16280,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Prints its full ingredients, including niacinamide and salicylic acid."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.1,
+        "oraeSkinScore": 7.2,
         "scores": {
             "formula": 6.5,
             "weatherResilience": 6.8,
             "texture": 6.8,
             "value": 9,
-            "overall": 7.1
+            "overall": 7.2
         }
     },
     {
@@ -16303,20 +16303,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0G7ZK6GJ8?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0G7ZK6GJ8?tag=oraeskin-21",
         "badge": "Kojic Soap with Full Ingredient List",
-        "price": 268,
-        "priceEst": "₹268",
+        "price": 225,
+        "priceEst": "₹225",
         "currency": "₹",
         "size": "300g",
         "image": "/images/products/seoulskin-kojic-rice-soap.jpg",
         "amazonRating": 3.9,
         "rating": 3.9,
-        "amazonReviews": "2,000+",
-        "reviewCount": "2,000+",
+        "amazonReviews": "2,200+",
+        "reviewCount": "2,200+",
         "scoreBreakdown": {
             "formula": 6.6,
             "skinSuitability": 6.5,
             "evidence": 6,
-            "userFeedback": 7.2,
+            "userFeedback": 7.8,
             "value": 8.5,
             "availability": 9
         },
@@ -16394,16 +16394,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Lower price per bar with stated percentages."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7,
+        "oraeSkinScore": 7.1,
         "scores": {
             "formula": 6.6,
             "weatherResilience": 6.5,
             "texture": 6.5,
             "value": 8.5,
-            "overall": 7
+            "overall": 7.1
         }
     },
     {
@@ -16417,8 +16417,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08NYD1GGK?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08NYD1GGK?tag=oraeskin-21",
         "badge": "Most-Rated Brightening Face Wash",
-        "price": 180,
-        "priceEst": "₹180",
+        "price": 250,
+        "priceEst": "₹250",
         "currency": "₹",
         "size": "200g",
         "image": "/images/products/ponds-bright-beauty-facewash.jpg",
@@ -16489,7 +16489,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds salicylic, glycolic and lactic acid for oily skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -16512,8 +16512,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0G4WQX1WR?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0G4WQX1WR?tag=oraeskin-21",
         "badge": "Best Budget Vitamin C Wash",
-        "price": 192,
-        "priceEst": "₹192",
+        "price": 215,
+        "priceEst": "₹215",
         "currency": "₹",
         "size": "160g",
         "image": "/images/products/garnier-bright-complete-vitc-facewash.jpg",
@@ -16602,7 +16602,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Larger 200g tube for less."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.7,
@@ -16625,8 +16625,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BJQJCD87?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BJQJCD87?tag=oraeskin-21",
         "badge": "Best for Oily, Tanned Skin",
-        "price": 148,
-        "priceEst": "₹148",
+        "price": 195,
+        "priceEst": "₹195",
         "currency": "₹",
         "size": "70g",
         "image": "/images/products/dermatouch-bright-even-facewash.jpg",
@@ -16638,7 +16638,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.2,
             "skinSuitability": 7.4,
             "evidence": 7.4,
-            "userFeedback": 7.8,
+            "userFeedback": 8,
             "value": 8.6,
             "availability": 9.2
         },
@@ -16723,7 +16723,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "2% salicylic acid from the same brand."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.7,
@@ -16746,20 +16746,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0BJQK51SM?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BJQK51SM?tag=oraeskin-21",
         "badge": "Strongest Acid De-Tan Wash",
-        "price": 228,
-        "priceEst": "₹228",
+        "price": 225,
+        "priceEst": "₹225",
         "currency": "₹",
         "size": "70g",
         "image": "/images/products/dermatouch-bye-bye-pigmentation-facewash.jpg",
         "amazonRating": 4,
         "rating": 4,
-        "amazonReviews": "6,900+",
-        "reviewCount": "6,900+",
+        "amazonReviews": "7,100+",
+        "reviewCount": "7,100+",
         "scoreBreakdown": {
             "formula": 7,
             "skinSuitability": 7,
             "evidence": 7.4,
-            "userFeedback": 7.8,
+            "userFeedback": 8,
             "value": 7.8,
             "availability": 9.2
         },
@@ -16847,7 +16847,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "2% salicylic acid with LHA and no triclosan."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.5,
@@ -16870,8 +16870,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0F6444T7P?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0F6444T7P?tag=oraeskin-21",
         "badge": "Best Gentle De-Tan Wash",
-        "price": 205,
-        "priceEst": "₹205",
+        "price": 214,
+        "priceEst": "₹214",
         "currency": "₹",
         "size": "100ml",
         "image": "/images/products/foxtale-super-glow-detan-facewash.jpg",
@@ -16883,7 +16883,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8.4,
             "skinSuitability": 8.4,
             "evidence": 7.6,
-            "userFeedback": 8,
+            "userFeedback": 8.2,
             "value": 8.4,
             "availability": 9
         },
@@ -16963,13 +16963,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 8.2,
+        "oraeSkinScore": 8.3,
         "scores": {
             "formula": 8.4,
             "weatherResilience": 8.4,
             "texture": 8.4,
             "value": 8.4,
-            "overall": 8.2
+            "overall": 8.3
         }
     },
     {
@@ -16983,20 +16983,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0GYCT961V?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0GYCT961V?tag=oraeskin-21",
         "badge": "Trending De-Tan Wash",
-        "price": 299,
-        "priceEst": "₹299",
+        "price": 249,
+        "priceEst": "₹249",
         "currency": "₹",
         "size": "100ml",
         "image": "/images/products/ghar-soaps-detan-facewash.jpg",
-        "amazonRating": 4,
-        "rating": 4,
-        "amazonReviews": "2,900+",
-        "reviewCount": "2,900+",
+        "amazonRating": 4.1,
+        "rating": 4.1,
+        "amazonReviews": "3,100+",
+        "reviewCount": "3,100+",
         "scoreBreakdown": {
             "formula": 6.4,
             "skinSuitability": 7,
             "evidence": 6.4,
-            "userFeedback": 7.8,
+            "userFeedback": 8.2,
             "value": 7.4,
             "availability": 9
         },
@@ -17056,16 +17056,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Lactic, glycolic and salicylic acids for less."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.1,
+        "oraeSkinScore": 7.2,
         "scores": {
             "formula": 6.4,
             "weatherResilience": 7,
             "texture": 7,
             "value": 7.4,
-            "overall": 7.1
+            "overall": 7.2
         }
     },
     {
@@ -17079,8 +17079,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B09Z6TJP7Y?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09Z6TJP7Y?tag=oraeskin-21",
         "badge": "Most Popular Gel Moisturizer",
-        "price": 299,
-        "priceEst": "₹299",
+        "price": 337,
+        "priceEst": "₹337",
         "currency": "₹",
         "size": "200g",
         "image": "/images/products/ponds-super-light-gel.jpg",
@@ -17092,7 +17092,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.2,
             "skinSuitability": 8.4,
             "evidence": 7.6,
-            "userFeedback": 9,
+            "userFeedback": 8.8,
             "value": 9.4,
             "availability": 9.5
         },
@@ -17153,7 +17153,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Three ceramides for drier skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -17176,8 +17176,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00E96N6O8?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00E96N6O8?tag=oraeskin-21",
         "badge": "Best Face, Body & Hand Cream",
-        "price": 334,
-        "priceEst": "₹334",
+        "price": 340,
+        "priceEst": "₹340",
         "currency": "₹",
         "size": "300ml",
         "image": "/images/products/nivea-soft-cream.jpg",
@@ -17189,7 +17189,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.8,
             "skinSuitability": 7.2,
             "evidence": 7.6,
-            "userFeedback": 9,
+            "userFeedback": 8.8,
             "value": 9.2,
             "availability": 9.5
         },
@@ -17268,7 +17268,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Oil-free gel for humid weather."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -17291,15 +17291,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B082KWT81N?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B082KWT81N?tag=oraeskin-21",
         "badge": "Best Barrier Cream Under ₹300",
-        "price": 355,
-        "priceEst": "₹355",
+        "price": 285,
+        "priceEst": "₹285",
         "currency": "₹",
         "size": "100g",
         "image": "/images/products/reequil-ceramide-ha-moisturiser.jpg",
         "amazonRating": 4.3,
         "rating": 4.3,
-        "amazonReviews": "10,000+",
-        "reviewCount": "10,000+",
+        "amazonReviews": "11,000+",
+        "reviewCount": "11,000+",
         "scoreBreakdown": {
             "formula": 8.8,
             "skinSuitability": 8.4,
@@ -17387,7 +17387,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Five ceramides in a gel-cream texture."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -17410,8 +17410,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B01HMLB0LW?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01HMLB0LW?tag=oraeskin-21",
         "badge": "Best for Dry, Sensitive Faces",
-        "price": 623,
-        "priceEst": "₹623",
+        "price": 688,
+        "priceEst": "₹688",
         "currency": "₹",
         "size": "100g",
         "image": "/images/products/cetaphil-moisturising-cream.jpg",
@@ -17499,7 +17499,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Three ceramides, fragrance-free."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -17522,8 +17522,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00BQFTQW6?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00BQFTQW6?tag=oraeskin-21",
         "badge": "Best Silicone Gel Under Makeup",
-        "price": 797,
-        "priceEst": "₹797",
+        "price": 999,
+        "priceEst": "₹999",
         "currency": "₹",
         "size": "50g",
         "image": "/images/products/neutrogena-hydro-boost.jpg",
@@ -17611,7 +17611,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Oil-free gel with panthenol, fragrance-free."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -17647,7 +17647,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.8,
             "skinSuitability": 7.6,
             "evidence": 6.6,
-            "userFeedback": 9,
+            "userFeedback": 8.6,
             "value": 9.6,
             "availability": 9.6
         },
@@ -17704,7 +17704,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "1% salicylic acid, good for daily use."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.8,
@@ -17727,8 +17727,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B09TZTHHBC?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09TZTHHBC?tag=oraeskin-21",
         "badge": "Popular Men's Face Wash",
-        "price": 285,
-        "priceEst": "₹285",
+        "price": 278,
+        "priceEst": "₹278",
         "currency": "₹",
         "size": "300ml",
         "image": "/images/products/muuchstac-ocean-facewash.jpg",
@@ -17740,7 +17740,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.2,
             "skinSuitability": 6.8,
             "evidence": 6.6,
-            "userFeedback": 7.4,
+            "userFeedback": 7.8,
             "value": 9,
             "availability": 9.2
         },
@@ -17799,7 +17799,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Soap-free gel with no menthol."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.2,
@@ -17822,8 +17822,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0GR5KTPBY?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0GR5KTPBY?tag=oraeskin-21",
         "badge": "Best for Pollution & Grime",
-        "price": 204,
-        "priceEst": "₹204",
+        "price": 248,
+        "priceEst": "₹248",
         "currency": "₹",
         "size": "155g",
         "image": "/images/products/garnier-men-turbobright-facewash.jpg",
@@ -17914,7 +17914,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "2% salicylic acid, fragrance-free."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.6,
@@ -17937,8 +17937,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B01N9GJVM3?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01N9GJVM3?tag=oraeskin-21",
         "badge": "Best Premium Sunscreen for Oily Skin",
-        "price": 1400,
-        "priceEst": "₹1400",
+        "price": 1330,
+        "priceEst": "₹1330",
         "currency": "₹",
         "size": "50ml",
         "image": "/images/products/laroche-posay-uvmune-400.jpg",
@@ -17950,7 +17950,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 9.2,
             "skinSuitability": 9,
             "evidence": 9,
-            "userFeedback": 9.4,
+            "userFeedback": 9.2,
             "value": 6.2,
             "availability": 9.2
         },
@@ -18011,7 +18011,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds Fernblock and antioxidants for visible-light protection."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.8,
@@ -18034,8 +18034,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00V6BPAUC?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00V6BPAUC?tag=oraeskin-21",
         "badge": "Best for Melasma & Visible Light",
-        "price": 2050,
-        "priceEst": "₹2050",
+        "price": 2040,
+        "priceEst": "₹2040",
         "currency": "₹",
         "size": "50ml",
         "image": "/images/products/heliocare-360-gel-oil-free.jpg",
@@ -18124,7 +18124,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Modern filters for under ₹500."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.6,
@@ -18147,8 +18147,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B07G7L7SQP?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07G7L7SQP?tag=oraeskin-21",
         "badge": "Fragrance-Free Water-Resistant Gel",
-        "price": 929,
-        "priceEst": "₹929",
+        "price": 899,
+        "priceEst": "₹899",
         "currency": "₹",
         "size": "50ml",
         "image": "/images/products/cetaphil-sun-spf50-gel.jpg",
@@ -18228,7 +18228,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Long-UVA filter and oil control."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -18251,8 +18251,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B01FS8F19S?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01FS8F19S?tag=oraeskin-21",
         "badge": "Dermatologist-Prescribed Favourite",
-        "price": 775,
-        "priceEst": "₹775",
+        "price": 807,
+        "priceEst": "₹807",
         "currency": "₹",
         "size": "50g",
         "image": "/images/products/uv-doux-sunscreen-gel.jpg",
@@ -18334,7 +18334,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Long-UVA filter and oil control."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -18364,13 +18364,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/minimalist-light-fluid-spf50.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "3,800+",
-        "reviewCount": "3,800+",
+        "amazonReviews": "3,900+",
+        "reviewCount": "3,900+",
         "scoreBreakdown": {
             "formula": 8.8,
             "skinSuitability": 8.8,
             "evidence": 8.6,
-            "userFeedback": 8.2,
+            "userFeedback": 8.4,
             "value": 8.8,
             "availability": 9
         },
@@ -18431,7 +18431,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "The original, more hydrating Minimalist sunscreen."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.7,
@@ -18454,8 +18454,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B082FL9GB6?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B082FL9GB6?tag=oraeskin-21",
         "badge": "Most-Rated Peptide Eye Cream",
-        "price": 359,
-        "priceEst": "₹359",
+        "price": 347,
+        "priceEst": "₹347",
         "currency": "₹",
         "size": "20g",
         "image": "/images/products/mamaearth-bye-bye-dark-circle.jpg",
@@ -18467,7 +18467,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.4,
             "skinSuitability": 8,
             "evidence": 7,
-            "userFeedback": 7.4,
+            "userFeedback": 7.6,
             "value": 7.8,
             "availability": 9.2
         },
@@ -18538,7 +18538,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Unscented, with retinol, peptides and caffeine."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.7,
@@ -18561,8 +18561,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B07CS5DQ6N?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07CS5DQ6N?tag=oraeskin-21",
         "badge": "Cheapest Popular Eye Gel",
-        "price": 199,
-        "priceEst": "₹199",
+        "price": 189,
+        "priceEst": "₹189",
         "currency": "₹",
         "size": "20ml",
         "image": "/images/products/bella-vita-eyelift-cream.jpg",
@@ -18574,7 +18574,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.4,
             "skinSuitability": 7.6,
             "evidence": 6.2,
-            "userFeedback": 7.2,
+            "userFeedback": 7.4,
             "value": 8.4,
             "availability": 9.2
         },
@@ -18635,7 +18635,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Retinal and vitamin K with a full ingredient list."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.2,
@@ -18658,8 +18658,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0041J4E9Y?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0041J4E9Y?tag=oraeskin-21",
         "badge": "Cheapest Eye Cream",
-        "price": 160,
-        "priceEst": "₹160",
+        "price": 174,
+        "priceEst": "₹174",
         "currency": "₹",
         "size": "15ml",
         "image": "/images/products/himalaya-under-eye-cream.jpg",
@@ -18671,7 +18671,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.4,
             "skinSuitability": 7.8,
             "evidence": 6,
-            "userFeedback": 7.4,
+            "userFeedback": 7.6,
             "value": 8.6,
             "availability": 9.4
         },
@@ -18733,7 +18733,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Proven actives for fine lines."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.3,
@@ -18769,7 +18769,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.2,
             "skinSuitability": 7.8,
             "evidence": 7.4,
-            "userFeedback": 7.2,
+            "userFeedback": 7.4,
             "value": 7.6,
             "availability": 9
         },
@@ -18833,7 +18833,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Caffeine plus retinol and peptides, unscented."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.6,
@@ -18856,8 +18856,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CS6QCFH1?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CS6QCFH1?tag=oraeskin-21",
         "badge": "Best Actives for the Price",
-        "price": 279,
-        "priceEst": "₹279",
+        "price": 327,
+        "priceEst": "₹327",
         "currency": "₹",
         "size": "15ml",
         "image": "/images/products/conscious-chemist-retinol-eye-cream.jpg",
@@ -18869,7 +18869,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8.2,
             "skinSuitability": 7.8,
             "evidence": 7.8,
-            "userFeedback": 7.4,
+            "userFeedback": 7.6,
             "value": 7.8,
             "availability": 8.8
         },
@@ -18944,16 +18944,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Peptides without retinol."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.9,
+        "oraeSkinScore": 8,
         "scores": {
             "formula": 8.2,
             "weatherResilience": 7.8,
             "texture": 7.8,
             "value": 7.8,
-            "overall": 7.9
+            "overall": 8
         }
     },
     {
@@ -18980,7 +18980,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.6,
             "skinSuitability": 7.6,
             "evidence": 7,
-            "userFeedback": 8.4,
+            "userFeedback": 8,
             "value": 8.8,
             "availability": 9.5
         },
@@ -19036,16 +19036,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "10% ethyl ascorbic acid in a full 30ml bottle."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.7,
+        "oraeSkinScore": 7.6,
         "scores": {
             "formula": 6.6,
             "weatherResilience": 7.6,
             "texture": 7.6,
             "value": 8.8,
-            "overall": 7.7
+            "overall": 7.6
         }
     },
     {
@@ -19059,8 +19059,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0D5DBMKMC?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0D5DBMKMC?tag=oraeskin-21",
         "badge": "Best Budget Vitamin C Serum",
-        "price": 213,
-        "priceEst": "₹213",
+        "price": 201,
+        "priceEst": "₹201",
         "currency": "₹",
         "size": "10ml",
         "image": "/images/products/pilgrim-10-vitc-serum.jpg",
@@ -19148,16 +19148,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds acetyl glucosamine for dark spots."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 8.3,
+        "oraeSkinScore": 8.4,
         "scores": {
             "formula": 8.6,
             "weatherResilience": 8.4,
             "texture": 8.4,
             "value": 7.4,
-            "overall": 8.3
+            "overall": 8.4
         }
     },
     {
@@ -19171,20 +19171,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0DRVVTBRP?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0DRVVTBRP?tag=oraeskin-21",
         "badge": "Best for Dark Spots on a Budget",
-        "price": 230,
-        "priceEst": "₹230",
+        "price": 239,
+        "priceEst": "₹239",
         "currency": "₹",
         "size": "10ml",
         "image": "/images/products/chemist-at-play-10-vitc-serum.jpg",
         "amazonRating": 4,
         "rating": 4,
-        "amazonReviews": "3,800+",
-        "reviewCount": "3,800+",
+        "amazonReviews": "3,900+",
+        "reviewCount": "3,900+",
         "scoreBreakdown": {
             "formula": 8.4,
             "skinSuitability": 8.2,
             "evidence": 8,
-            "userFeedback": 7.8,
+            "userFeedback": 8,
             "value": 7.2,
             "availability": 8.8
         },
@@ -19258,7 +19258,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "30ml of 10% ethyl ascorbic acid."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -19281,15 +19281,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0744K8LWY?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0744K8LWY?tag=oraeskin-21",
         "badge": "Classic Glycerin Bar",
-        "price": 345,
-        "priceEst": "₹345",
+        "price": 246,
+        "priceEst": "₹246",
         "currency": "₹",
         "size": "625g",
         "image": "/images/products/pears-glycerin-soap.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "32,000+",
-        "reviewCount": "32,000+",
+        "amazonReviews": "33,000+",
+        "reviewCount": "33,000+",
         "scoreBreakdown": {
             "formula": 7.2,
             "skinSuitability": 7.8,
@@ -19349,7 +19349,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Soap-free body wash from the same brand."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -19372,8 +19372,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08S51KLZ5?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08S51KLZ5?tag=oraeskin-21",
         "badge": "Best Bar for Dry Skin",
-        "price": 209,
-        "priceEst": "₹209",
+        "price": 220,
+        "priceEst": "₹220",
         "currency": "₹",
         "size": "375g",
         "image": "/images/products/dove-serum-bar.jpg",
@@ -19385,7 +19385,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8,
             "skinSuitability": 8.4,
             "evidence": 8.2,
-            "userFeedback": 8.6,
+            "userFeedback": 8.8,
             "value": 8.8,
             "availability": 9.5
         },
@@ -19459,16 +19459,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Transparent glycerin soap."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 8.4,
+        "oraeSkinScore": 8.5,
         "scores": {
             "formula": 8,
             "weatherResilience": 8.4,
             "texture": 8.4,
             "value": 8.8,
-            "overall": 8.4
+            "overall": 8.5
         }
     },
     {
@@ -19482,8 +19482,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B07S7R626P?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07S7R626P?tag=oraeskin-21",
         "badge": "Best Body Wash for Dry Skin",
-        "price": 383,
-        "priceEst": "₹383",
+        "price": 377,
+        "priceEst": "₹377",
         "currency": "₹",
         "size": "800ml",
         "image": "/images/products/dove-nourishing-body-wash.jpg",
@@ -19559,7 +19559,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Soap-free and slightly cheaper."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -19582,20 +19582,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B09KHJ38HJ?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09KHJ38HJ?tag=oraeskin-21",
         "badge": "Best Value Body Wash",
-        "price": 285,
-        "priceEst": "₹285",
+        "price": 249,
+        "priceEst": "₹249",
         "currency": "₹",
         "size": "750ml",
         "image": "/images/products/pears-pure-gentle-body-wash.jpg",
-        "amazonRating": 4.3,
-        "rating": 4.3,
+        "amazonRating": 4.4,
+        "rating": 4.4,
         "amazonReviews": "13,000+",
         "reviewCount": "13,000+",
         "scoreBreakdown": {
             "formula": 7.4,
             "skinSuitability": 8,
             "evidence": 7.6,
-            "userFeedback": 8.6,
+            "userFeedback": 8.8,
             "value": 9.2,
             "availability": 9.4
         },
@@ -19650,16 +19650,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "The classic glycerin bar."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 8.1,
+        "oraeSkinScore": 8.2,
         "scores": {
             "formula": 7.4,
             "weatherResilience": 8,
             "texture": 8,
             "value": 9.2,
-            "overall": 8.1
+            "overall": 8.2
         }
     },
     {
@@ -19738,7 +19738,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Less drying than traditional soap."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.5,
@@ -19761,8 +19761,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B007E9JC7W?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B007E9JC7W?tag=oraeskin-21",
         "badge": "Best Basic Lip Balm",
-        "price": 123,
-        "priceEst": "₹123",
+        "price": 131,
+        "priceEst": "₹131",
         "currency": "₹",
         "size": "4.8g",
         "image": "/images/products/nivea-original-care-lip-balm.jpg",
@@ -19844,7 +19844,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "SPF 30 with ceramides."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -19867,8 +19867,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B01IAELKZ6?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01IAELKZ6?tag=oraeskin-21",
         "badge": "Most Popular Tinted Balm",
-        "price": 268,
-        "priceEst": "₹268",
+        "price": 164,
+        "priceEst": "₹164",
         "currency": "₹",
         "size": "7g",
         "image": "/images/products/vaseline-lip-therapy-rosy.jpg",
@@ -19880,7 +19880,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.4,
             "skinSuitability": 8.2,
             "evidence": 8.4,
-            "userFeedback": 8.8,
+            "userFeedback": 8.6,
             "value": 7.6,
             "availability": 9.4
         },
@@ -19936,7 +19936,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Petrolatum-based repair balm."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -19959,8 +19959,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B07HB28NFV?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07HB28NFV?tag=oraeskin-21",
         "badge": "Cheapest Balm with SPF",
-        "price": 109,
-        "priceEst": "₹109",
+        "price": 74,
+        "priceEst": "₹74",
         "currency": "₹",
         "size": "4.5g",
         "image": "/images/products/lakme-lip-love-care-stick.jpg",
@@ -20039,7 +20039,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Short natural-oil formula."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -20062,20 +20062,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B07DY2QRF6?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07DY2QRF6?tag=oraeskin-21",
         "badge": "Best Glossy Lip Treatment",
-        "price": 600,
-        "priceEst": "₹600",
+        "price": 638,
+        "priceEst": "₹638",
         "currency": "₹",
         "size": "10g",
         "image": "/images/products/laneige-lip-glowy-balm.jpg",
         "amazonRating": 4.4,
         "rating": 4.4,
-        "amazonReviews": "24,000+",
-        "reviewCount": "24,000+",
+        "amazonReviews": "25,000+",
+        "reviewCount": "25,000+",
         "scoreBreakdown": {
             "formula": 7.8,
             "skinSuitability": 8.2,
             "evidence": 7.6,
-            "userFeedback": 9,
+            "userFeedback": 8.8,
             "value": 6.6,
             "availability": 9
         },
@@ -20132,7 +20132,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Sheer pink tint for less than half the price."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -20155,8 +20155,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0C5MRP8S7?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0C5MRP8S7?tag=oraeskin-21",
         "badge": "Best Budget Ice Roller",
-        "price": 135,
-        "priceEst": "₹135",
+        "price": 129,
+        "priceEst": "₹129",
         "currency": "₹",
         "size": "1 roller",
         "image": "/images/products/aegon-ice-roller.jpg",
@@ -20168,7 +20168,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.4,
             "skinSuitability": 8.4,
             "evidence": 7.2,
-            "userFeedback": 7.6,
+            "userFeedback": 7.8,
             "value": 9,
             "availability": 9
         },
@@ -20225,7 +20225,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Another silicone ice mould with an unbreakable build."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -20248,8 +20248,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0F2J3736Y?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0F2J3736Y?tag=oraeskin-21",
         "badge": "Unbreakable Ice Roller",
-        "price": 145,
-        "priceEst": "₹145",
+        "price": 150,
+        "priceEst": "₹150",
         "currency": "₹",
         "size": "1 roller",
         "image": "/images/products/antils-ice-roller.jpg",
@@ -20261,7 +20261,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.4,
             "skinSuitability": 8.4,
             "evidence": 7.2,
-            "userFeedback": 7.6,
+            "userFeedback": 7.8,
             "value": 8.8,
             "availability": 8.8
         },
@@ -20318,7 +20318,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds a scrubber attachment."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -20341,8 +20341,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0D846M27M?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0D846M27M?tag=oraeskin-21",
         "badge": "Ice Roller with Scrubber",
-        "price": 135,
-        "priceEst": "₹135",
+        "price": 129,
+        "priceEst": "₹129",
         "currency": "₹",
         "size": "1 roller",
         "image": "/images/products/skinside-ice-roller.jpg",
@@ -20354,7 +20354,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7,
             "skinSuitability": 8,
             "evidence": 7,
-            "userFeedback": 7.4,
+            "userFeedback": 7.6,
             "value": 8.8,
             "availability": 8.8
         },
@@ -20408,16 +20408,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A gentler silicone cleansing brush."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.6,
+        "oraeSkinScore": 7.7,
         "scores": {
             "formula": 7,
             "weatherResilience": 8,
             "texture": 8,
             "value": 8.8,
-            "overall": 7.6
+            "overall": 7.7
         }
     },
     {
@@ -20438,8 +20438,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/boldhealth-cooling-eye-gel-mask.jpg",
         "amazonRating": 4,
         "rating": 4,
-        "amazonReviews": "5,200+",
-        "reviewCount": "5,200+",
+        "amazonReviews": "5,300+",
+        "reviewCount": "5,300+",
         "scoreBreakdown": {
             "formula": 7.8,
             "skinSuitability": 8.6,
@@ -20500,7 +20500,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Caffeine can also reduce puffiness."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -20536,7 +20536,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8.2,
             "skinSuitability": 8.2,
             "evidence": 6.8,
-            "userFeedback": 8.6,
+            "userFeedback": 8.8,
             "value": 8.8,
             "availability": 8.8
         },
@@ -20592,7 +20592,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Hands-free cooling for the eye area."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -20622,13 +20622,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/glam21-silicone-face-brush.jpg",
         "amazonRating": 4.2,
         "rating": 4.2,
-        "amazonReviews": "960+",
-        "reviewCount": "960+",
+        "amazonReviews": "970+",
+        "reviewCount": "970+",
         "scoreBreakdown": {
             "formula": 8,
             "skinSuitability": 8.2,
             "evidence": 7.4,
-            "userFeedback": 8.2,
+            "userFeedback": 8.4,
             "value": 8.8,
             "availability": 8.6
         },
@@ -20684,7 +20684,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Silicone brushes for back and body."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -20712,15 +20712,15 @@ export const PRODUCTS: SkincareProduct[] = [
         "currency": "₹",
         "size": "1 device",
         "image": "/images/products/agaro-sonic-facial-cleansing-brush.jpg",
-        "amazonRating": 4.1,
-        "rating": 4.1,
-        "amazonReviews": "780+",
-        "reviewCount": "780+",
+        "amazonRating": 4.2,
+        "rating": 4.2,
+        "amazonReviews": "790+",
+        "reviewCount": "790+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 7.8,
             "evidence": 7.4,
-            "userFeedback": 8.2,
+            "userFeedback": 8.4,
             "value": 7.4,
             "availability": 8.6
         },
@@ -20777,16 +20777,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Pair any brush with a mild cleanser."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.9,
+        "oraeSkinScore": 8,
         "scores": {
             "formula": 8.2,
             "weatherResilience": 7.8,
             "texture": 7.8,
             "value": 7.4,
-            "overall": 7.9
+            "overall": 8
         }
     },
     {
@@ -20800,20 +20800,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0D676HJR3?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0D676HJR3?tag=oraeskin-21",
         "badge": "Best Cotton Pads",
-        "price": 179,
-        "priceEst": "₹179",
+        "price": 189,
+        "priceEst": "₹189",
         "currency": "₹",
         "size": "200 pads",
         "image": "/images/products/evereve-cotton-pads.jpg",
-        "amazonRating": 4.4,
-        "rating": 4.4,
+        "amazonRating": 4.5,
+        "rating": 4.5,
         "amazonReviews": "2,800+",
         "reviewCount": "2,800+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8.6,
             "evidence": 7.8,
-            "userFeedback": 8.6,
+            "userFeedback": 9,
             "value": 8.8,
             "availability": 9
         },
@@ -20870,16 +20870,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Gentle PHA toner for sensitive skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 8.4,
+        "oraeSkinScore": 8.5,
         "scores": {
             "formula": 8.2,
             "weatherResilience": 8.6,
             "texture": 8.6,
             "value": 8.8,
-            "overall": 8.4
+            "overall": 8.5
         }
     },
     {
@@ -20962,7 +20962,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Cooling instead of heat, safer for redness-prone skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.4,
@@ -20985,8 +20985,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B074D1XD4V?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B074D1XD4V?tag=oraeskin-21",
         "badge": "Cheapest Steamer",
-        "price": 375,
-        "priceEst": "₹375",
+        "price": 364,
+        "priceEst": "₹364",
         "currency": "₹",
         "size": "1 device",
         "image": "/images/products/wonder-steam-inhaler.jpg",
@@ -20998,7 +20998,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.8,
             "skinSuitability": 6.6,
             "evidence": 6.4,
-            "userFeedback": 7.6,
+            "userFeedback": 7.8,
             "value": 8.4,
             "availability": 9
         },
@@ -21054,7 +21054,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Safer for redness-prone skin."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.2,
@@ -21090,7 +21090,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7,
             "skinSuitability": 7.2,
             "evidence": 6.6,
-            "userFeedback": 8,
+            "userFeedback": 8.2,
             "value": 7,
             "availability": 8.8
         },
@@ -21151,7 +21151,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Lower price per strip."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.3,
@@ -21187,7 +21187,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.8,
             "skinSuitability": 7,
             "evidence": 6.6,
-            "userFeedback": 7.2,
+            "userFeedback": 7.4,
             "value": 7.6,
             "availability": 8.8
         },
@@ -21243,16 +21243,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Salicylic acid cleanser for ongoing blackhead control."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.1,
+        "oraeSkinScore": 7.2,
         "scores": {
             "formula": 6.8,
             "weatherResilience": 7,
             "texture": 7,
             "value": 7.6,
-            "overall": 7.1
+            "overall": 7.2
         }
     },
     {
@@ -21279,7 +21279,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.8,
             "skinSuitability": 7,
             "evidence": 6.6,
-            "userFeedback": 7,
+            "userFeedback": 7.2,
             "value": 8.6,
             "availability": 8.8
         },
@@ -21333,7 +21333,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "4.1★ charcoal strips."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.2,
@@ -21369,7 +21369,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.8,
             "skinSuitability": 7,
             "evidence": 6.6,
-            "userFeedback": 7.4,
+            "userFeedback": 7.8,
             "value": 8.6,
             "availability": 8.8
         },
@@ -21427,7 +21427,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Salicylic acid for ongoing blackhead control."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.3,
@@ -21519,7 +21519,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Chemical exfoliation for back acne."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -21542,8 +21542,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B08XX6FXC1?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08XX6FXC1?tag=oraeskin-21",
         "badge": "Most Popular Loofah",
-        "price": 220,
-        "priceEst": "₹220",
+        "price": 109,
+        "priceEst": "₹109",
         "currency": "₹",
         "size": "2 loofahs",
         "image": "/images/products/ross-bath-loofah.jpg",
@@ -21608,7 +21608,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A mild wash to use with any scrubber."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.6,
@@ -21631,20 +21631,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0H292624R?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0H292624R?tag=oraeskin-21",
         "badge": "Most-Rated Pimple Patch",
-        "price": 179,
-        "priceEst": "₹179",
+        "price": 249,
+        "priceEst": "₹249",
         "currency": "₹",
         "size": "72 patches",
         "image": "/images/products/mighty-patch-pimple-patches.jpg",
-        "amazonRating": 4.3,
-        "rating": 4.3,
-        "amazonReviews": "150,000+",
-        "reviewCount": "150,000+",
+        "amazonRating": 4.2,
+        "rating": 4.2,
+        "amazonReviews": "1,53,000+",
+        "reviewCount": "1,53,000+",
         "scoreBreakdown": {
             "formula": 8,
             "skinSuitability": 8.6,
             "evidence": 8.2,
-            "userFeedback": 8.8,
+            "userFeedback": 8.4,
             "value": 8.6,
             "availability": 9
         },
@@ -21699,7 +21699,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Microneedle patches for early, under-the-skin pimples."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -21735,7 +21735,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8,
             "skinSuitability": 8.4,
             "evidence": 8,
-            "userFeedback": 8.6,
+            "userFeedback": 8.4,
             "value": 8.6,
             "availability": 9.4
         },
@@ -21794,16 +21794,16 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "More power, three heat settings and a cool shot."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 8.4,
+        "oraeSkinScore": 8.3,
         "scores": {
             "formula": 8,
             "weatherResilience": 8.4,
             "texture": 8.4,
             "value": 8.6,
-            "overall": 8.4
+            "overall": 8.3
         }
     },
     {
@@ -21817,8 +21817,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B01N33BLDT?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01N33BLDT?tag=oraeskin-21",
         "badge": "Best Value with Cool Shot",
-        "price": 1099,
-        "priceEst": "₹1099",
+        "price": 998,
+        "priceEst": "₹998",
         "currency": "₹",
         "size": "1 dryer",
         "image": "/images/products/havells-hd3151-hair-dryer.jpg",
@@ -21830,7 +21830,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8.4,
             "skinSuitability": 8.4,
             "evidence": 8,
-            "userFeedback": 8.8,
+            "userFeedback": 8.6,
             "value": 8.6,
             "availability": 9.4
         },
@@ -21888,7 +21888,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "2000 W AC motor with a diffuser."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -21924,7 +21924,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.8,
             "skinSuitability": 8.4,
             "evidence": 8,
-            "userFeedback": 8.6,
+            "userFeedback": 8.4,
             "value": 9.2,
             "availability": 9.4
         },
@@ -21980,7 +21980,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Adds a cool setting and folds."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -22073,7 +22073,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Smaller and cheaper, without a cool setting."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -22096,8 +22096,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B094XSDC41?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B094XSDC41?tag=oraeskin-21",
         "badge": "Best for Thick or Curly Hair",
-        "price": 1499,
-        "priceEst": "₹1499",
+        "price": 1453,
+        "priceEst": "₹1453",
         "currency": "₹",
         "size": "1 dryer",
         "image": "/images/products/agaro-2000w-professional-hair-dryer.jpg",
@@ -22168,7 +22168,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Dry and style in one step."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -22262,7 +22262,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Three heat settings and a cool shot."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -22285,8 +22285,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B00TGXJBNE?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00TGXJBNE?tag=oraeskin-21",
         "badge": "Most-Rated Straightener",
-        "price": 1062,
-        "priceEst": "₹1062",
+        "price": 861,
+        "priceEst": "₹861",
         "currency": "₹",
         "size": "1 straightener",
         "image": "/images/products/philips-selfie-hair-straightener.jpg",
@@ -22298,7 +22298,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8.2,
             "skinSuitability": 8.2,
             "evidence": 8,
-            "userFeedback": 8.6,
+            "userFeedback": 8.4,
             "value": 8.6,
             "availability": 9.4
         },
@@ -22356,7 +22356,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Under ₹1,000 with ceramic plates."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.4,
@@ -22450,7 +22450,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "A straightening brush for a softer finish."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.5,
@@ -22473,8 +22473,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B071WRNFRY?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B071WRNFRY?tag=oraeskin-21",
         "badge": "Best Budget Straightener",
-        "price": 920,
-        "priceEst": "₹920",
+        "price": 899,
+        "priceEst": "₹899",
         "currency": "₹",
         "size": "1 straightener",
         "image": "/images/products/havells-hs4101-hair-straightener.jpg",
@@ -22486,7 +22486,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.8,
             "skinSuitability": 7.8,
             "evidence": 8,
-            "userFeedback": 8.6,
+            "userFeedback": 8.4,
             "value": 9,
             "availability": 9.2
         },
@@ -22544,7 +22544,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Starts at 90°C."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -22567,8 +22567,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B07Q2ZM5LS?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07Q2ZM5LS?tag=oraeskin-21",
         "badge": "Best Straightening Brush",
-        "price": 1749,
-        "priceEst": "₹1749",
+        "price": 2699,
+        "priceEst": "₹2699",
         "currency": "₹",
         "size": "1 brush",
         "image": "/images/products/philips-hair-straightener-brush.jpg",
@@ -22580,7 +22580,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8.4,
             "skinSuitability": 8.4,
             "evidence": 7.8,
-            "userFeedback": 8.4,
+            "userFeedback": 8.2,
             "value": 8,
             "availability": 9
         },
@@ -22638,7 +22638,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Dries and smooths at the same time."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.3,
@@ -22731,7 +22731,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Easier curls with four temperature settings."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -22826,7 +22826,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Hot air brush for soft waves with less direct heat."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 7.9,
@@ -22856,13 +22856,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/urban-yog-3-in-1-hot-air-brush.jpg",
         "amazonRating": 4,
         "rating": 4,
-        "amazonReviews": "5,400+",
-        "reviewCount": "5,400+",
+        "amazonReviews": "5,500+",
+        "reviewCount": "5,500+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8,
             "evidence": 7.8,
-            "userFeedback": 8.2,
+            "userFeedback": 8,
             "value": 7.6,
             "availability": 9
         },
@@ -22918,7 +22918,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Includes a straightening brush head."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -22948,13 +22948,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "image": "/images/products/agaro-hot-air-brush.jpg",
         "amazonRating": 4,
         "rating": 4,
-        "amazonReviews": "8,500+",
-        "reviewCount": "8,500+",
+        "amazonReviews": "8,600+",
+        "reviewCount": "8,600+",
         "scoreBreakdown": {
             "formula": 8.2,
             "skinSuitability": 8,
             "evidence": 7.8,
-            "userFeedback": 8.2,
+            "userFeedback": 8,
             "value": 8.4,
             "availability": 9
         },
@@ -23010,7 +23010,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Smaller and ₹400 cheaper."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -23104,7 +23104,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "1200 W with a larger barrel."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8,
@@ -23196,7 +23196,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "More ratings, larger barrel."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.2,
@@ -23219,8 +23219,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B07W458135?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07W458135?tag=oraeskin-21",
         "badge": "Best Heat Protectant Mist",
-        "price": 374,
-        "priceEst": "₹374",
+        "price": 382,
+        "priceEst": "₹382",
         "currency": "₹",
         "size": "150ml",
         "image": "/images/products/bblunt-hot-shot-heat-protection-mist.jpg",
@@ -23232,7 +23232,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8,
             "skinSuitability": 8,
             "evidence": 7.8,
-            "userFeedback": 8.2,
+            "userFeedback": 8,
             "value": 8.2,
             "availability": 9.2
         },
@@ -23301,7 +23301,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Pair with a dryer that has low heat settings."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -23324,20 +23324,20 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B0CT3RHP5Y?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CT3RHP5Y?tag=oraeskin-21",
         "badge": "Best Budget Heat Protectant",
-        "price": 215,
-        "priceEst": "₹215",
+        "price": 211,
+        "priceEst": "₹211",
         "currency": "₹",
         "size": "100ml",
         "image": "/images/products/streax-heat-protectant-spray.jpg",
-        "amazonRating": 4.1,
-        "rating": 4.1,
+        "amazonRating": 4,
+        "rating": 4,
         "amazonReviews": "5,100+",
         "reviewCount": "5,100+",
         "scoreBreakdown": {
             "formula": 7.8,
             "skinSuitability": 8.2,
             "evidence": 7.6,
-            "userFeedback": 8.2,
+            "userFeedback": 8,
             "value": 8.8,
             "availability": 9.2
         },
@@ -23409,7 +23409,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "Pair with adjustable temperature."
             }
         ],
-        "lastPriceChecked": "November 2026",
+        "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
         "oraeSkinScore": 8.1,
@@ -23535,8 +23535,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21",
         "badge": "Most-Rated Salon De-Tan",
-        "price": 282,
-        "priceEst": "₹282",
+        "price": 414,
+        "priceEst": "₹414",
         "currency": "₹",
         "size": "72g (6 x 12g sachets)",
         "image": "/images/products/raaga-professional-detan-cream.jpg",
@@ -23548,7 +23548,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.5,
             "skinSuitability": 6.5,
             "evidence": 6.5,
-            "userFeedback": 8,
+            "userFeedback": 8.2,
             "value": 8,
             "availability": 9
         },
@@ -23609,13 +23609,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.1,
+        "oraeSkinScore": 7.2,
         "scores": {
             "formula": 6.5,
             "weatherResilience": 6.5,
             "texture": 6.5,
             "value": 8,
-            "overall": 7.1
+            "overall": 7.2
         }
     },
     {
@@ -23642,7 +23642,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 5.5,
             "skinSuitability": 6,
             "evidence": 5,
-            "userFeedback": 8,
+            "userFeedback": 8.2,
             "value": 5.5,
             "availability": 8
         },
@@ -23667,7 +23667,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "Mint",
             "Eucalyptus Oil (the Amazon listing does not print a full ingredient list)"
         ],
-        "fragrance": "Essential Oils (Mint, Eucalyptus)",
+        "fragrance": "Essential Oil (Mint, Eucalyptus)",
         "essentialOils": true,
         "alcoholFree": true,
         "texture": "Cream Pack",
@@ -23702,13 +23702,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 6.1,
+        "oraeSkinScore": 6.2,
         "scores": {
             "formula": 5.5,
             "weatherResilience": 6,
             "texture": 6,
             "value": 5.5,
-            "overall": 6.1
+            "overall": 6.2
         }
     },
     {
@@ -23735,7 +23735,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 6.5,
             "skinSuitability": 7,
             "evidence": 5.5,
-            "userFeedback": 8,
+            "userFeedback": 8.2,
             "value": 5.5,
             "availability": 9
         },
@@ -23844,7 +23844,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.8,
             "skinSuitability": 7.5,
             "evidence": 7,
-            "userFeedback": 7.8,
+            "userFeedback": 8,
             "value": 7.5,
             "availability": 9
         },
@@ -23948,8 +23948,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B017HH9PMM?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B017HH9PMM?tag=oraeskin-21",
         "badge": "Most Actives for the Price",
-        "price": 138,
-        "priceEst": "₹138",
+        "price": 139,
+        "priceEst": "₹139",
         "currency": "₹",
         "size": "15g",
         "image": "/images/products/kozicare-detan-cream.jpg",
@@ -23961,7 +23961,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.2,
             "skinSuitability": 6.5,
             "evidence": 7,
-            "userFeedback": 6.8,
+            "userFeedback": 7.4,
             "value": 8.5,
             "availability": 9
         },
@@ -24031,13 +24031,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.3,
+        "oraeSkinScore": 7.4,
         "scores": {
             "formula": 7.2,
             "weatherResilience": 6.5,
             "texture": 6.5,
             "value": 8.5,
-            "overall": 7.3
+            "overall": 7.4
         }
     },
     {
@@ -24064,7 +24064,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 8,
             "skinSuitability": 7.5,
             "evidence": 8,
-            "userFeedback": 8.3,
+            "userFeedback": 8.4,
             "value": 7,
             "availability": 9
         },
@@ -24149,13 +24149,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.9,
+        "oraeSkinScore": 8,
         "scores": {
             "formula": 8,
             "weatherResilience": 7.5,
             "texture": 7.5,
             "value": 7,
-            "overall": 7.9
+            "overall": 8
         }
     },
     {
@@ -24169,8 +24169,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "amazonUrl": "https://www.amazon.in/dp/B09VPM5RP4?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09VPM5RP4?tag=oraeskin-21",
         "badge": "Most Popular",
-        "price": 339,
-        "priceEst": "₹339",
+        "price": 331,
+        "priceEst": "₹331",
         "currency": "₹",
         "size": "236ml",
         "image": "/images/products/chemist-at-play-exfoliating-bodywash.jpg",
@@ -24302,7 +24302,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.8,
             "skinSuitability": 7,
             "evidence": 7.5,
-            "userFeedback": 8.2,
+            "userFeedback": 8.4,
             "value": 7.5,
             "availability": 9
         },
@@ -24391,13 +24391,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.7,
+        "oraeSkinScore": 7.8,
         "scores": {
             "formula": 7.8,
             "weatherResilience": 7,
             "texture": 7,
             "value": 7.5,
-            "overall": 7.7
+            "overall": 7.8
         }
     },
     {
@@ -24424,7 +24424,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.6,
             "skinSuitability": 7,
             "evidence": 7.2,
-            "userFeedback": 8.2,
+            "userFeedback": 8.4,
             "value": 8,
             "availability": 9
         },
@@ -24547,7 +24547,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "formula": 7.2,
             "skinSuitability": 7,
             "evidence": 7,
-            "userFeedback": 8.2,
+            "userFeedback": 8.4,
             "value": 7,
             "availability": 9
         },
@@ -24615,13 +24615,13 @@ export const PRODUCTS: SkincareProduct[] = [
         "lastPriceChecked": "December 2026",
         "lastEditorialReview": "November 2026",
         "inStock": true,
-        "oraeSkinScore": 7.4,
+        "oraeSkinScore": 7.5,
         "scores": {
             "formula": 7.2,
             "weatherResilience": 7,
             "texture": 7,
             "value": 7,
-            "overall": 7.4
+            "overall": 7.5
         }
     }
 ];

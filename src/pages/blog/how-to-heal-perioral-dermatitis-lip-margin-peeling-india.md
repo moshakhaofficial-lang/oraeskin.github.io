@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "How to Heal Perioral Dermatitis & Chronic Lip Margin Peeling in India"
 image: "/images/products/cetaphil-gentle-cleanser.jpg"
 date: "2026-09-30"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Barrier Repair"
 rating: 4.9
 keywords: "perioral dermatitis routine india, red burning ring around mouth, chronic lip margin peeling, cetaphil gentle cleanser perioral, bioderma atoderm perioral rash"
@@ -12,7 +12,7 @@ topPickTitle: "Cetaphil Gentle Skin Hydrating Cleanser"
 topPickBrand: "Cetaphil"
 topPickAsin: "B01CCGW4OE"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹370"
+topPickPrice: "~₹354"
 ---
 
 Perioral dermatitis is an increasingly common, distressing facial condition characterized by a red, burning, bumpy, and flaky rash localized around the mouth, chin, and nasolabial folds—often sparing a narrow pale margin immediately adjacent to the vermilion border of the lips. Frequently misdiagnosed as acne or eczema, patients often make the critical mistake of applying over-the-counter steroid creams or aggressive acne acids, which causes the rash to erupt with ferocious intensity. Here is the clinical dermatological guide to calming and curing perioral dermatitis.

@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Long-Haul Flight Skincare Routine: Combat In-Cabin Dehydration & Breakouts"
 image: "/images/products/dotkey-rice-ceramide-cream.jpg"
 date: "2026-09-22"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Hydration"
 rating: 4.8
 keywords: "flight skincare routine india, travel skincare long haul flights, airplane cabin dry skin, dot and key rice ceramide airplane, prevent travel breakouts"
@@ -12,7 +12,7 @@ topPickTitle: "Dot & Key Rice Water & Ceramide Hydrating Cream"
 topPickBrand: "Dot & Key"
 topPickAsin: "B0BDVG99J5"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹328"
+topPickPrice: "~₹336"
 ---
 
 Whether you are flying from Delhi to London or Mumbai to San Francisco, long-haul flights subject your skin to extreme environmental stress. Commercial airplane cabins maintain an artificial relative humidity of just 10% to 15%—drier than the Sahara Desert. Discover how to protect your skin barrier, prevent in-flight transepidermal water loss (TEWL), and land with glowing, dewy skin.

@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Complete 3-Step Skincare Routine Under ₹1,000 on Amazon India (Cleanser + Moisturizer + SPF)"
 image: "/images/products/simple-refreshing-wash.jpg"
 date: "2026-09-14"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Budget Skincare"
 rating: 4.9
 keywords: "complete skincare routine under 1000 india, budget skincare routine amazon india, cleanser moisturizer sunscreen under 1000, minimalist simple budget routine"
@@ -11,8 +11,8 @@ description: "You don't need to spend thousands on luxury brands for glowing ski
 topPickTitle: "Simple Kind to Skin Refreshing Facial Wash"
 topPickBrand: "Simple"
 topPickAsin: "B0FJMB2NZM"
-topPickRating: "4.2 ★"
-topPickPrice: "~₹384"
+topPickRating: "4.3 ★"
+topPickPrice: "~₹481"
 ---
 
 You don't need to spend thousands on luxury brands for glowing skin. Build a simple 3-step routine from well-reviewed Amazon India products for under ₹1,000 in total.

@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Fermented Rice & Kombucha Toners for Glass Skin Radiance in India"
 image: "/images/products/faceshop-rice-cleanser.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Toners"
 rating: 4.8
 keywords: "fermented rice toner india, kombucha toner glass skin, the face shop rice water review, korean fermented skincare amazon india, translucent glow"
@@ -12,7 +12,7 @@ topPickTitle: "The Face Shop Rice Water Bright Foaming Cleanser"
 topPickBrand: "The Face Shop"
 topPickAsin: "B0DRYQ6274"
 topPickRating: "4.5 ★"
-topPickPrice: "~₹629"
+topPickPrice: "~₹809"
 ---
 
 Unlock translucent Korean glass skin with fermented rice nutrients and bio-fermented toners that brighten post-sun dullness without heavy oils.
@@ -62,7 +62,7 @@ PHAs have larger molecular structures that gently dissolve surface debris withou
 - **Key actives**: 3% Gluconolactone (PHA), Multi-Biotics (Pre & Probiotics), Polyglutamic Acid
 - **Texture & finish**: Hydrating Essence Water — plump dewy smoothness
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹338 for 150ml (₹2.3/ml) · 4.2★ from 9,500+ Amazon India ratings
+- **Price**: ₹358 for 150ml (₹2.4/ml) · 4.2★ from 9,600+ Amazon India ratings
 - **Skip it if**: you require aggressive pore-clearing for deep cystic acne nodules.
 
 **Pros:** PHAs are among the gentlest acids, so stinging is less likely than with glycolic acid. **Cons:** Exfoliates more gradually compared to strong 8% Glycolic acid.

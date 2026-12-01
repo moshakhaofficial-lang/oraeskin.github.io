@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Face Washes for Men in India (2026): For Oily Skin, Acne & Daily Grime"
 image: "/images/products/himalaya-neem-facewash.jpg"
 date: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-12-01"
 category: "Cleansers"
 keywords: "best face wash for men india, face wash for oily skin men, himalaya neem face wash review, muuchstac face wash review, garnier men face wash, mens acne face wash"
 description: "The bestselling men's face washes on Amazon India compared by ingredients and price, plus which one to choose for oily skin, acne or post-commute grime."
@@ -31,8 +31,8 @@ We looked at the most popular face washes men buy on Amazon India, read their in
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** | 2% Salicylic Acid, LHA | Acne, Blackheads, Oily Skin | ₹269 (100ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
 | **[Himalaya Purifying Neem Face Wash](/reviews/himalaya-neem-facewash/)** | Neem, Turmeric | Daily Use, Oily Skin, Budget | ₹300 (400ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07XS46Q73?tag=oraeskin-21) |
-| **[Garnier Men TurboBright Face Wash](/reviews/garnier-men-turbobright-facewash/)** | Charcoal, Kaolin, Salicylic | Pollution & Grime | ₹204 (155g) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GR5KTPBY?tag=oraeskin-21) |
-| **[Muuchstac Ocean Face Wash](/reviews/muuchstac-ocean-facewash/)** | Salicylic Acid, Menthol | Cooling Post-Gym Wash | ₹285 (3 x 100ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09TZTHHBC?tag=oraeskin-21) |
+| **[Garnier Men TurboBright Face Wash](/reviews/garnier-men-turbobright-facewash/)** | Charcoal, Kaolin, Salicylic | Pollution & Grime | ₹248 (155g) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GR5KTPBY?tag=oraeskin-21) |
+| **[Muuchstac Ocean Face Wash](/reviews/muuchstac-ocean-facewash/)** | Salicylic Acid, Menthol | Cooling Post-Gym Wash | ₹278 (3 x 100ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09TZTHHBC?tag=oraeskin-21) |
 
 *Prices and ratings were checked on Amazon.in on 19 November 2026 and change often.*
 
@@ -77,7 +77,7 @@ Charcoal and kaolin clay soak up oil and grime, and the full ingredient list is 
 - **Key actives**: Charcoal Powder, Kaolin, Salicylic Acid, Ascorbyl Glucoside (Vitamin C)
 - **Texture & finish**: Cream-to-gel foam — matte, squeaky-clean
 - **Fragrance**: Added fragrance
-- **Price**: ₹204 for 155g (₹1.3/g) · 4.3★ from 33,000+ Amazon India ratings
+- **Price**: ₹248 for 155g (₹1.6/g) · 4.3★ from 33,000+ Amazon India ratings
 - **Skip it if**: your skin is dry or sensitive.
 
 **Pros:** Removes oil and pollution well. **Cons:** It is soap-based, so it can leave skin tight. It also contains **methylisothiazolinone**, a preservative that commonly causes skin allergy, and fragrance.
@@ -93,7 +93,7 @@ A strongly scented gel with menthol for a cooling feel, sold as a pack of three 
 - **Key actives**: Salicylic Acid (strength not stated), Menthol, Licorice Extract
 - **Texture & finish**: Gel — cooling
 - **Fragrance**: Added fragrance (ocean)
-- **Price**: ₹285 for 3 x 100ml (₹0.95/ml) · 3.9★ from 23,000+ Amazon India ratings
+- **Price**: ₹278 for 3 x 100ml (₹0.9/ml) · 3.9★ from 23,000+ Amazon India ratings
 - **Skip it if**: you have sensitive skin or redness. Menthol and fragrance can sting.
 
 **Pros:** Cheap per ml, and the cooling feel is popular after the gym. **Cons:** The salicylic acid strength isn't stated and the full ingredient list isn't on the listing. Its 3.9★ is the lowest rating here.
@@ -130,7 +130,7 @@ No. Men's skin tends to be oilier, so a wash for oily or acne-prone skin usually
 [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/). Salicylic acid clears clogged pores and has the strongest evidence of anything here. For painful, cystic acne, see a dermatologist.
 
 ### Which is the best value?
-[Himalaya Purifying Neem](/reviews/himalaya-neem-facewash/) is cheapest at about ₹0.75 per ml in the 400ml size, followed by [Muuchstac](/reviews/muuchstac-ocean-facewash/) at about ₹0.95 per ml. Prices were checked on Amazon.in on 19 November 2026 and change often.
+[Himalaya Purifying Neem](/reviews/himalaya-neem-facewash/) is cheapest at about ₹0.75 per ml in the 400ml size, followed by [Muuchstac](/reviews/muuchstac-ocean-facewash/) at about ₹0.93 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) is fragrance-free. Garnier Men and Muuchstac add fragrance, and the Himalaya listing doesn't say.

@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Night Shift Worker Skincare Routine: Beating BPO Fatigue, Dullness & Dark Circles"
 image: "/images/products/plum-vitc-mandarin.jpg"
 date: "2026-09-22"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Daily Routine"
 rating: 4.7
 keywords: "night shift skincare routine india, bpo worker skin dullness, dark circles night shift it employees, plum vitamin c dull skin, the ordinary caffeine eye serum"
@@ -12,7 +12,7 @@ topPickTitle: "Plum 15% Vitamin C Face Serum"
 topPickBrand: "Plum"
 topPickAsin: "B095PRGHDX"
 topPickRating: "4 ★"
-topPickPrice: "~₹440"
+topPickPrice: "~₹449"
 ---
 
 Millions of Indian professionals work non-standard nocturnal shifts—from IT support and BPO operations in Bengaluru, Gurugram, and Pune, to healthcare workers and flight crews. However, working through the night and sleeping by day causes a severe mismatch in your skin's natural circadian rhythm. The result? Sallow, lifeless skin, persistent dark under-eye hollows, and sudden barrier dehydration. Here is your tailored 'Reverse Skincare Routine' to maintain vibrant, luminous skin.

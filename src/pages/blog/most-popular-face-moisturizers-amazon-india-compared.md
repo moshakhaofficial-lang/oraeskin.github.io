@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "India's Most Popular Face Moisturizers Compared: Pond's, NIVEA, Cetaphil, Re'equil & Neutrogena"
 image: "/images/products/reequil-ceramide-ha-moisturiser.jpg"
 date: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-12-01"
 category: "Moisturizers"
 keywords: "ponds super light gel review, nivea soft cream for face, cetaphil moisturising cream review, reequil ceramide moisturiser, neutrogena hydro boost india, best face moisturizer amazon india"
 description: "Five of Amazon India's bestselling face moisturizers compared by ingredients, price per gram and skin type, with the right pick for oily, dry and sensitive skin."
@@ -11,7 +11,7 @@ topPickTitle: "Re'equil Ceramide & Hyaluronic Acid Moisturiser"
 topPickBrand: "Re'equil"
 topPickAsin: "B082KWT81N"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹290"
+topPickPrice: "~₹285"
 ---
 
 Five moisturizers sit near the top of Amazon India's face care bestseller list, with more than 150,000 ratings between them. They are very different products, though. Choosing the wrong one for your skin type is the most common reason a moisturizer "breaks you out" or "doesn't work".
@@ -29,11 +29,11 @@ We read each product's ingredient list and scored it with our [formulation-based
 
 | Product | Type | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Re'equil Ceramide & Hyaluronic Acid Moisturiser](/reviews/reequil-ceramide-ha-moisturiser/)** | Ceramide cream | Dry, Irritated or Stressed Skin | ₹290 (100g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082KWT81N?tag=oraeskin-21) |
-| **[Cetaphil Moisturising Cream](/reviews/cetaphil-moisturising-cream/)** | Rich cream, fragrance-free | Very Dry, Sensitive Skin | ₹673 (100g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01HMLB0LW?tag=oraeskin-21) |
-| **[Pond's Super Light Gel](/reviews/ponds-super-light-gel/)** | Oil-free gel | Oily Skin, Humid Weather | ₹299 (200g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09Z6TJP7Y?tag=oraeskin-21) |
-| **[NIVEA Soft Light Moisturising Cream](/reviews/nivea-soft-cream/)** | Light cream | Face, Hands & Body | ₹334 (300ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00E96N6O8?tag=oraeskin-21) |
-| **[Neutrogena Hydro Boost Water Gel](/reviews/neutrogena-hydro-boost/)** | Silicone gel | Oily Skin Under Makeup | ₹797 (50g) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00BQFTQW6?tag=oraeskin-21) |
+| **[Re'equil Ceramide & Hyaluronic Acid Moisturiser](/reviews/reequil-ceramide-ha-moisturiser/)** | Ceramide cream | Dry, Irritated or Stressed Skin | ₹285 (100g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082KWT81N?tag=oraeskin-21) |
+| **[Cetaphil Moisturising Cream](/reviews/cetaphil-moisturising-cream/)** | Rich cream, fragrance-free | Very Dry, Sensitive Skin | ₹688 (100g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01HMLB0LW?tag=oraeskin-21) |
+| **[Pond's Super Light Gel](/reviews/ponds-super-light-gel/)** | Oil-free gel | Oily Skin, Humid Weather | ₹337 (200g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09Z6TJP7Y?tag=oraeskin-21) |
+| **[NIVEA Soft Light Moisturising Cream](/reviews/nivea-soft-cream/)** | Light cream | Face, Hands & Body | ₹340 (300ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00E96N6O8?tag=oraeskin-21) |
+| **[Neutrogena Hydro Boost Water Gel](/reviews/neutrogena-hydro-boost/)** | Silicone gel | Oily Skin Under Makeup | ₹999 (50g) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00BQFTQW6?tag=oraeskin-21) |
 
 *Prices and ratings were checked on Amazon.in on 19 November 2026 and change often.*
 
@@ -46,7 +46,7 @@ Three ceramides plus phytosphingosine, squalane, panthenol and hyaluronic acid. 
 - **Key actives**: Ceramides AP, NP & EOP, Sodium Hyaluronate, Panthenol, Squalane, Mango Seed Butter
 - **Texture & finish**: Light cream — soft, non-greasy
 - **Fragrance**: Added fragrance (listed last)
-- **Price**: ₹290 for 100g (₹2.9/g) · 4.3★ from 10,000+ Amazon India ratings
+- **Price**: ₹285 for 100g (₹2.9/g) · 4.3★ from 11,000+ Amazon India ratings
 - **Skip it if**: you must be completely fragrance-free.
 
 **Pros:** The barrier ingredients with the strongest evidence, with the full list on the listing. **Cons:** A small amount of fragrance, and the oils may feel heavy on very oily skin in summer.
@@ -62,7 +62,7 @@ A rich, fragrance-free cream that seals moisture in with mineral oil, dimethicon
 - **Key moisturisers**: Glycerin, Mineral Oil, Dimethicone, Almond Oil, Vitamin E
 - **Texture & finish**: Rich cream — cushiony
 - **Fragrance**: Fragrance-free
-- **Price**: ₹673 for 100g (₹6.7/g) · 4.3★ from 22,000+ Amazon India ratings
+- **Price**: ₹688 for 100g (₹6.9/g) · 4.3★ from 22,000+ Amazon India ratings
 - **Skip it if**: you have an almond allergy or oily skin.
 
 **Pros:** Fragrance-free and paraben-free, and rich enough for flaky winter skin or skin irritated by acne treatments. **Cons:** The priciest cream here. The product title mentions niacinamide and panthenol, but the printed ingredient list doesn't include them.
@@ -78,7 +78,7 @@ A very light, oil-free gel in a big 200g jar, and the most-rated gel moisturizer
 - **Key actives**: Hyaluronic Acid, Vitamin E, Cera-Hyamino (the brand's own complex)
 - **Texture & finish**: Light gel — non-oily, fresh
 - **Fragrance**: Added fragrance (musk)
-- **Price**: ₹299 for 200g (₹1.5/g) · 4.4★ from 53,000+ Amazon India ratings
+- **Price**: ₹337 for 200g (₹1.7/g) · 4.4★ from 53,000+ Amazon India ratings
 - **Skip it if**: your skin is very dry, or you need to check every ingredient.
 
 **Pros:** Ideal texture for humid cities, at a low price per gram. **Cons:** The listing doesn't print the full ingredient list. It is also fragranced and comes in a jar.
@@ -94,7 +94,7 @@ This one tub covers face, hands and body, and costs about ₹1.1 per ml.
 - **Key moisturisers**: Glycerin, Mineral Oil, Jojoba Oil, Vitamin E
 - **Texture & finish**: Light cream — soft, slightly dewy
 - **Fragrance**: Added fragrance; also contains denatured alcohol
-- **Price**: ₹334 for 300ml (₹1.1/ml) · 4.4★ from 54,000+ Amazon India ratings
+- **Price**: ₹340 for 300ml (₹1.1/ml) · 4.4★ from 54,000+ Amazon India ratings
 - **Skip it if**: your face is acne-prone or sensitive.
 
 **Pros:** Glycerin is high in the list, and it is very good value for hands and body. **Cons:** Denatured alcohol, lanolin alcohol and perfume make it a poor match for reactive faces.
@@ -110,7 +110,7 @@ A silicone-based gel that feels silky and sits well under makeup and sunscreen.
 - **Key moisturisers**: Dimethicone, Glycerin, Sodium Hyaluronate
 - **Texture & finish**: Water gel — smooth, silky
 - **Fragrance**: Added fragrance, plus a blue dye
-- **Price**: ₹797 for 50g (₹16/g) · 4.4★ from 11,000+ Amazon India ratings
+- **Price**: ₹999 for 50g (₹20.0/g) · 4.4★ from 11,000+ Amazon India ratings
 - **Skip it if**: you are on a budget, or your skin is dry in winter.
 
 **Pros:** A lovely finish, with the full ingredient list on the listing. **Cons:** About ten times the price per gram of Pond's Super Light Gel. Despite the name, hyaluronic acid sits low in the list.
@@ -137,7 +137,7 @@ Use your moisturizer on slightly damp skin after washing, and follow it with sun
 For normal skin that isn't acne-prone or sensitive, yes. It contains denatured alcohol, lanolin alcohol and perfume, so people with breakouts or reactive skin are better off with a dedicated face moisturizer such as [Re'equil](/reviews/reequil-ceramide-ha-moisturiser/) or [Pond's Super Light Gel](/reviews/ponds-super-light-gel/).
 
 ### Which is the best value?
-[NIVEA Soft](/reviews/nivea-soft-cream/) is cheapest at about ₹1.1 per ml, followed by [Pond's Super Light Gel](/reviews/ponds-super-light-gel/) at about ₹1.5 per gram. Prices were checked on Amazon.in on 19 November 2026 and change often.
+[NIVEA Soft](/reviews/nivea-soft-cream/) is cheapest at about ₹1.1 per ml, followed by [Pond's Super Light Gel](/reviews/ponds-super-light-gel/) at about ₹1.7 per gram. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 Only [Cetaphil Moisturising Cream](/reviews/cetaphil-moisturising-cream/). The other four list added fragrance.

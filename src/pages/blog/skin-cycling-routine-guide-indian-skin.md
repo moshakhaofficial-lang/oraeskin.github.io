@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "The Complete Skin Cycling Routine Guide for Indian Skin: 4-Night Protocol for Zero Irritation"
 image: "/images/products/minimalist-granactive-retinoid-2.jpg"
 date: "2026-09-14"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Routines & Guides"
 rating: 4.9
 keywords: "skin cycling routine indian skin, how to do skin cycling india, 4 night skincare protocol, minimalist granactive retinoid skin cycling, cerave barrier recovery"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist Granactive Retinoid 2% (0.2% HPR)"
 topPickBrand: "Minimalist"
 topPickAsin: "B08F8W91F8"
 topPickRating: "4.1 ★"
-topPickPrice: "~₹628"
+topPickPrice: "~₹629"
 ---
 
 Prevent barrier damage, peeling, and chemical burns. Master the dermatologist-designed 4-night skin cycling schedule tailored for melanin-rich Indian skin.
@@ -50,7 +50,7 @@ PHAs have larger molecular structures that gently dissolve surface debris withou
 - **Key actives**: 3% Gluconolactone (PHA), Multi-Biotics (Pre & Probiotics), Polyglutamic Acid
 - **Texture & finish**: Hydrating Essence Water — plump dewy smoothness
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹338 for 150ml (₹2.3/ml) · 4.2★ from 9,500+ Amazon India ratings
+- **Price**: ₹358 for 150ml (₹2.4/ml) · 4.2★ from 9,600+ Amazon India ratings
 - **Skip it if**: you require aggressive pore-clearing for deep cystic acne nodules.
 
 **Pros:** PHAs are among the gentlest acids, so stinging is less likely than with glycolic acid. **Cons:** Exfoliates more gradually compared to strong 8% Glycolic acid.

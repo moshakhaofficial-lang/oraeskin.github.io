@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "India's Most Popular Lip Balms Compared: NIVEA, Vaseline, Lakmé & Laneige"
 image: "/images/products/vaseline-lip-therapy-rosy.jpg"
 date: "2026-11-22"
-updated: "2026-11-22"
+updated: "2026-12-01"
 category: "Lip Care"
 keywords: "best lip balm india, nivea lip balm review, vaseline lip therapy rosy review, lakme lip love review, laneige lip glowy balm india, lip balm for dry lips winter"
 description: "Four of Amazon India's bestselling lip balms compared by ingredients, SPF and price, with which to use for cracked lips, daytime sun and a glossy finish."
@@ -11,7 +11,7 @@ topPickTitle: "Vaseline Lip Therapy Rosy Lips"
 topPickBrand: "Vaseline"
 topPickAsin: "B01IAELKZ6"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹268"
+topPickPrice: "~₹164"
 ---
 
 Lip balms are everyday products, and four of the most-bought on Amazon India have more than 85,000 ratings between them. They do slightly different jobs, though.
@@ -31,10 +31,10 @@ We compared four bestsellers and scored each with our [formulation-based method]
 
 | Product | Key Ingredients | SPF | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Vaseline Lip Therapy Rosy Lips](/reviews/vaseline-lip-therapy-rosy/)** | Petroleum Jelly, Vitamin E | None | Cracked Lips, Night | ₹268 (7g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01IAELKZ6?tag=oraeskin-21) |
-| **[NIVEA Original Care Lip Balm](/reviews/nivea-original-care-lip-balm/)** | Sunflower Oil, Beeswax, Shea | None | Everyday Indoors | ₹123 (4.8g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B007E9JC7W?tag=oraeskin-21) |
-| **[Lakmé Lip Love Care Stick](/reviews/lakme-lip-love-care-stick/)** | Shea, Cocoa Butter, 10% Vitamin E | SPF 15 | Daytime on a Budget | ₹109 (4.5g) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07HB28NFV?tag=oraeskin-21) |
-| **[Laneige Lip Glowy Balm](/reviews/laneige-lip-glowy-balm/)** | Shea, Murumuru Butter | None | Glossy Finish | ₹600 (10g) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07DY2QRF6?tag=oraeskin-21) |
+| **[Vaseline Lip Therapy Rosy Lips](/reviews/vaseline-lip-therapy-rosy/)** | Petroleum Jelly, Vitamin E | None | Cracked Lips, Night | ₹164 (7g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01IAELKZ6?tag=oraeskin-21) |
+| **[NIVEA Original Care Lip Balm](/reviews/nivea-original-care-lip-balm/)** | Sunflower Oil, Beeswax, Shea | None | Everyday Indoors | ₹131 (4.8g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B007E9JC7W?tag=oraeskin-21) |
+| **[Lakmé Lip Love Care Stick](/reviews/lakme-lip-love-care-stick/)** | Shea, Cocoa Butter, 10% Vitamin E | SPF 15 | Daytime on a Budget | ₹74 (4.5g) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07HB28NFV?tag=oraeskin-21) |
+| **[Laneige Lip Glowy Balm](/reviews/laneige-lip-glowy-balm/)** | Shea, Murumuru Butter | None | Glossy Finish | ₹638 (10g) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07DY2QRF6?tag=oraeskin-21) |
 
 *Prices and ratings were checked on Amazon.in on 22 November 2026 and change often.*
 
@@ -47,7 +47,7 @@ Petroleum jelly is one of the most effective ingredients for sealing moisture in
 - **Key ingredients**: Petroleum Jelly, Vitamin E
 - **Texture & finish**: Balm in a tin — sheer pink, dewy
 - **Fragrance**: Added fragrance (rosy floral)
-- **Price**: ₹268 for 7g (₹38/g) · 4.3★ from 31,000+ Amazon India ratings
+- **Price**: ₹164 for 7g (₹23.4/g) · 4.3★ from 31,000+ Amazon India ratings
 - **Skip it if**: you want daytime sun protection; it has no SPF.
 
 **Pros:** Seals in moisture very well, with a pretty tint. **Cons:** No SPF, fragranced, and the full ingredient list isn't on the listing.
@@ -63,7 +63,7 @@ A short, petroleum-free formula of sunflower oil, beeswax and shea butter, with 
 - **Key ingredients**: Sunflower Oil, Beeswax, Shea Butter, Vitamin E
 - **Texture & finish**: Stick — light shine
 - **Fragrance**: Added flavour (with linalool and citral)
-- **Price**: ₹123 for 4.8g (₹26/g) · 4.3★ from 14,000+ Amazon India ratings
+- **Price**: ₹131 for 4.8g (₹27.3/g) · 4.3★ from 14,000+ Amazon India ratings
 - **Skip it if**: you are outdoors a lot; it has no SPF.
 
 **Pros:** A simple formula, and cheap. **Cons:** No SPF, and the flavour contains fragrance allergens.
@@ -79,7 +79,7 @@ Shea butter, cocoa butter and oils with SPF 15, for about ₹109.
 - **Key ingredients**: 10% Vitamin E Complex, Shea Butter, Cocoa Butter, Almond Oil, Jojoba Oil
 - **Texture & finish**: Stick — light cherry tint
 - **SPF**: 15
-- **Price**: ₹109 for 4.5g (₹24/g) · 4.1★ from 15,000+ Amazon India ratings
+- **Price**: ₹74 for 4.5g (₹16.4/g) · 4.1★ from 15,000+ Amazon India ratings
 - **Skip it if**: you spend long hours outdoors; SPF 30 or more is better.
 
 **Pros:** The only balm here with SPF, and the cheapest. **Cons:** SPF 15 is low for Indian sun, and the full ingredient list isn't on the listing.
@@ -95,7 +95,7 @@ A glossy, sheer-tinted balm with shea and murumuru butters, from the brand of th
 - **Key ingredients**: Shea Butter, Murumuru Seed Butter
 - **Texture & finish**: Glossy balm — sheer tint
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹600 for 10g (₹60/g) · 4.4★ from 24,000+ Amazon India ratings
+- **Price**: ₹638 for 10g (₹63.8/g) · 4.4★ from 25,000+ Amazon India ratings
 - **Skip it if**: you want value or sun protection.
 
 **Pros:** A lovely glossy finish, and highly rated. **Cons:** The most expensive per gram, with no SPF and no full ingredient list on the listing.
@@ -125,7 +125,7 @@ A petroleum-based balm such as [Vaseline Lip Therapy](/reviews/vaseline-lip-ther
 In India, yes, for daytime. Sun exposure contributes to darker lips. [Lakmé Lip Love](/reviews/lakme-lip-love-care-stick/) gives basic SPF 15, and SPF 30–50 balms protect better.
 
 ### Which is the best value?
-[Lakmé Lip Love](/reviews/lakme-lip-love-care-stick/) is cheapest at about ₹24 per gram and is also the only one here with SPF. [NIVEA Original Care](/reviews/nivea-original-care-lip-balm/) is next at about ₹26 per gram. Prices were checked on Amazon.in on 22 November 2026 and change often.
+[Lakmé Lip Love](/reviews/lakme-lip-love-care-stick/) is cheapest at about ₹16 per gram and is also the only one here with SPF. [Vaseline Lip Therapy Rosy Lips](/reviews/vaseline-lip-therapy-rosy/) is next at about ₹23 per gram. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Is Laneige worth the price?
 It feels and looks lovely, but its moisturising ingredients are similar to cheaper balms. Buy it for the glossy finish, not because it heals lips better.

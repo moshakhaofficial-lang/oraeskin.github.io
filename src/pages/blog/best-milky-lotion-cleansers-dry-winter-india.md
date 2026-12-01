@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Milky Lotion Cleansers for Dry Winter Mornings in North India"
 image: "/images/products/cetaphil-gentle-cleanser.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Cleansers"
 rating: 4.7
 keywords: "milky cleanser dry winter india, non foaming face wash north india winter, cetaphil gentle cleanser review, morning winter cleanser no tightness"
@@ -12,7 +12,7 @@ topPickTitle: "Cetaphil Gentle Skin Hydrating Cleanser"
 topPickBrand: "Cetaphil"
 topPickAsin: "B01CCGW4OE"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹370"
+topPickPrice: "~₹354"
 ---
 
 Wake up to freezing winter air without tight, stinging skin. Discover hydrating, non-foaming lotion cleansers tested for harsh North Indian winter climates.

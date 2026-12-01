@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Overnight Sleeping Mask Gels for Air-Conditioned Bedroom Dehydration"
 image: "/images/products/dotkey-rice-ceramide-cream.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Moisturizers"
 rating: 4.8
 keywords: "sleeping mask india, overnight gel mask ac dehydration, dot and key rice cream review, wake up glowing skin, night hydration gel"
@@ -12,7 +12,7 @@ topPickTitle: "Dot & Key Rice Water & Ceramide Hydrating Cream"
 topPickBrand: "Dot & Key"
 topPickAsin: "B0BDVG99J5"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹328"
+topPickPrice: "~₹336"
 ---
 
 Sleeping with air conditioning drops ambient humidity to desert levels (under 30%), causing severe morning tightness. Discover lightweight overnight sleeping packs.

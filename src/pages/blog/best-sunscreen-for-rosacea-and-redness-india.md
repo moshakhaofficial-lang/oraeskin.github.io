@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Calming Sunscreens for Rosacea, Facial Flushing & Heat Sensitivity in India"
 image: "/images/products/drsheths-ceramide-vitc-spf50.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Sunscreens"
 rating: 4.8
 keywords: "sunscreen for rosacea india, best sunscreen for facial redness flushing, dr sheths ceramide sunscreen review, calming sunscreen sensitive skin"
@@ -12,7 +12,7 @@ topPickTitle: "Dr. Sheth's Ceramide & Vitamin C Sunscreen"
 topPickBrand: "Dr. Sheth's"
 topPickAsin: "B0DVB9CGDS"
 topPickRating: "4.2 ★"
-topPickPrice: "~₹339"
+topPickPrice: "~₹409"
 ---
 
 Calm facial flushing, prevent heat-induced capillary dilation, and shield reactive skin without burning. Here are gentle sunscreens in India that suit redness-prone skin.

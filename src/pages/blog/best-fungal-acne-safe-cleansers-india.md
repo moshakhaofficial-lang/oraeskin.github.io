@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Fungal Acne Safe Cleansers in India: Malassezia-Proof Facial Washes"
 image: "/images/products/simple-refreshing-wash.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Cleansers"
 rating: 4.8
 keywords: "fungal acne safe cleanser india, best face wash for malassezia folliculitis, simple refreshing wash fungal acne, fungal acne safe skincare"
@@ -11,8 +11,8 @@ description: "Struggling with itchy, uniform forehead bumps that won't respond t
 topPickTitle: "Simple Kind to Skin Refreshing Facial Wash"
 topPickBrand: "Simple"
 topPickAsin: "B0FJMB2NZM"
-topPickRating: "4.2 ★"
-topPickPrice: "~₹384"
+topPickRating: "4.3 ★"
+topPickPrice: "~₹481"
 ---
 
 Struggling with itchy, uniform forehead bumps that won't respond to regular acne treatments? Discover certified fungal acne (Malassezia) safe cleansers in India.

@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Anti-Pollution Antioxidant Serums for High Smog Cities in India"
 image: "/images/products/plum-vitc-mandarin.jpg"
 date: "2026-09-10"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Serums"
 rating: 4.8
 keywords: "anti pollution serum india, air pollution skincare delhi mumbai, best antioxidant serum smog, plum 15 vitamin c review, pm2.5 skin defense"
@@ -12,7 +12,7 @@ topPickTitle: "Plum 15% Vitamin C Face Serum with Mandarin"
 topPickBrand: "Plum"
 topPickAsin: "B095PRGHDX"
 topPickRating: "4 ★"
-topPickPrice: "~₹440"
+topPickPrice: "~₹449"
 ---
 
 Guard your skin against high AQI, toxic PM2.5 particulate matter, and urban smog. Discover potent antioxidant serums that neutralize environmental pollution.

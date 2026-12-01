@@ -34,7 +34,7 @@ Glutathione is now on the label of hundreds of creams, soaps, serums and body lo
 | Product | What Actually Does the Work | Glutathione Strength | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Foxtale 10% Vitamin C-Glutathione Serum](/reviews/foxtale-vitc-glutathione-serum/)** | 10% Ethyl Ascorbic Acid (Vitamin C) | Not stated | ₹216 (10ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G5384VCG?tag=oraeskin-21) |
-| **[Kozicare DE-Tan Cream](/reviews/kozicare-detan-cream/)** | 2% Kojic Acid, 2% Niacinamide, 0.5% Alpha Arbutin | 0.5% | ₹138 (15g) | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B017HH9PMM?tag=oraeskin-21) |
+| **[Kozicare DE-Tan Cream](/reviews/kozicare-detan-cream/)** | 2% Kojic Acid, 2% Niacinamide, 0.5% Alpha Arbutin | 0.5% | ₹139 (15g) | 7.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B017HH9PMM?tag=oraeskin-21) |
 | **[Vaseline Gluta-Hya Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/)** | Niacinamide, Hyaluronic Acid | Not stated | ₹349 (330ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21) |
 | **[mCaffeine Glycolic Detan Body Wash](/reviews/mcaffeine-glycolic-detan-bodywash/)** | 1% Glycolic Acid, 2% Niacinamide, Kojic Acid | Not stated | ₹314 (300ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21) |
 
@@ -65,7 +65,7 @@ Four brightening ingredients with their strengths printed: **2% kojic acid, 2% n
 - **Key actives**: Kojic Acid, Niacinamide, Alpha Arbutin, Glutathione, Mulberry and Liquorice Extracts
 - **Texture**: Cream
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹138 for 15g (₹9.2/g) · 3.7★ from 14,500+ Amazon India ratings
+- **Price**: ₹139 for 15g (₹9.3/g) · 3.7★ from 14,000+ Amazon India ratings
 - **Skip it if**: you have sensitive skin; kojic acid can irritate.
 
 **Pros:** Strong on paper, and cheap. **Cons:** The 3.7★ rating shows mixed results and some irritation, and only key ingredients are listed. Patch-test first and use it at night.
@@ -136,4 +136,4 @@ Creams and lotions with glutathione are generally well tolerated. Patch-test pro
 Not by itself. Tan fades as your skin renews, over 4–8 weeks. Sunscreen, exfoliating acids and brightening ingredients like niacinamide and vitamin C speed that up.
 
 ### Which is the best value?
-[Kozicare DE-Tan Cream](/reviews/kozicare-detan-cream/) at ₹138 for four printed actives. For the body, [Vaseline Gluta-Hya](/reviews/vaseline-gluta-hya-dewy-lotion/) costs about ₹1.1 per ml. Prices were checked on Amazon.in on 1 December 2026 and change often.
+[Kozicare DE-Tan Cream](/reviews/kozicare-detan-cream/) at ₹139 for four printed actives. For the body, [Vaseline Gluta-Hya](/reviews/vaseline-gluta-hya-dewy-lotion/) costs about ₹1.1 per ml. Prices were checked on Amazon.in on 1 December 2026 and change often.

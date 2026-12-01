@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Weekly Chemical Peeling Solutions: How to Exfoliate Indian Skin Without Burns or Peeling"
 image: "/images/products/minimalist-pha-toner.jpg"
 date: "2026-09-14"
-updated: "2026-11-01"
+updated: "2026-12-01"
 category: "Exfoliation & Peels"
 rating: 4.8
 keywords: "weekly chemical peeling solution india, how to use aha bha peel safely, prevent chemical peel burns indian skin, minimalist pha toner, bioderma baume"
@@ -12,7 +12,7 @@ topPickTitle: "Minimalist PHA 3% Alcohol-Free Face Toner"
 topPickBrand: "Minimalist"
 topPickAsin: "B08S581RXJ"
 topPickRating: "4.2 ★"
-topPickPrice: "~₹338"
+topPickPrice: "~₹358"
 ---
 
 High-concentration AHA/BHA chemical peeling solutions can cause severe burns on melanin-rich skin. Learn the clinical safety rules for weekly exfoliation.

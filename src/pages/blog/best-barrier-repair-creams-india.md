@@ -3,7 +3,7 @@ layout: ../../layouts/BlogPost.astro
 title: "Best Barrier Repair Creams in India (2026): 7 Ceramide Moisturizers"
 image: "/images/products/cerave-moisturizing-cream.jpg"
 date: "2026-03-01"
-updated: "2026-11-27"
+updated: "2026-12-01"
 category: "Moisturizers"
 rating: 4.8
 keywords: "best barrier repair cream india, skin barrier repair cream, ceramide moisturizer for barrier repair, barrier repair moisturizer, skin barrier repair products, cerave moisturizing cream review, dot and key barrier repair moisturizer review, barrier cream for sensitive skin"
@@ -12,13 +12,13 @@ topPickTitle: "Dot & Key Barrier Repair Moisturizer"
 topPickBrand: "Dot & Key"
 topPickAsin: "B0BDVG99J5"
 topPickRating: "4.3 ★"
-topPickPrice: "~₹348"
+topPickPrice: "~₹336"
 ---
 
 Your skin barrier is the outer layer that keeps water in and irritants out. It is made of skin cells held together by **lipids: ceramides, cholesterol and fatty acids**. When it's damaged, even gentle products sting.
 
 **Quick answer:**
-- **Best for most people:** [Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/), with five ceramides, fragrance-free, ₹348 for 100g.
+- **Best for most people:** [Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/), with five ceramides, fragrance-free, ₹336 for 100g.
 - **Very dry or damaged skin:** [CeraVe Moisturizing Cream](/reviews/cerave-moisturizing-cream/).
 - **Oily or acne-prone skin:** [Minimalist Vitamin B5 10%](/reviews/minimalist-b5-moisturizer/), an oil-free gel.
 - **Itchy, eczema-prone skin:** [Aveeno Baby Soothing Relief Cream](/reviews/aveeno-baby-soothing-cream/), with colloidal oat.
@@ -53,13 +53,13 @@ Mild damage usually settles in 1–2 weeks; more severe irritation can take a mo
 
 | Cream | Key Barrier Ingredients | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/)** | 5 Ceramides, Hyaluronic Acid | Most Skin Types | ₹348 (100g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
-| **[CeraVe Moisturizing Cream](/reviews/cerave-moisturizing-cream/)** | 3 Ceramides, Cholesterol, Fatty Acids | Very Dry, Damaged Skin | ₹352 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
-| **[Re'equil Ceramide & Hyaluronic Acid](/reviews/reequil-ceramide-ha-moisturiser/)** | 3 Ceramides, Phytosphingosine, Panthenol | Value, Normal to Dry Skin | ₹355 (100g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082KWT81N?tag=oraeskin-21) |
-| **[Minimalist Vitamin B5 10%](/reviews/minimalist-b5-moisturizer/)** | 10% Panthenol, Zinc | Oily & Acne-Prone Skin | ₹223 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
-| **[Aveeno Baby Soothing Relief Cream](/reviews/aveeno-baby-soothing-cream/)** | Colloidal Oat, Petrolatum | Itchy, Eczema-Prone Skin | ₹471 (100g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DCVLFTVL?tag=oraeskin-21) |
-| **[SKIN1004 Centella Soothing Cream](/reviews/skin1004-centella-soothing-cream/)** | 72% Centella, 4 Ceramides | Red, Irritated Skin | ₹1,275 (75ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09B221Q7K?tag=oraeskin-21) |
-| **[Cetaphil Moisturising Cream](/reviews/cetaphil-moisturising-cream/)** | Glycerin, Mineral Oil, Dimethicone | Very Dry Winter Skin | ₹623 (100g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01HMLB0LW?tag=oraeskin-21) |
+| **[Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/)** | 5 Ceramides, Hyaluronic Acid | Most Skin Types | ₹336 (100g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
+| **[CeraVe Moisturizing Cream](/reviews/cerave-moisturizing-cream/)** | 3 Ceramides, Cholesterol, Fatty Acids | Very Dry, Damaged Skin | ₹375 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
+| **[Re'equil Ceramide & Hyaluronic Acid](/reviews/reequil-ceramide-ha-moisturiser/)** | 3 Ceramides, Phytosphingosine, Panthenol | Value, Normal to Dry Skin | ₹285 (100g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082KWT81N?tag=oraeskin-21) |
+| **[Minimalist Vitamin B5 10%](/reviews/minimalist-b5-moisturizer/)** | 10% Panthenol, Zinc | Oily & Acne-Prone Skin | ₹237 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **[Aveeno Baby Soothing Relief Cream](/reviews/aveeno-baby-soothing-cream/)** | Colloidal Oat, Petrolatum | Itchy, Eczema-Prone Skin | ₹475 (100g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DCVLFTVL?tag=oraeskin-21) |
+| **[SKIN1004 Centella Soothing Cream](/reviews/skin1004-centella-soothing-cream/)** | 72% Centella, 4 Ceramides | Red, Irritated Skin | ₹1,125 (75ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09B221Q7K?tag=oraeskin-21) |
+| **[Cetaphil Moisturising Cream](/reviews/cetaphil-moisturising-cream/)** | Glycerin, Mineral Oil, Dimethicone | Very Dry Winter Skin | ₹688 (100g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01HMLB0LW?tag=oraeskin-21) |
 
 *Prices and ratings were checked on Amazon.in on 27 November 2026 and change often.*
 
@@ -72,7 +72,7 @@ Five ceramides with hyaluronic acid, polyglutamic acid and rice water in a fragr
 - **Key ingredients**: 5 Ceramides (1, 2, 3, 4, 6-II), Hyaluronic Acid, Polyglutamic Acid, Rice Water
 - **Texture & finish**: Smooth cream — soft, non-greasy
 - **Fragrance**: Fragrance-free
-- **Price**: ₹348 for 100g (₹3.5/g) · 4.3★ from 16,600+ Amazon India ratings
+- **Price**: ₹336 for 100g (₹3.4/g) · 4.3★ from 16,000+ Amazon India ratings
 - **Skip it if**: your skin clogs easily with coconut oil, or is very oily.
 
 **Pros:** A strong ceramide formula at a budget price, and unscented. **Cons:** Contains coconut oil, and comes in a tub.
@@ -88,7 +88,7 @@ Three ceramides with cholesterol and fatty acids, the same lipids found in a hea
 - **Key ingredients**: 3 Ceramides (1, 3, 6-II), Cholesterol, Hyaluronic Acid
 - **Texture & finish**: Rich cream — comforting, non-greasy
 - **Fragrance**: Fragrance-free
-- **Price**: ₹352 for 50ml (₹7/ml) · 4.2★ from 22,100+ Amazon India ratings
+- **Price**: ₹375 for 50ml (₹7.5/ml) · 4.2★ from 22,000+ Amazon India ratings
 - **Skip it if**: you have oily skin in hot, humid weather.
 
 **Pros:** The most complete lipid mix, and non-comedogenic. **Cons:** Rich for summer days, and a small tube for the price.
@@ -104,7 +104,7 @@ Three ceramides with phytosphingosine, squalane, panthenol and hyaluronic acid, 
 - **Key ingredients**: Ceramides AP, NP & EOP, Phytosphingosine, Panthenol, Squalane
 - **Texture & finish**: Light cream — soft, non-greasy
 - **Fragrance**: Small amount of added fragrance (last on the ingredient list)
-- **Price**: ₹355 for 100g (₹3.6/g) · 4.3★ from 10,900+ Amazon India ratings
+- **Price**: ₹285 for 100g (₹2.9/g) · 4.3★ from 11,000+ Amazon India ratings
 - **Skip it if**: you need a strictly fragrance-free cream.
 
 **Pros:** Well-supported barrier ingredients at a low price. **Cons:** Contains fragrance, and can feel rich on very oily skin.
@@ -120,7 +120,7 @@ An oil-free gel with 10% panthenol, which helps skin hold water and calms irrita
 - **Key ingredients**: 10% Panthenol (Vitamin B5), Zinc, Copper, Magnesium
 - **Texture & finish**: Light gel cream — matte
 - **Fragrance**: Fragrance-free
-- **Price**: ₹223 for 30g (₹7.4/g) · 4.2★ from 17,000+ Amazon India ratings
+- **Price**: ₹237 for 30g (₹7.9/g) · 4.2★ from 17,000+ Amazon India ratings
 - **Skip it if**: your skin is very dry or cracked.
 
 **Pros:** Light, quick to absorb, and suits acne-prone skin. **Cons:** No ceramides, and not enough on its own for dry winter skin.
@@ -136,7 +136,7 @@ Colloidal oat with petrolatum, glycerin and dimethicone. It is a well-supported 
 - **Key ingredients**: Colloidal Oat, Petrolatum, Glycerin, Dimethicone
 - **Texture & finish**: Rich cream — protective
 - **Fragrance**: Fragrance-free
-- **Price**: ₹471 for 100g (₹4.7/g) · 4.4★ from 1,400+ Amazon India ratings
+- **Price**: ₹475 for 100g (₹4.8/g) · 4.4★ from 1,400+ Amazon India ratings
 - **Skip it if**: you dislike a rich, slightly occlusive feel.
 
 **Pros:** Soothes itch and seals in moisture. **Cons:** Heavy in humid weather.
@@ -152,7 +152,7 @@ Colloidal oat with petrolatum, glycerin and dimethicone. It is a well-supported 
 - **Key ingredients**: 72% Centella Asiatica Extract, 4 Ceramides
 - **Texture & finish**: Light gel-cream — soft, non-greasy
 - **Fragrance**: Fragrance-free
-- **Price**: ₹1,275 for 75ml (₹17/ml) · 4.4★ from 3,400+ Amazon India ratings
+- **Price**: ₹1,125 for 75ml (₹15.0/ml) · 4.4★ from 3,400+ Amazon India ratings
 - **Skip it if**: your skin is very sensitive; it contains peppermint and ginger extracts.
 
 **Pros:** Calming and light. **Cons:** The most expensive per ml here.
@@ -168,7 +168,7 @@ A rich, fragrance-free cream that seals moisture in with mineral oil, dimethicon
 - **Key ingredients**: Glycerin, Mineral Oil, Dimethicone, Sweet Almond Oil
 - **Texture & finish**: Rich cream — cushiony
 - **Fragrance**: Fragrance-free
-- **Price**: ₹623 for 100g (₹6.2/g) · 4.3★ from 22,800+ Amazon India ratings
+- **Price**: ₹688 for 100g (₹6.9/g) · 4.3★ from 22,000+ Amazon India ratings
 - **Skip it if**: you have a nut allergy (it contains almond oil) or oily skin.
 
 **Pros:** Very comforting on dry skin. **Cons:** No ceramides, and the product title mentions niacinamide and panthenol, which the printed ingredient list doesn't include.
@@ -220,4 +220,4 @@ Yes, if the texture is light. Ceramides don't clog pores by themselves, but rich
 Dot & Key has more ceramides and is cheaper per gram. CeraVe adds cholesterol and fatty acids and is richer, which suits very dry skin. See our full [CeraVe vs Dot & Key comparison](/comparisons/cerave-moisturizing-cream-vs-dot-and-key-rice-ceramide/).
 
 ### Which is the best value?
-[Dot & Key](/reviews/dotkey-rice-ceramide-cream/) and [Re'equil](/reviews/reequil-ceramide-ha-moisturiser/) both cost about ₹3.5 per gram for strong ceramide formulas. Prices were checked on Amazon.in on 27 November 2026 and change often.
+[Re'equil](/reviews/reequil-ceramide-ha-moisturiser/) costs about ₹2.9 per gram and [Dot & Key](/reviews/dotkey-rice-ceramide-cream/) about ₹3.4 per gram for strong ceramide formulas. Prices were checked on Amazon.in in December 2026 and change often.
