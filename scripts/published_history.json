@@ -14,6 +14,7 @@
     "cetaphil-moisturising-cream",
     "cetaphil-oily-skin-cleanser",
     "cosrx-ahabha-toner",
+    "cosrx-snail-96-essence",
     "dabur-gulabari-rose-water",
     "de-la-cruz-sulfur-ointment",
     "deconstruct-brightening-lip-balm-spf50",
@@ -131,32 +132,13 @@
     "loofah-vs-silicone-body-scrubber-india",
     "morning-vs-night-cleanser-should-you-wash-twice",
     "office-skincare-routine-ac-environment-india",
+    "rice-water-vitamin-e-benefits",
     "transformative-power-facewash",
     "ultimate-anti-aging-skincare-routine-guide-india",
     "when-should-you-start-using-retinol-in-india",
     "winter-smog-pollution-skincare-routine-delhi-ncr-india"
   ],
   "history": [
-    {
-      "id": "cerave-eye-repair",
-      "type": "product",
-      "title": "Eye Repair Cream",
-      "date": "2026-09-20T09:22:11.540255+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "morning-vs-night-cleanser-should-you-wash-twice",
-      "type": "blog",
-      "title": "Morning vs Night Cleanser: Should You Really Wash Your Face Twice a Day?",
-      "date": "2026-09-20T09:22:12.693106+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "minimalist-spf30-lipbalm",
       "type": "product",
@@ -1132,6 +1114,26 @@
       "type": "blog",
       "title": "Loofah vs Silicone Body Scrubber: Which Is Better (and More Hygienic)?",
       "date": "2026-11-30T15:53:15.121327+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "cosrx-snail-96-essence",
+      "type": "product",
+      "title": "Advanced Snail 96 Mucin Power Essence",
+      "date": "2026-12-01T22:54:58.882108+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "rice-water-vitamin-e-benefits",
+      "type": "blog",
+      "title": "Rice Water & Ceramide Moisturizer Benefits: The Secret to Glass Skin in India",
+      "date": "2026-12-01T22:54:59.785750+00:00",
       "channels": [
         "twitter",
         "instagram"
