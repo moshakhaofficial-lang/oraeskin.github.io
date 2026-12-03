@@ -66,6 +66,7 @@
     "the-ordinary-squalane-cleanser",
     "theordinary-salicylic-solution-2",
     "vaseline-daily-brightening-lotion",
+    "vaseline-deep-moisture-lotion",
     "wishcare-body-sunscreen-spf50",
     "wishcare-c16-vitc-serum"
   ],
@@ -74,6 +75,7 @@
     "best-aftershave-moisturizers-razor-bumps-india",
     "best-aha-exfoliating-face-washes-dull-skin",
     "best-alcohol-free-toners-under-400-india",
+    "best-beginner-retinol-serums-indian-skin",
     "best-bha-toners-for-strawberry-pores-blackheads",
     "best-body-oils-for-glowing-skin-post-shower",
     "best-brightening-body-lotions-sun-tanned-arms",
@@ -139,26 +141,6 @@
     "winter-smog-pollution-skincare-routine-delhi-ncr-india"
   ],
   "history": [
-    {
-      "id": "minimalist-spf30-lipbalm",
-      "type": "product",
-      "title": "SPF 30 Lip Balm with Ceramides",
-      "date": "2026-09-21T10:05:45.004439+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-micro-dart-patches-deep-blind-pimples",
-      "type": "blog",
-      "title": "Best Micro-Dart Acne Patches for Deep, Painful Blind Hormonal Pimples",
-      "date": "2026-09-21T10:05:46.338906+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "cetaphil-gentle-cleanser",
       "type": "product",
@@ -1134,6 +1116,26 @@
       "type": "blog",
       "title": "Rice Water & Ceramide Moisturizer Benefits: The Secret to Glass Skin in India",
       "date": "2026-12-01T22:54:59.785750+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "vaseline-deep-moisture-lotion",
+      "type": "product",
+      "title": "Deep Moisture Body Lotion",
+      "date": "2026-12-03T04:04:07.644482+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-beginner-retinol-serums-indian-skin",
+      "type": "blog",
+      "title": "Best Beginner Retinoid Serums in India (Low-Irritation Picks)",
+      "date": "2026-12-03T04:04:08.774531+00:00",
       "channels": [
         "twitter",
         "instagram"
