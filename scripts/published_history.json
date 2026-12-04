@@ -1,5 +1,6 @@
 {
   "published_products": [
+    "antils-ice-roller",
     "aqualogica-radiance-spf50",
     "aquaoat-moisturizing-cream",
     "bebodywise-lactic-5-lotion",
@@ -133,6 +134,7 @@
     "how-to-use-glycolic-acid-toner-safely-melanin-skin",
     "loofah-vs-silicone-body-scrubber-india",
     "morning-vs-night-cleanser-should-you-wash-twice",
+    "most-popular-lip-balms-india-compared",
     "office-skincare-routine-ac-environment-india",
     "rice-water-vitamin-e-benefits",
     "transformative-power-facewash",
@@ -141,26 +143,6 @@
     "winter-smog-pollution-skincare-routine-delhi-ncr-india"
   ],
   "history": [
-    {
-      "id": "cetaphil-gentle-cleanser",
-      "type": "product",
-      "title": "Gentle Skin Hydrating Cleanser",
-      "date": "2026-09-22T09:23:48.232103+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "ultimate-anti-aging-skincare-routine-guide-india",
-      "type": "blog",
-      "title": "The Ultimate Anti-Aging Skincare Protocol for Indian Skin Types",
-      "date": "2026-09-22T09:23:49.377891+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "dotkey-watermelon-spf50",
       "type": "product",
@@ -1136,6 +1118,26 @@
       "type": "blog",
       "title": "Best Beginner Retinoid Serums in India (Low-Irritation Picks)",
       "date": "2026-12-03T04:04:08.774531+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "antils-ice-roller",
+      "type": "product",
+      "title": "Face Ice Roller",
+      "date": "2026-12-04T05:24:57.076602+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "most-popular-lip-balms-india-compared",
+      "type": "blog",
+      "title": "India's Most Popular Lip Balms Compared: NIVEA, Vaseline, Lakm\u00e9 & Laneige",
+      "date": "2026-12-04T05:24:58.497888+00:00",
       "channels": [
         "twitter",
         "instagram"
