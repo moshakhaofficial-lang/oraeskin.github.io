@@ -80,6 +80,8 @@ export interface SkincareProduct {
     lastPriceChecked: string;
     lastEditorialReview: string;
     inStock: boolean;
+    /** Optional search title for the review page, when the product name is too long for the default */
+    seoTitle?: string;
 }
 
 export function calculateOraeSkinScore(b: ProductScoreBreakdown): number {
@@ -16192,6 +16194,7 @@ export const PRODUCTS: SkincareProduct[] = [
     },
     {
         "id": "kozicare-kojic-soap",
+        "seoTitle": "Kozicare Kojic Soap Review: Good or Bad? Honest Verdict (2026)",
         "name": "Skin Brightening Soap",
         "title": "Kozicare Skin Brightening Soap with Kojic Acid, Arbutin & Glutathione (Pack of 3 x 75g)",
         "brand": "Kozicare",
@@ -16256,10 +16259,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "People who want an inexpensive body soap and are curious about kojic acid.",
         "avoidIf": "You expect visible fading of dark spots, or have dry or sensitive skin, as soap bars can be drying.",
-        "whyWeLikeIt": "It states the percentage of every active and costs about ₹56 a bar.",
+        "whyWeLikeIt": "It states the percentage of every active and costs about ₹58 a bar.",
         "pros": [
             "States the percentage of each active",
-            "About ₹56 per 75g bar",
+            "About ₹58 per 75g bar",
             "More than 19,000 Amazon India ratings"
         ],
         "cons": [
@@ -16294,6 +16297,7 @@ export const PRODUCTS: SkincareProduct[] = [
     },
     {
         "id": "seoulskin-kojic-rice-soap",
+        "seoTitle": "Seoulskin Kojic & Rice Soap Review: Good or Bad? (2026)",
         "name": "Kojic & Rice Water Brightening Soap",
         "title": "Seoulskin Kojic & Rice Water Brightening Soap (Pack of 3 x 100g)",
         "brand": "Seoulskin",
@@ -16374,7 +16378,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "pros": [
             "Full ingredient list on the listing",
             "Adds salicylic acid and niacinamide to the kojic ester",
-            "100g bars, about ₹89 each"
+            "100g bars, about ₹75 each"
         ],
         "cons": [
             "Walnut scrub particles are too abrasive for the face",

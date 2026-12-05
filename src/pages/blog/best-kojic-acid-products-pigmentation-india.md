@@ -120,6 +120,10 @@ This soap prints its complete ingredient list, which includes salicylic acid, ni
 
 ---
 
+**Comparing the two soaps?** See [do kojic acid soaps work? Seoulskin vs Kozicare](/blog/do-kojic-acid-soaps-work-seoulskin-vs-kozicare/).
+
+---
+
 ## How to Use Kojic Acid Safely
 
 - **Patch test first.** Kojic acid is a known cause of contact allergy in some people. Apply a little behind your ear or on your inner arm for two days before using it on your face.

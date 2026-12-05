@@ -24,6 +24,19 @@ const { product } = Astro.props;
 const affiliateUrl = getAmazonAffiliateUrl(product.amazonUrl || product.affiliateUrl || product.asin);
 const alternatives = getAlternativeProducts(product.id);
 
+// Guides that link to this review, newest first
+const rawPosts = import.meta.glob('../blog/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const featuredIn = Object.entries(rawPosts)
+    .filter(([, raw]) => raw.includes(`/reviews/${product.id}/`) && !/^noindex:\s*true/m.test(raw))
+    .map(([path, raw]) => ({
+        url: `/blog/${path.split('/').pop()!.replace(/\.md$/, '')}/`,
+        title: (raw.match(/^title:\s*"(.*)"\s*$/m) || [])[1] || '',
+        date: (raw.match(/^(?:updated|date):\s*"(.*)"/m) || [])[1] || '',
+    }))
+    .filter((g) => g.title)
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .slice(0, 5);
+
 // Calculate price per ml/g if possible
 let pricePerUnit = '';
 const numMatch = product.size.match(/(\d+)\s*(ml|g|gm)/i);
@@ -119,7 +132,20 @@ const scoreLabels = isHairTool
     ? ['Design & Materials (25%)', 'Skin Safety & Suitability (20%)', 'Evidence for the Claimed Benefit (20%)', 'Verified Consumer Feedback (15%)', 'Value for Money (10%)', 'Availability & Build Quality (10%)']
     : ['Formula & Hero Actives (25%)', 'Skin Suitability & Climate (20%)', 'Scientific Evidence Backing (20%)', 'Verified Consumer Feedback (15%)', 'Value for Money & Economics (10%)', 'Availability & Packaging Quality (10%)'];
 
+// Plain-language answer to the most common search: "is it good or bad?"
+const productName = `${product.brand} ${product.name}`;
+const score = product.oraeSkinScore;
+const goodOrBad = score >= 8.5 ? `Good. At ${score}/10 it's one of the stronger products we've reviewed in its category.`
+    : score >= 7.5 ? `Good for the right person, with some trade-offs. We score it ${score}/10.`
+    : score >= 6.5 ? `Average. It does a basic job but has clear limits, and we score it ${score}/10.`
+    : `Below average for the price. We score it ${score}/10.`;
+const goodOrBadFaq = {
+    q: `Is ${productName} good or bad?`,
+    a: `${goodOrBad} ${product.verdict} It suits: ${product.bestFor}${product.avoidIf ? ` Skip it if: ${product.avoidIf}` : ''}`
+};
+
 const formulaFaqs = [
+    goodOrBadFaq,
     {
         q: `Is ${product.brand} ${product.name} suitable for Indian weather?`,
         a: `It has a ${product.texture.toLowerCase()} texture with a ${product.finish.toLowerCase()} finish. Lighter textures usually feel more comfortable in heat and humidity, while richer ones suit dry winters and air-conditioned rooms. Check the "Best for" and "Skip it if" notes above for your skin type.`
@@ -141,6 +167,7 @@ const formulaFaqs = [
 ];
 
 const toolFaqs = [
+    goodOrBadFaq,
     {
         q: `Does the ${product.brand} ${product.name} actually work?`,
         a: `${product.whyWeLikeIt} ${product.verdict}`
@@ -177,10 +204,12 @@ const faqSchema = {
 };
 // Search snippet: lead with the verdict, price and ratings people compare on
 const reviewBase = `${product.brand} ${product.name} Review`;
-const seoTitle = reviewBase.length <= 42 ? `${reviewBase} (2026): Honest Verdict`
-    : reviewBase.length <= 56 ? `${reviewBase} (2026)` : reviewBase;
+const seoTitle = product.seoTitle
+    || (reviewBase.length <= 40 ? `${reviewBase}: Good or Bad? (2026)`
+    : reviewBase.length <= 56 ? `${reviewBase} (2026)` : reviewBase);
 const actives = product.keyActives.slice(0, 2).join(' + ');
-const seoDescription = `Our verdict: ${product.oraeSkinScore}/10.${actives ? ` ${actives}.` : ''} ${product.priceEst} for ${product.size} on Amazon India (${product.amazonRating}★, ${product.amazonReviews} ratings). Pros, cons and who should skip it.`;
+const verdictLead = product.verdict.length <= 110 ? product.verdict : (actives ? `${actives}.` : '');
+const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${product.priceEst} for ${product.size} on Amazon India (${product.amazonRating}★, ${product.amazonReviews} ratings).`.replace(/\s+/g, ' ');
 ---
 
 <Layout 
@@ -604,6 +633,15 @@ const seoDescription = `Our verdict: ${product.oraeSkinScore}/10.${actives ? ` $
                                 </div>
                             ))}
                         </div>
+                    </section>
+                )}
+
+                {featuredIn.length > 0 && (
+                    <section class="review-section featured-in">
+                        <h2>Featured in Our Guides</h2>
+                        <ul>
+                            {featuredIn.map((g) => <li><a href={g.url}>{g.title}</a></li>)}
+                        </ul>
                     </section>
                 )}
 
@@ -1301,6 +1339,9 @@ const seoDescription = `Our verdict: ${product.oraeSkinScore}/10.${actives ? ` $
     }
 
     /* FAQ List */
+    .featured-in ul { margin: 0; padding-left: 1.2rem; line-height: 1.8; }
+    .featured-in a { color: var(--accent); }
+
     .faq-list {
         display: flex;
         flex-direction: column;
