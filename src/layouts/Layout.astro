@@ -131,7 +131,7 @@ const metaDescription = description.length > 160
                 var asin = (a.href.match(/\/dp\/([A-Z0-9]{10})/i) || [])[1];
                 gtag('event', 'affiliate_click', {
                     placement: a.dataset.placement || 'other',
-                    product_id: a.dataset.product || asin || '',
+                    product_id: a.dataset.product || (/amazonprime/.test(a.href) ? 'prime' : asin) || '',
                     page_path: location.pathname
                 });
             });

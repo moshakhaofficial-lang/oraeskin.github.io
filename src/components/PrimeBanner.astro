@@ -1,0 +1,99 @@
+---
+import { SITE_CONFIG } from '../config/site';
+
+interface Props {
+    /** "strip": slim site-wide bar (footer). "card": larger home page block. */
+    variant?: 'strip' | 'card';
+    placement?: string;
+}
+
+const { variant = 'strip', placement = variant === 'card' ? 'prime_home' : 'prime_footer' } = Astro.props;
+const primeUrl = SITE_CONFIG.amazon.primeUrl;
+const guideUrl = '/blog/is-amazon-prime-worth-it-skincare-india/';
+---
+
+{variant === 'card' ? (
+    <section class="prime-card-section" aria-label="Amazon Prime">
+        <div class="container">
+            <div class="prime-card">
+                <div class="prime-card-text">
+                    <span class="prime-pill">Amazon Prime</span>
+                    <h2>Buy skincare often? Prime can pay for itself</h2>
+                    <ul>
+                        <li>Free, faster delivery on Prime-eligible products, with no minimum order</li>
+                        <li>Early access to Prime Day and Great Indian Festival deals, when sunscreens and serums drop most</li>
+                        <li>Prime Video, Music and more on the full plan; cheaper shopping-only plans exist too</li>
+                    </ul>
+                    <div class="prime-actions">
+                        <a href={primeUrl} target="_blank" rel="nofollow sponsored noopener" class="prime-btn" data-placement={placement} data-product="prime">See Prime plans on Amazon.in</a>
+                        <a href={guideUrl} class="prime-link">Is Prime worth it? Our breakdown →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+) : (
+    <div class="prime-strip" aria-label="Amazon Prime">
+        <p><strong>Shopping on Amazon?</strong> Prime gets you free, faster delivery and early access to sale deals. <a href={guideUrl}>Is it worth it?</a></p>
+        <a href={primeUrl} target="_blank" rel="nofollow sponsored noopener" class="prime-btn prime-btn-sm" data-placement={placement} data-product="prime">See Prime plans</a>
+    </div>
+)}
+
+<style>
+    .prime-strip {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+        background: #eaf3fb;
+        border: 1px solid #c9dff0;
+        border-radius: var(--radius, 14px);
+        padding: 0.9rem 1.2rem;
+        margin: 0 0 2rem;
+    }
+    .prime-strip p { margin: 0; color: var(--ink, #221d19); font-size: 0.95rem; line-height: 1.5; flex: 1 1 320px; }
+    .prime-strip p a { color: #0b5c99; text-decoration: underline; }
+
+    .prime-btn {
+        display: inline-block;
+        background: #1a98ff;
+        color: #fff;
+        font-weight: 600;
+        padding: 0.75rem 1.4rem;
+        border-radius: 999px;
+        text-decoration: none;
+        white-space: nowrap;
+        transition: background 0.2s;
+    }
+    .prime-btn:hover { background: #0b7fd9; color: #fff; }
+    .prime-btn-sm { padding: 0.55rem 1.1rem; font-size: 0.9rem; }
+
+    .prime-card-section { padding: 2rem 0; }
+    .prime-card {
+        background: linear-gradient(135deg, #0f2a44 0%, #164a75 100%);
+        color: #fff;
+        border-radius: var(--radius, 14px);
+        padding: 2.2rem 2rem;
+        box-shadow: var(--shadow);
+    }
+    .prime-pill {
+        display: inline-block;
+        background: rgba(255, 255, 255, 0.15);
+        padding: 0.25rem 0.8rem;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+    }
+    .prime-card h2 { color: #fff; margin: 0.8rem 0; font-size: clamp(1.4rem, 3vw, 1.9rem); }
+    .prime-card ul { margin: 0 0 1.4rem; padding-left: 1.2rem; line-height: 1.7; color: #e3eef8; }
+    .prime-actions { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+    .prime-link { color: #fff; text-decoration: underline; font-weight: 500; }
+
+    @media (max-width: 600px) {
+        .prime-card { padding: 1.6rem 1.2rem; }
+        .prime-strip .prime-btn { width: 100%; text-align: center; }
+    }
+</style>

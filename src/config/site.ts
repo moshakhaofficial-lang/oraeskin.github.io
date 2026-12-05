@@ -7,6 +7,7 @@ export const SITE_CONFIG = {
     amazon: {
         tag: 'oraeskin-21',
         domain: 'amazon.in',
+        primeUrl: 'https://www.amazon.in/amazonprime?tag=oraeskin-21',
         disclaimer: 'As an Amazon Associate, OraeSkin earns from qualifying purchases. We independently research and recommend the best products for Indian skin.'
     },
     navLinks: [
