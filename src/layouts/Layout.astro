@@ -126,12 +126,12 @@ const metaDescription = description.length > 160
         <!-- One GA4 event for every Amazon click, with where on the page it happened -->
         <script is:inline>
             document.addEventListener('click', function (e) {
-                var a = e.target && e.target.closest ? e.target.closest('a[href*="amazon.in"], a[href*="amzn.to"]') : null;
+                var a = e.target && e.target.closest ? e.target.closest('a[href*="amazon.in"], a[href*="amzn.to"], a[href*="primevideo.com"]') : null;
                 if (!a || typeof gtag !== 'function') return;
                 var asin = (a.href.match(/\/dp\/([A-Z0-9]{10})/i) || [])[1];
                 gtag('event', 'affiliate_click', {
                     placement: a.dataset.placement || 'other',
-                    product_id: a.dataset.product || (/amazonprime/.test(a.href) ? 'prime' : asin) || '',
+                    product_id: a.dataset.product || asin || (/tryprime|amazonprime/.test(a.href) ? 'prime' : /primevideo\.com/.test(a.href) ? 'prime_video' : /music\/prime/.test(a.href) ? 'prime_music' : /audible/.test(a.href) ? 'audible' : /business\.amazon/.test(a.href) ? 'amazon_business' : /sell-on-amazon/.test(a.href) ? 'sell_on_amazon' : ''),
                     page_path: location.pathname
                 });
             });

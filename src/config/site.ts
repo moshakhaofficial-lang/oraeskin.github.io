@@ -7,7 +7,16 @@ export const SITE_CONFIG = {
     amazon: {
         tag: 'oraeskin-21',
         domain: 'amazon.in',
-        primeUrl: 'https://www.amazon.in/amazonprime?tag=oraeskin-21',
+        primeUrl: 'https://www.amazon.in/tryprime?tag=oraeskin-21',
+        /** Associates India bounty programmes (rate card checked December 2026) */
+        bounties: [
+            { id: 'prime', label: 'Amazon Prime membership', url: 'https://www.amazon.in/tryprime?tag=oraeskin-21' },
+            { id: 'prime_video', label: 'Prime Video', url: 'https://www.primevideo.com/?tag=oraeskin-21' },
+            { id: 'prime_music', label: 'Amazon Prime Music', url: 'https://www.amazon.in/music/prime?tag=oraeskin-21' },
+            { id: 'audible', label: 'Audible free trial', url: 'https://www.amazon.in/hz/audible/mlp?tag=oraeskin-21' },
+            { id: 'amazon_business', label: 'Amazon Business (GST invoices)', url: 'https://business.amazon.in/?tag=oraeskin-21' },
+            { id: 'sell_on_amazon', label: 'Sell your skincare brand on Amazon', url: 'https://services.amazon.in/services/sell-on-amazon/become-a-seller.html?tag=oraeskin-21' },
+        ],
         disclaimer: 'As an Amazon Associate, OraeSkin earns from qualifying purchases. We independently research and recommend the best products for Indian skin.'
     },
     navLinks: [

@@ -13,7 +13,7 @@ Most of the skincare we review is bought on Amazon India, and a lot of it is sma
 
 **Our honest answer:** Prime is worth it if you order from Amazon **at least once or twice a month**, or if you plan to stock up during **Prime Day** and the **Great Indian Festival**. If you buy skincare a few times a year in one big order, you probably don't need it.
 
-👉 **[See current Prime plans and prices on Amazon.in](https://www.amazon.in/amazonprime?tag=oraeskin-21)**
+👉 **[See current Prime plans and prices on Amazon.in](https://www.amazon.in/tryprime?tag=oraeskin-21)**
 
 ---
 
@@ -23,13 +23,13 @@ Most of the skincare we review is bought on Amazon India, and a lot of it is sma
 - **Faster delivery.** Many Prime-eligible products arrive in 1–2 days in larger cities. Useful when you run out of sunscreen mid-week.
 - **Early access to sale deals.** Prime members get early or exclusive access during Prime Day and the Great Indian Festival, when sunscreens, serums and body care are often discounted the most.
 - **Prime-only deals and lightning deals** during the year.
-- **Entertainment, on the full plan only:** Prime Video, Amazon Music and Prime Reading. Not a skincare benefit, but part of the value if you use them.
+- **Entertainment, on the full plan only:** <a href="https://www.primevideo.com/?tag=oraeskin-21" target="_blank" rel="nofollow sponsored noopener" data-placement="guide_inline" data-product="prime_video">Prime Video</a>, [Amazon Prime Music](https://www.amazon.in/music/prime?tag=oraeskin-21) and Prime Reading. Not a skincare benefit, but part of the value if you use them.
 
 ---
 
 ## The Prime Plans in India
 
-Amazon India has offered three main membership types. The prices below are as widely reported in late 2026. **Amazon changes them and some offers depend on eligibility, so confirm the live price on [Amazon's Prime page](https://www.amazon.in/amazonprime?tag=oraeskin-21) before you pay.**
+Amazon India has offered three main membership types. The prices below are as widely reported in late 2026. **Amazon changes them and some offers depend on eligibility, so confirm the live price on [Amazon's Prime page](https://www.amazon.in/tryprime?tag=oraeskin-21) before you pay.**
 
 - **Prime (full):** reported at ₹299/month or ₹1,499/year. Full shopping and delivery benefits, plus Prime Video, Amazon Music and Prime Reading.
 - **Prime Lite:** reported at about ₹799/year. Delivery benefits with some limits, and Prime Video on fewer devices at lower quality.
@@ -73,7 +73,7 @@ These are everyday products from our guides that run out often and are usually w
 
 ## How to Shop Prime Sales Without Overpaying
 
-- **Know the normal price first.** Our reviews show the regular Amazon price and the month we checked it, so you can tell a real discount from an inflated "MRP" cut.
+- **Know the normal price first.** Our [Amazon sale skincare price list](/blog/amazon-sale-skincare-price-list-india/) shows the regular price of 11 staples, and every review shows the month we last checked, so you can tell a real discount from an inflated "MRP" cut.
 - **Compare price per ml or gram.** Bigger packs and combo packs aren't always cheaper per unit.
 - **Buy from the brand's store or "Sold by" a trusted seller** to reduce the risk of old or fake stock.
 - **Don't buy a new active just because it's on sale.** Patch-test new products, and introduce one at a time.
@@ -89,7 +89,7 @@ Usually yes if you place more than a handful of small orders a year, because fre
 Prime Shopping Edition, if it's offered to you. It is the cheapest plan and keeps the shopping and delivery benefits without Prime Video. Check the current benefits on Amazon before you buy.
 
 ### Is there a free trial of Amazon Prime in India?
-Amazon has offered free trials at some times and not others. Check [Amazon's Prime page](https://www.amazon.in/amazonprime?tag=oraeskin-21) for what is available to your account today.
+Amazon has offered free trials at some times and not others. Check [Amazon's Prime page](https://www.amazon.in/tryprime?tag=oraeskin-21) for what is available to your account today.
 
 ### Are skincare prices lower for Prime members?
 Not on regular days: the listed price is usually the same. Prime members mainly save on delivery and get early or exclusive access to deals during sales.
@@ -98,5 +98,7 @@ Not on regular days: the listed price is usually the same. Prime members mainly 
 Prime Day (usually July) and the Great Indian Festival (around Dussehra and Diwali) typically have the deepest discounts. Smaller sales happen throughout the year.
 
 ---
+
+**Buying for a salon or clinic?** See [Amazon Business for salons and skin clinics](/blog/amazon-business-for-salons-skin-clinics-india/). **Running a skincare brand?** See [how to sell your skincare brand on Amazon India](/blog/how-to-sell-skincare-brand-on-amazon-india/).
 
 *Disclosure: OraeSkin is an Amazon Associate. We may earn a commission if you sign up for Prime or buy through our links, at no extra cost to you. This doesn't change our advice: if Prime isn't worth it for how you shop, skip it.*

@@ -121,6 +121,7 @@ A well-known parlour brand with a cooling mint and eucalyptus feel and more than
 - **A leave-on brightening product** that stays on your skin for hours: [kojic acid](/blog/best-kojic-acid-products-pigmentation-india/), [alpha arbutin](/blog/best-alpha-arbutin-serums-dark-spots-melasma-india/), niacinamide or [tranexamic acid](/blog/best-tranexamic-acid-serums-stubborn-pigmentation-india/).
 - **A gentle de-tan face wash** for daily use: see [best de-tan face washes](/blog/best-de-tan-brightening-face-washes-india/).
 - **For your body**, see [best de-tan body washes and scrubs](/blog/best-de-tan-body-washes-scrubs-india/).
+- **Buying for a salon or parlour?** See [Amazon Business for salons and skin clinics](/blog/amazon-business-for-salons-skin-clinics-india/) for GST invoices on bulk orders.
 
 ---
 
