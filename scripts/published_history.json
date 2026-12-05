@@ -24,6 +24,7 @@
     "dermaco-5-caffeine-serum",
     "dermaco-acne-patch",
     "dermaco-hyaluronic-spf50",
+    "dermatouch-kojic-acid-cream",
     "dotkey-barrier-repair-lip-balm-spf50",
     "dotkey-lip-mask",
     "dotkey-rice-ceramide-cream",
@@ -120,6 +121,7 @@
     "best-tinted-lip-balms-spf-daily-college-office",
     "best-tinted-sunscreens-indian-skin-tones",
     "best-tranexamic-acid-serums-stubborn-pigmentation-india",
+    "best-under-eye-creams-dark-circles",
     "best-under-eye-serums-metal-roller-applicator",
     "best-vitamin-c-for-beginners-sensitive-skin",
     "best-vitamin-c-serums-for-indian-skin",
@@ -143,26 +145,6 @@
     "winter-smog-pollution-skincare-routine-delhi-ncr-india"
   ],
   "history": [
-    {
-      "id": "dotkey-watermelon-spf50",
-      "type": "product",
-      "title": "Watermelon Hyaluronic Cooling Sunscreen",
-      "date": "2026-09-23T09:24:26.165162+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-alcohol-free-toners-under-400-india",
-      "type": "blog",
-      "title": "Top Alcohol-Free Toners Under \u20b9400 for Daily pH Balancing",
-      "date": "2026-09-23T09:24:27.301402+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "cosrx-ahabha-toner",
       "type": "product",
@@ -1138,6 +1120,26 @@
       "type": "blog",
       "title": "India's Most Popular Lip Balms Compared: NIVEA, Vaseline, Lakm\u00e9 & Laneige",
       "date": "2026-12-04T05:24:58.497888+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "dermatouch-kojic-acid-cream",
+      "type": "product",
+      "title": "Kojic Acid 2% Brightening Cream",
+      "date": "2026-12-05T13:33:11.734511+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-under-eye-creams-dark-circles",
+      "type": "blog",
+      "title": "Best Under-Eye Creams for Dark Circles & Puffiness in India (2026)",
+      "date": "2026-12-05T13:33:13.150786+00:00",
       "channels": [
         "twitter",
         "instagram"
