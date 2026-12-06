@@ -70,7 +70,8 @@
     "vaseline-daily-brightening-lotion",
     "vaseline-deep-moisture-lotion",
     "wishcare-body-sunscreen-spf50",
-    "wishcare-c16-vitc-serum"
+    "wishcare-c16-vitc-serum",
+    "wishcare-tinted-lip-balm-spf50"
   ],
   "published_blogs": [
     "avocado-cream-benefits",
@@ -127,6 +128,7 @@
     "best-vitamin-c-serums-for-indian-skin",
     "best-vitamin-c-under-eye-creams-brightening",
     "complete-body-skincare-routine-indian-monsoon",
+    "do-kojic-acid-soaps-work-seoulskin-vs-kozicare",
     "how-to-fix-hair-oil-acne-forehead-temples-india",
     "how-to-heal-skin-barrier-after-salon-bleach-facial-burns",
     "how-to-lighten-dark-knuckles-finger-hyperpigmentation-india",
@@ -145,26 +147,6 @@
     "winter-smog-pollution-skincare-routine-delhi-ncr-india"
   ],
   "history": [
-    {
-      "id": "cosrx-ahabha-toner",
-      "type": "product",
-      "title": "AHA/BHA Clarifying Treatment Toner",
-      "date": "2026-09-24T09:24:25.079890+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-lactic-acid-lotions-rough-elbows-knees-india",
-      "type": "blog",
-      "title": "Best Lactic Acid Body Lotions for Rough Elbows, Knees & Dry Skin",
-      "date": "2026-09-24T09:24:26.309829+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "plum-vitc-mandarin",
       "type": "product",
@@ -1140,6 +1122,26 @@
       "type": "blog",
       "title": "Best Under-Eye Creams for Dark Circles & Puffiness in India (2026)",
       "date": "2026-12-05T13:33:13.150786+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "wishcare-tinted-lip-balm-spf50",
+      "type": "product",
+      "title": "Tinted Lip Balm SPF 50",
+      "date": "2026-12-06T13:46:38.343161+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "do-kojic-acid-soaps-work-seoulskin-vs-kozicare",
+      "type": "blog",
+      "title": "Do Kojic Acid Soaps Work? Seoulskin vs Kozicare, Good or Bad (2026)",
+      "date": "2026-12-06T13:46:39.581682+00:00",
       "channels": [
         "twitter",
         "instagram"
