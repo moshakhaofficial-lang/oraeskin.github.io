@@ -63,13 +63,39 @@ try:
 except Exception:
     SSL_CONTEXT = ssl._create_unverified_context()
 
+# 3-4 specific hashtags per post: Instagram now caps posts at 5 and favours relevant tags.
 HASHTAG_SETS = {
-    'general': '#IndianSkincare #SkincareRoutineIndia #OraeSkin #SkincareIndia #AffordableSkincareIndia #IndianBeautyBlogger',
-    'sunscreens': '#IndianSunscreen #NoWhiteCast #SunscreenAlways #OilySkinSunscreen #SunscreenIndia #SPF50',
-    'serums': '#NiacinamideIndia #VitaminCSerum #SalicylicAcid #AcneProneSkinIndia #DarkSpotsIndia #Hyperpigmentation',
-    'acne': '#AcnePatch #PimpleEmergency #SalicylicAcidIndia #FungalAcneSafe #CloggedPores #ClearSkinIndia',
-    'anti-aging': '#RetinolIndia #BeginnerRetinol #GranactiveRetinoid #AntiAgingRoutine #HealthySkinBarrier'
+    'general': '#IndianSkincare #SkincareIndia #SkincareTips',
+    'sunscreens': '#SunscreenIndia #NoWhiteCast #SPF50 #IndianSkincare',
+    'serums': '#SerumIndia #DarkSpots #Niacinamide #IndianSkincare',
+    'anti-aging': '#RetinolIndia #AntiAgingSkincare #IndianSkincare',
+    'cleansers': '#FaceWashIndia #OilySkinCare #IndianSkincare',
+    'moisturizers': '#MoisturizerIndia #SkinBarrier #IndianSkincare',
+    'body-care': '#BodyCareIndia #BodyLotion #IndianSkincare',
+    'eye-care': '#DarkCircles #UnderEyeCare #IndianSkincare',
+    'lip-care': '#LipCare #LipBalm #IndianSkincare',
+    'spot-treatments': '#AcneCare #PimplePatch #IndianSkincare',
+    'toners': '#ExfoliatingToner #SalicylicAcid #IndianSkincare',
+    'tan': '#TanRemoval #DeTan #IndianSkincare',
+    'hair-tools': '#HairStyling #HairStraightener #HairDryer',
+    'tools': '#SkincareTools #IndianSkincare',
 }
+
+# Blog categories are free text; map them to a hashtag set by keyword.
+BLOG_TAG_RULES = [
+    ('hair', 'hair-tools'), ('sun', 'sunscreens'), ('tan', 'tan'), ('acne', 'spot-treatments'),
+    ('spot', 'spot-treatments'), ('retin', 'anti-aging'), ('aging', 'anti-aging'), ('eye', 'eye-care'),
+    ('lip', 'lip-care'), ('body', 'body-care'), ('toner', 'toners'), ('exfol', 'toners'),
+    ('cleans', 'cleansers'), ('moistur', 'moisturizers'), ('barrier', 'moisturizers'),
+    ('hydrat', 'moisturizers'), ('serum', 'serums'), ('pigment', 'serums'), ('tool', 'tools'),
+]
+
+def blog_hashtags(category):
+    c = category.lower()
+    for kw, key in BLOG_TAG_RULES:
+        if kw in c:
+            return HASHTAG_SETS[key]
+    return HASHTAG_SETS['general']
 
 # ==============================================================================
 # HISTORY & DEDUPLICATION ENGINE
@@ -183,22 +209,16 @@ def generate_product_post(p):
     full_image_url = site_url + p['image']
     review_link = f"{site_url}/reviews/{p['id']}/"
     
-    caption = f"""✨ PRODUCT SPOTLIGHT: {p['name']}
-🏆 Badge: {p['badge']}
+    how = ('We compare specs, safety features and ratings so you don\'t have to'
+           if p['category'] in ('hair-tools', 'tools') else 'We read the full ingredient list so you don\'t have to')
+    caption = f"""{p['name']} by {p['brand']}: worth buying? 🤔
 
-Ingredient-checked for Indian skin & humid weather 🇮🇳
-
-🔍 Why we rate it on OraeSkin:
-• {p['summary']}
-
-💡 Verdict:
 {p['verdict']}
 
-🔗 Full ingredient breakdown & Amazon India link:
-👉 Check the link in bio or visit: oraeskin.in/reviews/{p['id']}/
+{how} 🇮🇳
+👉 Full review (link in bio): oraeskin.in/reviews/{p['id']}/
 
----
-{HASHTAG_SETS['general']} {cat_tag}
+{cat_tag}
 """
     return {
         'id': p['id'],
@@ -214,17 +234,13 @@ def generate_blog_post(b):
     full_image_url = site_url + b['image']
     blog_link = f"{site_url}/blog/{b['slug']}/"
     
-    caption = f"""📖 SKINCARE GUIDE: {b['title']}
+    caption = f"""📖 {b['title']}
 
 {b['description']}
 
-✨ Ingredient-checked for Indian skin & weather 🇮🇳
+👉 Full guide (link in bio): oraeskin.in/blog/{b['slug']}/
 
-🔗 Read the full guide on OraeSkin:
-👉 Check the link in bio or visit: oraeskin.in/blog/{b['slug']}/
-
----
-{HASHTAG_SETS['general']}
+{blog_hashtags(b['category'])}
 """
     return {
         'id': b['slug'],
@@ -354,7 +370,7 @@ def post_to_buffer(token, channel, post_data, mode='addToQueue'):
     elif service == 'facebook':
         # Buffer requires metadata.facebook.type. Facebook links are clickable,
         # so swap Instagram's "link in bio" line for the full URL.
-        post_input['text'] = re.sub(r'👉 Check the link in bio or visit: \S+', f'👉 {link}', caption)
+        post_input['text'] = re.sub(r'👉 Full (review|guide) \(link in bio\): \S+', lambda m: f'👉 Full {m.group(1)}: {link}', caption)
         post_input['metadata'] = {'facebook': {'type': 'post'}}
     elif service == 'pinterest':
         boards = get_pinterest_boards(token, channel['id'])
