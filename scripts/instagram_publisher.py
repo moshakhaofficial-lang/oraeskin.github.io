@@ -31,6 +31,10 @@ Usage:
   python3 scripts/instagram_publisher.py --buffer <product_id> --channel instagram
   python3 scripts/instagram_publisher.py --buffer <product_id> --channel twitter
 
+  # Build a Reel for the next product without one and queue it to Instagram + Facebook
+  python3 scripts/instagram_publisher.py --buffer-reel-random
+  python3 scripts/instagram_publisher.py --buffer-reel <product_id> [--channel instagram]
+
   # Lists
   python3 scripts/instagram_publisher.py --list
   python3 scripts/instagram_publisher.py --list-blogs
@@ -109,17 +113,19 @@ def load_history():
                 return {
                     'published_products': set(data.get('published_products', [])),
                     'published_blogs': set(data.get('published_blogs', [])),
+                    'published_reels': set(data.get('published_reels', [])),
                     'history': data.get('history', [])
                 }
         except Exception as e:
             print(f"⚠️ Could not load history file: {e}. Starting fresh.")
-    return {'published_products': set(), 'published_blogs': set(), 'history': []}
+    return {'published_products': set(), 'published_blogs': set(), 'published_reels': set(), 'history': []}
 
 def save_history(history_data):
     try:
         serializable = {
             'published_products': sorted(list(history_data['published_products'])),
             'published_blogs': sorted(list(history_data['published_blogs'])),
+            'published_reels': sorted(list(history_data.get('published_reels', set()))),
             'history': history_data['history'][-100:] # Keep last 100 entries
         }
         with open(HISTORY_FILE, 'w', encoding='utf-8') as f:
@@ -407,6 +413,72 @@ def post_to_buffer(token, channel, post_data, mode='addToQueue'):
     return buffer_graphql_query(token, mutation, variables)
 
 # ==============================================================================
+# REELS: build a video with make_reel.py, upload it to Buffer, queue as a Reel
+# ==============================================================================
+
+REEL_SERVICES = ('instagram', 'facebook')
+
+def reel_ready_products(products):
+    # Reels need a local product photo and the review fields the slides use
+    return [p for p in products if p['image'] and os.path.exists('public' + p['image'])]
+
+def get_next_unposted_reel(products, history_data):
+    pool = reel_ready_products(products)
+    available = [p for p in pool if p['id'] not in history_data['published_reels']]
+    if not available:
+        print("🔄 Every product has had a Reel. Starting a new cycle...")
+        history_data['published_reels'] = set()
+        available = pool
+    return random.choice(available)
+
+def upload_to_buffer(token, path, organization_id):
+    """Upload a local file to Buffer in one tus request; returns the asset id."""
+    import base64
+    clean_token = "".join(str(token).split()).strip("'\"")
+    b64 = lambda v: base64.b64encode(v.encode()).decode()
+    with open(path, 'rb') as f:
+        data = f.read()
+    req = urllib.request.Request('https://uploads.buffer.com/uploads', data=data, method='POST', headers={
+        'Authorization': f'Bearer {clean_token}',
+        'Tus-Resumable': '1.0.0',
+        'Content-Type': 'application/offset+octet-stream',
+        'Upload-Length': str(len(data)),
+        'Upload-Metadata': f"filename {b64(os.path.basename(path))},organizationId {b64(organization_id)}",
+        'User-Agent': 'OraeSkin-Publisher/1.0',
+    })
+    try:
+        with urllib.request.urlopen(req, context=SSL_CONTEXT, timeout=180) as resp:
+            asset = json.loads(resp.read().decode())
+    except urllib.error.HTTPError as e:
+        print(f"❌ Buffer upload error ({e.code}): {e.read().decode()[:500]}")
+        return None
+    if asset.get('status') != 'ready':
+        print(f"⚠️ Uploaded asset status is '{asset.get('status')}', not ready yet.")
+    return asset.get('id')
+
+def post_reel_to_buffer(token, channel, post_data, asset_id, mode='addToQueue'):
+    service = channel.get('service')
+    text = post_data['caption']
+    if service == 'instagram':
+        metadata = {'instagram': {'type': 'reel', 'shouldShareToFeed': True}}
+    else:
+        text = re.sub(r'👉 Full (review|guide) \(link in bio\): \S+', lambda m: f'👉 Full {m.group(1)}: {post_data["link"]}', text)
+        metadata = {'facebook': {'type': 'reel'}}
+    mutation = """
+    mutation CreatePost($input: CreatePostInput!) {
+      createPost(input: $input) {
+        ... on PostActionSuccess { post { id status } }
+        ... on MutationError { message }
+      }
+    }
+    """
+    return buffer_graphql_query(token, mutation, {'input': {
+        'channelId': channel['id'], 'schedulingType': 'automatic', 'mode': mode, 'text': text,
+        'assets': [{'video': {'id': asset_id, 'metadata': {'thumbnailOffset': 500}}}],
+        'metadata': metadata,
+    }})
+
+# ==============================================================================
 # CLI HANDLER
 # ==============================================================================
 
@@ -460,6 +532,67 @@ if __name__ == '__main__':
             print(f"Connected Buffer Channels ({len(channels)}):")
             for ch in channels:
                 print(f"  • ID: {ch['id']:35} | Service: {ch.get('service','unknown'):12} | Name: {ch.get('name','')}")
+
+    elif sys.argv[1] in ['--buffer-reel', '--buffer-reel-random']:
+        if not buffer_key:
+            print('❌ Error: BUFFER_API_KEY environment variable is not set')
+            sys.exit(1)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import tempfile
+        import make_reel
+
+        if sys.argv[1] == '--buffer-reel-random':
+            p_match = get_next_unposted_reel(products, history_data)
+        else:
+            pid = sys.argv[2] if len(sys.argv) > 2 else ''
+            p_match = next((p for p in products if p['id'] == pid), None)
+            if not p_match:
+                print(f"Product '{pid}' not found.")
+                sys.exit(1)
+
+        channels = [c for c in get_buffer_channels(buffer_key) if c.get('service') in REEL_SERVICES]
+        if '--channel' in sys.argv:
+            want = sys.argv[sys.argv.index('--channel') + 1].lower()
+            channels = [c for c in channels if c.get('service') == want]
+        if not channels:
+            print('❌ No Instagram or Facebook channel found in Buffer.')
+            sys.exit(1)
+
+        post = generate_product_post(p_match)
+        print(f"🎬 Building Reel for '{post['title']}'...")
+        successful_channels = []
+        with tempfile.TemporaryDirectory() as tmp:
+            video = os.path.join(tmp, f"{p_match['id']}-reel.mp4")
+            make_reel.build(p_match['id'], video)
+            assets = {}
+            for ch in channels:
+                org = ch['organizationId']
+                if org not in assets:
+                    print('  ⬆️ Uploading video to Buffer...')
+                    assets[org] = upload_to_buffer(buffer_key, video, org)
+                if not assets[org]:
+                    continue
+                print(f"  → Queuing Reel to {ch.get('service','').capitalize()} ({ch.get('name','')})...")
+                res = post_reel_to_buffer(buffer_key, ch, post, assets[org])
+                if res and 'data' in res and (res['data'].get('createPost') or {}).get('post'):
+                    info = res['data']['createPost']['post']
+                    print(f"    ✅ Success! (ID: {info['id']}, Status: {info['status']})")
+                    successful_channels.append(ch.get('service'))
+                else:
+                    err = res and ((res.get('data') or {}).get('createPost') or {}).get('message') or (res or {}).get('errors')
+                    print(f"    ⚠️ Notice: {err}")
+
+        if successful_channels:
+            history_data['published_reels'].add(p_match['id'])
+            history_data['history'].append({
+                'id': p_match['id'], 'type': 'reel', 'title': post['title'],
+                'date': datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                'channels': successful_channels,
+            })
+            save_history(history_data)
+            print(f"💾 Updated publishing history: Reel for '{p_match['id']}' recorded.")
+        else:
+            sys.exit(1)
 
     elif sys.argv[1] in ['--buffer', '--buffer-now', '--buffer-random', '--buffer-blog', '--buffer-random-blog']:
         if not buffer_key:

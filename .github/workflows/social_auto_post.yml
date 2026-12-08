@@ -2,6 +2,11 @@ name: Auto Post to Instagram & Social via Buffer
 
 on:
   workflow_dispatch: # Allows manual 1-click trigger from GitHub Actions tab
+    inputs:
+      reel_only:
+        description: 'Only queue a Reel (skip the photo posts)'
+        type: boolean
+        default: false
   schedule:
     - cron: '30 4 * * *' # Every day at 10:00 AM IST (04:30 UTC)
 
@@ -20,8 +25,15 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Set up Node (reads product data for Reels)
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
       - name: Install dependencies
-        run: pip install certifi
+        run: |
+          pip install certifi pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
 
       - name: Queue Daily Product Spotlight & Blog Guide to Buffer
         env:
@@ -35,8 +47,12 @@ jobs:
           # Strip any accidental newlines, spaces, or quotes
           CLEAN_KEY=$(echo "$BUFFER_API_KEY" | tr -d '[:space:]' | tr -d '"' | tr -d "'")
           export BUFFER_API_KEY="$CLEAN_KEY"
-          python3 scripts/instagram_publisher.py --buffer-random
-          python3 scripts/instagram_publisher.py --buffer-random-blog
+          if [ "${{ inputs.reel_only }}" != "true" ]; then
+            python3 scripts/instagram_publisher.py --buffer-random
+            python3 scripts/instagram_publisher.py --buffer-random-blog
+          fi
+          # Daily Reel to Instagram + Facebook. A failure here shouldn't block the history commit.
+          python3 scripts/instagram_publisher.py --buffer-reel-random || echo "⚠️ Reel step failed; photo posts were still queued."
 
       - name: Commit and save updated publishing history
         run: |
