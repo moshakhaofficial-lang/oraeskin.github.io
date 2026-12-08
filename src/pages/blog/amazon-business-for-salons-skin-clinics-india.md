@@ -13,7 +13,7 @@ Salons, beauty parlours and skin clinics buy a lot of skincare: de-tan packs, cl
 
 **Amazon Business** is Amazon India's free account for registered businesses. You shop the same Amazon.in catalogue, with features built for business buying.
 
-👉 **[Create a free Amazon Business account](https://business.amazon.in/?tag=oraeskin-21)**
+👉 **[Create a free Amazon Business account](https://business.amazon.in/?tag=oraeskin-21&linkCode=abp)**
 
 ---
 
@@ -68,7 +68,7 @@ These are products from our reviews that suit salon use: popular, consistent and
 
 ## How to Sign Up
 
-1. Go to **[Amazon Business](https://business.amazon.in/?tag=oraeskin-21)** and choose to register.
+1. Go to **[Amazon Business](https://business.amazon.in/?tag=oraeskin-21&linkCode=abp)** and choose to register.
 2. Enter your business name, address and GSTIN.
 3. Verify your details. Amazon may ask for documents.
 4. Start ordering. Add your team members if more than one person orders.
