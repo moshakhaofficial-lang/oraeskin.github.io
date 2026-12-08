@@ -152,17 +152,10 @@
     "when-should-you-start-using-retinol-in-india",
     "winter-smog-pollution-skincare-routine-delhi-ncr-india"
   ],
+  "published_reels": [
+    "cetaphil-moisturising-lotion"
+  ],
   "history": [
-    {
-      "id": "drsheths-ceramide-vitc-spf50",
-      "type": "product",
-      "title": "Ceramide & Vitamin C Sunscreen",
-      "date": "2026-09-28T11:05:36.969373+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-brightening-body-lotions-sun-tanned-arms",
       "type": "blog",
@@ -1152,6 +1145,16 @@
       "channels": [
         "facebook",
         "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "cetaphil-moisturising-lotion",
+      "type": "reel",
+      "title": "Moisturising Lotion",
+      "date": "2026-12-08T17:32:34.304783+00:00",
+      "channels": [
+        "facebook",
         "instagram"
       ]
     }
