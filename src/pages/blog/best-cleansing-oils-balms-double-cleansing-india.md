@@ -47,7 +47,7 @@ Kokum, sunflower and argan oils in a 90g balm that rinses clean. Good value.
 
 ---
 
-## 2. Dot & Key Strawberry Dew Cleansing Balm — *Best-Rated Balm*
+## 2. Dot & Key Strawberry Dew Cleansing Balm — *Our Top Pick Balm*
 
 A similar melt-to-oil balm with kokum and shea butter.
 

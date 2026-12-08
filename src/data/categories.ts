@@ -53,7 +53,7 @@ export const CATEGORIES: Category[] = [
         slug: 'moisturizers',
         name: 'Moisturizers & Barrier Creams',
         tagline: 'Ceramide-Rich, Oil-Free & Gel-Based Hydrators for All Seasons',
-        description: 'Whether combatting air-conditioned dehydration or soothing irritated skin from over-exfoliation, discover top-rated moisturizers that lock in water without suffocating pores.',
+        description: 'Whether combatting air-conditioned dehydration or soothing irritated skin from over-exfoliation, discover our top-scoring moisturizers that lock in water without suffocating pores.',
         icon: '💧',
         heroImage: '/images/products/dotkey-rice-cream.jpg',
         topActives: ['Ceramides NP/AP/EOP', 'Fermented Rice Water', 'Oat Extract', 'Cica (Centella)'],

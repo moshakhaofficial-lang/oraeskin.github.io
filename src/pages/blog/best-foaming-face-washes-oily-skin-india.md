@@ -7,7 +7,7 @@ updated: "2026-12-01"
 category: "Facial Cleansers"
 rating: 4.8
 keywords: "foaming face wash oily skin india, cerave foaming cleanser amazon, control skin grease"
-description: "Wash away heavy tropical grease and urban PM 2.5 pollution without rebound oiliness. Top-rated gentle foaming cleansers."
+description: "Wash away heavy tropical grease and urban PM 2.5 pollution without rebound oiliness. Gentle foaming cleansers we scored highest."
 topPickTitle: "CeraVe Foaming Facial Cleanser"
 topPickBrand: "CeraVe"
 topPickAsin: "B07C5SKVL7"

@@ -38,9 +38,9 @@ We compared four popular nose strips and scored each with our [review method](/h
 
 ---
 
-## 1. FURR Bamboo Charcoal Nose Strips — *Best Rated*
+## 1. FURR Bamboo Charcoal Nose Strips — *Our Top Pick*
 
-The best-rated strips here. The listing mentions charcoal, aloe, tea tree and witch hazel, though these extracts do little on a peel-off strip.
+Our top pick of the strips here. The listing mentions charcoal, aloe, tea tree and witch hazel, though these extracts do little on a peel-off strip.
 
 - **Pack**: 9 strips
 - **Price**: ₹189 (about ₹21 per strip)

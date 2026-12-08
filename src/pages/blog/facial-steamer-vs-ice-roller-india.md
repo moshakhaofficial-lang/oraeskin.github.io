@@ -53,7 +53,7 @@ A reusable gel mask with a strap. Chill it and lie back for 10 minutes to calm p
 - **Price**: ₹189
 - **Skip it if**: you expect it to lighten brown, pigmented dark circles.
 
-**Pros:** Hands-free, reusable and the best-rated cold tool here. **Cons:** The effect is temporary.
+**Pros:** Hands-free, reusable and the highest-scoring cold tool here. **Cons:** The effect is temporary.
 
 📖 **[Read our full BoldHealth Eye Gel Mask review](/reviews/boldhealth-cooling-eye-gel-mask/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0B4WTMRSS?tag=oraeskin-21)**
 

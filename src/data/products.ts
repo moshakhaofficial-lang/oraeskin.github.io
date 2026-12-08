@@ -6293,7 +6293,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B0CHJSL1KV",
         "amazonUrl": "https://www.amazon.in/dp/B0CHJSL1KV?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0CHJSL1KV?tag=oraeskin-21",
-        "badge": "Best Rated Cleansing Balm",
+        "badge": "Top Pick Cleansing Balm",
         "price": 429,
         "priceEst": "₹429",
         "currency": "₹",
@@ -20956,7 +20956,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B09MTB6PCB",
         "amazonUrl": "https://www.amazon.in/dp/B09MTB6PCB?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09MTB6PCB?tag=oraeskin-21",
-        "badge": "Best-Rated Nose Strips",
+        "badge": "Top Pick Nose Strips",
         "price": 189,
         "priceEst": "₹189",
         "currency": "₹",
@@ -21204,7 +21204,7 @@ export const PRODUCTS: SkincareProduct[] = [
                 "reason": "The vitamin C version, at about ₹10 a strip."
             },
             {
-                "label": "Best-Rated Strips",
+                "label": "Top Pick Strips",
                 "productId": "furr-charcoal-nose-strips",
                 "reason": "Charcoal strips in a 9-strip pack."
             }
@@ -21293,7 +21293,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "verdict": "The best value nose strip here.",
         "alternatives": [
             {
-                "label": "Best-Rated Strips",
+                "label": "Top Pick Strips",
                 "productId": "furr-charcoal-nose-strips",
                 "reason": "Charcoal strips in a 9-strip pack."
             },

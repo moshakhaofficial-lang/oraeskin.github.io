@@ -103,7 +103,7 @@ A glossy, sheer-tinted balm with shea and murumuru butters, from the brand of th
 
 ---
 
-**For daytime, step up to SPF 30+.** [Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/) is one of our top-rated lip products. Our [best SPF lip balms to prevent dark lips](/blog/best-spf-lip-balms-prevent-dark-lips-india/) guide covers SPF 50 options.
+**For daytime, step up to SPF 30+.** [Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/) is one of our top-scoring lip products. Our [best SPF lip balms to prevent dark lips](/blog/best-spf-lip-balms-prevent-dark-lips-india/) guide covers SPF 50 options.
 
 ---
 
