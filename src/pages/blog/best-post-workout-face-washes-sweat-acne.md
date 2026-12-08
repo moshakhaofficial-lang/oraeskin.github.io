@@ -11,7 +11,6 @@ description: "Prevent workout breakouts, unclog sweat-trapped sebum, and sanitiz
 topPickTitle: "Minimalist 2% Salicylic Acid Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B096PJMGPL"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹269"
 ---
 
@@ -86,3 +85,5 @@ No, fresh sweat is mostly water and minerals. Acne occurs when sweat mixes with 
 
 ### Can I just splash water on my face after gym?
 Splashing plain water removes surface salts, but it cannot dissolve lipophilic sebum and gym grime. A gentle cleanser is necessary.
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

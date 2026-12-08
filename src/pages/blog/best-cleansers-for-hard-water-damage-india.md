@@ -11,7 +11,6 @@ description: "Hard municipal tap water leaves mineral deposits that clog pores a
 topPickTitle: "Simple Kind to Skin Refreshing Facial Wash"
 topPickBrand: "Simple"
 topPickAsin: "B0FJMB2NZM"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹481"
 ---
 
@@ -86,3 +85,5 @@ Calcium and magnesium ions react with natural fatty acids in sebum to form insol
 
 ### Can a shower filter fix hard water for facial washing?
 Shower filters remove chlorine and sediment, but they cannot soften water or remove dissolved calcium without expensive ion-exchange water softeners. Chelating cleansers are the most practical solution.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

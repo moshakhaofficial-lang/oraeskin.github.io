@@ -11,7 +11,6 @@ description: "Did a neighbourhood salon facial or bleaching session leave your f
 topPickTitle: "Bioderma Atoderm Intensive Baume"
 topPickBrand: "Bioderma"
 topPickAsin: "B07SGC46XW"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹535"
 ---
 
@@ -86,3 +85,5 @@ If exposed to sunlight without protection, yes—chemical burns cause severe Pos
 
 ### Can I use aloe vera gel on a bleach burn?
 Pure aloe vera is soothing, but commercial packaged aloe gels often contain synthetic green dyes and perfumes that sting raw burns. A fragrance-free barrier balm like Bioderma Atoderm Baume is a gentler choice.
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

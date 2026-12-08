@@ -11,7 +11,6 @@ description: "Target individual blind pimples with targeted 2% BHA gels that pen
 topPickTitle: "Sebogel Salicylic Acid & Nicotinamide Blemish Gel"
 topPickBrand: "Sebogel"
 topPickAsin: "B00U7CRJ00"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹200"
 ---
 
@@ -27,7 +26,7 @@ When a pimple appears before an event, a targeted salicylic acid treatment can c
 | **[The Derma Co 2% Salicylic Acid Face Serum](/reviews/dermaco-salicylic-serum-2/)** | 2% Salicylic Acid (BHA) + Witch Hazel Extract | Blackheads, Active Pimples | ₹204 (10ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C61Q7DM7?tag=oraeskin-21) |
 | **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | ₹132 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -38,7 +37,7 @@ When a pimple appears before an event, a targeted salicylic acid treatment can c
 - **Key actives**: 2% Salicylic Acid, 6% Nicotinamide (Niacinamide), Allantoin
 - **Texture & finish**: Targeted Clear Gel — quick-drying film
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹200 for 30g (₹6.7/g) · 4.1★ from 5,300+ Amazon India ratings
+- **Price**: ₹200 for 30g (₹6.7/g)
 - **Skip it if**: you plan to slather it across the entire face like a regular moisturizer.
 
 **Pros:** High 6% Nicotinamide concentration quickly subdues inflammatory redness. **Cons:** Can cause localized flaking if applied too aggressively more than twice daily.
@@ -54,7 +53,7 @@ A 10ml 2% salicylic serum that works well dabbed onto individual spots.
 - **Key actives**: 2% Salicylic Acid (BHA), Witch Hazel Extract, Willow Bark Extract, Sodium Hyaluronate
 - **Texture & finish**: Watery Serum — light & matte
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹204 for 10ml (₹20.4/ml) · 4.1★ from 14,000+ Amazon India ratings
+- **Price**: ₹204 for 10ml (₹20.4/ml)
 - **Skip it if**: your skin stings easily (witch hazel can irritate), or you want a large bottle for full-face daily use.
 
 **Pros:** 2% salicylic acid with a transparent full ingredient list. **Cons:** Only 10ml — about ₹18 per ml, more than Minimalist's 30ml.
@@ -70,7 +69,7 @@ Hydrocolloid and salicylic acid patches to flatten spots overnight.
 - **Key actives**: Hydrocolloid, Salicylic Acid
 - **Texture & finish**: Thin Hydrocolloid Patch — discreet
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹132 for 36 Patches · 4.1★ from 2,500+ Amazon India ratings
+- **Price**: ₹132 for 36 Patches
 - **Skip it if**: you're treating deep cysts with no visible head — patches can't reach them.
 
 **Pros:** Under ₹4 per patch — excellent value. **Cons:** Works on surface whiteheads, not deep or blind pimples.
@@ -86,5 +85,3 @@ Hydrocolloid and salicylic acid patches to flatten spots overnight.
 ### Are any of these fragrance-free?
 [Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/), [The Derma Co 2% Salicylic Acid Face Serum](/reviews/dermaco-salicylic-serum-2/) and [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[The Derma Co 2% Salicylic Acid Face Serum](/reviews/dermaco-salicylic-serum-2/) has the most ratings of these picks, with 14,000+ at 4.1★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

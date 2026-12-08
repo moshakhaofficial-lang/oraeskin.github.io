@@ -11,7 +11,6 @@ description: "Speed up cellular turnover immediately after a blemish flattens. K
 topPickTitle: "Minimalist 2% Alpha Arbutin Face Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08GGDRRQ8"
-topPickRating: "4 ★"
 topPickPrice: "~₹481"
 ---
 
@@ -30,7 +29,7 @@ These are the dark-spot serums on Amazon India we rate most highly.
 | **[Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/)** | 10% Ethyl Ascorbic Acid + 1% Centella Asiatica Extract | Dark Spots, Dullness | ₹575 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21) |
 | **[The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/)** | 10% Niacinamide + Zinc PCA | Pore Texture, Acne Redness | ₹499 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TQGMWT1?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -41,7 +40,7 @@ These are the dark-spot serums on Amazon India we rate most highly.
 - **Key actives**: 2% Alpha Arbutin, 1% Hyaluronic Acid, Hydroxyphenoxy Propionic Acid (HPA)
 - **Texture & finish**: Featherlight Serum — bare-skin hydrated
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹481 for 30ml (₹16.0/ml) · 4★ from 18,000+ Amazon India ratings
+- **Price**: ₹481 for 30ml (₹16.0/ml)
 - **Skip it if**: you are looking for active exfoliation or pore unclogging (use Salicylic Acid instead).
 
 **Pros:** One of the safest, most effective dark spot ingredients for melanin-rich skin. **Cons:** Requires strict daily sunscreen use to prevent UV from reversing fading progress.
@@ -57,7 +56,7 @@ These are the dark-spot serums on Amazon India we rate most highly.
 - **Key actives**: 10% Pure Niacinamide (Vitamin B3), 1% Zinc PCA, EUGROL G
 - **Texture & finish**: Water Gel Fluid — non-sticky clean
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹479 for 30ml (₹16.0/ml) · 4.2★ from 27,000+ Amazon India ratings
+- **Price**: ₹479 for 30ml (₹16.0/ml)
 - **Skip it if**: your skin experiences temporary flushing from high-strength Vitamin B3 (start with 5% if sensitive).
 
 **Pros:** Helps reduce oiliness without drying the skin. **Cons:** 10% active concentration can cause mild flushing on ultra-dry, irritated skin.
@@ -73,7 +72,7 @@ A gentle 10% vitamin C derivative under sunscreen.
 - **Key actives**: 10% Ethyl Ascorbic Acid, 1% Centella Asiatica Extract, Polyhydroxy Acid (PHA)
 - **Texture & finish**: Silky Water Fluid — fast-absorbing satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹575 for 30ml (₹19.2/ml) · 4.1★ from 25,000+ Amazon India ratings
+- **Price**: ₹575 for 30ml (₹19.2/ml)
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
 **Pros:** 86% pure Vitamin C content in a thermally stable, non-oxidizing molecule. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
@@ -89,7 +88,7 @@ A gentle 10% vitamin C derivative under sunscreen.
 - **Key actives**: 10% Niacinamide, Zinc PCA, Centella Asiatica
 - **Texture & finish**: Fluid Gel — smooth matte
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹499 for 30ml (₹16.6/ml) · 4.1★ from 17,000+ Amazon India ratings
+- **Price**: ₹499 for 30ml (₹16.6/ml)
 - **Skip it if**: you are allergic to Vitamin B3 complexes.
 
 **Pros:** Centella Asiatica calms irritation while Niacinamide balances sebum. **Cons:** Dropper can occasionally dispense too much product due to fluid viscosity.
@@ -115,5 +114,3 @@ A gentle 10% vitamin C derivative under sunscreen.
 ### Which suits oily or acne-prone skin?
 [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) and [The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/) are the picks here that suit oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) has the most ratings of these picks, with 27,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

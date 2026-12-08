@@ -11,7 +11,6 @@ description: "Dealing with clusters of tiny, intensely itchy, uniform bumps on y
 topPickTitle: "Minimalist 2% Salicylic Acid Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B096PJMGPL"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹269"
 ---
 
@@ -60,7 +59,6 @@ Fungal acne is not acne vulgaris at all—it is an opportunistic infection of th
 
 ### Minimalist 2% Salicylic Acid Face Wash
 - **Amazon Price**: ~₹299
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Face Wash on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21)
 
 Salicylic acid possesses proven keratolytic and anti-fungal properties. It penetrates the sebaceous gland where Malassezia yeast burrows, exfoliating dead keratinocytes and preventing yeast from colonizing the pore.
@@ -77,7 +75,6 @@ Salicylic acid possesses proven keratolytic and anti-fungal properties. It penet
 
 ### Minimalist Vitamin B5 10% Moisturizer
 - **Amazon Price**: ~₹349
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 Finding a 100% fungal acne-safe moisturizer in India is notoriously difficult. This water-gel formula contains zero oils, fatty acids, or esters, providing essential barrier panthenol without feeding the fungal infection.
@@ -94,7 +91,6 @@ Finding a 100% fungal acne-safe moisturizer in India is notoriously difficult. T
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
 - **Amazon Price**: ~₹240
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 A trusted dermatological spot treatment that pacifies angry, itchy fungal eruptions. Nicotinamide at 6% brings down the inflammatory reaction while 2% BHA clears trapped sebum plugs.
@@ -128,3 +124,5 @@ No! Vegetable oils (including rosehip, argan, almond, and especially coconut oil
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

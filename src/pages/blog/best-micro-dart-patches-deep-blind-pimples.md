@@ -11,7 +11,6 @@ description: "How microneedle pimple patches differ from regular hydrocolloid pa
 topPickTitle: "Conscious Chemist Self-Dissolving Microneedle Acne Patches"
 topPickBrand: "Conscious Chemist"
 topPickAsin: "B0F2277MT8"
-topPickRating: "3.9 ★"
 topPickPrice: "~₹297"
 ---
 
@@ -37,7 +36,7 @@ The evidence is still mostly from brand testing and small studies, so treat them
 | **[Avarelle Clear Cover Patch with Tea Tree](/reviews/avarelle-clear-cover-patch/)** | Hydrocolloid + Tea Tree Oil | Surface Pimples, Picking | ₹689 (40 patches) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B075QNC39Q?tag=oraeskin-21) |
 | **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | ₹132 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -48,7 +47,7 @@ Dissolving microneedles with 2% salicylic acid, azelaic acid and niacinamide, wi
 - **Key actives**: Salicylic Acid (2%), Azelaic Acid, Niacinamide, Gluconolactone, Bisabolol
 - **Texture & finish**: Patch with Dissolving Microneedles — clear
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹297 for 8 patches · 3.9★ from 420+ Amazon India ratings
+- **Price**: ₹297 for 8 patches
 - **Skip it if**: the pimple is already open or oozing; use a plain hydrocolloid patch instead.
 
 **Pros:** Salicylic acid, azelaic acid and niacinamide. **Cons:** About ₹37 a patch.
@@ -64,7 +63,7 @@ Micro-tip patches with willow bark and glycolic acid, 24 per pack.
 - **Key actives**: Hydrocolloid, Micro-Tip Actives (Willow Bark, Glycolic Acid), Niacinamide
 - **Texture & finish**: Clear Hydrocolloid Patch with Micro-Tips — clear matte, blends in
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹479 for 24 Patches · 4★ from 400+ Amazon India ratings
+- **Price**: ₹479 for 24 Patches
 - **Skip it if**: you react to the preservatives methylisothiazolinone or DMDM hydantoin, or you're treating deep cysts that need a dermatologist.
 
 **Pros:** Hydrocolloid absorbs oil and pus and stops you picking. **Cons:** Around ₹20 per patch — plain hydrocolloid patches cost a fraction of that.
@@ -75,15 +74,15 @@ Micro-tip patches with willow bark and glycolic acid, 24 per pack.
 
 ## 3. Avarelle Clear Cover Patch with Tea Tree — *Best Once It Comes to a Head*
 
-A hydrocolloid patch with tea tree for surface pimples, rated by 70,000+ buyers.
+A hydrocolloid patch with tea tree for surface pimples.
 
 - **Key actives**: Hydrocolloid, Tea Tree Oil, Calendula Oil
 - **Texture & finish**: Thin Patch — clear
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹689 for 40 patches · 4.2★ from 70,000+ Amazon India ratings
+- **Price**: ₹689 for 40 patches
 - **Skip it if**: your pimple is deep with no white head; a plain patch will not reach it.
 
-**Pros:** 70,000+ ratings. **Cons:** About ₹20 a patch.
+**Pros:** Thin, clear patch with tea tree and calendula. **Cons:** About ₹20 a patch.
 
 📖 **[Read our full Avarelle Clear Cover Patch with Tea Tree review](/reviews/avarelle-clear-cover-patch/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B075QNC39Q?tag=oraeskin-21)**
 
@@ -96,7 +95,7 @@ Hydrocolloid and salicylic acid patches at about ₹3 each.
 - **Key actives**: Hydrocolloid, Salicylic Acid
 - **Texture & finish**: Thin Hydrocolloid Patch — discreet
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹132 for 36 Patches · 4.1★ from 2,500+ Amazon India ratings
+- **Price**: ₹132 for 36 Patches
 - **Skip it if**: you're treating deep cysts with no visible head — patches can't reach them.
 
 **Pros:** Under ₹4 per patch — excellent value. **Cons:** Works on surface whiteheads, not deep or blind pimples.
@@ -112,5 +111,3 @@ Hydrocolloid and salicylic acid patches at about ₹3 each.
 ### Are any of these fragrance-free?
 [The Derma Co Micro-Tip Salicylic Acid Pimple Patches](/reviews/dermaco-acne-patch/) and [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) are fragrance-free. [Avarelle Clear Cover Patch with Tea Tree](/reviews/avarelle-clear-cover-patch/) contains essential oils, which can also irritate. The listing for Conscious Chemist Self-Dissolving Microneedle Acne Patches does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[Avarelle Clear Cover Patch with Tea Tree](/reviews/avarelle-clear-cover-patch/) has the most ratings of these picks, with 70,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

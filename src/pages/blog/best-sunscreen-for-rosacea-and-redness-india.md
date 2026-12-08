@@ -11,7 +11,6 @@ description: "Calm facial flushing, prevent heat-induced capillary dilation, and
 topPickTitle: "Dr. Sheth's Ceramide & Vitamin C Sunscreen"
 topPickBrand: "Dr. Sheth's"
 topPickAsin: "B0DVB9CGDS"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹409"
 ---
 
@@ -86,3 +85,5 @@ Heat stimulates the sympathetic nervous system, dilating superficial facial capi
 
 ### Can chemical sunscreens trigger rosacea?
 Old-school chemical filters (like Oxybenzone) convert UV light into heat, which can exacerbate flushing. Modern hybrid sunscreens formulated with ceramides are far gentler.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

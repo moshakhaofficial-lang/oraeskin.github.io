@@ -11,7 +11,6 @@ description: "Too exhausted for a full bathroom skincare routine? Discover micel
 topPickTitle: "Garnier Micellar Cleansing Water (Hydrating & Soothing)"
 topPickBrand: "Garnier"
 topPickAsin: "B071CDDG3H"
-topPickRating: "4.4 ★"
 topPickPrice: "~₹307"
 ---
 
@@ -28,7 +27,7 @@ These are the micellar waters on Amazon India we rate most highly.
 | **[Garnier Micellar Cleansing Water (Hydrating & Soothing)](/reviews/garnier-micellar-water/)** | Micelles (Mild Surfactants) + Glycerin | Makeup Removal, Lazy Cleansing | ₹307 (400ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B071CDDG3H?tag=oraeskin-21) |
 | **[Bioderma Sensibio H2O Micellar Water](/reviews/bioderma-sensibio-h2o/)** | Micelles (PEG-6 Caprylic/Capric Glycerides) + Cucumber Extract | Makeup Removal, Sensitive Skin | ₹1,182 (500ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B002XZLAWM?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -39,7 +38,7 @@ These are the micellar waters on Amazon India we rate most highly.
 - **Key actives**: Micelles (Mild Surfactants), Glycerin
 - **Texture & finish**: Water — no residue
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹307 for 400ml (₹0.8/ml) · 4.4★ from 34,000+ Amazon India ratings
+- **Price**: ₹307 for 400ml (₹0.8/ml)
 - **Skip it if**: you wear heavy waterproof makeup — use a balm or the waterproof version instead.
 
 **Pros:** Exceptional value — 400ml under ₹300. **Cons:** Struggles with waterproof makeup.
@@ -55,7 +54,7 @@ The original, fragrance-free micellar water. Very gentle around the eyes.
 - **Key actives**: Micelles (PEG-6 Caprylic/Capric Glycerides), Cucumber Extract, Fructooligosaccharides
 - **Texture & finish**: Water — no residue
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,182 for 500ml (₹2.4/ml) · 4.4★ from 47,000+ Amazon India ratings
+- **Price**: ₹1,182 for 500ml (₹2.4/ml)
 - **Skip it if**: you're on a tight budget — Garnier does a similar job for much less.
 
 **Pros:** Fragrance-free, short ingredient list. **Cons:** About four times the price per ml of Garnier.
@@ -71,5 +70,3 @@ The original, fragrance-free micellar water. Very gentle around the eyes.
 ### Are any of these fragrance-free?
 [Garnier Micellar Cleansing Water (Hydrating & Soothing)](/reviews/garnier-micellar-water/) and [Bioderma Sensibio H2O Micellar Water](/reviews/bioderma-sensibio-h2o/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[Garnier Micellar Cleansing Water (Hydrating & Soothing)](/reviews/garnier-micellar-water/) has the most ratings of these picks, with 34,000+ at 4.4★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

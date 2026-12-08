@@ -11,7 +11,6 @@ description: "Used OTC steroid or fairness creams (Betnovate, Panderm, Skinlite)
 topPickTitle: "Bioderma Atoderm Intensive Baume"
 topPickBrand: "Bioderma"
 topPickAsin: "B07SGC46XW"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹535"
 ---
 
@@ -61,7 +60,6 @@ Topical corticosteroids are potent prescription anti-inflammatory agents intende
 
 ### Bioderma Atoderm Intensive Baume
 - **Amazon Price**: ~₹790
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 The single most recommended dermatological balm for acute barrier crisis. Contains Palmitoylethanolamide (PEA) which targets cutaneous itch and burning receptors, alongside biolipids that reconstruct the damaged stratum corneum.
@@ -78,7 +76,6 @@ The single most recommended dermatological balm for acute barrier crisis. Contai
 
 ### Cetaphil Gentle Skin Hydrating Cleanser
 - **Amazon Price**: ~₹335
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Cetaphil Gentle Skin Hydrating Cleanser on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21)
 
 A gentle cleanser that cleans without stripping the skin's moisture barrier. Formulated with glycerin, niacinamide, and panthenol to respect fragile, steroid-compromised epidermis.
@@ -95,7 +92,6 @@ A gentle cleanser that cleans without stripping the skin's moisture barrier. For
 
 ### Dr. Sheth's Ceramide & Vitamin C Sunscreen
 - **Amazon Price**: ~₹499
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Dr. Sheth's Ceramide & Vitamin C Sunscreen on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21)
 
 Formulated specifically for sensitive Indian skin, this hybrid sunscreen incorporates 1% Ceramide Complex to reinforce the lipid barrier while shielding hyper-reactive, sun-intolerant steroid-damaged skin from UVA/UVB rays.

@@ -11,7 +11,6 @@ description: "Peptide eye creams and serums on Amazon India for firmer, smoother
 topPickTitle: "Minimalist Vitamin K + Retinal 0.1% Under Eye Cream"
 topPickBrand: "Minimalist"
 topPickAsin: "B0CHYR58VF"
-topPickRating: "4 ★"
 topPickPrice: "~₹449"
 ---
 
@@ -27,7 +26,7 @@ Peptides are small protein fragments used to support firmness and smoothness, an
 | **[Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/)** | Retinal (Liposomal) + Ginseng Root Extract | Fine Lines, Crow's Feet | ₹1,278 (30ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45LL4DD?tag=oraeskin-21) |
 | **[The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/)** | 5% Caffeine + 1% Hyaluronic Acid | Under-Eye Swelling, Eye Fatigue | ₹509 (15ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TTW5RJG?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -38,7 +37,7 @@ Two peptides (Palmitoyl Tripeptide-1 and Tetrapeptide-7) plus retinal, vitamin K
 - **Key actives**: Vitamin K, Retinal 0.1%, 3% Caffeine, Palmitoyl Tripeptide-1 & Tetrapeptide-7
 - **Texture & finish**: Lightweight Eye Cream — smooth, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹449 for 14g (₹32.1/g) · 4★ from 4,200+ Amazon India ratings
+- **Price**: ₹449 for 14g (₹32.1/g)
 - **Skip it if**: you are pregnant or breastfeeding (retinoids), or your under-eye skin is very sensitive or eczema-prone.
 
 **Pros:** Retinal (retinaldehyde) works faster than retinol on fine lines and texture. **Cons:** Retinoid can sting or flake on sensitive under-eye skin — start every other night.
@@ -54,7 +53,7 @@ Palmitoyl Tripeptide-5 with adenosine, ceramide and a low dose of retinal.
 - **Key actives**: Retinal (Liposomal), Ginseng Root Extract, Niacinamide, Adenosine
 - **Texture & finish**: Silky Serum-Cream — soft & hydrated, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,278 for 30ml (₹42.6/ml) · 4.1★ from 19,000+ Amazon India ratings
+- **Price**: ₹1,278 for 30ml (₹42.6/ml)
 - **Skip it if**: you are pregnant or breastfeeding (it contains retinal), or you want a fast, strong anti-ageing effect.
 
 **Pros:** Gentle, encapsulated retinal with a supportive base of ceramide NP, cholesterol and hyaluronate. **Cons:** Retinal is low in the ingredient list — results are gradual.
@@ -70,7 +69,7 @@ A caffeine serum with a retinol-peptide blend and a cooling roller.
 - **Key actives**: 5% Caffeine, 1% Hyaluronic Acid, Retinol Peptide Blend
 - **Texture & finish**: Fluid Gel — cooling fresh
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹509 for 15ml (₹33.9/ml) · 3.8★ from 1,100+ Amazon India ratings
+- **Price**: ₹509 for 15ml (₹33.9/ml)
 - **Skip it if**: you prefer using clean ring fingers or have broken skin around the eye.
 
 **Pros:** Metal roller-ball applicator provides immediate chilled depuffing benefits. **Cons:** 15ml volume runs out faster than standard 30ml dropper bottles.
@@ -99,5 +98,3 @@ Peptides are gentle and well tolerated, so they suit sensitive eyes and can be u
 ### Which suits oily or acne-prone skin?
 [The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/) is the pick here that suits oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/) has the most ratings of these picks, with 19,000+ at 4.1★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

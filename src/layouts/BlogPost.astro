@@ -37,8 +37,6 @@ const topPick = pickAsin && frontmatter.noindex !== true ? {
     brand: pickProduct?.brand || frontmatter.topPickBrand || '',
     title: pickProduct?.name || frontmatter.topPickTitle || '',
     image: pickProduct?.image,
-    rating: pickProduct?.amazonRating ?? (parseFloat(frontmatter.topPickRating) || undefined),
-    reviews: pickProduct?.amazonReviews,
     price: pickProduct?.priceEst || frontmatter.topPickPrice,
     priceChecked: pickProduct?.lastPriceChecked,
     score: pickProduct?.oraeSkinScore,
@@ -127,12 +125,6 @@ const displayDate = rawDate && !isNaN(new Date(rawDate).getTime())
                                 <span class="tp-brand">{topPick.brand}</span>
                                 <strong class="tp-title">{topPick.title}</strong>
                                 <div class="tp-meta">
-                                    {topPick.rating && (
-                                        <span class="tp-rating">
-                                            <span class="star-meter" style={`--rating: ${topPick.rating}`} aria-hidden="true"></span>
-                                            <span>{topPick.rating.toFixed(1)} on Amazon{topPick.reviews ? ` (${topPick.reviews})` : ''}</span>
-                                        </span>
-                                    )}
                                     {topPick.score && <span class="tp-score">OraeSkin Score {topPick.score.toFixed(1)}/10</span>}
                                 </div>
                                 {topPick.bestFor && <p class="tp-best"><strong>Best for:</strong> {topPick.bestFor}</p>}
@@ -182,7 +174,6 @@ const displayDate = rawDate && !isNaN(new Date(rawDate).getTime())
             title={topPick.title}
             brand={topPick.brand}
             asinOrUrl={topPick.asin}
-            rating={topPick.rating ? topPick.rating.toFixed(1) : undefined}
             priceEst={topPick.price}
             image={topPick.image}
             label={pickLabel.replace('Our top', 'Top')}

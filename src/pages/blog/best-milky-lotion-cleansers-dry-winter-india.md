@@ -11,7 +11,6 @@ description: "Wake up to freezing winter air without tight, stinging skin. Disco
 topPickTitle: "Cetaphil Gentle Skin Hydrating Cleanser"
 topPickBrand: "Cetaphil"
 topPickAsin: "B01CCGW4OE"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹354"
 ---
 
@@ -82,3 +81,5 @@ If you have extremely dry or sensitive skin, splashing with lukewarm water or us
 
 ### Why does my regular face wash suddenly sting in December?
 Cold winds and indoor heaters deplete stratum corneum lipids, exposing microscopic nerve endings that sting when exposed to alkaline surfactants.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

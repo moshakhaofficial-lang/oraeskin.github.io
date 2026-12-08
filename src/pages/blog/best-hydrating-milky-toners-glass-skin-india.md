@@ -11,7 +11,6 @@ description: "What milky and hydrating toners do, how to layer them, and the bes
 topPickTitle: "Hyphen 7% Ceramides-NMF Milky Toner Essence"
 topPickBrand: "Hyphen"
 topPickAsin: "B0DMPDCBLH"
-topPickRating: "4.4 ★"
 topPickPrice: "~₹446"
 ---
 
@@ -32,7 +31,7 @@ Pick a **milky toner** if your skin is dry, and a **watery toner** if it is oily
 | **[Plum 3% Niacinamide & Rice Water Toner](/reviews/plum-niacinamide-rice-toner/)** | 3% Niacinamide + Rice Extract & Sake Ferment | Open Pores, Oiliness | ₹374 (150ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09PV4379W?tag=oraeskin-21) |
 | **[Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/)** | Hyaluronic Acid (multi-weight, 2%) + Polyglutamic Acid (PGA) | Dehydration, Fine Lines | ₹539 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08FB972DT?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -43,7 +42,7 @@ Five ceramides with NMFs and rice water, with the full ingredient list on the li
 - **Key actives**: Ceramides (5 types), NMF (Urea, Sodium PCA, Sodium Lactate), Rice Water, Oat Extract
 - **Texture & finish**: Milky Essence — soft, dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹446 for 100ml (₹4.5/ml) · 4.4★ from 670+ Amazon India ratings
+- **Price**: ₹446 for 100ml (₹4.5/ml)
 - **Skip it if**: you have very oily skin that dislikes any emollient feel.
 
 **Pros:** Five ceramides plus NMFs. **Cons:** Only 100ml.
@@ -59,10 +58,10 @@ A fragrance-free watery toner with hyaluronic acid and panthenol for oily skin.
 - **Key actives**: Vitamin B12 (Cyanocobalamin), Hyaluronic Acid, Panthenol, NMF
 - **Texture & finish**: Watery Toner — fresh, hydrated
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹379 for 120ml (₹3.2/ml) · 4.3★ from 340+ Amazon India ratings
+- **Price**: ₹379 for 120ml (₹3.2/ml)
 - **Skip it if**: you have very dry skin that needs a richer toner.
 
-**Pros:** Light enough for oily skin. **Cons:** Newer product with fewer than 300 ratings.
+**Pros:** Light enough for oily skin. **Cons:** A newer product with fewer buyer reviews so far.
 
 📖 **[Read our full Minimalist Vitamin B12 + Hyaluronic Toner review](/reviews/minimalist-b12-hyaluronic-toner/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0G5949WL1?tag=oraeskin-21)**
 
@@ -75,7 +74,7 @@ An alcohol-free niacinamide and rice-water toner in a 150ml bottle.
 - **Key actives**: 3% Niacinamide, Rice Extract & Sake Ferment, Rose Water, Oat Kernel Extract
 - **Texture & finish**: Watery Toner — fresh, non-sticky
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹374 for 150ml (₹2.5/ml) · 4.3★ from 6,600+ Amazon India ratings
+- **Price**: ₹374 for 150ml (₹2.5/ml)
 - **Skip it if**: you expect exfoliation — this toner has no acids.
 
 **Pros:** 3% niacinamide for oil control and tone. **Cons:** Rose water adds a light natural scent.
@@ -91,7 +90,7 @@ Add a hyaluronic serum for extra hydration before moisturiser.
 - **Key actives**: Hyaluronic Acid (multi-weight, 2%), Polyglutamic Acid (PGA)
 - **Texture & finish**: Light Watery Serum — dewy, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹539 for 30ml (₹18.0/ml) · 4.2★ from 8,200+ Amazon India ratings
+- **Price**: ₹539 for 30ml (₹18.0/ml)
 - **Skip it if**: you expect it to replace a moisturiser on dry skin.
 
 **Pros:** Fragrance-free and oil-free. **Cons:** Needs a moisturiser on top, or it can feel tight in dry air.
@@ -113,5 +112,3 @@ Add a hyaluronic serum for extra hydration before moisturiser.
 ### Which suits oily or acne-prone skin?
 [Minimalist Vitamin B12 + Hyaluronic Toner](/reviews/minimalist-b12-hyaluronic-toner/), [Plum 3% Niacinamide & Rice Water Toner](/reviews/plum-niacinamide-rice-toner/) and [Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/) are the picks here that suit oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/) has the most ratings of these picks, with 8,200+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

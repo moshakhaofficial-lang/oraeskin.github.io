@@ -15,7 +15,6 @@ const articles = Object.entries(rawPosts).map(([filePath, post]: [string, any]) 
         url: `/blog/${slug}/`,
         image: post.frontmatter?.image || '/images/products/minimalist-spf50.jpg',
         category: post.frontmatter?.category || 'Skincare',
-        rating: post.frontmatter?.rating || 4.8,
         date: post.frontmatter?.date || 'March 2026',
         description: post.frontmatter?.description || 'Evidence-informed product review and Amazon India buying guide.'
     };
@@ -97,8 +96,6 @@ function formatDisplayDate(d: string) {
                         </a>
                         <div class="card-body">
                             <div class="card-meta">
-                                <span class="card-rating">★ {post.rating}</span>
-                                <span class="meta-dot">•</span>
                                 <span class="card-date">{formatDisplayDate(post.date)}</span>
                             </div>
                             <h3>

@@ -11,7 +11,6 @@ description: "Mid-20s prevention versus 30s repair: What happens to your natural
 topPickTitle: "Minimalist Granactive Retinoid 2% (0.2% HPR)"
 topPickBrand: "Minimalist"
 topPickAsin: "B08F8W91F8"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹629"
 ---
 
@@ -31,7 +30,7 @@ These are the retinoids on Amazon India we rate most highly for starting out.
 | **[Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/)** | 0.3% Pure Retinol + Plant-Derived Squalane | Fine Lines, Loss of Firmness | ₹545 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B091JG3GJ5?tag=oraeskin-21) |
 | **[Minimalist Vitamin K + Retinal 0.1% Under Eye Cream](/reviews/minimalist-caffeine-eye-serum/)** | Vitamin K + Retinal 0.1% | Vascular Dark Circles, Puffy Eyes | ₹449 (14g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CHYR58VF?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -42,7 +41,7 @@ A gentle granactive retinoid for prevention and texture with low irritation.
 - **Key actives**: 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate), Dimethyl Isosorbide
 - **Texture & finish**: Silky Emulsion Fluid — featherlight satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹629 for 30ml (₹21.0/ml) · 4.1★ from 4,800+ Amazon India ratings
+- **Price**: ₹629 for 30ml (₹21.0/ml)
 - **Skip it if**: you are pregnant or breastfeeding.
 
 **Pros:** Bypasses the enzymatic conversion cascade, binding directly to cellular receptors. **Cons:** Slightly higher price point than basic entry retinol serums.
@@ -58,7 +57,7 @@ A gentle granactive retinoid for prevention and texture with low irritation.
 - **Key actives**: 0.3% Pure Retinol, Plant-Derived Squalane, 1% Coenzyme Q10
 - **Texture & finish**: Waterless Squalane Oil — silky nourished glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹545 for 30ml (₹18.2/ml) · 4.2★ from 9,800+ Amazon India ratings
+- **Price**: ₹545 for 30ml (₹18.2/ml)
 - **Skip it if**: you are currently pregnant or nursing (retinoids are strictly contraindicated).
 
 **Pros:** Waterless squalane base provides continuous lipid hydration to prevent peeling. **Cons:** Requires gradual introduction (1-2 nights a week) and nightly buffering with moisturizer.
@@ -74,7 +73,7 @@ Retinal 0.1% eye cream with caffeine and peptides, for early lines around the ey
 - **Key actives**: Vitamin K, Retinal 0.1%, 3% Caffeine, Palmitoyl Tripeptide-1 & Tetrapeptide-7
 - **Texture & finish**: Lightweight Eye Cream — smooth, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹449 for 14g (₹32.1/g) · 4★ from 4,200+ Amazon India ratings
+- **Price**: ₹449 for 14g (₹32.1/g)
 - **Skip it if**: you are pregnant or breastfeeding (retinoids), or your under-eye skin is very sensitive or eczema-prone.
 
 **Pros:** Retinal (retinaldehyde) works faster than retinol on fine lines and texture. **Cons:** Retinoid can sting or flake on sensitive under-eye skin — start every other night.
@@ -93,5 +92,3 @@ Retinal 0.1% eye cream with caffeine and peptides, for early lines around the ey
 ### Which is best for sensitive skin?
 [Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) has the most ratings of these picks, with 9,800+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

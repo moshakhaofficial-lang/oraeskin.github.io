@@ -11,7 +11,6 @@ description: "Stop painful summer thigh chafing ('chub rub') and fade persistent
 topPickTitle: "Bioderma Atoderm Intensive Baume"
 topPickBrand: "Bioderma"
 topPickAsin: "B07SGC46XW"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹535"
 ---
 
@@ -82,3 +81,5 @@ Chronic friction causes mechanical micro-trauma. Melanocytes in South Asian skin
 
 ### Can baby powder prevent chafing?
 Talcum and cornstarch powders absorb sweat initially, but they quickly clump into an abrasive paste that actually worsens friction. Cream-based barrier balms are far superior.
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

@@ -10,7 +10,6 @@ description: "The skincare tools Indians buy most on Amazon, honestly reviewed: 
 topPickTitle: "Mighty Patch Hydrocolloid Pimple Patches"
 topPickBrand: "Mighty Patch"
 topPickAsin: "B0H292624R"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹249"
 ---
 
@@ -38,16 +37,16 @@ None of them replace sunscreen, a gentle cleanser and a moisturiser. We looked a
 | **[Aegon Ice Roller](/reviews/aegon-ice-roller/)** | Ice mould | Morning Puffiness | ₹135 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C5MRP8S7?tag=oraeskin-21) |
 | **[AGARO Sonic Cleansing Massager](/reviews/agaro-sonic-facial-cleansing-brush/)** | Electric silicone brush | Powered Cleansing | ₹999 | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DJGKCZ9G?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 26 November 2026 and change often.*
+*Prices were checked on Amazon.in on 26 November 2026 and change often.*
 
 ---
 
 ## 1. Mighty Patch Hydrocolloid Pimple Patches — *Most Useful Tool*
 
-Hydrocolloid patches absorb fluid from pimples that have come to a head and cover them so you can't pick. Picking is a major cause of dark marks on Indian skin. With more than 150,000 ratings, this is the most-rated skincare item we have reviewed.
+Hydrocolloid patches absorb fluid from pimples that have come to a head and cover them so you can't pick. Picking is a major cause of dark marks on Indian skin. It is one of the most-bought skincare items we have reviewed.
 
 - **What it is**: Ultra-thin hydrocolloid patches, 72 per pack
-- **Price**: ₹249 for 72 (about ₹3.5 each) · 4.2★ from 1,53,000+ Amazon India ratings
+- **Price**: ₹249 for 72 (about ₹3.5 each)
 - **Skip it if**: your acne is deep, painful and cystic. Patches only help surfaced whiteheads.
 
 **Pros:** Real evidence, cheap per patch, and nearly invisible. **Cons:** The listing title mentions salicylic acid, tea tree and hyaluronic acid, but its bullets and ingredient field describe pure hydrocolloid, so check the pack you receive.
@@ -61,7 +60,7 @@ Hydrocolloid patches absorb fluid from pimples that have come to a head and cove
 Soft, low-lint, double-sided cotton pads for toner, micellar water and makeup removal, at under ₹1 each.
 
 - **What it is**: 200 pads of 100% cotton with sealed edges
-- **Price**: ₹189 for 200 (about ₹0.9 each) · 4.5★ from 2,800+ Amazon India ratings
+- **Price**: ₹189 for 200 (about ₹0.9 each)
 - **Skip it if**: you would rather use reusable cloth pads.
 
 **Pros:** Cheap, soft and low-lint. **Cons:** Single-use. Wipe gently, because rubbing hard with any pad irritates skin.
@@ -75,7 +74,7 @@ Soft, low-lint, double-sided cotton pads for toner, micellar water and makeup re
 A reusable gel mask you chill in the fridge, with a strap so you can lie back for 10 minutes. Cold plus gentle pressure is a simple, proven way to calm puffy eyes for a few hours.
 
 - **What it is**: Reusable gel eye mask with an elastic strap
-- **Price**: ₹189 · 4★ from 5,300+ Amazon India ratings
+- **Price**: ₹189
 - **Skip it if**: you expect it to lighten brown, pigmented dark circles. It won't.
 
 **Pros:** Hands-free, reusable and cheap. **Cons:** The effect is temporary. Don't put it on bare skin straight from the freezer for long.
@@ -86,10 +85,10 @@ A reusable gel mask you chill in the fridge, with a strap so you can lie back fo
 
 ## 4. Livronic Stainless Steel Gua Sha — *Best Gua Sha*
 
-Stainless steel is more hygienic and harder to break than jade or rose quartz, and it stays cool. It is the highest-rated tool here.
+Stainless steel is more hygienic and harder to break than jade or rose quartz, and it stays cool.
 
 - **What it is**: 304 stainless steel gua sha with contoured edges
-- **Price**: ₹159 · 4.4★ from 1,100+ Amazon India ratings
+- **Price**: ₹159
 - **Skip it if**: you have active acne, rosacea or broken skin, or you bruise easily.
 
 **Pros:** Hygienic, durable and relaxing to use. **Cons:** There is little evidence for lasting "lifting" or "sculpting". Always use oil or moisturiser and light pressure.
@@ -103,7 +102,7 @@ Stainless steel is more hygienic and harder to break than jade or rose quartz, a
 Soft silicone bristles help spread cleanser and lift sunscreen. Silicone dries quickly, so it holds far fewer bacteria than old nylon brushes. The flat end is handy for clay masks.
 
 - **What it is**: Two-in-one silicone cleansing brush and spatula
-- **Price**: ₹150 · 4.2★ from 970+ Amazon India ratings
+- **Price**: ₹150
 - **Skip it if**: you have active acne, rosacea or very dry skin. Fingers are gentler.
 
 **Pros:** Hygienic and cheap. **Cons:** Not essential for most people.
@@ -117,7 +116,7 @@ Soft silicone bristles help spread cleanser and lift sunscreen. Silicone dries q
 A silicone mould you fill with water and freeze, then glide over your face for a quick de-puff.
 
 - **What it is**: Silicone ice-cube mould with a handle
-- **Price**: ₹129 · 3.9★ from 2,200+ Amazon India ratings
+- **Price**: ₹129
 - **Skip it if**: your skin reacts badly to cold, or you have rosacea.
 
 **Pros:** Very cheap and reusable. **Cons:** The effect is temporary. Keep it moving and never hold ice on one spot.
@@ -131,7 +130,7 @@ A silicone mould you fill with water and freeze, then glide over your face for a
 Amazon India's top-selling powered cleansing brush. It has a soft silicone head, five modes including one for the eye area, is waterproof, and recharges.
 
 - **What it is**: Rechargeable sonic silicone cleansing brush
-- **Price**: ₹999 · 4.2★ from 790+ Amazon India ratings
+- **Price**: ₹999
 - **Skip it if**: your skin is sensitive, inflamed or very dry.
 
 **Pros:** Hygienic silicone with adjustable intensity. **Cons:** Using it too often irritates skin. Start on the softest mode, once a day at most.

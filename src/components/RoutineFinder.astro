@@ -10,7 +10,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
     price: p.price,
     asin: p.asin,
     oraeSkinScore: p.oraeSkinScore,
-    rating: `${p.amazonRating.toFixed(1)} ★ (${p.amazonReviews} ratings)`
 }]));
 ---
 
@@ -211,7 +210,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'Minimalist',
                 price: 299,
                 oraeSkinScore: 9.5,
-                rating: '4.8 ★ (28k+ reviews)',
                 benefit: 'Dissolves trapped pore sebum & prevents blackheads with 2% BHA and LHA.',
                 asin: 'B096PJMGPL'
             },
@@ -221,7 +219,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'Cetaphil',
                 price: 395,
                 oraeSkinScore: 9.3,
-                rating: '4.7 ★ (34k+ reviews)',
                 benefit: 'Non-foaming, barrier-safe lotion with Niacinamide and Panthenol.',
                 asin: 'B01CCGW4OE'
             },
@@ -231,7 +228,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'CeraVe',
                 price: 625,
                 oraeSkinScore: 9.6,
-                rating: '4.8 ★ (42k+ reviews)',
                 benefit: '3 Essential Ceramides + Niacinamide clear pollution without barrier tightness.',
                 asin: 'B07C5SKVL7'
             },
@@ -241,7 +237,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'Simple',
                 price: 325,
                 oraeSkinScore: 9.3,
-                rating: '4.6 ★ (22k+ reviews)',
                 benefit: '100% soap-free gel with Pro-Vitamin B5 and zero synthetic fragrances.',
                 asin: 'B07C3M2RL2'
             }
@@ -253,7 +248,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'Minimalist',
                 price: 599,
                 oraeSkinScore: 9.6,
-                rating: '4.8 ★ (31k+ reviews)',
                 benefit: 'Normalizes sebum, refines congested pores, and soothes inflammatory redness.',
                 asin: 'B08F9WPM24'
             },
@@ -263,7 +257,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'Minimalist',
                 price: 549,
                 oraeSkinScore: 9.5,
-                rating: '4.7 ★ (19k+ reviews)',
                 benefit: 'Inhibits tyrosinase activity to fade stubborn acne marks and sun tanning.',
                 asin: 'B08F9W9WCR'
             },
@@ -273,7 +266,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'Minimalist',
                 price: 699,
                 oraeSkinScore: 9.5,
-                rating: '4.7 ★ (22k+ reviews)',
                 benefit: 'Stable Ethyl Ascorbic Acid + Centella provides bright antioxidant photoprotection.',
                 asin: 'B096VJ969J'
             },
@@ -283,7 +275,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'Minimalist',
                 price: 349,
                 oraeSkinScore: 9.4,
-                rating: '4.6 ★ (15k+ reviews)',
                 benefit: 'Re-establishes cellular barrier lipids and dampens active stinging.',
                 asin: 'B094R9TFQ2'
             }
@@ -295,7 +286,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: "Re'equil",
                 price: 780,
                 oraeSkinScore: 9.5,
-                rating: '4.7 ★ (18k+ reviews)',
                 benefit: 'Velvety silicone dry-touch finish that resists heavy sweat in tropical weather.',
                 asin: 'B07S8W5WJ7'
             },
@@ -305,7 +295,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'The Derma Co',
                 price: 449,
                 oraeSkinScore: 9.5,
-                rating: '4.7 ★ (21k+ reviews)',
                 benefit: 'Water-burst gel with little or no white cast and refreshing lightweight hydration.',
                 asin: 'B0BVWDJTHF'
             },
@@ -315,7 +304,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: "Dr. Sheth's",
                 price: 499,
                 oraeSkinScore: 9.4,
-                rating: '4.6 ★ (16k+ reviews)',
                 benefit: 'Ceramides repair while photostable filters shield against UVA/UVB and blue light.',
                 asin: 'B0B13RF99G'
             },
@@ -325,7 +313,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'Minimalist',
                 price: 399,
                 oraeSkinScore: 9.6,
-                rating: '4.8 ★ (24k+ reviews)',
                 benefit: 'Fragrance-free European photostable filters with antioxidant B-vitamins.',
                 asin: 'B09FPS9D5T'
             }
@@ -337,7 +324,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'Minimalist',
                 price: 349,
                 oraeSkinScore: 9.4,
-                rating: '4.6 ★ (15k+ reviews)',
                 benefit: 'Non-comedogenic water gel that restores hydration without greasiness.',
                 asin: 'B094R9TFQ2'
             },
@@ -347,7 +333,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'Dot & Key',
                 price: 395,
                 oraeSkinScore: 9.4,
-                rating: '4.7 ★ (18k+ reviews)',
                 benefit: 'Fermented rice extract and 5 essential ceramides for supple moisture.',
                 asin: 'B0BDVG99J5'
             },
@@ -357,7 +342,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'CeraVe',
                 price: 699,
                 oraeSkinScore: 9.6,
-                rating: '4.8 ★ (48k+ reviews)',
                 benefit: 'Patented MVE multi-vesicular delivery provides 24-hour continuous barrier lipids.',
                 asin: 'B07CH8F17Q'
             },
@@ -367,7 +351,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                 brand: 'CeraVe',
                 price: 699,
                 oraeSkinScore: 9.6,
-                rating: '4.8 ★ (48k+ reviews)',
                 benefit: 'Fragrance-free and gentle, made for sensitive or compromised skin.',
                 asin: 'B07CH8F17Q'
             }
@@ -484,7 +467,6 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                     <div class="prod-brand">${prod.brand}</div>
                     <h4 class="prod-title">${prod.name}</h4>
                     <div class="prod-meta">
-                        <span class="prod-rating">${prod.rating}</span>
                         <span class="prod-price">₹${prod.price}</span>
                     </div>
 

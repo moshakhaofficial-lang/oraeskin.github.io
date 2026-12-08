@@ -5,7 +5,7 @@ interface ProductItem {
     name: string;
     brand: string;
     badge?: string;
-    rating: number;
+    score?: number;
     bestFor: string;
     price: string;
     asinOrUrl: string;
@@ -28,7 +28,7 @@ const { title = "Quick Comparison: Best Skincare Picks on Amazon India", product
                 <tr>
                     <th>Product</th>
                     <th>Best For</th>
-                    <th>Rating</th>
+                    <th>OraeSkin Score</th>
                     <th>Est. Price</th>
                     <th>Amazon Link</th>
                 </tr>
@@ -52,7 +52,7 @@ const { title = "Quick Comparison: Best Skincare Picks on Amazon India", product
                             </td>
                             <td class="best-for-cell">{item.bestFor}</td>
                             <td class="rating-cell">
-                                <span class="table-stars">★</span> {item.rating}/5
+                                {item.score?.toFixed(1)}/10
                             </td>
                             <td class="price-cell">{item.price}</td>
                             <td class="action-cell">

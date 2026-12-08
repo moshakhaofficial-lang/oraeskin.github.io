@@ -10,7 +10,6 @@ description: "Seoulskin and Kozicare are the most-searched kojic acid soaps in I
 topPickTitle: "Kozicare Skin Brightening Soap"
 topPickBrand: "Kozicare"
 topPickAsin: "B00JZF78DS"
-topPickRating: "3.8 ★"
 topPickPrice: "~₹174"
 ---
 
@@ -33,7 +32,7 @@ Kojic acid soaps are some of the most-searched skincare products in India, and t
 | **[Kozicare Skin Brightening Soap](/reviews/kozicare-kojic-soap/)** | Kojic Acid, Arbutin, Vitamin C, Glutathione | Yes (0.3–0.5% each) | ₹174 (3 x 75g) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00JZF78DS?tag=oraeskin-21) |
 | **[Seoulskin Kojic & Rice Water Soap](/reviews/seoulskin-kojic-rice-soap/)** | Kojic Acid Dipalmitate, Rice Water, Salicylic Acid, Niacinamide, Glutathione | No | ₹225 (3 x 100g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G7ZK6GJ8?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often.*
+*Prices were checked on Amazon.in in December 2026 and change often.*
 
 ---
 
@@ -50,7 +49,7 @@ Kojic acid soaps are some of the most-searched skincare products in India, and t
 **What's not:**
 - It uses **kojic acid dipalmitate**, a stable form of kojic acid with weaker evidence than kojic acid itself, and most of the actives come after fragrance in the ingredient list, so they're likely at low levels.
 - **Walnut shell particles are too harsh for your face.** Use it from the neck down only.
-- It has added **musk fragrance**, and only about 2,200 ratings at 3.9★.
+- It has added **musk fragrance**.
 
 **Best for:** rough, dull body skin on normal or oily skin types. **Skip it if** you want a face soap or have dry or sensitive skin.
 
@@ -64,12 +63,11 @@ Kojic acid soaps are some of the most-searched skincare products in India, and t
 
 **What's good:**
 - It **states the strength of every active**: 0.5% kojic acid, 0.5% arbutin, 0.5% vitamin C, 0.5% vitamin E and 0.3% glutathione.
-- It's cheap, at about **₹58 per 75g bar**, and has **19,000+ Amazon ratings**, the most of any kojic soap we found.
+- It's cheap, at about **₹58 per 75g bar**.
 
 **What's not:**
 - The strengths are **low**, and they rinse off within a minute.
 - The **soap base isn't printed**, so you can't tell how drying it is.
-- Its **3.8★ rating** is the lowest of the two, which points to mixed results.
 
 **Best for:** an inexpensive daily body soap if you're curious about kojic acid. **Skip it if** you expect it to fade dark spots, or you have dry or sensitive skin.
 

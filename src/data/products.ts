@@ -3623,8 +3623,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "pros": [
             "Acid-free, so it layers safely under strong leave-on acne treatments",
             "Zinc PCA helps keep midday shine down on oily T-zones",
-            "Can double as a body wash for chest and back breakouts",
-            "Strong Amazon India rating (4.6★ across 7,300+ ratings)"
+            "Can double as a body wash for chest and back breakouts"
         ],
         "cons": [
             "Around ₹7 per ml — several times the price of Indian alternatives",
@@ -3937,7 +3936,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "pros": [
             "Unscented and soap-free, per the listing",
             "Glycerin, sunflower seed oil and shea butter help offset the drying effect of washing",
-            "Widely available at a mid-range price with 20,800+ Amazon India ratings"
+            "Widely available at a mid-range price"
         ],
         "cons": [
             "No acne-treating active — breakouts need a separate BHA, benzoyl peroxide or retinoid",
@@ -4362,8 +4361,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A short, fragrance-free formula built around snail mucin with hyaluronate, panthenol and allantoin. It's an easy hydrating layer for almost every skin type, including oily skin in humid weather.",
         "pros": [
             "Very short, fragrance-free ingredient list",
-            "Light enough for oily skin in humid weather, layers under moisturiser",
-            "Huge Amazon India following (103,000+ ratings)"
+            "Light enough for oily skin in humid weather, layers under moisturiser"
         ],
         "cons": [
             "Animal-derived — not suitable for vegans",
@@ -4682,8 +4680,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A leave-on 2% salicylic acid works much harder on clogged pores than a face wash, and Minimalist's version is fragrance-free and widely trusted.",
         "pros": [
             "Full 2% salicylic acid in a leave-on serum for blackheads and whiteheads",
-            "Fragrance-free",
-            "Strong track record (26,800+ Amazon India ratings)"
+            "Fragrance-free"
         ],
         "cons": [
             "Can dry or irritate if used daily from the start — begin every other night",
@@ -4888,8 +4885,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Dissolving 2% salicylic acid in a squalane base releases the acid more gradually, which many people find less drying than water-based BHA serums.",
         "pros": [
             "Squalane base makes 2% BHA feel less drying",
-            "Fragrance-free and simple",
-            "Highest Amazon rating of the three serums we compared (4.3★)"
+            "Fragrance-free and simple"
         ],
         "cons": [
             "Most expensive of the three per ml",
@@ -5164,7 +5160,6 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A cult-favourite occlusive mask that seals moisture into lips overnight, so they wake up softer and smoother.",
         "pros": [
             "Thick texture seals in moisture overnight",
-            "Very high Amazon India rating (4.5★ from 16,000+)",
             "A little goes a long way"
         ],
         "cons": [
@@ -5354,8 +5349,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Combines a wearable tint with SPF 50 and brightening actives, so sun protection doesn't feel like an extra step.",
         "pros": [
             "Natural pink tint with SPF 50 PA++++",
-            "Kojic acid and niacinamide for dark lips",
-            "Very popular (15,500+ ratings)"
+            "Kojic acid and niacinamide for dark lips"
         ],
         "cons": [
             "Watermelon flavouring",
@@ -5744,7 +5738,6 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "Can leave a mild white cast on deeper skin",
-            "Lower rating than most picks (3.9★)",
             "Silicone base can pill over heavy creams"
         ],
         "verdict": "A solid untinted mineral sunscreen for oily, sensitive skin. Choose a tinted mineral if white cast bothers you.",
@@ -6362,10 +6355,9 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Removing makeup and sunscreen in the evening for normal and dry skin.",
         "avoidIf": "You avoid fragrance and colourants.",
-        "whyWeLikeIt": "A very similar balm-to-oil formula to Plum's, with kokum and shea butter, and a high user rating.",
+        "whyWeLikeIt": "A very similar balm-to-oil formula to Plum's, with kokum and shea butter.",
         "pros": [
             "Melts and rinses cleanly",
-            "Highest rating here (4.5★)",
             "Nourishing kokum and shea butter"
         ],
         "cons": [
@@ -6449,11 +6441,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Quick, no-rinse removal of light makeup and sunscreen on busy nights or while travelling.",
         "avoidIf": "You wear heavy waterproof makeup — use a balm or the waterproof version instead.",
-        "whyWeLikeIt": "400ml for under ₹300 makes it the best-value micellar water, and its huge rating base suggests it suits most skin.",
+        "whyWeLikeIt": "400ml for under ₹300 makes it the best-value micellar water.",
         "pros": [
             "Exceptional value — 400ml under ₹300",
-            "Gentle, no-rinse cleansing",
-            "Very well rated (33,700+ ratings)"
+            "Gentle, no-rinse cleansing"
         ],
         "cons": [
             "Struggles with waterproof makeup",
@@ -6553,8 +6544,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "The original micellar water: a short, fragrance-free formula that's very well tolerated by sensitive skin and eyes.",
         "pros": [
             "Fragrance-free, short ingredient list",
-            "Very gentle on sensitive skin and eyes",
-            "Huge rating base (47,900+)"
+            "Very gentle on sensitive skin and eyes"
         ],
         "cons": [
             "About four times the price per ml of Garnier",
@@ -6729,9 +6719,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Dehydrated or sensitive skin that wants hydration plus barrier support.",
         "avoidIf": "You dislike a slightly tacky feel before moisturiser.",
-        "whyWeLikeIt": "Combines several forms of hyaluronic acid with vitamin B5 and ceramides, and has one of the largest rating bases of any serum on Amazon India.",
+        "whyWeLikeIt": "Combines several forms of hyaluronic acid with vitamin B5 and ceramides.",
         "pros": [
-            "42,000+ Amazon India ratings",
             "Panthenol and ceramides support the barrier",
             "Fragrance-free"
         ],
@@ -7220,7 +7209,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "Lowest price per ml in this group"
         ],
         "cons": [
-            "3.9★, the lowest rating here; some users report stinging",
+            "Some users report stinging",
             "Many actives at once makes it harder to tell what irritates"
         ],
         "verdict": "The strongest-looking formula for the money. Patch test and start every other night.",
@@ -7304,9 +7293,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Red, reactive or acne-prone skin that finds plain azelaic acid gels gritty or drying.",
         "avoidIf": "You have diagnosed rosacea; see a dermatologist, as prescription azelaic acid (15–20%) is usually stronger.",
-        "whyWeLikeIt": "Pairs azelaic acid with hyaluronic acid and centella in a smooth serum, and has a 4.5★ average from 7,400+ ratings.",
+        "whyWeLikeIt": "Pairs azelaic acid with hyaluronic acid and centella in a smooth serum.",
         "pros": [
-            "Highest rating in this group (4.5★)",
             "Smooth, hydrating texture",
             "Includes soothing centella"
         ],
@@ -7485,9 +7473,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Mature skin looking for a broad peptide serum without retinoid irritation.",
         "avoidIf": "You use strong acids or vitamin C (L-ascorbic acid) in the same routine; copper peptides are best kept apart from them.",
-        "whyWeLikeIt": "One of the broadest peptide blends available, combining copper peptides with signal peptides, rated 4.6★.",
+        "whyWeLikeIt": "One of the broadest peptide blends available, combining copper peptides with signal peptides.",
         "pros": [
-            "Highest rating in this group (4.6★)",
             "Copper plus multiple signal peptides",
             "Fragrance-free"
         ],
@@ -7578,7 +7565,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Sensitive skin that wants a retinol alternative with extra hydration.",
         "avoidIf": "You can tolerate retinoids and want the strongest results for the money.",
-        "whyWeLikeIt": "Pairs bakuchiol (0.5%, a typical studied level) with niacinamide, peptides and ceramides in a gentle, well-rated serum.",
+        "whyWeLikeIt": "Pairs bakuchiol (0.5%, a typical studied level) with niacinamide, peptides and ceramides in a gentle, popular serum.",
         "pros": [
             "Bakuchiol at a studied 0.5% level",
             "Niacinamide, peptides and ceramides in one",
@@ -7869,9 +7856,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Sensitive or post-procedure skin that wants a soothing serum layer.",
         "avoidIf": "You prefer to see a full ingredient list before buying.",
-        "whyWeLikeIt": "Fermented centella and ceramides in a lightweight ampoule, rated 4.5★ by 3,500+ buyers.",
+        "whyWeLikeIt": "Fermented centella and ceramides in a lightweight ampoule.",
         "pros": [
-            "4.5★ from 3,500+ ratings",
             "Light, layers well under moisturiser",
             "No added fragrance (brand claim)"
         ],
@@ -7963,9 +7949,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Dry or dehydrated skin that likes a cushiony, dewy moisturiser.",
         "avoidIf": "You are vegan, or have very oily skin that dislikes a tacky finish.",
-        "whyWeLikeIt": "92% snail filtrate with allantoin and hyaluronic acid makes a soothing, hydrating cream, and it has 62,000+ ratings.",
+        "whyWeLikeIt": "92% snail filtrate with allantoin and hyaluronic acid makes a soothing, hydrating cream.",
         "pros": [
-            "62,000+ Amazon India ratings",
             "Generous 100ml jar",
             "Fragrance-free"
         ],
@@ -8057,10 +8042,9 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Blackheads, clogged pores and rough texture on oily or combination skin.",
         "avoidIf": "Your skin is dry, sensitive or already irritated by other exfoliants.",
-        "whyWeLikeIt": "A short, fragrance-free formula with 2% salicylic acid at an effective pH. It is one of the most-rated exfoliants on Amazon India.",
+        "whyWeLikeIt": "A short, fragrance-free formula with 2% salicylic acid at an effective pH.",
         "pros": [
             "2% salicylic acid in a short, fragrance-free formula",
-            "1,09,000+ Amazon India ratings",
             "Leave-on, so it keeps working in pores"
         ],
         "cons": [
@@ -8145,11 +8129,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Oily, blemish-prone skin that wants a gentle daily toner.",
         "avoidIf": "You need a strong exfoliant for stubborn blackheads.",
-        "whyWeLikeIt": "A large, affordable bottle with salicylic acid and niacinamide, rated 4.5★.",
+        "whyWeLikeIt": "A large, affordable bottle with salicylic acid and niacinamide.",
         "pros": [
             "200ml for ₹316",
-            "Salicylic acid plus niacinamide",
-            "4.5★ rating"
+            "Salicylic acid plus niacinamide"
         ],
         "cons": [
             "The listing does not give the salicylic acid percentage or full ingredients",
@@ -8365,7 +8348,6 @@ export const PRODUCTS: SkincareProduct[] = [
             "Good size for the price"
         ],
         "cons": [
-            "Newer product with fewer than 300 ratings",
             "The Amazon listing does not show the full ingredient list"
         ],
         "verdict": "A light, gentle hydrating toner. Dry skin may prefer Hyphen.",
@@ -8449,8 +8431,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Very cheap and widely used, but it is water with rose oil and added fragrance, not distilled rose hydrosol.",
         "pros": [
             "₹99 for 400ml",
-            "Alcohol-free",
-            "29,000+ ratings"
+            "Alcohol-free"
         ],
         "cons": [
             "Contains added fragrance",
@@ -8528,11 +8509,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "A simple refreshing mist or toner for most skin types.",
         "avoidIf": "You expect it to treat acne or pigmentation.",
-        "whyWeLikeIt": "Lists only steam-distilled rose water, in a spray bottle, with 13,600+ ratings.",
+        "whyWeLikeIt": "Lists only steam-distilled rose water, in a spray bottle.",
         "pros": [
             "Single-ingredient formula",
-            "Convenient spray",
-            "13,600+ ratings"
+            "Convenient spray"
         ],
         "cons": [
             "Rose water has limited evidence beyond soothing and hydration",
@@ -8611,9 +8591,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Gifting, or anyone who wants a premium Ayurvedic rose mist.",
         "avoidIf": "You are budget-conscious; cheaper pure rose waters do the same job.",
-        "whyWeLikeIt": "A well-rated Ayurvedic rose mist with a very fine spray.",
+        "whyWeLikeIt": "A popular Ayurvedic rose mist with a very fine spray.",
         "pros": [
-            "4.5★ rating",
             "Fine, even mist",
             "Pure rose water"
         ],
@@ -8699,7 +8678,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Sensitive or combination skin that wants gentle daily exfoliation in one swipe.",
         "avoidIf": "You need a strong exfoliant for heavy blackheads.",
-        "whyWeLikeIt": "Soothing heartleaf extract with mild PHA exfoliation on dual-textured pads, rated 4.4★.",
+        "whyWeLikeIt": "Soothing heartleaf extract with mild PHA exfoliation on dual-textured pads.",
         "pros": [
             "Gentle enough for daily use",
             "Soothing heartleaf base",
@@ -8796,7 +8775,6 @@ export const PRODUCTS: SkincareProduct[] = [
             "Easy for spot areas like the nose and chin"
         ],
         "cons": [
-            "Only 180+ ratings",
             "The listing does not give a full ingredient list"
         ],
         "verdict": "A convenient budget BHA pad for oily skin.",
@@ -8970,7 +8948,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Trying an AHA cleanser at low cost.",
         "avoidIf": "You have sensitive skin or avoid fragrance.",
-        "whyWeLikeIt": "A widely available glycolic and niacinamide cleanser with 6,100+ ratings.",
+        "whyWeLikeIt": "A widely available glycolic and niacinamide cleanser.",
         "pros": [
             "Only ₹119 to try",
             "Glycolic acid and niacinamide",
@@ -9149,10 +9127,9 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Texture and dullness on the face, and darkening on underarms, knees and elbows.",
         "avoidIf": "You have sensitive skin, eczema, or freshly shaved or waxed skin.",
-        "whyWeLikeIt": "7% glycolic acid with soothing pepperberry and aloe, rated 4.4★ by 16,000+ buyers.",
+        "whyWeLikeIt": "7% glycolic acid with soothing pepperberry and aloe.",
         "pros": [
             "7% glycolic acid",
-            "16,000+ ratings",
             "Works on face and body"
         ],
         "cons": [
@@ -9435,8 +9412,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "2.5% benzoyl peroxide in a mild glucoside-based cleanser with five ceramides, with the full ingredient list on the listing.",
         "pros": [
             "2.5% benzoyl peroxide with ceramides",
-            "Full ingredient list disclosed",
-            "1,500+ ratings at ₹252"
+            "Full ingredient list disclosed"
         ],
         "cons": [
             "Will bleach towels and clothing",
@@ -9515,10 +9491,9 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Back, chest and shoulder acne, where skin is thicker and a stronger wash is tolerated.",
         "avoidIf": "You plan to use it daily on a sensitive face.",
-        "whyWeLikeIt": "A 5% benzoyl peroxide wash from Galderma, rated 4.5★. On the body, a wash is easier than spreading gel over a large area.",
+        "whyWeLikeIt": "A 5% benzoyl peroxide wash from Galderma. On the body, a wash is easier than spreading gel over a large area.",
         "pros": [
             "5% benzoyl peroxide",
-            "4.5★ rating",
             "Easy to use on large areas like the back"
         ],
         "cons": [
@@ -9608,9 +9583,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Drying out a surface whitehead overnight.",
         "avoidIf": "You have deep, under-the-skin pimples or very dry skin.",
-        "whyWeLikeIt": "Sulfur, 1% salicylic acid and zinc oxide in an alcohol base. It has over 30,000 ratings on Amazon India.",
+        "whyWeLikeIt": "Sulfur, 1% salicylic acid and zinc oxide in an alcohol base.",
         "pros": [
-            "30,500+ ratings and a 4.5★ average",
             "A tiny amount lasts months",
             "Works fast on pimples that already have a white head"
         ],
@@ -9710,12 +9684,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "The same sulfur, calamine and salicylic acid approach as Mario Badescu, with its full ingredient list shown, at about a fifth of the price.",
         "pros": [
             "Full ingredient list on the listing",
-            "About ₹27 per ml vs ₹79 for Mario Badescu",
-            "1,300+ ratings"
+            "About ₹27 per ml vs ₹79 for Mario Badescu"
         ],
         "cons": [
-            "Isopropyl alcohol is the first ingredient, so it is drying",
-            "Lower 3.9★ average than Mario Badescu"
+            "Isopropyl alcohol is the first ingredient, so it is drying"
         ],
         "verdict": "A good-value drying lotion. Use only on the spot, never all over.",
         "alternatives": [
@@ -9795,8 +9767,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "10% sulfur with no alcohol, fragrance, preservatives or dyes, according to the listing.",
         "pros": [
             "10% sulfur, no alcohol",
-            "No fragrance, preservatives or dyes",
-            "1,400+ ratings"
+            "No fragrance, preservatives or dyes"
         ],
         "cons": [
             "Only 6g for ₹778, as it is imported",
@@ -9875,11 +9846,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Dabbing on small, early pimples if you prefer a botanical option.",
         "avoidIf": "You have sensitive skin or a known reaction to essential oils.",
-        "whyWeLikeIt": "A ready-diluted tea tree spot oil with 2,500+ ratings, so you do not have to dilute pure oil yourself.",
+        "whyWeLikeIt": "A ready-diluted tea tree spot oil, so you do not have to dilute pure oil yourself.",
         "pros": [
             "Ready to use, no dilution needed",
-            "Tiny bottle lasts a long time",
-            "4.3★ rating"
+            "Tiny bottle lasts a long time"
         ],
         "cons": [
             "The listing does not show the full ingredient list or tea tree percentage",
@@ -9966,9 +9936,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "A cheap, gentle botanical gel for mild spots on oily skin.",
         "avoidIf": "You have moderate or severe acne that needs a proven active.",
-        "whyWeLikeIt": "A short botanical formula with tea tree oil and 11,200+ ratings at ₹224.",
+        "whyWeLikeIt": "A short botanical formula with tea tree oil, at ₹224.",
         "pros": [
-            "11,200+ ratings",
             "Short ingredient list on the listing",
             "Lightweight gel"
         ],
@@ -10006,7 +9975,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B075QNC39Q",
         "amazonUrl": "https://www.amazon.in/dp/B075QNC39Q?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B075QNC39Q?tag=oraeskin-21",
-        "badge": "Most-Rated Pimple Patch",
+        "badge": "Most Popular Pimple Patch",
         "price": 689,
         "priceEst": "₹689",
         "currency": "₹",
@@ -10055,9 +10024,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Covering a pimple that has come to a head, so you stop picking it.",
         "avoidIf": "Your pimple is deep with no white head; a plain patch will not reach it.",
-        "whyWeLikeIt": "A hydrocolloid patch with tea tree and calendula, rated by 70,000+ buyers.",
+        "whyWeLikeIt": "A hydrocolloid patch with tea tree and calendula.",
         "pros": [
-            "70,000+ ratings",
             "Thin enough to wear in the day",
             "Stops picking and absorbs fluid"
         ],
@@ -10166,7 +10134,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "About ₹37 a patch",
-            "3.9★; results on deep pimples vary and evidence is mostly brand testing"
+            "Results on deep pimples vary and evidence is mostly brand testing"
         ],
         "verdict": "Worth trying on a blind pimple caught early. Persistent deep cysts need a dermatologist.",
         "alternatives": [
@@ -10244,8 +10212,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "5% gluconolactone, a gentle PHA, in a leave-on lip serum. PHAs are larger molecules than glycolic acid, so they are less likely to sting.",
         "pros": [
             "Gentle 5% PHA, no scrubbing",
-            "Leave-on overnight treatment",
-            "2,000+ ratings"
+            "Leave-on overnight treatment"
         ],
         "cons": [
             "The Amazon listing does not show the full ingredient list",
@@ -10345,8 +10312,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Fine sugar in an oil and wax base, so it melts as you rub rather than scratching like walnut shell scrubs.",
         "pros": [
             "Sugar dissolves, so it is gentler than shell scrubs",
-            "Easy stick format",
-            "4.5★ rating"
+            "Easy stick format"
         ],
         "cons": [
             "Contains added fragrance",
@@ -10452,11 +10418,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Painfully dry, cracked or peeling lips, and dry mouth corners.",
         "avoidIf": "You avoid beeswax.",
-        "whyWeLikeIt": "A fragrance-free repair balm with panthenol, glycerin, shea butter and bisabolol, rated by 43,000+ buyers.",
+        "whyWeLikeIt": "A fragrance-free repair balm with panthenol, glycerin, shea butter and bisabolol.",
         "pros": [
             "Fragrance-free, made for sensitive lips",
-            "Panthenol and bisabolol to soothe",
-            "43,000+ ratings"
+            "Panthenol and bisabolol to soothe"
         ],
         "cons": [
             "No SPF, so pair with an SPF balm in the day",
@@ -10543,9 +10508,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "A glossy, sheer tint that does not feel sticky.",
         "avoidIf": "You react to mint or fragrance on lips.",
-        "whyWeLikeIt": "A sheer tinted oil with jojoba, apricot and avocado oils and a big applicator, rated 4.5★ by 27,000+ buyers.",
+        "whyWeLikeIt": "A sheer tinted oil with jojoba, apricot and avocado oils and a big applicator.",
         "pros": [
-            "27,000+ ratings and 4.5★",
             "Non-sticky, high shine",
             "Sheer, buildable tint"
         ],
@@ -10628,11 +10592,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "A glossy tint that also feels conditioning.",
         "avoidIf": "You want a fragrance-free option or a budget pick.",
-        "whyWeLikeIt": "A tinted lip serum with peptides and ceramides, rated 4.4★ by 6,100+ buyers.",
+        "whyWeLikeIt": "A tinted lip serum with peptides and ceramides.",
         "pros": [
             "Peptides and ceramides in a gloss",
-            "Comfortable, plush feel",
-            "4.4★ rating"
+            "Comfortable, plush feel"
         ],
         "cons": [
             "₹977, the most expensive here",
@@ -10643,7 +10606,7 @@ export const PRODUCTS: SkincareProduct[] = [
             {
                 "label": "Alternative",
                 "productId": "elf-glow-reviver-lip-oil",
-                "reason": "A cheaper, well-rated tinted lip oil."
+                "reason": "A cheaper, popular tinted lip oil."
             }
         ],
         "lastPriceChecked": "December 2026",
@@ -10829,11 +10792,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "A vegan, petroleum-free everyday balm with a hint of colour.",
         "avoidIf": "You need sun protection; carrot seed oil is not an SPF.",
-        "whyWeLikeIt": "Plant oils and butters with carnauba wax instead of beeswax or petroleum, rated by 7,200+ buyers.",
+        "whyWeLikeIt": "Plant oils and butters with carnauba wax instead of beeswax or petroleum.",
         "pros": [
             "Vegan: no beeswax or petroleum",
-            "Full ingredient list disclosed",
-            "7,200+ ratings"
+            "Full ingredient list disclosed"
         ],
         "cons": [
             "Contains added flavour",
@@ -10933,7 +10895,6 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Organic plant oils and butters with no petroleum or synthetic fragrance.",
         "pros": [
             "Petroleum-free, certified-organic oils",
-            "4,500+ ratings",
             "Rich, buttery texture"
         ],
         "cons": [
@@ -11021,8 +10982,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A petroleum-free Ayurvedic balm with kokum butter and rose, from a well-known Indian brand.",
         "pros": [
             "Petroleum-free",
-            "Kokum butter is a rich, non-greasy butter",
-            "4.2★ from 1,100+ ratings"
+            "Kokum butter is a rich, non-greasy butter"
         ],
         "cons": [
             "₹850 for 4g, over ₹200 per gram",
@@ -11123,8 +11083,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "SPF 50 from three disclosed UV filters plus 1% vitamin C and plant butters, in a sheer tint.",
         "pros": [
             "SPF 50 with filters named on the listing",
-            "Sheer tint suits most skin tones",
-            "1,500+ ratings at ₹229"
+            "Sheer tint suits most skin tones"
         ],
         "cons": [
             "Sheer tint, so not a lipstick replacement",
@@ -11135,7 +11094,7 @@ export const PRODUCTS: SkincareProduct[] = [
             {
                 "label": "Alternative",
                 "productId": "wishcare-tinted-lip-balm-spf50",
-                "reason": "Another tinted SPF 50 balm with 15,000+ ratings."
+                "reason": "Another tinted SPF 50 balm."
             }
         ],
         "lastPriceChecked": "December 2026",
@@ -11209,11 +11168,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "A berry-tinted SPF balm for daily wear.",
         "avoidIf": "You want to check the UV filters before buying.",
-        "whyWeLikeIt": "SPF 50+ with kojic acid and vitamin C in a tinted balm, rated by 3,100+ buyers.",
+        "whyWeLikeIt": "SPF 50+ with kojic acid and vitamin C in a tinted balm.",
         "pros": [
             "SPF 50+",
-            "Tinted, with several shades",
-            "3,100+ ratings"
+            "Tinted, with several shades"
         ],
         "cons": [
             "The listing does not show the ingredient list or UV filters",
@@ -11297,8 +11255,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A classic, fragrance-free, glycerin-rich hand cream. A small amount goes a long way.",
         "pros": [
             "Fragrance-free, suits sensitive and eczema-prone hands",
-            "Very concentrated, a pea-sized amount is enough",
-            "4.5★ from 5,900+ ratings"
+            "Very concentrated, a pea-sized amount is enough"
         ],
         "cons": [
             "Feels tacky for a minute or two",
@@ -11381,9 +11338,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Split, cracked fingertips and knuckles from manual work or winter.",
         "avoidIf": "You want a budget option; it is imported.",
-        "whyWeLikeIt": "A concentrated barrier cream made for cracked working hands, with 79,000+ ratings and a 4.7★ average.",
+        "whyWeLikeIt": "A concentrated barrier cream made for cracked working hands.",
         "pros": [
-            "4.7★ from 79,000+ ratings",
             "Forms a long-lasting protective layer",
             "Best applied at night for cracked skin"
         ],
@@ -11469,8 +11425,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A large 150g tube of light, non-sticky hand cream for ₹170.",
         "pros": [
             "150g for ₹170",
-            "Light and non-sticky",
-            "2,100+ ratings"
+            "Light and non-sticky"
         ],
         "cons": [
             "The listing names only vitamin C and hyaluronic acid, not the full formula",
@@ -11706,7 +11661,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B0BD4H29RJ",
         "amazonUrl": "https://www.amazon.in/dp/B0BD4H29RJ?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0BD4H29RJ?tag=oraeskin-21",
-        "badge": "Most-Rated Foot Cream",
+        "badge": "Most Popular Foot Cream",
         "price": 315,
         "priceEst": "₹315",
         "currency": "₹",
@@ -11758,9 +11713,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Daily care for dry, rough feet.",
         "avoidIf": "You have diabetes and open wounds or ulcers on the feet; see your doctor instead.",
-        "whyWeLikeIt": "Lactic acid, L-arginine and shea butter for dry feet, with 6,200+ ratings.",
+        "whyWeLikeIt": "Lactic acid, L-arginine and shea butter for dry feet.",
         "pros": [
-            "6,200+ ratings",
             "Non-greasy, good for daytime",
             "Lactic acid for gentle softening"
         ],
@@ -11853,11 +11807,9 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "10% urea with lactic and salicylic acid for ₹145.",
         "pros": [
             "Only ₹145",
-            "Urea plus two exfoliating acids",
-            "4.3★ rating"
+            "Urea plus two exfoliating acids"
         ],
         "cons": [
-            "Only 550+ ratings",
             "The listing names only the key ingredients"
         ],
         "verdict": "A good-value starter foot cream.",
@@ -11947,8 +11899,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "10% urea hydrates and softens the plugs of dead skin behind KP bumps, plus ceramides and plant butters.",
         "pros": [
             "10% urea, a well-studied level for dry skin and KP",
-            "Ceramides and butters",
-            "4.4★ from 1,100+ ratings"
+            "Ceramides and butters"
         ],
         "cons": [
             "The listing names only the key ingredients",
@@ -12043,7 +11994,6 @@ export const PRODUCTS: SkincareProduct[] = [
             "Ceramides and butters"
         ],
         "cons": [
-            "Only 320+ ratings",
             "More likely to sting than 10%"
         ],
         "verdict": "Use it on stubborn rough patches; 10% is enough for most people.",
@@ -12126,8 +12076,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "5% lactic acid exfoliates gently while also hydrating, as lactic acid is a humectant.",
         "pros": [
             "5% lactic acid, gentle enough for daily use",
-            "Exfoliates and moisturises",
-            "1,000+ ratings"
+            "Exfoliates and moisturises"
         ],
         "cons": [
             "The listing does not show the full ingredient list",
@@ -12239,8 +12188,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "10% glycolic and lactic acid plus 1% salicylic acid, with the full ingredient list on the listing and no added fragrance.",
         "pros": [
             "10% AHA plus 1% BHA",
-            "Full ingredient list, no fragrance listed",
-            "5,200+ ratings"
+            "Full ingredient list, no fragrance listed"
         ],
         "cons": [
             "Can sting on freshly shaved or broken skin",
@@ -12339,11 +12287,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Mild back and chest acne, and bumpy skin, at a low cost per wash.",
         "avoidIf": "You are sensitive to fragrance.",
-        "whyWeLikeIt": "1% salicylic acid in a sulphate-free wash, in a large 700ml bottle with 11,800+ ratings.",
+        "whyWeLikeIt": "1% salicylic acid in a sulphate-free wash, in a large 700ml bottle.",
         "pros": [
             "700ml, very good value",
-            "Sulphate-free cleansing base",
-            "11,800+ ratings"
+            "Sulphate-free cleansing base"
         ],
         "cons": [
             "Contains fragrance and blue dye",
@@ -12450,8 +12397,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "SPF 50 PA++++ with Tinosorb M for UVA, niacinamide and squalane, with the full ingredient list.",
         "pros": [
             "SPF 50 PA++++ with a modern UVA filter",
-            "Full ingredient list, no fragrance listed",
-            "11,000+ ratings"
+            "Full ingredient list, no fragrance listed"
         ],
         "cons": [
             "Not labelled water-resistant",
@@ -12539,8 +12485,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Four UV filters including avobenzone and Tinosorb M, plus 5% niacinamide, with the ingredients listed.",
         "pros": [
             "Four named UV filters",
-            "5% niacinamide",
-            "4,000+ ratings"
+            "5% niacinamide"
         ],
         "cons": [
             "Not labelled water-resistant",
@@ -12549,9 +12494,9 @@ export const PRODUCTS: SkincareProduct[] = [
         "verdict": "A solid alternative to WishCare.",
         "alternatives": [
             {
-                "label": "Most-Rated Option",
+                "label": "Most Popular Option",
                 "productId": "wishcare-body-sunscreen-spf50",
-                "reason": "SPF 50 PA++++ with 11,000+ ratings."
+                "reason": "SPF 50 PA++++."
             }
         ],
         "lastPriceChecked": "December 2026",
@@ -12631,8 +12576,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "Widely available brand"
         ],
         "cons": [
-            "The listing does not show the ingredient list or UV filters",
-            "Only 670+ ratings so far"
+            "The listing does not show the ingredient list or UV filters"
         ],
         "verdict": "Best value for generous, everyday body application.",
         "alternatives": [
@@ -12664,7 +12608,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B00GMC04BK",
         "amazonUrl": "https://www.amazon.in/dp/B00GMC04BK?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00GMC04BK?tag=oraeskin-21",
-        "badge": "Most-Rated Body Oil",
+        "badge": "Most Popular Body Oil",
         "price": 406,
         "priceEst": "₹406",
         "currency": "₹",
@@ -12714,9 +12658,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Dry patches and softening the look of old scars or stretch marks.",
         "avoidIf": "You expect it to erase stretch marks; evidence for that is limited.",
-        "whyWeLikeIt": "A light, fast-absorbing oil with 28,000+ ratings that does not feel greasy after a shower.",
+        "whyWeLikeIt": "A light, fast-absorbing oil that does not feel greasy after a shower.",
         "pros": [
-            "28,000+ ratings",
             "Light and fast-absorbing",
             "A little goes a long way"
         ],
@@ -12821,8 +12764,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A blend of plant oils with vitamin E and a warm vanilla scent, with the full ingredient list on the listing.",
         "pros": [
             "₹200 for 100ml",
-            "Full ingredient list disclosed",
-            "6,500+ ratings"
+            "Full ingredient list disclosed"
         ],
         "cons": [
             "Added fragrance",
@@ -12909,8 +12851,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "An Ayurvedic after-bath oil made to apply on wet skin, with a musky saffron and oudh scent.",
         "pros": [
             "Made to apply on wet skin",
-            "Luxurious scent",
-            "4.4★ rating"
+            "Luxurious scent"
         ],
         "cons": [
             "₹825 for 50ml",
@@ -13009,8 +12950,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "Flip-top bottle"
         ],
         "cons": [
-            "Fragrance and several fragrance allergens listed",
-            "Only 220+ ratings"
+            "Fragrance and several fragrance allergens listed"
         ],
         "verdict": "Effective for very dry skin, but heavily fragranced.",
         "alternatives": [
@@ -13111,8 +13051,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A simple moisturising lotion with glycerin, mineral oil, cocoa butter and panthenol, with the full ingredient list.",
         "pros": [
             "₹204 for 200ml",
-            "Full ingredient list disclosed",
-            "4.4★ from 3,400+ ratings"
+            "Full ingredient list disclosed"
         ],
         "cons": [
             "Fragrance is high up the ingredient list",
@@ -13196,12 +13135,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A fast-absorbing lotion focused on a warm vanilla fragrance.",
         "pros": [
             "Non-sticky, fast-absorbing",
-            "Strong vanilla scent",
-            "4.3★ rating"
+            "Strong vanilla scent"
         ],
         "cons": [
-            "The listing names only two extracts, not the full formula",
-            "Only 440+ ratings"
+            "The listing names only two extracts, not the full formula"
         ],
         "verdict": "Pick it for the scent; Plum is better value and more transparent.",
         "alternatives": [
@@ -13311,15 +13248,14 @@ export const PRODUCTS: SkincareProduct[] = [
             "Can be used day or night"
         ],
         "cons": [
-            "Only 880+ ratings",
             "Results take 6–8 weeks and depend on sunscreen use"
         ],
         "verdict": "The most transparent brightening body lotion we found.",
         "alternatives": [
             {
-                "label": "Most-Rated Option",
+                "label": "Most Popular Option",
                 "productId": "vaseline-gluta-hya-dewy-lotion",
-                "reason": "A popular glow lotion with 10,000+ ratings."
+                "reason": "A popular glow lotion."
             }
         ],
         "lastPriceChecked": "December 2026",
@@ -13344,7 +13280,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B0GSZ8DDJX",
         "amazonUrl": "https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21",
-        "badge": "Most-Rated Glow Lotion",
+        "badge": "Most Popular Glow Lotion",
         "price": 349,
         "priceEst": "₹349",
         "currency": "₹",
@@ -13393,9 +13329,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "A dewy, hydrated look on dull body skin.",
         "avoidIf": "You want proven tan-fading; topical glutathione has limited evidence.",
-        "whyWeLikeIt": "A light serum-lotion with niacinamide and hyaluronic acid, rated by 10,200+ buyers.",
+        "whyWeLikeIt": "A light serum-lotion with niacinamide and hyaluronic acid.",
         "pros": [
-            "10,200+ ratings",
             "Light, fast-absorbing serum-lotion",
             "Niacinamide and hyaluronic acid"
         ],
@@ -13481,8 +13416,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A large 400ml bottle with niacinamide for ₹219.",
         "pros": [
             "400ml for ₹219",
-            "Non-sticky",
-            "2,500+ ratings"
+            "Non-sticky"
         ],
         "cons": [
             "The listing mentions UV filters but gives no SPF, so it is not a sunscreen",
@@ -13573,8 +13507,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "Helps with marks left by body acne"
         ],
         "cons": [
-            "The listing names only niacinamide and aloe",
-            "4.0★ from 720+ ratings"
+            "The listing names only niacinamide and aloe"
         ],
         "verdict": "A decent niacinamide option, but less transparent than WishCare.",
         "alternatives": [
@@ -13654,9 +13587,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "None",
         "bestFor": "Topping up sun protection during the day, including over makeup.",
         "avoidIf": "You plan to use it as your only morning sunscreen layer.",
-        "whyWeLikeIt": "A clear SPF 50 stick with named UVA filters, rated by 13,700+ buyers.",
+        "whyWeLikeIt": "A clear SPF 50 stick with named UVA filters.",
         "pros": [
-            "13,700+ ratings",
             "Clear, no white cast",
             "Uvinul A Plus for UVA"
         ],
@@ -13750,8 +13682,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A popular Korean SPF 50 PA++++ stick with a matte, oil-controlling finish.",
         "pros": [
             "PA++++ UVA rating",
-            "Matte finish over makeup",
-            "6,400+ ratings"
+            "Matte finish over makeup"
         ],
         "cons": [
             "₹1,200 for 18g, as it is imported",
@@ -13850,7 +13781,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "verdict": "A good hybrid stick for normal to dry skin.",
         "alternatives": [
             {
-                "label": "Most-Rated Option",
+                "label": "Most Popular Option",
                 "productId": "fixderma-sunscreen-stick",
                 "reason": "A clear SPF 50 PA+++ stick."
             }
@@ -13926,15 +13857,14 @@ export const PRODUCTS: SkincareProduct[] = [
             "Cheap to try"
         ],
         "cons": [
-            "Only 8g",
-            "Only 200+ ratings"
+            "Only 8g"
         ],
         "verdict": "A good, cheap stick for face touch-ups.",
         "alternatives": [
             {
                 "label": "Bigger Stick",
                 "productId": "fixderma-sunscreen-stick",
-                "reason": "A 15g SPF 50 stick with 13,700+ ratings."
+                "reason": "A 15g SPF 50 stick."
             }
         ],
         "lastPriceChecked": "December 2026",
@@ -14012,7 +13942,6 @@ export const PRODUCTS: SkincareProduct[] = [
             "Ingredient list on the listing"
         ],
         "cons": [
-            "Only 640+ ratings",
             "Still needs reapplying after towelling off"
         ],
         "verdict": "Our top pick for swimming and workouts.",
@@ -14045,7 +13974,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B082PFY9S7",
         "amazonUrl": "https://www.amazon.in/dp/B082PFY9S7?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B082PFY9S7?tag=oraeskin-21",
-        "badge": "Most-Rated Water-Resistant Sunscreen",
+        "badge": "Most Popular Water-Resistant Sunscreen",
         "price": 579,
         "priceEst": "₹579",
         "currency": "₹",
@@ -14109,10 +14038,9 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Minimal",
         "bestFor": "Daily outdoor use when you sweat, at a good price.",
         "avoidIf": "You are sensitive to fragrance or prefer to avoid oxybenzone.",
-        "whyWeLikeIt": "A long-running water-resistant SPF 50+ with a dry-touch finish and 24,300+ ratings.",
+        "whyWeLikeIt": "A long-running water-resistant SPF 50+ with a dry-touch finish.",
         "pros": [
             "Labelled water-resistant",
-            "24,300+ ratings",
             "80ml for ₹429"
         ],
         "cons": [
@@ -14199,8 +14127,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A rich neck moisturiser with plant extracts. Moisturising can soften the look of fine lines.",
         "pros": [
             "Rich, comfortable texture",
-            "Made for the neck area",
-            "4.1★ rating"
+            "Made for the neck area"
         ],
         "cons": [
             "₹1,007, and the listing names only grape seed oil",
@@ -14236,7 +14163,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B07KGMWBHM",
         "amazonUrl": "https://www.amazon.in/dp/B07KGMWBHM?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07KGMWBHM?tag=oraeskin-21",
-        "badge": "Most-Rated Eye Patches",
+        "badge": "Most Popular Eye Patches",
         "price": 899,
         "priceEst": "₹899",
         "currency": "₹",
@@ -14282,9 +14209,8 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Quick hydration and de-puffing before an event or makeup.",
         "avoidIf": "You expect them to remove dark circles.",
-        "whyWeLikeIt": "Hydrogel patches with snail mucin, rated by 13,800+ buyers, at about ₹30 a pair.",
+        "whyWeLikeIt": "Hydrogel patches with snail mucin, at about ₹30 a pair.",
         "pros": [
-            "13,800+ ratings",
             "30 pairs per jar",
             "Cooling and hydrating"
         ],
@@ -14377,15 +14303,14 @@ export const PRODUCTS: SkincareProduct[] = [
             "Quick 15-minute use"
         ],
         "cons": [
-            "Only 660+ ratings",
             "The listing names only watermelon as an ingredient"
         ],
         "verdict": "A cheaper, cooling alternative to Mizon.",
         "alternatives": [
             {
-                "label": "Most-Rated Option",
+                "label": "Most Popular Option",
                 "productId": "mizon-snail-gold-eye-patch",
-                "reason": "Snail mucin patches with 13,800+ ratings."
+                "reason": "Snail mucin patches."
             }
         ],
         "lastPriceChecked": "December 2026",
@@ -14648,10 +14573,9 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Trying a mild glycolic acid night cream before committing.",
         "avoidIf": "You already use a retinoid or strong acid at night.",
-        "whyWeLikeIt": "A light night cream with glycolic acid, rated by 2,700+ buyers.",
+        "whyWeLikeIt": "A light night cream with glycolic acid.",
         "pros": [
             "Glycolic acid for gentle exfoliation",
-            "2,700+ ratings",
             "Cheap to try"
         ],
         "cons": [
@@ -14744,8 +14668,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Retinol, niacinamide, panthenol and vitamin C in one 50g cream, with the ingredients listed.",
         "pros": [
             "Retinol plus niacinamide",
-            "50g for ₹467",
-            "4,200+ ratings"
+            "50g for ₹467"
         ],
         "cons": [
             "Contains parfum",
@@ -14856,8 +14779,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Colloidal oat with glycerin, petrolatum and dimethicone in a fragrance-free cream, a well-supported combination for itchy, dry skin.",
         "pros": [
             "Colloidal oat plus occlusives",
-            "Fragrance-free",
-            "4.4★ from 1,300+ ratings"
+            "Fragrance-free"
         ],
         "cons": [
             "Rich, may feel heavy in humid weather",
@@ -14952,7 +14874,6 @@ export const PRODUCTS: SkincareProduct[] = [
             "100g tube"
         ],
         "cons": [
-            "Only 160+ ratings",
             "The listing names only four ingredients"
         ],
         "verdict": "A reasonable alternative to Aveeno.",
@@ -15032,8 +14953,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Olive-derived squalane, a light, stable oil that mimics a component of skin’s own oil and rarely irritates.",
         "pros": [
             "Light and non-greasy",
-            "Suits most skin types",
-            "4.4★ from 1,900+ ratings"
+            "Suits most skin types"
         ],
         "cons": [
             "₹664 for 30ml",
@@ -15116,8 +15036,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A soap-free squalane balm cleanser that melts off makeup and sunscreen.",
         "pros": [
             "Soap-free, gentle on dry skin",
-            "Removes sunscreen and makeup",
-            "3,800+ ratings"
+            "Removes sunscreen and makeup"
         ],
         "cons": [
             "₹1,050 for 50ml",
@@ -15201,8 +15120,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Squalane with amino acids in a balm made for lips, elbows and cuticles.",
         "pros": [
             "Multi-use: lips, elbows, cuticles",
-            "15ml lasts a long time",
-            "2,200+ ratings"
+            "15ml lasts a long time"
         ],
         "cons": [
             "₹950, pricey for a balm",
@@ -15307,8 +15225,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "10% ethyl ascorbic acid, a stable vitamin C form, with 5% niacinamide and ferulic acid, with the ingredient list on the listing.",
         "pros": [
             "Stable vitamin C form plus niacinamide",
-            "Ferulic acid as an antioxidant booster",
-            "15,200+ ratings"
+            "Ferulic acid as an antioxidant booster"
         ],
         "cons": [
             "Fragrance status not stated on the listing",
@@ -15404,7 +15321,6 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Combines vitamin C with niacinamide, kojic acid, ferulic acid and 4-n-butylresorcinol, a well-studied pigment inhibitor.",
         "pros": [
             "Several pigment-fighting actives",
-            "4.4★ from 1,600+ ratings",
             "Percentages stated for most actives"
         ],
         "cons": [
@@ -15513,8 +15429,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Glycerin sits second on the ingredient list, backed by shea butter, cocoa butter and coconut oil, with no drying alcohol.",
         "pros": [
             "Glycerin, shea butter and cocoa butter high in the ingredient list",
-            "No denatured alcohol in the listed ingredients",
-            "4.5★ from more than 33,000 Amazon India ratings"
+            "No denatured alcohol in the listed ingredients"
         ],
         "cons": [
             "Contains perfume and parabens",
@@ -15609,8 +15524,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Glycerin plus petroleum jelly is a simple, well-proven pairing for dry skin, at about ₹0.5 per ml.",
         "pros": [
             "Glycerin and petroleum jelly, two of the best-studied moisturising ingredients",
-            "About ₹0.5 per ml",
-            "More than 73,000 Amazon India ratings at 4.4★"
+            "About ₹0.5 per ml"
         ],
         "cons": [
             "The Amazon listing does not print the full ingredient list",
@@ -15719,8 +15633,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Mineral oil and glycerin seal in water well, and the texture spreads easily over large areas.",
         "pros": [
             "Mineral oil and glycerin base that holds moisture in",
-            "Spreads and absorbs quickly",
-            "More than 63,000 Amazon India ratings at 4.4★"
+            "Spreads and absorbs quickly"
         ],
         "cons": [
             "Contains 3.66% denatured alcohol and perfume",
@@ -15830,8 +15743,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Glycerin and coconut oil at about ₹0.34 per ml, with the full ingredient list printed on the listing.",
         "pros": [
             "About ₹0.34 per ml, the cheapest here",
-            "Full ingredient list on the listing, with no ethyl alcohol",
-            "More than 70,000 Amazon India ratings"
+            "Full ingredient list on the listing, with no ethyl alcohol"
         ],
         "cons": [
             "Isopropyl myristate and coconut oil can clog pores on acne-prone skin",
@@ -16061,8 +15973,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "Uses kojic acid dipalmitate, an ester with less direct evidence than pure kojic acid",
-            "Contains fragrance and almond oil",
-            "Only about 2,200 ratings so far"
+            "Contains fragrance and almond oil"
         ],
         "verdict": "The most sensible low-cost way to try kojic acid, because it stays on the skin.",
         "alternatives": [
@@ -16159,8 +16070,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Acids lower underarm pH, which limits odour-causing bacteria, while lactic acid and kojic acid work on dark patches.",
         "pros": [
             "Combines exfoliating acids with kojic acid for dark patches",
-            "Free of alcohol and aluminium",
-            "4.3★ from more than 17,000 Amazon India ratings"
+            "Free of alcohol and aluminium"
         ],
         "cons": [
             "Does not reduce sweating, as it has no aluminium salts",
@@ -16203,7 +16113,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B00JZF78DS",
         "amazonUrl": "https://www.amazon.in/dp/B00JZF78DS?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00JZF78DS?tag=oraeskin-21",
-        "badge": "Most-Rated Kojic Soap",
+        "badge": "Most Popular Kojic Soap",
         "price": 174,
         "priceEst": "₹174",
         "currency": "₹",
@@ -16262,12 +16172,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "It states the percentage of every active and costs about ₹58 a bar.",
         "pros": [
             "States the percentage of each active",
-            "About ₹58 per 75g bar",
-            "More than 19,000 Amazon India ratings"
+            "About ₹58 per 75g bar"
         ],
         "cons": [
             "Low strengths that are rinsed off within a minute, so the effect on pigment is likely to be small",
-            "3.8★, the lowest rating in this guide",
             "The soap base is not printed on the listing"
         ],
         "verdict": "Fine as a cheap body soap, but do not rely on it to fade pigmentation.",
@@ -16382,8 +16290,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "Walnut scrub particles are too abrasive for the face",
-            "Wash-off contact time limits what the actives can do",
-            "Only about 2,000 ratings at 3.9★"
+            "Wash-off contact time limits what the actives can do"
         ],
         "verdict": "Use it as an exfoliating body soap, not as a pigmentation treatment.",
         "alternatives": [
@@ -16420,7 +16327,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B08NYD1GGK",
         "amazonUrl": "https://www.amazon.in/dp/B08NYD1GGK?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08NYD1GGK?tag=oraeskin-21",
-        "badge": "Most-Rated Brightening Face Wash",
+        "badge": "Most Popular Brightening Face Wash",
         "price": 250,
         "priceEst": "₹250",
         "currency": "₹",
@@ -16473,8 +16380,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Large 200g tube at about ₹0.9 per gram with niacinamide, from a widely available brand.",
         "pros": [
             "About ₹0.9 per gram, the cheapest here",
-            "Creamy lather that does not feel tight on most normal skin",
-            "More than 15,000 Amazon India ratings at 4.3★"
+            "Creamy lather that does not feel tight on most normal skin"
         ],
         "cons": [
             "The listing prints only three ingredients, so the niacinamide strength is unknown",
@@ -16948,7 +16854,6 @@ export const PRODUCTS: SkincareProduct[] = [
             "Full ingredient list on the listing"
         ],
         "cons": [
-            "Only about 3,900 ratings so far",
             "Contains added colourants (CI 16255, CI 15985)"
         ],
         "verdict": "Our top pick for a daily de-tan wash: it cleans well without stripping the skin.",
@@ -17133,11 +17038,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Oily and combination skin in humid weather that wants a light, non-greasy daily moisturiser.",
         "avoidIf": "You have very dry skin in winter, or need to check every ingredient before buying.",
-        "whyWeLikeIt": "A light, oil-free gel in a big 200g jar at about ₹1.5 per gram, rated by more than 53,000 buyers.",
+        "whyWeLikeIt": "A light, oil-free gel in a big 200g jar at about ₹1.5 per gram.",
         "pros": [
             "Very light, oil-free gel that suits humid weather",
-            "About ₹1.5 per gram",
-            "More than 53,000 Amazon India ratings at 4.4★"
+            "About ₹1.5 per gram"
         ],
         "cons": [
             "The full ingredient list is not printed on the listing",
@@ -17252,8 +17156,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Glycerin and mineral oil keep skin soft, and 300ml covers face, hands and body for months.",
         "pros": [
             "Glycerin is the second ingredient",
-            "About ₹1.1 per ml for a 300ml tub",
-            "More than 54,000 Amazon India ratings at 4.4★"
+            "About ₹1.1 per ml for a 300ml tub"
         ],
         "cons": [
             "Contains denatured alcohol and perfume",
@@ -17483,8 +17386,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Fragrance-free and paraben-free, with mineral oil, dimethicone and glycerin to seal moisture in.",
         "pros": [
             "Fragrance-free and paraben-free",
-            "Rich enough for very dry, flaky winter skin",
-            "More than 22,000 Amazon India ratings at 4.3★"
+            "Rich enough for very dry, flaky winter skin"
         ],
         "cons": [
             "About ₹6.7 per gram, the most expensive here",
@@ -17637,7 +17539,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B07XS46Q73",
         "amazonUrl": "https://www.amazon.in/dp/B07XS46Q73?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B07XS46Q73?tag=oraeskin-21",
-        "badge": "Most-Rated Face Wash in India",
+        "badge": "Most Popular Face Wash in India",
         "price": 300,
         "priceEst": "₹300",
         "currency": "₹",
@@ -17685,11 +17587,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "A cheap, soap-free daily wash for oily skin, bought in a large family-size bottle.",
         "avoidIf": "You have active acne and want an ingredient with strong evidence, such as salicylic acid or benzoyl peroxide.",
-        "whyWeLikeIt": "A soap-free gel at about ₹0.75 per ml, rated by more than 65,000 buyers.",
+        "whyWeLikeIt": "A soap-free gel at about ₹0.75 per ml.",
         "pros": [
             "Soap-free gel that cleans without much tightness",
-            "About ₹0.75 per ml in the 400ml size",
-            "More than 65,000 Amazon India ratings at 4.3★"
+            "About ₹0.75 per ml in the 400ml size"
         ],
         "cons": [
             "The listing names only neem and turmeric, not the full ingredient list",
@@ -17787,8 +17688,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "Salicylic acid strength is not stated, and the full ingredient list is not on the listing",
-            "Menthol and fragrance can irritate sensitive skin",
-            "3.9★, the lowest rating in this guide"
+            "Menthol and fragrance can irritate sensitive skin"
         ],
         "verdict": "Pleasant if you like a cooling wash, but there are better-formulated options for acne.",
         "alternatives": [
@@ -17898,8 +17798,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Kaolin and charcoal soak up oil and grime, with the full ingredient list on the listing.",
         "pros": [
             "Kaolin clay absorbs excess oil",
-            "Full ingredient list on the listing",
-            "More than 33,000 Amazon India ratings at 4.3★"
+            "Full ingredient list on the listing"
         ],
         "cons": [
             "Soap-based, so it can leave skin tight",
@@ -17995,8 +17894,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Mexoryl 400 extends protection into the longest UVA wavelengths, which matter for pigmentation, and Airlicium keeps oily skin matte.",
         "pros": [
             "Mexoryl 400 covers the longest UVA rays, relevant for melasma and dark spots",
-            "Matte gel-cream finish suits oily skin",
-            "4.6★ from more than 21,000 Amazon India ratings, the highest here"
+            "Matte gel-cream finish suits oily skin"
         ],
         "cons": [
             "₹28 per ml, about four times typical Indian sunscreens",
@@ -18457,7 +18355,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B082FL9GB6",
         "amazonUrl": "https://www.amazon.in/dp/B082FL9GB6?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B082FL9GB6?tag=oraeskin-21",
-        "badge": "Most-Rated Peptide Eye Cream",
+        "badge": "Most Popular Peptide Eye Cream",
         "price": 347,
         "priceEst": "₹347",
         "currency": "₹",
@@ -18522,11 +18420,9 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A moisturising eye cream with two well-known peptides and the full ingredient list printed.",
         "pros": [
             "Contains two peptides used in many eye products",
-            "Full ingredient list on the listing",
-            "More than 13,000 Amazon India ratings"
+            "Full ingredient list on the listing"
         ],
         "cons": [
-            "3.8★ shows mixed results",
             "Contains fragrance, which is not ideal near the eyes"
         ],
         "verdict": "A decent moisturising eye cream; expect softer skin rather than vanishing dark circles.",
@@ -18618,13 +18514,11 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A cheap, cooling gel that feels pleasant on tired eyes.",
         "pros": [
             "Cooling gel texture",
-            "Under ₹200",
-            "More than 20,000 Amazon India ratings"
+            "Under ₹200"
         ],
         "cons": [
             "Full ingredient list not on the listing",
-            "The listing names retinol as an active, but the description mentions only cucumber, aloe and almond oil",
-            "3.7★, the lowest rating in this guide"
+            "The listing names retinol as an active, but the description mentions only cucumber, aloe and almond oil"
         ],
         "verdict": "Pleasant and cheap, but treat it as a cooling gel, not a treatment.",
         "alternatives": [
@@ -18821,8 +18715,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "Vegan and cruelty-free"
         ],
         "cons": [
-            "Caffeine strength not stated, and the full ingredient list is not on the listing",
-            "3.7★"
+            "Caffeine strength not stated, and the full ingredient list is not on the listing"
         ],
         "verdict": "Worth trying for puffy mornings; keep expectations modest for dark circles.",
         "alternatives": [
@@ -18932,8 +18825,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "Cooling metal roller"
         ],
         "cons": [
-            "Retinol strength not stated",
-            "Fewer ratings than the big brands, at 3.8★"
+            "Retinol strength not stated"
         ],
         "verdict": "The best-formulated new eye product here for under ₹350.",
         "alternatives": [
@@ -18970,7 +18862,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B08FTQXWC7",
         "amazonUrl": "https://www.amazon.in/dp/B08FTQXWC7?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B08FTQXWC7?tag=oraeskin-21",
-        "badge": "Most-Rated Vitamin C Serum",
+        "badge": "Most Popular Vitamin C Serum",
         "price": 309,
         "priceEst": "₹309",
         "currency": "₹",
@@ -19020,7 +18912,6 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "The cheapest per ml of the popular vitamin C serums, with more ratings than any other.",
         "pros": [
             "About ₹10 per ml",
-            "More than 45,000 Amazon India ratings",
             "Light, easy texture"
         ],
         "cons": [
@@ -19333,8 +19224,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A glycerin-rich transparent bar that most people find less drying than ordinary soap.",
         "pros": [
             "Glycerin-rich, less drying than most bars",
-            "About ₹69 per bar",
-            "More than 32,000 Amazon India ratings at 4.4★"
+            "About ₹69 per bar"
         ],
         "cons": [
             "Still a soap, with a higher pH than syndet bars",
@@ -19543,8 +19433,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Mild, sulphate-free cleansers plus glycerin, at about ₹0.48 per ml.",
         "pros": [
             "Mild cleansers with no SLS listed",
-            "About ₹0.48 per ml in the 800ml size",
-            "More than 31,000 Amazon India ratings at 4.4★"
+            "About ₹0.48 per ml in the 800ml size"
         ],
         "cons": [
             "Fragranced",
@@ -19634,8 +19523,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Soap-free and paraben-free at about ₹0.38 per ml.",
         "pros": [
             "Soap-free and paraben-free",
-            "About ₹0.38 per ml, the cheapest liquid here",
-            "More than 13,000 Amazon India ratings"
+            "About ₹0.38 per ml, the cheapest liquid here"
         ],
         "cons": [
             "Full ingredient list not on the listing",
@@ -19721,8 +19609,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A much-loved traditional bar with real sandalwood oil.",
         "pros": [
             "Real sandalwood oil fragrance",
-            "About ₹67 per 150g bar",
-            "More than 38,000 Amazon India ratings at 4.4★"
+            "About ₹67 per 150g bar"
         ],
         "cons": [
             "Traditional soap, more drying than syndet bars",
@@ -19919,8 +19806,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Petroleum jelly is one of the most effective ingredients for sealing in moisture on cracked lips.",
         "pros": [
             "Petroleum jelly seals in moisture well",
-            "Sheer rosy tint",
-            "More than 31,000 Amazon India ratings at 4.3★"
+            "Sheer rosy tint"
         ],
         "cons": [
             "No SPF",
@@ -20115,8 +20001,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Shea and murumuru butters in a glossy tube balm, from the brand of the popular Lip Sleeping Mask.",
         "pros": [
             "Glossy, sheer-tint finish",
-            "Shea and murumuru butters",
-            "More than 24,000 Amazon India ratings at 4.4★"
+            "Shea and murumuru butters"
         ],
         "cons": [
             "₹60 per gram, the most expensive here",
@@ -20213,8 +20098,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "Effects last minutes to hours, not days",
-            "Bare ice can be too cold; keep it moving",
-            "3.9★ rating"
+            "Bare ice can be too cold; keep it moving"
         ],
         "verdict": "A cheap, pleasant de-puffing tool; just don't expect lasting skin changes.",
         "alternatives": [
@@ -20396,7 +20280,6 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "Scrubbing plus cold can irritate sensitive skin",
-            "3.8★ rating",
             "Effects are temporary"
         ],
         "verdict": "Works as an ice roller; the scrubber is a minor extra.",
@@ -20484,8 +20367,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Cold plus gentle pressure is a simple, proven way to reduce puffiness for a few hours.",
         "pros": [
             "Hands-free, so you can lie down for 10 minutes",
-            "Reusable",
-            "4.0★ from more than 5,200 ratings"
+            "Reusable"
         ],
         "cons": [
             "Doesn't treat pigmented dark circles",
@@ -20576,7 +20458,6 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Steel is more hygienic and harder to break than jade or rose quartz, and it holds the cold well.",
         "pros": [
             "Stainless steel is hygienic and won't shatter",
-            "Highest rating of the tools here at 4.4★",
             "Cheap"
         ],
         "cons": [
@@ -20672,8 +20553,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "Cheap"
         ],
         "cons": [
-            "Not essential; clean fingers work fine for most people",
-            "Fewer than 1,000 ratings"
+            "Not essential; clean fingers work fine for most people"
         ],
         "verdict": "A nice, hygienic extra for oily skin; not a must-have.",
         "alternatives": [
@@ -20765,7 +20645,6 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "Over-use can irritate skin",
-            "Under 800 ratings",
             "₹999 for something your hands mostly do"
         ],
         "verdict": "A good electric cleanser if you want one; start on the softest setting.",
@@ -20851,11 +20730,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Applying toner or micellar water and removing makeup.",
         "avoidIf": "You want a zero-waste option; these are single-use.",
-        "whyWeLikeIt": "Soft, low-lint cotton pads at under ₹1 each, rated 4.4★ by more than 2,800 buyers.",
+        "whyWeLikeIt": "Soft, low-lint cotton pads at under ₹1 each.",
         "pros": [
             "About ₹0.9 per pad",
-            "Low lint with sealed edges",
-            "4.4★ rating"
+            "Low lint with sealed edges"
         ],
         "cons": [
             "Single-use",
@@ -20945,8 +20823,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A dedicated face steamer with a fine mist, which is gentler than leaning over a pot of boiling water.",
         "pros": [
             "Fine, even mist",
-            "Towel warmer and humidifier functions",
-            "More than 10,000 ratings"
+            "Towel warmer and humidifier functions"
         ],
         "cons": [
             "Steam does not \"open\" or deep-clean pores; it only softens skin",
@@ -21037,7 +20914,6 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Cheap and widely bought, mainly as a cold and cough inhaler.",
         "pros": [
             "Under ₹400",
-            "More than 12,000 ratings",
             "Doubles as a cold inhaler"
         ],
         "cons": [
@@ -21133,7 +21009,6 @@ export const PRODUCTS: SkincareProduct[] = [
         "avoidIf": "You have sensitive, sunburnt or broken skin on your nose, or use retinoids.",
         "whyWeLikeIt": "Pulls out the top plug of blackheads for a smoother look that lasts a few days.",
         "pros": [
-            "Highest rating of the nose strips here at 4.1★",
             "Visible instant result",
             "Easy to use"
         ],
@@ -21177,7 +21052,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B09878ZR9L",
         "amazonUrl": "https://www.amazon.in/dp/B09878ZR9L?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B09878ZR9L?tag=oraeskin-21",
-        "badge": "Most-Rated Nose Strips",
+        "badge": "Most Popular Nose Strips",
         "price": 102,
         "priceEst": "₹102",
         "currency": "₹",
@@ -21224,14 +21099,12 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Trying nose strips cheaply.",
         "avoidIf": "You have sensitive or broken skin on your nose.",
-        "whyWeLikeIt": "The most-rated nose strip on Amazon India, at about ₹17 per strip.",
+        "whyWeLikeIt": "A popular nose strip, at about ₹17 per strip.",
         "pros": [
             "About ₹17 per strip",
-            "More than 5,100 ratings",
             "No residue, according to the brand"
         ],
         "cons": [
-            "3.7★ shows mixed results",
             "Results are temporary"
         ],
         "verdict": "A cheap way to try strips; manage expectations.",
@@ -21239,7 +21112,7 @@ export const PRODUCTS: SkincareProduct[] = [
             {
                 "label": "Better-Rated Strips",
                 "productId": "furr-charcoal-nose-strips",
-                "reason": "4.1★ charcoal strips."
+                "reason": "Charcoal strips in a 9-strip pack."
             },
             {
                 "label": "Long-Term Fix",
@@ -21321,7 +21194,6 @@ export const PRODUCTS: SkincareProduct[] = [
             "Twenty strips per pack"
         ],
         "cons": [
-            "3.6★, the lowest rating here",
             "Results are temporary"
         ],
         "verdict": "Cheapest per strip, but reviews are mixed.",
@@ -21329,12 +21201,12 @@ export const PRODUCTS: SkincareProduct[] = [
             {
                 "label": "Same Brand, Better Rated",
                 "productId": "dr-rashel-vitamin-c-nose-strips",
-                "reason": "Vitamin C version rated 3.9★."
+                "reason": "The vitamin C version, at about ₹10 a strip."
             },
             {
                 "label": "Best-Rated Strips",
                 "productId": "furr-charcoal-nose-strips",
-                "reason": "4.1★ charcoal strips."
+                "reason": "Charcoal strips in a 9-strip pack."
             }
         ],
         "lastPriceChecked": "December 2026",
@@ -21409,7 +21281,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Regular strip users who want a large pack with better reviews than the charcoal version.",
         "avoidIf": "You have sensitive or broken skin on your nose.",
-        "whyWeLikeIt": "Twenty strips at about ₹10 each, with a 3.9★ rating.",
+        "whyWeLikeIt": "Twenty strips at about ₹10 each.",
         "pros": [
             "About ₹10 per strip",
             "Better rated than the brand's charcoal strips"
@@ -21423,7 +21295,7 @@ export const PRODUCTS: SkincareProduct[] = [
             {
                 "label": "Best-Rated Strips",
                 "productId": "furr-charcoal-nose-strips",
-                "reason": "4.1★ charcoal strips."
+                "reason": "Charcoal strips in a 9-strip pack."
             },
             {
                 "label": "Long-Term Fix",
@@ -21592,8 +21464,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Very popular and makes lots of lather with little body wash.",
         "pros": [
             "Rich lather",
-            "Two in a pack",
-            "More than 12,000 ratings at 4.3★"
+            "Two in a pack"
         ],
         "cons": [
             "Holds water and bacteria; replace every 3–4 weeks",
@@ -21634,7 +21505,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B0H292624R",
         "amazonUrl": "https://www.amazon.in/dp/B0H292624R?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B0H292624R?tag=oraeskin-21",
-        "badge": "Most-Rated Pimple Patch",
+        "badge": "Most Popular Pimple Patch",
         "price": 249,
         "priceEst": "₹249",
         "currency": "₹",
@@ -21725,7 +21596,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B00KCD8NFY",
         "amazonUrl": "https://www.amazon.in/dp/B00KCD8NFY?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00KCD8NFY?tag=oraeskin-21",
-        "badge": "Most-Rated Hair Dryer in India",
+        "badge": "Most Popular Hair Dryer in India",
         "price": 999,
         "priceEst": "₹999",
         "currency": "₹",
@@ -21776,7 +21647,6 @@ export const PRODUCTS: SkincareProduct[] = [
         "avoidIf": "You have very long, thick hair and want fast drying; 1000 W is on the gentle side.",
         "whyWeLikeIt": "A gentle 1000 W dryer with a heat-limiting setting and a 2-year warranty, bought by more people than any other dryer on Amazon India.",
         "pros": [
-            "More than 1,14,000 Amazon India ratings at 4.2★",
             "ThermoProtect setting limits heat",
             "2-year warranty"
         ],
@@ -21872,8 +21742,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Three heat settings, a cool-shot button and double overheat protection in a foldable dryer.",
         "pros": [
             "Cool shot and three heat settings",
-            "Double overheat protection",
-            "4.3★ from more than 68,000 ratings"
+            "Double overheat protection"
         ],
         "cons": [
             "The title says 1200 W but the specification table says 1600 W, so check the box",
@@ -21964,8 +21833,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Gentle heat with ThermoProtect from a well-known brand, for about ₹630.",
         "pros": [
             "About ₹630",
-            "Light and compact",
-            "More than 39,000 ratings at 4.2★"
+            "Light and compact"
         ],
         "cons": [
             "Only hot and warm settings, no cool shot",
@@ -22058,8 +21926,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A foldable Philips dryer with three settings including cool air, for under ₹1,000.",
         "pros": [
             "Folds for travel",
-            "Cool setting",
-            "4.3★ from more than 26,000 ratings"
+            "Cool setting"
         ],
         "cons": [
             "Less powerful than 2000 W salon dryers"
@@ -22256,7 +22123,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "verdict": "A good light budget alternative to the Philips compact dryer.",
         "alternatives": [
             {
-                "label": "Most-Rated Budget Dryer",
+                "label": "Most Popular Budget Dryer",
                 "productId": "philips-compact-hair-dryer-1000w",
                 "reason": "More reviews, similar price."
             },
@@ -22288,7 +22155,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B00TGXJBNE",
         "amazonUrl": "https://www.amazon.in/dp/B00TGXJBNE?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B00TGXJBNE?tag=oraeskin-21",
-        "badge": "Most-Rated Straightener",
+        "badge": "Most Popular Straightener",
         "price": 861,
         "priceEst": "₹861",
         "currency": "₹",
@@ -22339,7 +22206,6 @@ export const PRODUCTS: SkincareProduct[] = [
         "avoidIf": "You have very thick, long hair; the narrow plates take longer.",
         "whyWeLikeIt": "Ceramic plates and a lower starting temperature from a trusted brand, with the most ratings of any straightener here.",
         "pros": [
-            "More than 58,000 ratings at 4.2★",
             "Starts as low as 90°C",
             "Swivel cord"
         ],
@@ -22528,8 +22394,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Ceramic plates, quick heat-up and overheat protection for under ₹1,000.",
         "pros": [
             "Under ₹1,000",
-            "Fast heat-up",
-            "4.2★ from more than 13,000 ratings"
+            "Fast heat-up"
         ],
         "cons": [
             "No adjustable temperature listed, so you can't turn the heat down",
@@ -22622,8 +22487,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A brush straightens with less clamping and tension than a flat iron and gives a softer, more natural finish.",
         "pros": [
             "Quick, natural-looking results",
-            "Bristles designed to protect the scalp",
-            "More than 43,000 ratings"
+            "Bristles designed to protect the scalp"
         ],
         "cons": [
             "Less sleek than a flat iron",
@@ -22714,11 +22578,9 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Three styles in one tool for less than buying a separate straightener and curler.",
         "pros": [
             "Three tools in one",
-            "More than 44,000 ratings",
             "₹1,499"
         ],
         "cons": [
-            "3.9★, lower than the single-purpose tools",
             "The specification table lists a maximum temperature of 55°C, which looks like a listing error",
             "No adjustable temperature described"
         ],
@@ -22813,7 +22675,6 @@ export const PRODUCTS: SkincareProduct[] = [
             "Anti-scald design"
         ],
         "cons": [
-            "3.8★ with fewer ratings",
             "Hair can tangle if sections are too big",
             "₹2,699"
         ],
@@ -22902,8 +22763,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Dries and styles at the same time, so hair gets one heat session instead of two.",
         "pros": [
             "One-step drying and styling",
-            "Ceramic-coated barrel",
-            "More than 5,400 ratings"
+            "Ceramic-coated barrel"
         ],
         "cons": [
             "₹2,590",
@@ -22993,7 +22853,6 @@ export const PRODUCTS: SkincareProduct[] = [
         "avoidIf": "You need a straightening brush head; this has one oval brush head.",
         "whyWeLikeIt": "Three heat settings and an oval barrel for volume, with the most ratings of the hot air brushes here.",
         "pros": [
-            "Most-rated hot air brush here (8,500+)",
             "Three heat settings",
             "₹1,599"
         ],
@@ -23092,8 +22951,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "Compact for travel"
         ],
         "cons": [
-            "Slow on long or thick hair",
-            "3.9★"
+            "Slow on long or thick hair"
         ],
         "verdict": "Good for short hair and touch-ups.",
         "alternatives": [
@@ -23180,8 +23038,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Three interchangeable heads, including a straightening brush that uses hot air, in one 1200 W kit.",
         "pros": [
             "Three heads in one kit",
-            "Four modes",
-            "4.1★"
+            "Four modes"
         ],
         "cons": [
             "Fewer ratings (1,200+)",
@@ -23284,15 +23141,14 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Silicones and a film former coat hair to reduce friction and heat damage, with the full ingredient list printed.",
         "pros": [
             "Full ingredient list on the listing",
-            "Silicones that coat and protect hair",
-            "More than 9,700 ratings"
+            "Silicones that coat and protect hair"
         ],
         "cons": [
             "Contains isopropyl alcohol",
             "Fragranced",
             "The \"230°C protection\" claim is the brand's; no spray makes very high heat safe"
         ],
-        "verdict": "A sensible, well-rated heat protectant to use with any hot tool.",
+        "verdict": "A sensible, popular heat protectant to use with any hot tool.",
         "alternatives": [
             {
                 "label": "Cheaper Spray",
@@ -23392,8 +23248,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "A water-based, alcohol-free spray with a silicone and conditioners, at a low price.",
         "pros": [
             "No drying alcohol in the listed ingredients",
-            "Under ₹220",
-            "4.1★ from more than 5,100 ratings"
+            "Under ₹220"
         ],
         "cons": [
             "Fragranced",
@@ -23492,11 +23347,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "A cheap weekly clay pack that leaves oily skin fresh and slightly brighter for a few days.",
         "avoidIf": "Your skin is dry or sensitive; clay packs can tighten and dry skin out.",
-        "whyWeLikeIt": "Fuller's earth and fruit juices in a simple Ayurvedic clay pack. It absorbs oil and gently polishes the surface, at the lowest price here, with more than 31,000 ratings.",
+        "whyWeLikeIt": "Fuller's earth and fruit juices in a simple Ayurvedic clay pack. It absorbs oil and gently polishes the surface, at the lowest price here.",
         "pros": [
             "Very cheap at about ₹1.8 per gram",
-            "Clay absorbs oil and leaves skin feeling clean",
-            "More than 31,000 Amazon India ratings"
+            "Clay absorbs oil and leaves skin feeling clean"
         ],
         "cons": [
             "No proven de-pigmenting active; brightening is mostly short-term polishing",
@@ -23538,7 +23392,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "asin": "B01BLHM0BC",
         "amazonUrl": "https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21",
         "affiliateUrl": "https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21",
-        "badge": "Most-Rated Salon De-Tan",
+        "badge": "Most Popular Salon De-Tan",
         "price": 414,
         "priceEst": "₹414",
         "currency": "₹",
@@ -23589,8 +23443,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "The salon de-tan many parlours use, in single-use sachets. Kojic acid is a recognised brightening ingredient, though as a rinse-off it has limited contact time.",
         "pros": [
             "Contains kojic acid, a proven brightening active",
-            "Pre-measured sachets are hygienic and travel-friendly",
-            "More than 13,500 Amazon India ratings"
+            "Pre-measured sachets are hygienic and travel-friendly"
         ],
         "cons": [
             "Listing names only kojic acid and milk, not the full ingredient list",
@@ -23679,9 +23532,9 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "People who like the cooling salon de-tan feel and don't mind paying for the brand.",
         "avoidIf": "You have sensitive skin; mint and eucalyptus oil can sting and irritate.",
-        "whyWeLikeIt": "A well-known parlour brand with more than 9,000 ratings, but the listing names only mint and eucalyptus oil, and no proven de-tan active.",
+        "whyWeLikeIt": "A well-known parlour brand, but the listing names only mint and eucalyptus oil, and no proven de-tan active.",
         "pros": [
-            "Popular salon brand with 9,100+ ratings",
+            "Popular salon brand",
             "Cooling feel on hot, tanned skin"
         ],
         "cons": [
@@ -23791,8 +23644,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Kaolin with humectants (glycerin, betaine, xylitol) so it cleans without the tight, dry feel of many clay packs. Lactic acid is near the end of the list, so exfoliation is mild.",
         "pros": [
             "Full ingredient list on the listing",
-            "Hydrating base, so it suits dry skin better than most clay packs",
-            "5,500+ Amazon India ratings"
+            "Hydrating base, so it suits dry skin better than most clay packs"
         ],
         "cons": [
             "Lactic acid is low in the list, so its de-tan effect is mild",
@@ -24015,7 +23867,6 @@ export const PRODUCTS: SkincareProduct[] = [
             "Very cheap at ₹138"
         ],
         "cons": [
-            "3.7★ rating shows mixed results and some irritation",
             "Only key ingredients listed, not the full formula",
             "Kojic acid can irritate; patch-test first"
         ],
@@ -24129,8 +23980,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Lactic, glycolic and salicylic acid in a sulphate-free base, with strengths stated, plus fine beads. It tackles tan, bumps and body acne in one wash.",
         "pros": [
             "5% combined AHA and BHA with strengths printed",
-            "Sulphate-free base, full ingredient list",
-            "12,000+ Amazon India ratings"
+            "Sulphate-free base, full ingredient list"
         ],
         "cons": [
             "Contains perfume",
@@ -24246,11 +24096,10 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Daily gentle exfoliation for dull, tanned skin that also gets dry.",
         "avoidIf": "You react to fragrance.",
-        "whyWeLikeIt": "Lactic acid and 1% salicylic acid in a mild, sulphate-free base with ceramides and hyaluronate, so it exfoliates without leaving skin tight. The most-rated wash here.",
+        "whyWeLikeIt": "Lactic acid and 1% salicylic acid in a mild, sulphate-free base with ceramides and hyaluronate, so it exfoliates without leaving skin tight.",
         "pros": [
             "Gentle acids plus ceramides suit drier skin",
-            "Full ingredient list printed",
-            "15,400+ Amazon India ratings"
+            "Full ingredient list printed"
         ],
         "cons": [
             "Contains a strong vanilla-caramel fragrance",
@@ -24371,8 +24220,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Glycolic and lactic acid to exfoliate, plus niacinamide and an azelaic acid derivative that target pigmentation, with panthenol and calendula to soothe.",
         "pros": [
             "AHAs plus niacinamide and an azelaic derivative",
-            "Full ingredient list printed",
-            "2,800+ Amazon India ratings"
+            "Full ingredient list printed"
         ],
         "cons": [
             "Ammonium lauryl sulfate base can dry sensitive skin",

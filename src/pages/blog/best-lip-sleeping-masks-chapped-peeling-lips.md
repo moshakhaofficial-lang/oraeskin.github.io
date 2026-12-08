@@ -11,7 +11,6 @@ description: "Overnight lip masks on Amazon India for dry, chapped and peeling l
 topPickTitle: "Laneige Lip Sleeping Mask"
 topPickBrand: "Laneige"
 topPickAsin: "B0BPC8KG73"
-topPickRating: "4.4 ★"
 topPickPrice: "~₹480"
 ---
 
@@ -26,7 +25,7 @@ Lip skin has almost no oil glands, so it dries out fast, especially in AC rooms 
 | **[Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/)** | Shea Butter + Vitamin C | Chapped Lips, Dry Lips | ₹480 (8g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BPC8KG73?tag=oraeskin-21) |
 | **[Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/)** | Vitamin C (Ascorbyl Palmitate) + Vitamin E | Dry Flaking Lips, Dehydration Fissures | ₹207 (15ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08RX6S5D1?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -37,7 +36,7 @@ A thick, cult-favourite mask with shea butter and vitamin C. Expensive per gram,
 - **Key actives**: Shea Butter, Vitamin C, Berry Fruit Complex
 - **Texture & finish**: Thick, Balmy Mask — glossy overnight layer
 - **Fragrance**: Added Fragrance
-- **Price**: ₹480 for 8g (₹60.0/g) · 4.4★ from 16,000+ Amazon India ratings
+- **Price**: ₹480 for 8g (₹60.0/g)
 - **Skip it if**: your lips react to fragrance or flavouring.
 
 **Pros:** Thick texture seals in moisture overnight. **Cons:** Only 8g for ₹510 — expensive per gram.
@@ -53,7 +52,7 @@ A shea butter and vitamin C + E lip mask for under ₹200.
 - **Key actives**: Vitamin C (Ascorbyl Palmitate), Vitamin E, Raw Shea Butter, Castor Oil
 - **Texture & finish**: Thick Velvety Butter — glossy moisture blanket
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹207 for 15ml (₹13.8/ml) · 4.1★ from 7,300+ Amazon India ratings
+- **Price**: ₹207 for 15ml (₹13.8/ml)
 - **Skip it if**: you want a daytime matte balm that sits flat under matte liquid lipstick.
 
 **Pros:** A thick overnight layer that leaves lips softer by morning. **Cons:** Rich buttery consistency is too thick for daytime outdoor use.
@@ -76,5 +75,3 @@ A shea butter and vitamin C + E lip mask for under ₹200.
 ### Which is best for sensitive skin?
 [Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/) has the most ratings of these picks, with 16,000+ at 4.4★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

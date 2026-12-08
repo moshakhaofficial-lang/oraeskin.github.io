@@ -11,7 +11,6 @@ description: "Struggling with itchy, uniform forehead bumps that won't respond t
 topPickTitle: "Simple Kind to Skin Refreshing Facial Wash"
 topPickBrand: "Simple"
 topPickAsin: "B0FJMB2NZM"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹481"
 ---
 
@@ -90,3 +89,5 @@ Fungal acne typically presents as tiny, uniform, itchy bumps clustered on the fo
 
 ### Can I use natural coconut or olive oil with fungal acne?
 No! Coconut oil and olive oil are rich in fatty acids that directly feed Malassezia yeast, causing explosive outbreaks.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

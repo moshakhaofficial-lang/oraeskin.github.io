@@ -10,7 +10,6 @@ description: "Five best-selling winter body lotions on Amazon India compared by 
 topPickTitle: "NIVEA Cocoa Nourish Body Lotion"
 topPickBrand: "NIVEA"
 topPickAsin: "B00NW7NTTW"
-topPickRating: "4.5 ★"
 topPickPrice: "~₹337"
 ---
 
@@ -36,7 +35,7 @@ When we checked Amazon India's skin care bestseller list in mid-November 2026, s
 | **[Parachute Advansed Coco Nourish](/reviews/parachute-coco-nourish-lotion/)** | Glycerin, Coconut Oil | Lowest Price per ml | ₹189 (400ml) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00CBRJ34E?tag=oraeskin-21) |
 | **[Cetaphil Moisturising Lotion](/reviews/cetaphil-moisturising-lotion/)** | Glycerin, Panthenol, Niacinamide | Sensitive Skin, Fragrance-Free | ₹592 (118ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01ER4HR4Q?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often.*
+*Prices were checked on Amazon.in in December 2026 and change often.*
 
 ---
 
@@ -47,7 +46,7 @@ Glycerin is the second ingredient, followed by shea butter, cocoa butter and coc
 - **Key moisturisers**: Glycerin, Shea Butter, Cocoa Butter, Coconut Oil, Mineral Oil
 - **Texture & finish**: Rich lotion — soft, lightly dewy
 - **Fragrance**: Added fragrance (cocoa butter scent)
-- **Price**: ₹337 for 400ml (₹0.8/ml) · 4.5★ from 33,000+ Amazon India ratings
+- **Price**: ₹337 for 400ml (₹0.8/ml)
 - **Skip it if**: you have fragrance-sensitive skin or get acne on your back and chest.
 
 **Pros:** Butters and glycerin high in the list; no denatured alcohol. **Cons:** Contains perfume and parabens. The listing copy mentions hyaluronic acid, but the printed ingredient list does not show it.
@@ -58,12 +57,12 @@ Glycerin is the second ingredient, followed by shea butter, cocoa butter and coc
 
 ## 2. Vaseline Deep Moisture Body Lotion — *Best Value Daily Lotion*
 
-Glycerin and petroleum jelly are two of the best-studied moisturising ingredients, and this is one of the most-rated lotions on Amazon India.
+Glycerin and petroleum jelly are two of the best-studied moisturising ingredients, and this is one of one of the most popular lotions on Amazon India.
 
 - **Key moisturisers**: Glycerin, Petroleum Jelly, Pro-Ceramides (as named by the brand)
 - **Texture & finish**: Light lotion — non-sticky
 - **Fragrance**: Not disclosed; the listing does not print the full ingredient list
-- **Price**: ₹210 for 400ml (₹0.5/ml) · 4.4★ from 74,000+ Amazon India ratings
+- **Price**: ₹210 for 400ml (₹0.5/ml)
 - **Skip it if**: your skin is cracked or very flaky and needs something richer.
 
 **Pros:** Proven glycerin and petroleum jelly base at a low price. **Cons:** The full ingredient list is not on the Amazon listing, so check the bottle if you avoid specific ingredients.
@@ -79,7 +78,7 @@ A mineral oil and glycerin lotion with almond oil and a strong almond scent. It 
 - **Key moisturisers**: Mineral Oil, Glycerin, Almond Oil
 - **Texture & finish**: Milky lotion — non-greasy
 - **Fragrance**: Added fragrance (almond), with several listed fragrance allergens
-- **Price**: ₹299 for 400ml (₹0.7/ml) · 4.4★ from 63,000+ Amazon India ratings
+- **Price**: ₹299 for 400ml (₹0.7/ml)
 - **Skip it if**: your skin is sensitive or eczema-prone.
 
 **Pros:** Seals in moisture well and absorbs quickly. **Cons:** Contains 3.66% denatured alcohol and perfume. As with Cocoa Nourish, the listing mentions hyaluronic acid but the printed ingredient list does not show it.
@@ -95,7 +94,7 @@ Glycerin, coconut oil and sunflower oil for about a third of a rupee per ml, wit
 - **Key moisturisers**: Glycerin, Coconut Oil, Sunflower Seed Oil, Coconut Milk Extract
 - **Texture & finish**: Light lotion — non-greasy
 - **Fragrance**: Added fragrance (coconut), with eight listed fragrance allergens
-- **Price**: ₹189 for 400ml (₹0.5/ml) · 4.2★ from 70,000+ Amazon India ratings
+- **Price**: ₹189 for 400ml (₹0.5/ml)
 - **Skip it if**: you get body acne. Isopropyl myristate and coconut oil can clog pores.
 
 **Pros:** Lowest price here, and no ethyl alcohol. **Cons:** Heavily fragranced, and not a good match for acne-prone backs and chests.
@@ -111,7 +110,7 @@ This has the best formula of the five and our highest score, but the bottle is s
 - **Key moisturisers**: Glycerin, Panthenol (Vitamin B5), Niacinamide, Avocado Oil, Sunflower Seed Oil
 - **Texture & finish**: Light lotion — non-greasy
 - **Fragrance**: Fragrance-free
-- **Price**: ₹592 for 118ml (₹5.0/ml) · 4.3★ from 26,000+ Amazon India ratings
+- **Price**: ₹592 for 118ml (₹5.0/ml)
 - **Skip it if**: you need one bottle to cover your whole body all winter.
 
 **Pros:** No fragrance, parabens or sulphates. **Cons:** Roughly seven to fifteen times the price per ml of the other four.
@@ -142,5 +141,3 @@ Only [Cetaphil Moisturising Lotion](/reviews/cetaphil-moisturising-lotion/) is c
 ### Can I use body lotion on my face?
 The Cetaphil lotion is made for face and body. The other four are heavier and fragranced, so they are best kept for the body, particularly if your face is oily or acne-prone.
 
-### Which is the most popular on Amazon India?
-[Vaseline Deep Moisture](/reviews/vaseline-deep-moisture-lotion/) has the most ratings of these picks, with 74,000+ at 4.4★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

@@ -11,7 +11,6 @@ description: "How colloidal oatmeal soothes itchy, dry skin, how to moisturise e
 topPickTitle: "Aveeno Baby Soothing Relief Moisture Cream"
 topPickBrand: "Aveeno"
 topPickAsin: "B0DCVLFTVL"
-topPickRating: "4.4 ★"
 topPickPrice: "~₹475"
 ---
 
@@ -36,7 +35,7 @@ topPickPrice: "~₹475"
 | **[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/)** | 3 Essential Ceramides (1, 3, 6-II) + Hyaluronic Acid | Severe Dryness, Eczema | ₹375 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
 | **[Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/)** | Lipigenium Complex + Skin Barrier Therapy Patent | Atopic Dermatitis, Extreme Itching | ₹535 (45ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -47,7 +46,7 @@ Colloidal oat with glycerin and petrolatum, fragrance-free, for adults and child
 - **Key actives**: Colloidal Oat (Oat Kernel Flour), Petrolatum, Glycerin, Dimethicone
 - **Texture & finish**: Rich Cream — protective
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹475 for 100g (₹4.8/g) · 4.4★ from 1,400+ Amazon India ratings
+- **Price**: ₹475 for 100g (₹4.8/g)
 - **Skip it if**: you dislike a rich, slightly occlusive feel.
 
 **Pros:** Colloidal oat plus occlusives. **Cons:** Rich, may feel heavy in humid weather.
@@ -63,10 +62,10 @@ Colloidal oatmeal with ceramides and shea butter.
 - **Key actives**: Colloidal Oatmeal, Ceramides, Shea Butter, Glycerin
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹477 for 100g (₹4.8/g) · 4.1★ from 160+ Amazon India ratings
+- **Price**: ₹477 for 100g (₹4.8/g)
 - **Skip it if**: you want to read the full formula first.
 
-**Pros:** Colloidal oatmeal plus ceramides. **Cons:** Only 160+ ratings.
+**Pros:** Colloidal oatmeal plus ceramides. **Cons:** A newer product with fewer buyer reviews so far.
 
 📖 **[Read our full Aquaoat Aqua Oat Moisturizing Cream review](/reviews/aquaoat-moisturizing-cream/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0BSLF2RXJ?tag=oraeskin-21)**
 
@@ -79,7 +78,7 @@ A fragrance-free ceramide cream for very dry, sensitive skin.
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Hyaluronic Acid, MVE Delivery Technology
 - **Texture & finish**: Rich Velvety Cream — comforting non-greasy shield
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹375 for 50ml (₹7.5/ml) · 4.2★ from 22,000+ Amazon India ratings
+- **Price**: ₹375 for 50ml (₹7.5/ml)
 - **Skip it if**: you have heavily congested oily skin prone to sebaceous filaments in hot weather.
 
 **Pros:** Contains three ceramides plus cholesterol and fatty acids, the lipids found in healthy skin. **Cons:** Too rich for daytime use on combination skin during hot summer months.
@@ -95,7 +94,7 @@ A rich restorative balm for very dry, rough patches.
 - **Key actives**: Lipigenium Complex, Skin Barrier Therapy Patent, PEA Anti-Itching Agent
 - **Texture & finish**: Rich Emollient Balm — deeply protective cocoon
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹535 for 45ml (₹11.9/ml) · 4.3★ from 2,800+ Amazon India ratings
+- **Price**: ₹535 for 45ml (₹11.9/ml)
 - **Skip it if**: you have acne-prone oily skin; the heavy emollient base will clog pores.
 
 **Pros:** Soothing balm that helps with itchy, very dry skin. **Cons:** Pricier than local barrier creams, as it is imported.
@@ -115,5 +114,3 @@ A rich restorative balm for very dry, rough patches.
 ### Are any of these fragrance-free?
 [Aveeno Baby Soothing Relief Moisture Cream](/reviews/aveeno-baby-soothing-cream/), [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) and [Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/) are fragrance-free. The listing for Aquaoat Aqua Oat Moisturizing Cream does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) has the most ratings of these picks, with 22,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

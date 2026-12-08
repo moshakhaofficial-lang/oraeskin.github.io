@@ -10,7 +10,6 @@ description: "The bestselling men's face washes on Amazon India compared by ingr
 topPickTitle: "Minimalist 2% Salicylic Acid Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B096PJMGPL"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹269"
 ---
 
@@ -34,7 +33,7 @@ We looked at the most popular face washes men buy on Amazon India, read their in
 | **[Garnier Men TurboBright Face Wash](/reviews/garnier-men-turbobright-facewash/)** | Charcoal, Kaolin, Salicylic | Pollution & Grime | ₹248 (155g) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GR5KTPBY?tag=oraeskin-21) |
 | **[Muuchstac Ocean Face Wash](/reviews/muuchstac-ocean-facewash/)** | Salicylic Acid, Menthol | Cooling Post-Gym Wash | ₹278 (3 x 100ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09TZTHHBC?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 19 November 2026 and change often.*
+*Prices were checked on Amazon.in on 19 November 2026 and change often.*
 
 ---
 
@@ -45,7 +44,7 @@ It isn't marketed to men, but this is the best face wash here for oily, breakout
 - **Key actives**: Salicylic Acid (2%), LHA, Zinc
 - **Texture & finish**: Gel — clean, not stripping
 - **Fragrance**: Fragrance-free
-- **Price**: ₹269 for 100ml (₹2.7/ml) · 4.2★ from 29,000+ Amazon India ratings
+- **Price**: ₹269 for 100ml (₹2.7/ml)
 - **Skip it if**: your skin is dry or sensitive. Use it once a day to start.
 
 **Pros:** The ingredient with the best evidence for blackheads and acne, at a stated strength. **Cons:** It can feel drying at first, so follow it with a moisturiser.
@@ -56,12 +55,12 @@ It isn't marketed to men, but this is the best face wash here for oily, breakout
 
 ## 2. Himalaya Purifying Neem Face Wash — *Best Everyday Value*
 
-The most-rated face wash on Amazon India. It is a soap-free gel that cleans oily skin without much tightness, and the 400ml bottle lasts for months.
+One of the most popular face wash on Amazon India. It is a soap-free gel that cleans oily skin without much tightness, and the 400ml bottle lasts for months.
 
 - **Key actives**: Neem Extract, Turmeric Extract
 - **Texture & finish**: Gel — fresh, clean
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹300 for 400ml (₹0.75/ml) · 4.3★ from 65,000+ Amazon India ratings
+- **Price**: ₹300 for 400ml (₹0.75/ml)
 - **Skip it if**: you have active acne and want something proven to treat it.
 
 **Pros:** Cheap per ml and gentle enough for twice-daily use. **Cons:** The listing names only neem and turmeric, not the full ingredient list. Neem has much weaker evidence for acne than salicylic acid.
@@ -77,7 +76,7 @@ Charcoal and kaolin clay soak up oil and grime, and the full ingredient list is 
 - **Key actives**: Charcoal Powder, Kaolin, Salicylic Acid, Ascorbyl Glucoside (Vitamin C)
 - **Texture & finish**: Cream-to-gel foam — matte, squeaky-clean
 - **Fragrance**: Added fragrance
-- **Price**: ₹248 for 155g (₹1.6/g) · 4.3★ from 33,000+ Amazon India ratings
+- **Price**: ₹248 for 155g (₹1.6/g)
 - **Skip it if**: your skin is dry or sensitive.
 
 **Pros:** Removes oil and pollution well. **Cons:** It is soap-based, so it can leave skin tight. It also contains **methylisothiazolinone**, a preservative that commonly causes skin allergy, and fragrance.
@@ -93,10 +92,10 @@ A strongly scented gel with menthol for a cooling feel, sold as a pack of three 
 - **Key actives**: Salicylic Acid (strength not stated), Menthol, Licorice Extract
 - **Texture & finish**: Gel — cooling
 - **Fragrance**: Added fragrance (ocean)
-- **Price**: ₹278 for 3 x 100ml (₹0.9/ml) · 3.9★ from 23,000+ Amazon India ratings
+- **Price**: ₹278 for 3 x 100ml (₹0.9/ml)
 - **Skip it if**: you have sensitive skin or redness. Menthol and fragrance can sting.
 
-**Pros:** Cheap per ml, and the cooling feel is popular after the gym. **Cons:** The salicylic acid strength isn't stated and the full ingredient list isn't on the listing. Its 3.9★ is the lowest rating here.
+**Pros:** Cheap per ml, and the cooling feel is popular after the gym. **Cons:** The salicylic acid strength isn't stated and the full ingredient list isn't on the listing.
 
 📖 **[Read our full Muuchstac Ocean Face Wash review](/reviews/muuchstac-ocean-facewash/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B09TZTHHBC?tag=oraeskin-21)**
 

@@ -11,7 +11,6 @@ description: "Using too many active serums and now your face is red, burning, an
 topPickTitle: "Cetaphil Gentle Skin Hydrating Cleanser"
 topPickBrand: "Cetaphil"
 topPickAsin: "B01CCGW4OE"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹354"
 ---
 
@@ -64,7 +63,6 @@ Modern Indian skincare enthusiasts frequently suffer from **Cosmetic Overload Sy
 
 ### Cetaphil Gentle Skin Hydrating Cleanser
 - **Amazon Price**: ~₹335
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Cetaphil Gentle Skin Hydrating Cleanser on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21)
 
 The undisputed gold standard cleanser for damaged, reactive skin. Uses non-irritating micellar technology that preserves the natural lipid barrier while removing dirt and excess sebum.
@@ -81,7 +79,6 @@ The undisputed gold standard cleanser for damaged, reactive skin. Uses non-irrit
 
 ### Minimalist Vitamin B5 10% Moisturizer
 - **Amazon Price**: ~₹349
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 Panthenol (pro-vitamin B5) at 10% is a well-studied soothing ingredient that helps skin hold water and supports barrier recovery.
@@ -98,7 +95,6 @@ Panthenol (pro-vitamin B5) at 10% is a well-studied soothing ingredient that hel
 
 ### Minimalist SPF 50 Multi-Vitamin Sunscreen
 - **Amazon Price**: ~₹399
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist SPF 50 Multi-Vitamin Sunscreen on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21)
 
 A compromised barrier is highly vulnerable to UV radiation and thermal flushing. This sunscreen provides gentle, broad-spectrum UVA/UVB defense without irritating sensitized skin.
@@ -132,3 +128,5 @@ A standard skin reset takes 10 to 14 days. This allows the stratum corneum to un
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

@@ -11,7 +11,6 @@ description: "The all-in-one blemish rescue toolkits containing patches, spot ge
 topPickTitle: "Minimalist 2% Salicylic Acid Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B096PJMGPL"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹269"
 ---
 
@@ -28,7 +27,7 @@ A small emergency kit means you can act the moment a breakout starts: a BHA clea
 | **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | ₹132 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
 | **[Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/)** | 2% Salicylic Acid (BHA) | Blackheads, Whiteheads | ₹475 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GG9M863?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -39,7 +38,7 @@ A fragrance-free 2% salicylic face wash with LHA and zinc, under ₹300.
 - **Key actives**: 2% Salicylic Acid (BHA), Capryloyl Salicylic Acid (LHA), Zinc PCA
 - **Texture & finish**: Lightweight Gel — deeply clarified & matte
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹269 for 100ml (₹2.7/ml) · 4.2★ from 29,000+ Amazon India ratings
+- **Price**: ₹269 for 100ml (₹2.7/ml)
 - **Skip it if**: you have dry, wind-chapped skin or an actively compromised stinging barrier.
 
 **Pros:** 2% Salicylic Acid dissolves stubborn oxidized sebum and dead keratin plugs. **Cons:** Daily 2x usage can be drying for combination skin; best used once daily at night.
@@ -55,7 +54,7 @@ A salicylic acid and nicotinamide gel for individual inflamed spots.
 - **Key actives**: 2% Salicylic Acid, 6% Nicotinamide (Niacinamide), Allantoin
 - **Texture & finish**: Targeted Clear Gel — quick-drying film
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹200 for 30g (₹6.7/g) · 4.1★ from 5,300+ Amazon India ratings
+- **Price**: ₹200 for 30g (₹6.7/g)
 - **Skip it if**: you plan to slather it across the entire face like a regular moisturizer.
 
 **Pros:** High 6% Nicotinamide concentration quickly subdues inflammatory redness. **Cons:** Can cause localized flaking if applied too aggressively more than twice daily.
@@ -71,7 +70,7 @@ Cheap hydrocolloid patches to flatten whiteheads and stop picking.
 - **Key actives**: Hydrocolloid, Salicylic Acid
 - **Texture & finish**: Thin Hydrocolloid Patch — discreet
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹132 for 36 Patches · 4.1★ from 2,500+ Amazon India ratings
+- **Price**: ₹132 for 36 Patches
 - **Skip it if**: you're treating deep cysts with no visible head — patches can't reach them.
 
 **Pros:** Under ₹4 per patch — excellent value. **Cons:** Works on surface whiteheads, not deep or blind pimples.
@@ -87,7 +86,7 @@ A leave-on 2% BHA serum to keep pores clear between breakouts.
 - **Key actives**: 2% Salicylic Acid (BHA)
 - **Texture & finish**: Light Serum — clean, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹475 for 30ml (₹15.8/ml) · 4.2★ from 27,000+ Amazon India ratings
+- **Price**: ₹475 for 30ml (₹15.8/ml)
 - **Skip it if**: you have dry or sensitised skin, or already use another strong exfoliant or retinoid every night.
 
 **Pros:** Full 2% salicylic acid in a leave-on serum for blackheads and whiteheads. **Cons:** Can dry or irritate if used daily from the start — begin every other night.
@@ -103,5 +102,3 @@ A leave-on 2% BHA serum to keep pores clear between breakouts.
 ### Are any of these fragrance-free?
 [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/), [Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/), [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) and [Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) has the most ratings of these picks, with 30,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

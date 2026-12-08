@@ -11,7 +11,6 @@ description: "How hyaluronic acid works, why it can feel drying when used wrong,
 topPickTitle: "Minimalist 2% Hyaluronic Acid + PGA Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08FB972DT"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹539"
 ---
 
@@ -32,7 +31,7 @@ Hyaluronic acid (HA) is a **humectant**: it holds water in the top layers of ski
 | **[COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/)** | 96% Snail Secretion Filtrate + Sodium Hyaluronate | Dehydration, Barrier Damage | ₹1,378 (100ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00PBX3L7K?tag=oraeskin-21) |
 | **[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** | 10% Vitamin B5 (Panthenol) + Zinc Gluconate | Acne Flare-Ups, Greasy T-Zone | ₹237 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -43,7 +42,7 @@ Multi-weight hyaluronic acid with polyglutamic acid, fragrance-free and under �
 - **Key actives**: Hyaluronic Acid (multi-weight, 2%), Polyglutamic Acid (PGA)
 - **Texture & finish**: Light Watery Serum — dewy, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹539 for 30ml (₹18.0/ml) · 4.2★ from 8,200+ Amazon India ratings
+- **Price**: ₹539 for 30ml (₹18.0/ml)
 - **Skip it if**: you expect it to replace a moisturiser on dry skin.
 
 **Pros:** Fragrance-free and oil-free. **Cons:** Needs a moisturiser on top, or it can feel tight in dry air.
@@ -54,15 +53,15 @@ Multi-weight hyaluronic acid with polyglutamic acid, fragrance-free and under �
 
 ## 2. The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — *Best with Ceramides*
 
-Adds vitamin B5 and ceramides, and has 42,000+ ratings on Amazon India.
+Adds vitamin B5 and ceramides.
 
 - **Key actives**: Hyaluronic Acid (multi-depth), Panthenol (Vitamin B5), Ceramides
 - **Texture & finish**: Slightly Gel-like Serum — plump, slightly tacky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (₹30.0/ml) · 4.3★ from 43,000+ Amazon India ratings
+- **Price**: ₹900 for 30ml (₹30.0/ml)
 - **Skip it if**: you dislike a slightly tacky feel before moisturiser.
 
-**Pros:** 42,000+ Amazon India ratings. **Cons:** ₹1,000 for 30ml, nearly twice Minimalist.
+**Pros:** Adds panthenol and ceramides to multi-depth hyaluronic acid. **Cons:** Nearly twice the Minimalist price.
 
 📖 **[Read our full The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) review](/reviews/the-ordinary-hyaluronic-acid-b5/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B01MYEZPC8?tag=oraeskin-21)**
 
@@ -75,7 +74,7 @@ A soothing snail essence if you want hydration plus barrier support.
 - **Key actives**: 96% Snail Secretion Filtrate, Sodium Hyaluronate, Panthenol, Allantoin
 - **Texture & finish**: Light, Stretchy Essence — dewy & plump
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,378 for 100ml (₹13.8/ml) · 4.3★ from 1,04,000+ Amazon India ratings
+- **Price**: ₹1,378 for 100ml (₹13.8/ml)
 - **Skip it if**: you are vegan or avoid animal-derived ingredients, or you dislike a slightly slippery texture.
 
 **Pros:** Very short, fragrance-free ingredient list. **Cons:** Animal-derived — not suitable for vegans.
@@ -91,7 +90,7 @@ A light, oil-free gel to lock in the serum, even on oily skin.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹237 for 30g (₹7.9/g) · 4.2★ from 17,000+ Amazon India ratings
+- **Price**: ₹237 for 30g (₹7.9/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -113,5 +112,3 @@ A light, oil-free gel to lock in the serum, even on oily skin.
 ### Which suits oily or acne-prone skin?
 [Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/) and [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) are the picks here that suit oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/) has the most ratings of these picks, with 1,04,000+ at 4.3★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

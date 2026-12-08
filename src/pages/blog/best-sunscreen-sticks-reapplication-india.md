@@ -11,7 +11,6 @@ description: "When a sunscreen stick works and when it does not, how to apply en
 topPickTitle: "Fixderma Shadow Invisible Sunscreen Stick SPF 50"
 topPickBrand: "Fixderma"
 topPickAsin: "B0FQBCD9SV"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹359"
 ---
 
@@ -36,21 +35,21 @@ These are the sunscreen sticks we rate most highly.
 | **[Earth Rhythm Glow Surge Vitamin C & E Sunstick SPF 50](/reviews/earth-rhythm-vitc-sunstick/)** | SPF 50 (Zinc Oxide, Octinoxate, Homosalate, Bemotrizinol) + Vitamin C | Reapplication, Sun Protection | ₹399 (20g) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CF5PYT2S?tag=oraeskin-21) |
 | **[Lakmé Sun Expert Invisible Sunstick SPF 50+](/reviews/lakme-sunstick-spf50/)** | SPF 50+ PA++++ (Octinoxate, Uvinul A Plus, Octisalate, Tinosorb S) | Reapplication, Sun Protection | ₹279 (8g) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F1MY7LZJ?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. Fixderma Shadow Invisible Sunscreen Stick SPF 50 — *Best Sunscreen Stick*
 
-A clear SPF 50 PA+++ stick with Uvinul A Plus, rated by 13,700+ buyers.
+A clear SPF 50 PA+++ stick with Uvinul A Plus.
 
 - **Key actives**: SPF 50 PA+++ (Uvinul A Plus, Octocrylene), Vitamin E, Avocado & Jojoba Oil
 - **Texture & finish**: Clear Stick — natural, no white cast
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹359 for 15g (₹23.9/g) · 4.2★ from 13,000+ Amazon India ratings
+- **Price**: ₹359 for 15g (₹23.9/g)
 - **Skip it if**: you plan to use it as your only morning sunscreen layer.
 
-**Pros:** 13,700+ ratings. **Cons:** The listing names only some ingredients.
+**Pros:** Clear stick with no white cast, easy to reapply. **Cons:** The listing names only some ingredients.
 
 📖 **[Read our full Fixderma Shadow Invisible Sunscreen Stick SPF 50 review](/reviews/fixderma-sunscreen-stick/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21)**
 
@@ -63,7 +62,7 @@ SPF 50 PA++++ with an oil-controlling matte finish.
 - **Key actives**: SPF 50 PA++++, Silica (oil control), Mugwort Extract, Green Tea Extract
 - **Texture & finish**: Matte Stick — matte
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹1,350 for 18g (₹75.0/g) · 4.2★ from 6,500+ Amazon India ratings
+- **Price**: ₹1,350 for 18g (₹75.0/g)
 - **Skip it if**: you have dry skin, or want a budget option.
 
 **Pros:** PA++++ UVA rating. **Cons:** ₹1,200 for 18g, as it is imported.
@@ -79,7 +78,7 @@ Zinc oxide plus modern filters in a larger 20g stick.
 - **Key actives**: SPF 50 (Zinc Oxide, Octinoxate, Homosalate, Bemotrizinol), Vitamin C, Vitamin E
 - **Texture & finish**: Stick — natural
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹399 for 20g (₹19.9/g) · 4.1★ from 790+ Amazon India ratings
+- **Price**: ₹399 for 20g (₹19.9/g)
 - **Skip it if**: you want a PA rating on the label.
 
 **Pros:** Zinc oxide plus modern filters. **Cons:** No PA rating stated.
@@ -95,7 +94,7 @@ SPF 50+ PA++++ with modern UVA filters in a ₹259 pocket stick.
 - **Key actives**: SPF 50+ PA++++ (Octinoxate, Uvinul A Plus, Octisalate, Tinosorb S)
 - **Texture & finish**: Silicone Stick — invisible
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹279 for 8g (₹34.9/g) · 4.3★ from 200+ Amazon India ratings
+- **Price**: ₹279 for 8g (₹34.9/g)
 - **Skip it if**: you need enough to cover arms; 8g runs out fast.
 
 **Pros:** PA++++ UVA rating. **Cons:** Only 8g.
@@ -115,5 +114,3 @@ SPF 50+ PA++++ with modern UVA filters in a ₹259 pocket stick.
 ### Which suits oily or acne-prone skin?
 [Beauty of Joseon Matte Sun Stick Mugwort + Camellia](/reviews/beauty-of-joseon-matte-sun-stick/) is the pick here that suits oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Fixderma Shadow Invisible Sunscreen Stick SPF 50](/reviews/fixderma-sunscreen-stick/) has the most ratings of these picks, with 13,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

@@ -10,11 +10,10 @@ description: "Four of Amazon India's bestselling lip balms compared by ingredien
 topPickTitle: "Vaseline Lip Therapy Rosy Lips"
 topPickBrand: "Vaseline"
 topPickAsin: "B01IAELKZ6"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹164"
 ---
 
-Lip balms are everyday products, and four of the most-bought on Amazon India have more than 85,000 ratings between them. They do slightly different jobs, though.
+Lip balms are everyday products, and we compare four of the most-bought on Amazon India. They do slightly different jobs, though.
 
 **What dry lips need:**
 - **An occlusive** such as petroleum jelly, beeswax or butters, to seal moisture in. Lips have almost no oil glands of their own.
@@ -36,7 +35,7 @@ We compared four bestsellers and scored each with our [formulation-based method]
 | **[Lakmé Lip Love Care Stick](/reviews/lakme-lip-love-care-stick/)** | Shea, Cocoa Butter, 10% Vitamin E | SPF 15 | Daytime on a Budget | ₹74 (4.5g) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07HB28NFV?tag=oraeskin-21) |
 | **[Laneige Lip Glowy Balm](/reviews/laneige-lip-glowy-balm/)** | Shea, Murumuru Butter | None | Glossy Finish | ₹638 (10g) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07DY2QRF6?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 22 November 2026 and change often.*
+*Prices were checked on Amazon.in on 22 November 2026 and change often.*
 
 ---
 
@@ -47,7 +46,7 @@ Petroleum jelly is one of the most effective ingredients for sealing moisture in
 - **Key ingredients**: Petroleum Jelly, Vitamin E
 - **Texture & finish**: Balm in a tin — sheer pink, dewy
 - **Fragrance**: Added fragrance (rosy floral)
-- **Price**: ₹164 for 7g (₹23.4/g) · 4.3★ from 31,000+ Amazon India ratings
+- **Price**: ₹164 for 7g (₹23.4/g)
 - **Skip it if**: you want daytime sun protection; it has no SPF.
 
 **Pros:** Seals in moisture very well, with a pretty tint. **Cons:** No SPF, fragranced, and the full ingredient list isn't on the listing.
@@ -63,7 +62,7 @@ A short, petroleum-free formula of sunflower oil, beeswax and shea butter, with 
 - **Key ingredients**: Sunflower Oil, Beeswax, Shea Butter, Vitamin E
 - **Texture & finish**: Stick — light shine
 - **Fragrance**: Added flavour (with linalool and citral)
-- **Price**: ₹131 for 4.8g (₹27.3/g) · 4.3★ from 14,000+ Amazon India ratings
+- **Price**: ₹131 for 4.8g (₹27.3/g)
 - **Skip it if**: you are outdoors a lot; it has no SPF.
 
 **Pros:** A simple formula, and cheap. **Cons:** No SPF, and the flavour contains fragrance allergens.
@@ -79,7 +78,7 @@ Shea butter, cocoa butter and oils with SPF 15, for about ₹109.
 - **Key ingredients**: 10% Vitamin E Complex, Shea Butter, Cocoa Butter, Almond Oil, Jojoba Oil
 - **Texture & finish**: Stick — light cherry tint
 - **SPF**: 15
-- **Price**: ₹74 for 4.5g (₹16.4/g) · 4.1★ from 15,000+ Amazon India ratings
+- **Price**: ₹74 for 4.5g (₹16.4/g)
 - **Skip it if**: you spend long hours outdoors; SPF 30 or more is better.
 
 **Pros:** The only balm here with SPF, and the cheapest. **Cons:** SPF 15 is low for Indian sun, and the full ingredient list isn't on the listing.
@@ -95,7 +94,7 @@ A glossy, sheer-tinted balm with shea and murumuru butters, from the brand of th
 - **Key ingredients**: Shea Butter, Murumuru Seed Butter
 - **Texture & finish**: Glossy balm — sheer tint
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹638 for 10g (₹63.8/g) · 4.4★ from 25,000+ Amazon India ratings
+- **Price**: ₹638 for 10g (₹63.8/g)
 - **Skip it if**: you want value or sun protection.
 
 **Pros:** A lovely glossy finish, and highly rated. **Cons:** The most expensive per gram, with no SPF and no full ingredient list on the listing.

@@ -91,6 +91,9 @@ It depends on how you use the products and your GST situation. Products used in 
 ### Are prices lower on Amazon Business?
 Sometimes. Some sellers offer business prices or quantity discounts. Compare with the regular price before ordering in bulk.
 
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*
+
 ---
 
 *Disclosure: OraeSkin is an Amazon Associate. We may earn a referral fee if you register for Amazon Business or buy through our links, at no extra cost to you.*

@@ -11,7 +11,6 @@ description: "Restock your lipid barrier with 3:1:1 physiological ceramide ratio
 topPickTitle: "CeraVe Moisturizing Cream with Ceramides"
 topPickBrand: "CeraVe"
 topPickAsin: "B07CH8F17Q"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹375"
 ---
 
@@ -27,7 +26,7 @@ If your skin stings when you apply products, feels tight after washing, or flake
 | **[Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/)** | 5 Ceramides (1, 2, 3, 4, 6-II) + Hyaluronic Acid | Barrier Damage, Dehydration | ₹336 (100g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
 | **[Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/)** | Lipigenium Complex + Skin Barrier Therapy Patent | Atopic Dermatitis, Extreme Itching | ₹535 (45ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -38,7 +37,7 @@ Three skin-identical ceramides and hyaluronic acid in a fragrance-free cream.
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Hyaluronic Acid, MVE Delivery Technology
 - **Texture & finish**: Rich Velvety Cream — comforting non-greasy shield
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹375 for 50ml (₹7.5/ml) · 4.2★ from 22,000+ Amazon India ratings
+- **Price**: ₹375 for 50ml (₹7.5/ml)
 - **Skip it if**: you have heavily congested oily skin prone to sebaceous filaments in hot weather.
 
 **Pros:** Contains three ceramides plus cholesterol and fatty acids, the lipids found in healthy skin. **Cons:** Too rich for daytime use on combination skin during hot summer months.
@@ -54,7 +53,7 @@ Five ceramides with hyaluronic acid and rice water, for around ₹330 per 100g.
 - **Key actives**: 5 Ceramides (1, 2, 3, 4, 6-II), Hyaluronic Acid, Japanese Rice Water
 - **Texture & finish**: Smooth Cream — soft & hydrated, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹336 for 100g (₹3.4/g) · 4.3★ from 16,000+ Amazon India ratings
+- **Price**: ₹336 for 100g (₹3.4/g)
 - **Skip it if**: your skin is very oily or prone to clogging from coconut oil; try an oil-free gel moisturizer instead.
 
 **Pros:** Five ceramides plus hyaluronic and polyglutamic acid support a damaged barrier. **Cons:** Contains coconut oil, which some acne-prone skin finds clogging.
@@ -70,7 +69,7 @@ A rich, fragrance-free balm for severely dry, itchy patches.
 - **Key actives**: Lipigenium Complex, Skin Barrier Therapy Patent, PEA Anti-Itching Agent
 - **Texture & finish**: Rich Emollient Balm — deeply protective cocoon
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹535 for 45ml (₹11.9/ml) · 4.3★ from 2,800+ Amazon India ratings
+- **Price**: ₹535 for 45ml (₹11.9/ml)
 - **Skip it if**: you have acne-prone oily skin; the heavy emollient base will clog pores.
 
 **Pros:** Soothing balm that helps with itchy, very dry skin. **Cons:** Pricier than local barrier creams, as it is imported.
@@ -90,5 +89,3 @@ A rich, fragrance-free balm for severely dry, itchy patches.
 ### Are any of these fragrance-free?
 [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/), [Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/) and [Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) has the most ratings of these picks, with 22,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

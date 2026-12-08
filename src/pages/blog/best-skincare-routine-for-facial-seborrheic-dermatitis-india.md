@@ -11,7 +11,6 @@ description: "Struggling with itchy, red, greasy flakes around your nose folds, 
 topPickTitle: "Simple Kind to Skin Refreshing Facial Wash"
 topPickBrand: "Simple"
 topPickAsin: "B0FJMB2NZM"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹481"
 ---
 
@@ -86,3 +85,5 @@ The flakes are not caused by dry skin; they are inflammatory dead skin cells bou
 
 ### Does seborrheic dermatitis flare with stress?
 Yes, physical and emotional stress upregulates cortisol, which increases sebaceous gland lipid secretion and impairs barrier immunity.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

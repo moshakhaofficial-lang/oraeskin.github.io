@@ -10,7 +10,6 @@ description: "Four de-tan body washes and one gentle scrub on Amazon India compa
 topPickTitle: "Be Bodywise 5% AHA BHA De-Tan Body Wash"
 topPickBrand: "Be Bodywise"
 topPickAsin: "B0F3DGBX4T"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹399"
 ---
 
@@ -40,7 +39,7 @@ We compared these by their ingredients and price per ml, and scored each with ou
 | **[mCaffeine Glycolic Detan Body Wash](/reviews/mcaffeine-glycolic-detan-bodywash/)** | 1% Glycolic, 2% Niacinamide, Kojic Acid | Daily Use, Best Value | ₹314 (300ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21) |
 | **[Be Bodywise 10% Lactic Body Scrub](/reviews/bebodywise-lactic-body-scrub/)** | Lactic Acid, Jojoba Beads | Weekly Scrub, Elbows & Knees | ₹321 (200g) | 7.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BVZJPNFL?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 1 December 2026 and change often.*
+*Prices were checked on Amazon.in on 1 December 2026 and change often.*
 
 ---
 
@@ -51,7 +50,7 @@ Lactic, glycolic and salicylic acid in a sulphate-free base, with each strength 
 - **Key actives**: 3% Lactic Acid, 1% Glycolic Acid, 1% Salicylic Acid, fine perlite beads
 - **Texture**: Gel with fine beads
 - **Fragrance**: Contains perfume
-- **Price**: ₹399 for 250ml (₹1.6/ml) · 4.2★ from 12,000+ Amazon India ratings
+- **Price**: ₹399 for 250ml (₹1.6/ml)
 - **Skip it if**: your skin is very dry or eczema-prone, or freshly shaved or waxed.
 
 **Pros:** The strongest, most transparent formula here, and sulphate-free. **Cons:** Contains perfume, and the beads mean you shouldn't rub hard.
@@ -62,12 +61,12 @@ Lactic, glycolic and salicylic acid in a sulphate-free base, with each strength 
 
 ## 2. Chemist at Play Gentle Exfoliating Body Wash — *Best for Dry or Sensitive Skin*
 
-Lactic acid and 1% salicylic acid in a mild, sulphate-free base with ceramides and hyaluronic acid. It exfoliates without leaving skin tight, and it's the most-rated body wash here.
+Lactic acid and 1% salicylic acid in a mild, sulphate-free base with ceramides and hyaluronic acid. It exfoliates without leaving skin tight, and it's the most popular body wash here.
 
 - **Key actives**: Lactic Acid, 1% Salicylic Acid, Rice & Konjac Phytoceramides, Sodium Hyaluronate
 - **Texture**: Creamy gel — soft, not stripped
 - **Fragrance**: Strong vanilla-caramel fragrance
-- **Price**: ₹331 for 236ml (₹1.4/ml) · 4.2★ from 15,000+ Amazon India ratings
+- **Price**: ₹331 for 236ml (₹1.4/ml)
 - **Skip it if**: you react to fragrance.
 
 **Pros:** Gentle, with barrier-friendly extras. **Cons:** Milder on heavy tan, and the scent is strong.
@@ -83,7 +82,7 @@ Glycolic and lactic acid to exfoliate, plus niacinamide and an azelaic acid deri
 - **Key actives**: Glycolic Acid, Lactic Acid, Niacinamide, Potassium Azeloyl Diglycinate, Calendula
 - **Texture**: Gel — clean rinse
 - **Fragrance**: Added fragrance and colours
-- **Price**: ₹319 for 250ml (₹1.3/ml) · 4.2★ from 2,800+ Amazon India ratings
+- **Price**: ₹319 for 250ml (₹1.3/ml)
 - **Skip it if**: your skin is dry or sensitive; the base contains a sulphate surfactant.
 
 **Pros:** The most pigment-focused formula. **Cons:** Sulphate base, and only the 8% total is stated, not each acid.
@@ -99,7 +98,7 @@ Mild glycolic acid with 2% niacinamide and kojic acid in a large 300ml bottle, a
 - **Key actives**: 1% Glycolic Acid, 2% Niacinamide, Kojic Acid, Glutathione, Caffeine
 - **Texture**: Gel — fresh
 - **Fragrance**: Guava fragrance (the spec table says fragrance-free, but fragrance is on the ingredient list)
-- **Price**: ₹314 for 300ml (₹1.05/ml) · 4.2★ from 2,700+ Amazon India ratings
+- **Price**: ₹314 for 300ml (₹1.05/ml)
 - **Skip it if**: you need a fragrance-free wash.
 
 **Pros:** Cheapest per ml, with useful extras. **Cons:** Only 1% glycolic acid, and glutathione does little in a rinse-off wash.
@@ -115,7 +114,7 @@ If you like a scrub, choose one with **round beads**, not crushed shells. This o
 - **Key actives**: Lactic Acid (10% as claimed), Jojoba Beads, Centella Water, Aloe Vera
 - **Texture**: Cream scrub
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹321 for 200g (₹1.6/g) · 4.2★ from 1,200+ Amazon India ratings
+- **Price**: ₹321 for 200g (₹1.6/g)
 - **Skip it if**: you have body acne, eczema, or freshly shaved or waxed skin.
 
 **Pros:** Round beads, plus lactic acid. **Cons:** Only key ingredients are listed, and any scrub can darken skin if you rub hard.

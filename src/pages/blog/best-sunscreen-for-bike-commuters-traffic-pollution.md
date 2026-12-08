@@ -11,7 +11,6 @@ description: "Combat 40°C asphalt heat, exhaust soot, windburn, and helmet fric
 topPickTitle: "Re'equil Ultra Matte Dry Touch Sunscreen Gel"
 topPickBrand: "Re'equil"
 topPickAsin: "B07VP5JFRB"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹580"
 ---
 
@@ -86,3 +85,5 @@ Standard clear helmet visors block wind and insects, but they offer minimal UV-A
 
 ### Why does my face feel so dirty after riding?
 Exhaust fumes contain microscopic soot and heavy metals that bond with surface sebum. Matte silicone sunscreens prevent this adhesion.
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

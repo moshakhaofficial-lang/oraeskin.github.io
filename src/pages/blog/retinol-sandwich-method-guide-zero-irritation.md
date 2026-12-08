@@ -11,7 +11,6 @@ description: "Moisturizer + Retinol + Moisturizer: Barrier-buffering technique t
 topPickTitle: "CeraVe Moisturizing Cream with Ceramides"
 topPickBrand: "CeraVe"
 topPickAsin: "B07CH8F17Q"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹375"
 ---
 
@@ -32,7 +31,7 @@ The trade-off is that buffering can slightly reduce strength, which is usually w
 | **[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/)** | 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate) + Dimethyl Isosorbide | Crow's Feet, Dull Tone | ₹629 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21) |
 | **[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** | 10% Vitamin B5 (Panthenol) + Zinc Gluconate | Acne Flare-Ups, Greasy T-Zone | ₹237 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -43,7 +42,7 @@ A rich but non-comedogenic ceramide cream, ideal for both layers of the sandwich
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Hyaluronic Acid, MVE Delivery Technology
 - **Texture & finish**: Rich Velvety Cream — comforting non-greasy shield
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹375 for 50ml (₹7.5/ml) · 4.2★ from 22,000+ Amazon India ratings
+- **Price**: ₹375 for 50ml (₹7.5/ml)
 - **Skip it if**: you have heavily congested oily skin prone to sebaceous filaments in hot weather.
 
 **Pros:** Contains three ceramides plus cholesterol and fatty acids, the lipids found in healthy skin. **Cons:** Too rich for daytime use on combination skin during hot summer months.
@@ -59,7 +58,7 @@ A rich but non-comedogenic ceramide cream, ideal for both layers of the sandwich
 - **Key actives**: 0.3% Pure Retinol, Plant-Derived Squalane, 1% Coenzyme Q10
 - **Texture & finish**: Waterless Squalane Oil — silky nourished glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹545 for 30ml (₹18.2/ml) · 4.2★ from 9,800+ Amazon India ratings
+- **Price**: ₹545 for 30ml (₹18.2/ml)
 - **Skip it if**: you are currently pregnant or nursing (retinoids are strictly contraindicated).
 
 **Pros:** Waterless squalane base provides continuous lipid hydration to prevent peeling. **Cons:** Requires gradual introduction (1-2 nights a week) and nightly buffering with moisturizer.
@@ -75,7 +74,7 @@ A lower-irritation retinoid if retinol still stings when sandwiched.
 - **Key actives**: 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate), Dimethyl Isosorbide
 - **Texture & finish**: Silky Emulsion Fluid — featherlight satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹629 for 30ml (₹21.0/ml) · 4.1★ from 4,800+ Amazon India ratings
+- **Price**: ₹629 for 30ml (₹21.0/ml)
 - **Skip it if**: you are pregnant or breastfeeding.
 
 **Pros:** Bypasses the enzymatic conversion cascade, binding directly to cellular receptors. **Cons:** Slightly higher price point than basic entry retinol serums.
@@ -91,7 +90,7 @@ An oil-free B5 gel if a rich cream feels too heavy.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹237 for 30g (₹7.9/g) · 4.2★ from 17,000+ Amazon India ratings
+- **Price**: ₹237 for 30g (₹7.9/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -113,5 +112,3 @@ An oil-free B5 gel if a rich cream feels too heavy.
 ### Which suits oily or acne-prone skin?
 [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) is the pick here that suits oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) has the most ratings of these picks, with 22,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

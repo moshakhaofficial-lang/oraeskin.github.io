@@ -11,7 +11,6 @@ description: "Moving to a college hostel or PG and breaking out from hard borewe
 topPickTitle: "Simple Kind to Skin Refreshing Facial Wash"
 topPickBrand: "Simple"
 topPickAsin: "B0FJMB2NZM"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹481"
 ---
 
@@ -60,7 +59,6 @@ College hostel environments create a unique storm of dermatological stressors fo
 
 ### Simple Kind to Skin Refreshing Facial Wash
 - **Amazon Price**: ~₹249
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Simple Kind to Skin Refreshing Facial Wash on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21)
 
 The ultimate budget hostel cleanser. Soap-free, fragrance-free, and enriched with Pro-Vitamin B5, it washes clean without reacting with high-calcium borewell water.
@@ -77,7 +75,6 @@ The ultimate budget hostel cleanser. Soap-free, fragrance-free, and enriched wit
 
 ### Minimalist Vitamin B5 10% Moisturizer
 - **Amazon Price**: ~₹349
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 Formulated specifically for oily, acne-prone skin in warm climates. Zinc PCA suppresses oily shine while high-dose 10% Panthenol repairs damage caused by erratic sleep and hostel mess food.
@@ -94,7 +91,6 @@ Formulated specifically for oily, acne-prone skin in warm climates. Zinc PCA sup
 
 ### Minimalist SPF 50 Multi-Vitamin Sunscreen
 - **Amazon Price**: ~₹399
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist SPF 50 Multi-Vitamin Sunscreen on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21)
 
 Offers photostable broad-spectrum protection with modern UV filters (Uvinul A Plus, Tinosorb S) boosted with Niacinamide and Vitamins B5 and F. Completely white-cast free on all Indian skin tones.
@@ -128,3 +124,5 @@ Yes! This gentle foundation prevents further barrier damage. If you have inflame
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

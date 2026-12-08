@@ -11,7 +11,6 @@ description: "How urea and lactic acid soften cracked heels, a simple heel-care 
 topPickTitle: "Be Bodywise 20% Urea Foot Cream Roll-On"
 topPickBrand: "Be Bodywise"
 topPickAsin: "B09W5Q9ZPZ"
-topPickRating: "4.4 ★"
 topPickPrice: "~₹399"
 ---
 
@@ -40,7 +39,7 @@ Cracked heels happen when the thick skin on your heels gets **too dry and hard t
 | **[Fixderma Foobetik Foot Cream](/reviews/fixderma-foobetik-cream/)** | Lactic Acid + L-Arginine | Cracked Heels, Dry Feet | ₹315 (50g) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BD4H29RJ?tag=oraeskin-21) |
 | **[Cureskin 10% Urea Foot Cream](/reviews/cureskin-urea-foot-cream/)** | Urea (10%) + Lactic Acid | Cracked Heels, Dry Feet | ₹145 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DTB638JZ?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -51,7 +50,7 @@ Cracked heels happen when the thick skin on your heels gets **too dry and hard t
 - **Key actives**: Urea (20%), Lactic Acid (2%), Salicylic Acid, Olive Oil
 - **Texture & finish**: Roll-On Cream — absorbs quickly
 - **Fragrance**: Added Fragrance
-- **Price**: ₹399 for 50ml (₹8.0/ml) · 4.4★ from 3,000+ Amazon India ratings
+- **Price**: ₹399 for 50ml (₹8.0/ml)
 - **Skip it if**: your heel cracks are deep and bleeding; let them heal first.
 
 **Pros:** 20% urea plus lactic acid. **Cons:** Contains perfume and menthol, which can sting open cracks.
@@ -60,17 +59,17 @@ Cracked heels happen when the thick skin on your heels gets **too dry and hard t
 
 ---
 
-## 2. Fixderma Foobetik Foot Cream — *Most-Rated Foot Cream*
+## 2. Fixderma Foobetik Foot Cream — *Most Popular Foot Cream*
 
-Lactic acid and shea butter, rated by 6,200+ buyers.
+Lactic acid and shea butter.
 
 - **Key actives**: Lactic Acid, L-Arginine, Shea Butter, Tea Tree Oil
 - **Texture & finish**: Non-Greasy Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹315 for 50g (₹6.3/g) · 4.2★ from 6,100+ Amazon India ratings
+- **Price**: ₹315 for 50g (₹6.3/g)
 - **Skip it if**: you have diabetes and open wounds or ulcers on the feet; see your doctor instead.
 
-**Pros:** 6,200+ ratings. **Cons:** The listing names only four ingredients.
+**Pros:** Lactic acid and shea butter in a non-greasy cream. **Cons:** The listing names only four ingredients.
 
 📖 **[Read our full Fixderma Foobetik Foot Cream review](/reviews/fixderma-foobetik-cream/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0BD4H29RJ?tag=oraeskin-21)**
 
@@ -83,10 +82,10 @@ Lactic acid and shea butter, rated by 6,200+ buyers.
 - **Key actives**: Urea (10%), Lactic Acid, Salicylic Acid, Shea Butter
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹145 for 50g (₹2.9/g) · 4.3★ from 600+ Amazon India ratings
+- **Price**: ₹145 for 50g (₹2.9/g)
 - **Skip it if**: you have very thick calluses that need a stronger urea cream.
 
-**Pros:** Only ₹145. **Cons:** Only 550+ ratings.
+**Pros:** Only ₹145. **Cons:** A newer product with fewer buyer reviews so far.
 
 📖 **[Read our full Cureskin 10% Urea Foot Cream review](/reviews/cureskin-urea-foot-cream/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0DTB638JZ?tag=oraeskin-21)**
 
@@ -99,5 +98,3 @@ Lactic acid and shea butter, rated by 6,200+ buyers.
 ### Are any of these fragrance-free?
 None of these picks is confirmed fragrance-free. [Be Bodywise 20% Urea Foot Cream Roll-On](/reviews/bebodywise-urea-foot-roll-on/) contains added fragrance or flavour. [Fixderma Foobetik Foot Cream](/reviews/fixderma-foobetik-cream/) contains essential oils, which can also irritate. The listing for Cureskin 10% Urea Foot Cream does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[Fixderma Foobetik Foot Cream](/reviews/fixderma-foobetik-cream/) has the most ratings of these picks, with 6,100+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

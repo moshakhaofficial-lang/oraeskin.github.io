@@ -141,7 +141,8 @@ def slides_for(p):
         y = text_block(d, '• ' + a, font('bold', 68), y, max_lines=2) + 50
     if p.get('fragrance'):
         y = text_block(d, f"Fragrance: {p['fragrance']}", font('regular', 52), y + 40, fill=INK_SOFT, max_lines=2)
-    text_block(d, f"{p.get('priceEst', '')} for {p.get('size', '')}", font('bold', 72), max(y + 100, 1350), fill=ACCENT)
+    # No prices or Amazon star ratings in Reels: they go stale on social media and are Amazon data.
+    text_block(d, f"Size: {p.get('size', '')}", font('bold', 72), max(y + 100, 1350), fill=ACCENT)
     out.append(img)
 
     img, d = base('WHO IT SUITS')
@@ -155,12 +156,11 @@ def slides_for(p):
     img, d = base('OUR VERDICT')
     y = text_block(d, f"{p['oraeSkinScore']}/10", font('bold', 240), 480, fill=ACCENT)
     y = text_block(d, p.get('verdict', ''), font('regular', 60), y + 100, max_lines=6) + 70
-    if p.get('amazonRating'):
-        text_block(d, f"{p['amazonRating']}★ on Amazon ({p.get('amazonReviews', '')} ratings)", font('regular', 48), y, fill=INK_SOFT)
+    text_block(d, 'Our own OraeSkin score, not an Amazon rating', font('regular', 48), y, fill=INK_SOFT)
     out.append(img)
 
     img, d = base('FULL REVIEW')
-    y = text_block(d, 'Ingredients, pros & cons and the Amazon India link', font('bold', 76), 640, max_lines=4)
+    y = text_block(d, 'Ingredients, pros & cons and today\'s price', font('bold', 76), 640, max_lines=4)
     y = text_block(d, '→ Link in bio', font('bold', 80), y + 120, fill=ACCENT)
     text_block(d, 'Follow for honest, ingredient-first reviews for Indian skin', font('regular', 50), y + 100, fill=INK_SOFT, max_lines=3)
     out.append(img)

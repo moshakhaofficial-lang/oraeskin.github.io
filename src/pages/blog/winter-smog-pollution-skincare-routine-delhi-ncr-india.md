@@ -11,7 +11,6 @@ description: "Facing hazardous AQI levels (400-900+) in Delhi-NCR and North Indi
 topPickTitle: "Plum 15% Vitamin C Face Serum"
 topPickBrand: "Plum"
 topPickAsin: "B095PRGHDX"
-topPickRating: "4 ★"
 topPickPrice: "~₹449"
 ---
 
@@ -59,7 +58,6 @@ Atmospheric smog in North India consists of Polycyclic Aromatic Hydrocarbons (PA
 
 ### Plum 15% Vitamin C Face Serum
 - **Amazon Price**: ~₹550
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Plum 15% Vitamin C Face Serum on Amazon.in](https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21)
 
 The premier high-potency antioxidant serum to counteract toxic air. Formulated with 15% Ethyl Ascorbic Acid—a photostable derivative that does not oxidize in high heat—it neutralizes smog-induced free radicals and stops dullness.
@@ -76,7 +74,6 @@ The premier high-potency antioxidant serum to counteract toxic air. Formulated w
 
 ### Dot & Key Rice Water & Ceramide Hydrating Cream
 - **Amazon Price**: ~₹395
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Dot & Key Rice Water & Ceramide Hydrating Cream on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21)
 
 Smog strips natural stratum corneum lipids rapidly. This cream combines Japanese fermented rice water with 5 essential ceramides to repair the intercellular mortar, creating a protective shield against particulate penetration.
@@ -93,7 +90,6 @@ Smog strips natural stratum corneum lipids rapidly. This cream combines Japanese
 
 ### Dr. Sheth's Ceramide & Vitamin C Sunscreen
 - **Amazon Price**: ~₹499
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Dr. Sheth's Ceramide & Vitamin C Sunscreen on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21)
 
 Sunlight interacting with smog creates ground-level ozone, amplifying dermal oxidative stress. This hybrid sunscreen offers broad-spectrum SPF 50 PA++++ protection fortified with ceramides to pacify pollution redness.
@@ -127,3 +123,5 @@ Yes. Running a true HEPA air purifier in your bedroom reduces indoor PM2.5 level
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

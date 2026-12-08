@@ -11,7 +11,6 @@ description: "Comprehensive AM & PM evidence-informed roadmap combining photosta
 topPickTitle: "Minimalist SPF 50 Multi-Vitamin Sunscreen"
 topPickBrand: "Minimalist"
 topPickAsin: "B09FPS9D5T"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹338"
 ---
 
@@ -31,7 +30,7 @@ An effective anti-ageing routine has just four essentials: **gentle cleansing, a
 | **[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/)** | 3 Essential Ceramides (1, 3, 6-II) + Hyaluronic Acid | Severe Dryness, Eczema | ₹375 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
 | **[Minimalist Vitamin K + Retinal 0.1% Under Eye Cream](/reviews/minimalist-caffeine-eye-serum/)** | Vitamin K + Retinal 0.1% | Vascular Dark Circles, Puffy Eyes | ₹449 (14g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CHYR58VF?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -42,7 +41,7 @@ Broad-spectrum SPF 50 with Uvinul A Plus and niacinamide, fragrance-free.
 - **Key actives**: Uvinul A Plus, Avobenzone, Niacinamide (Vitamin B3), Vitamin B5
 - **Texture & finish**: Lightweight Lotion — natural dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹338 for 50g (₹6.8/g) · 4.1★ from 37,000+ Amazon India ratings
+- **Price**: ₹338 for 50g (₹6.8/g)
 - **Skip it if**: you have very oily skin and want an ultra-matte, powdery finish.
 
 **Pros:** Little or no white cast on most Indian skin tones. **Cons:** Dewy finish can feel slightly heavy on extremely oily skin in humid monsoons.
@@ -58,7 +57,7 @@ A gentle 10% vitamin C derivative to support even tone.
 - **Key actives**: 10% Ethyl Ascorbic Acid, 1% Centella Asiatica Extract, Polyhydroxy Acid (PHA)
 - **Texture & finish**: Silky Water Fluid — fast-absorbing satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹575 for 30ml (₹19.2/ml) · 4.1★ from 25,000+ Amazon India ratings
+- **Price**: ₹575 for 30ml (₹19.2/ml)
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
 **Pros:** 86% pure Vitamin C content in a thermally stable, non-oxidizing molecule. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
@@ -74,7 +73,7 @@ A gentle 10% vitamin C derivative to support even tone.
 - **Key actives**: 0.3% Pure Retinol, Plant-Derived Squalane, 1% Coenzyme Q10
 - **Texture & finish**: Waterless Squalane Oil — silky nourished glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹545 for 30ml (₹18.2/ml) · 4.2★ from 9,800+ Amazon India ratings
+- **Price**: ₹545 for 30ml (₹18.2/ml)
 - **Skip it if**: you are currently pregnant or nursing (retinoids are strictly contraindicated).
 
 **Pros:** Waterless squalane base provides continuous lipid hydration to prevent peeling. **Cons:** Requires gradual introduction (1-2 nights a week) and nightly buffering with moisturizer.
@@ -90,7 +89,7 @@ A ceramide cream that buffers retinoid dryness.
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Hyaluronic Acid, MVE Delivery Technology
 - **Texture & finish**: Rich Velvety Cream — comforting non-greasy shield
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹375 for 50ml (₹7.5/ml) · 4.2★ from 22,000+ Amazon India ratings
+- **Price**: ₹375 for 50ml (₹7.5/ml)
 - **Skip it if**: you have heavily congested oily skin prone to sebaceous filaments in hot weather.
 
 **Pros:** Contains three ceramides plus cholesterol and fatty acids, the lipids found in healthy skin. **Cons:** Too rich for daytime use on combination skin during hot summer months.
@@ -106,7 +105,7 @@ Retinal, caffeine and peptides for the eye area.
 - **Key actives**: Vitamin K, Retinal 0.1%, 3% Caffeine, Palmitoyl Tripeptide-1 & Tetrapeptide-7
 - **Texture & finish**: Lightweight Eye Cream — smooth, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹449 for 14g (₹32.1/g) · 4★ from 4,200+ Amazon India ratings
+- **Price**: ₹449 for 14g (₹32.1/g)
 - **Skip it if**: you are pregnant or breastfeeding (retinoids), or your under-eye skin is very sensitive or eczema-prone.
 
 **Pros:** Retinal (retinaldehyde) works faster than retinol on fine lines and texture. **Cons:** Retinoid can sting or flake on sensitive under-eye skin — start every other night.
@@ -125,5 +124,3 @@ Retinal, caffeine and peptides for the eye area.
 ### Which is best for sensitive skin?
 [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/), [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/) and [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) are the picks here that suit sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) has the most ratings of these picks, with 37,000+ at 4.1★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

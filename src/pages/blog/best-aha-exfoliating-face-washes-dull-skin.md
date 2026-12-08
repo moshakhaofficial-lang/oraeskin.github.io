@@ -11,7 +11,6 @@ description: "What an AHA face wash can and cannot do for dullness, how it compa
 topPickTitle: "Minimalist 7% ALA + Glycolic Brightening Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B09VLDY46B"
-topPickRating: "4 ★"
 topPickPrice: "~₹359"
 ---
 
@@ -31,7 +30,7 @@ Use it once a day at most, ideally at night, and wear sunscreen in the morning. 
 | **[Re'equil Fruit AHA Face Wash](/reviews/reequil-fruit-aha-facewash/)** | Glycolic Acid (fruit-derived) + Lactic Acid (fruit-derived) | Dullness, Uneven Tone | ₹310 (150ml) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GLGCTPRC?tag=oraeskin-21) |
 | **[L'Oréal Paris Glycolic Bright Daily Foaming Cleanser](/reviews/loreal-glycolic-bright-cleanser/)** | Glycolic Acid + Niacinamide | Dullness, Uneven Tone | ₹149 (50ml) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B9RFCS5S?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -42,7 +41,7 @@ A fragrance-free, sulphate-free glycolic cleanser with panthenol and allantoin.
 - **Key actives**: Glycolic Acid, Alpha Lipoic Acid, Panthenol, Allantoin
 - **Texture & finish**: Gel Cleanser — clean, non-stripping
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹359 for 100ml (₹3.6/ml) · 4★ from 3,900+ Amazon India ratings
+- **Price**: ₹359 for 100ml (₹3.6/ml)
 - **Skip it if**: you already use a leave-on AHA or retinoid every night.
 
 **Pros:** Sulphate-free and fragrance-free. **Cons:** A wash-off acid has short contact time, so results are mild.
@@ -58,7 +57,7 @@ Glycolic and lactic acid in a larger 150ml tube.
 - **Key actives**: Glycolic Acid (fruit-derived), Lactic Acid (fruit-derived)
 - **Texture & finish**: Gel Cleanser — clean
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹310 for 150ml (₹2.1/ml) · 4.1★ from 3,000+ Amazon India ratings
+- **Price**: ₹310 for 150ml (₹2.1/ml)
 - **Skip it if**: you want to check the full formula before buying.
 
 **Pros:** Glycolic plus lactic acid. **Cons:** The listing gives no full ingredient list or acid percentage.
@@ -74,7 +73,7 @@ Glycolic acid and niacinamide in a ₹119 tube, an easy way to try one.
 - **Key actives**: Glycolic Acid, Niacinamide
 - **Texture & finish**: Foaming Cream — clean
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹149 for 50ml (₹3.0/ml) · 4.2★ from 6,200+ Amazon India ratings
+- **Price**: ₹149 for 50ml (₹3.0/ml)
 - **Skip it if**: you have sensitive skin or avoid fragrance.
 
 **Pros:** Only ₹119 to try. **Cons:** Small 50ml tube.
@@ -94,5 +93,3 @@ Glycolic acid and niacinamide in a ₹119 tube, an easy way to try one.
 ### Are any of these fragrance-free?
 [Minimalist 7% ALA + Glycolic Brightening Face Wash](/reviews/minimalist-ala-glycolic-facewash/) is fragrance-free. The listings for Re'equil Fruit AHA Face Wash and L'Oréal Paris Glycolic Bright Daily Foaming Cleanser do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[L'Oréal Paris Glycolic Bright Daily Foaming Cleanser](/reviews/loreal-glycolic-bright-cleanser/) has the most ratings of these picks, with 6,200+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

@@ -11,7 +11,6 @@ description: "Evidence-based temperature guidance: When to use cold therapy for 
 topPickTitle: "Sebogel Salicylic Acid & Nicotinamide Blemish Gel"
 topPickBrand: "Sebogel"
 topPickAsin: "B00U7CRJ00"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹200"
 ---
 
@@ -30,7 +29,7 @@ Never put ice directly on skin, and never squeeze. Once a head forms, a hydrocol
 | **[Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/)** | 2% Salicylic Acid + 6% Nicotinamide (Niacinamide) | Under-the-Skin Bumps, Inflamed Acne | ₹200 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
 | **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | ₹132 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -41,7 +40,7 @@ A salicylic acid and nicotinamide gel to apply after icing.
 - **Key actives**: 2% Salicylic Acid, 6% Nicotinamide (Niacinamide), Allantoin
 - **Texture & finish**: Targeted Clear Gel — quick-drying film
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹200 for 30g (₹6.7/g) · 4.1★ from 5,300+ Amazon India ratings
+- **Price**: ₹200 for 30g (₹6.7/g)
 - **Skip it if**: you plan to slather it across the entire face like a regular moisturizer.
 
 **Pros:** High 6% Nicotinamide concentration quickly subdues inflammatory redness. **Cons:** Can cause localized flaking if applied too aggressively more than twice daily.
@@ -57,7 +56,7 @@ Hydrocolloid patches to draw out fluid once a head forms.
 - **Key actives**: Hydrocolloid, Salicylic Acid
 - **Texture & finish**: Thin Hydrocolloid Patch — discreet
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹132 for 36 Patches · 4.1★ from 2,500+ Amazon India ratings
+- **Price**: ₹132 for 36 Patches
 - **Skip it if**: you're treating deep cysts with no visible head — patches can't reach them.
 
 **Pros:** Under ₹4 per patch — excellent value. **Cons:** Works on surface whiteheads, not deep or blind pimples.
@@ -77,5 +76,3 @@ Hydrocolloid patches to draw out fluid once a head forms.
 ### Are any of these fragrance-free?
 [Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/) and [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/) has the most ratings of these picks, with 5,300+ at 4.1★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

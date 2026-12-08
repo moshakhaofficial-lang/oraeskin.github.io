@@ -11,7 +11,6 @@ description: "Sleeping with air conditioning drops ambient humidity to desert le
 topPickTitle: "Dot & Key Rice Water & Ceramide Hydrating Cream"
 topPickBrand: "Dot & Key"
 topPickAsin: "B0BDVG99J5"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹336"
 ---
 
@@ -82,3 +81,5 @@ Yes, rinse gently with lukewarm water or a mild cleanser like Simple Refreshing 
 
 ### Will sleeping masks make my oily skin breakout?
 Not if you use oil-free water-gel sleeping masks like Dot & Key Rice Ceramide, which hydrate with ceramides and hyaluronic acid rather than heavy mineral oils.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

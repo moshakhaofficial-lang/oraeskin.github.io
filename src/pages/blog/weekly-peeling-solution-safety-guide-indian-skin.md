@@ -11,7 +11,6 @@ description: "High-concentration AHA/BHA chemical peeling solutions can cause se
 topPickTitle: "Minimalist PHA 3% Alcohol-Free Face Toner"
 topPickBrand: "Minimalist"
 topPickAsin: "B08S581RXJ"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹358"
 ---
 
@@ -82,3 +81,5 @@ A concentrated acid burn triggers acute inflammation. Melanocytes in Indian skin
 
 ### How often should I use a chemical peel at home?
 Never more than once a week! For sensitive skin, start once every two weeks using gentle PHAs.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

@@ -11,7 +11,6 @@ description: "What makes a lip oil glossy without being sticky, lip oil vs lip b
 topPickTitle: "e.l.f. Glow Reviver Lip Oil"
 topPickBrand: "e.l.f."
 topPickAsin: "B0CMJZ8G6Y"
-topPickRating: "4.5 ★"
 topPickPrice: "~₹799"
 ---
 
@@ -37,21 +36,21 @@ These are the lip oils we rate most highly.
 | **[Swiss Beauty Dip Tint Lip Oil](/reviews/swiss-beauty-dip-tint-lip-oil/)** | Polyisobutene (gloss base) + Caprylic/Capric Triglyceride | Dull Lips | ₹209 (3ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CXXP862S?tag=oraeskin-21) |
 | **[Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/)** | Shea Butter + Panthenol | Cracked Lips, Chapped Lips | ₹593 (10ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B004FHZKOA?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. e.l.f. Glow Reviver Lip Oil — *Best Tinted Lip Oil*
 
-Jojoba, apricot and avocado oils, non-sticky, rated 4.5★ by 27,000+ buyers.
+Jojoba, apricot and avocado oils, non-sticky.
 
 - **Key actives**: Jojoba Oil, Apricot Oil, Avocado Oil, Pomegranate Oil
 - **Texture & finish**: Lip Oil — high-shine, non-sticky
 - **Fragrance**: Added Fragrance (mint)
-- **Price**: ₹799 for 7.6ml (₹105.1/ml) · 4.5★ from 28,000+ Amazon India ratings
+- **Price**: ₹799 for 7.6ml (₹105.1/ml)
 - **Skip it if**: you react to mint or fragrance on lips.
 
-**Pros:** 27,000+ ratings and 4.5★. **Cons:** Mint scent; the listing does not show the full ingredient list.
+**Pros:** Four plant oils with a high-shine, non-sticky finish. **Cons:** Mint scent; the listing does not show the full ingredient list.
 
 📖 **[Read our full e.l.f. Glow Reviver Lip Oil review](/reviews/elf-glow-reviver-lip-oil/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0CMJZ8G6Y?tag=oraeskin-21)**
 
@@ -64,7 +63,7 @@ A glossy tinted serum with peptides and ceramides.
 - **Key actives**: Polypeptides, Ceramides
 - **Texture & finish**: Glossy Serum — high-shine, plush
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹920 for 12g (₹76.7/g) · 4.4★ from 6,000+ Amazon India ratings
+- **Price**: ₹920 for 12g (₹76.7/g)
 - **Skip it if**: you want a fragrance-free option or a budget pick.
 
 **Pros:** Peptides and ceramides in a gloss. **Cons:** ₹977, the most expensive here.
@@ -80,7 +79,7 @@ A ₹215 colour-changing gloss with its full ingredient list on the listing.
 - **Key actives**: Polyisobutene (gloss base), Caprylic/Capric Triglyceride, pH-Reactive Dyes
 - **Texture & finish**: Lip Oil — glossy
 - **Fragrance**: Added Fragrance
-- **Price**: ₹209 for 3ml (₹69.7/ml) · 4.1★ from 910+ Amazon India ratings
+- **Price**: ₹209 for 3ml (₹69.7/ml)
 - **Skip it if**: you want plant oils that condition the lips.
 
 **Pros:** Only ₹215. **Cons:** Mostly synthetic gloss base, not nourishing plant oils.
@@ -96,7 +95,7 @@ A fragrance-free repair balm for lips that are too dry for oil alone.
 - **Key actives**: Shea Butter, Panthenol, Glycerin, Bisabolol, Castor Oil
 - **Texture & finish**: Soft Balm (tube) — glossy, cushioned
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹593 for 10ml (₹59.3/ml) · 4.2★ from 43,000+ Amazon India ratings
+- **Price**: ₹593 for 10ml (₹59.3/ml)
 - **Skip it if**: you avoid beeswax.
 
 **Pros:** Fragrance-free, made for sensitive lips. **Cons:** No SPF, so pair with an SPF balm in the day.
@@ -115,5 +114,3 @@ A fragrance-free repair balm for lips that are too dry for oil alone.
 ### Which is best for sensitive skin?
 [Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) has the most ratings of these picks, with 43,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

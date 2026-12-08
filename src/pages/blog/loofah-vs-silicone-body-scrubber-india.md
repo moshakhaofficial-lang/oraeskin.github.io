@@ -10,7 +10,6 @@ description: "Mesh loofahs vs silicone body scrubbers compared for hygiene, exfo
 topPickTitle: "KROYWEN Silicone Bath Brush Set"
 topPickBrand: "KROYWEN"
 topPickAsin: "B0FPGDNWQH"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹199"
 ---
 
@@ -33,7 +32,7 @@ We compared the two most popular options and scored each with our [review method
 | **[KROYWEN Silicone Bath Brush Set](/reviews/kroywen-silicone-body-scrubber-set/)** | Silicone back, body, face & scalp brushes | Hygiene, Reaching Your Back | ₹199 (4 brushes) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FPGDNWQH?tag=oraeskin-21) |
 | **[Ross Large Bath Loofah](/reviews/ross-bath-loofah/)** | Mesh loofah | Rich Lather | ₹109 (2 loofahs) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08XX6FXC1?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 26 November 2026 and change often.*
+*Prices were checked on Amazon.in on 26 November 2026 and change often.*
 
 ---
 
@@ -42,7 +41,7 @@ We compared the two most popular options and scored each with our [review method
 A long-handled back brush, a body brush, a face brush and a scalp massager, all in silicone that the listing describes as food-grade, with wall hooks to hang them dry.
 
 - **What's included**: Back brush, body brush, face brush, scalp massager, 3 adhesive hooks
-- **Price**: ₹199 · 4.3★ from 2,900+ Amazon India ratings
+- **Price**: ₹199
 - **Skip it if**: you have eczema or very dry skin. Scrub lightly and not every day.
 
 **Pros:** Hygienic, quick-drying, and the long handle reaches your back. **Cons:** Lathers less than a mesh loofah.
@@ -53,10 +52,10 @@ A long-handled back brush, a body brush, a face brush and a scalp massager, all 
 
 ## 2. Ross Large Bath Loofah — *Best for Lather*
 
-A big, fluffy mesh loofah that makes lots of foam from a little body wash. It is one of the most-rated loofahs on Amazon India.
+A big, fluffy mesh loofah that makes lots of foam from a little body wash. It is one of one of the most popular loofahs on Amazon India.
 
 - **What's included**: 2 large mesh loofahs (45–50g each)
-- **Price**: ₹109 · 4.3★ from 12,000+ Amazon India ratings
+- **Price**: ₹109
 - **Skip it if**: you won't hang it dry and replace it every 3–4 weeks.
 
 **Pros:** Rich lather, and two in a pack. **Cons:** Holds water and bacteria, and needs replacing regularly.

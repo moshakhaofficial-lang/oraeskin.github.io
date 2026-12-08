@@ -11,7 +11,6 @@ description: "Struggling with dark velvety skin or tanning around your neck? Lea
 topPickTitle: "Minimalist 8% Glycolic Acid Exfoliating Liquid"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BNBXWVY3"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹449"
 ---
 
@@ -86,3 +85,5 @@ It is a metabolic skin condition characterized by dark, velvety, papillomatous t
 
 ### Can skincare alone cure Acanthosis Nigricans?
 Topical exfoliants like Glycolic acid significantly lighten surface velvety thickness, but lifestyle management (dietary changes, lowering insulin resistance) is essential for complete resolution.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

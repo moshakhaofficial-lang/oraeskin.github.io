@@ -44,3 +44,5 @@ Fermented rice water paired with skin-identical ceramides has become one of the 
 2. **Treat**: Apply 3–4 drops of a Niacinamide serum onto slightly damp skin.
 3. **Hydrate**: Massage a coin-sized amount of **[Dot & Key Rice Water Cream](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21)** into face and neck.
 4. **Shield (AM)**: Protect your newly repaired barrier with **[Minimalist SPF 50](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21)**.
+
+*Prices were checked on Amazon.in in February 2026 and change often. Check the current price before you buy.*

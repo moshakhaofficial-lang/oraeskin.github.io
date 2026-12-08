@@ -11,7 +11,6 @@ description: "Flying long-haul from India? Airplane cabin humidity drops below 1
 topPickTitle: "Dot & Key Rice Water & Ceramide Hydrating Cream"
 topPickBrand: "Dot & Key"
 topPickAsin: "B0BDVG99J5"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹336"
 ---
 
@@ -60,7 +59,6 @@ At cruising altitudes of 35,000 feet, cabin air is drawn from the freezing strat
 
 ### Dot & Key Rice Water & Ceramide Hydrating Cream
 - **Amazon Price**: ~₹395
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Dot & Key Rice Water & Ceramide Hydrating Cream on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21)
 
 Combining Japanese fermented rice water with 5 physiological ceramides, this luscious yet non-greasy cream creates an impermeable moisture shield that blocks cabin air from sapping skin water.
@@ -82,7 +80,7 @@ A simple, fragrance-free water serum with a high 5% caffeine level and green tea
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (₹30.0/ml) · 4.2★ from 19,000+ Amazon India ratings
+- **Price**: ₹900 for 30ml (₹30.0/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.
@@ -93,7 +91,6 @@ A simple, fragrance-free water serum with a high 5% caffeine level and green tea
 
 ### Minimalist SPF 30 Lip Balm with Ceramides
 - **Amazon Price**: ~₹299
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist SPF 30 Lip Balm with Ceramides on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21)
 
 Lips have zero sebaceous glands and lose moisture rapidly in pressurized aircraft. This restorative balm packs pure Ceramides, Shea Butter, and SPF 30 to heal chapping and prevent altitude UV burning.
@@ -127,3 +124,5 @@ Elevate your water intake, avoid salty packaged airline snacks that cause fluid 
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

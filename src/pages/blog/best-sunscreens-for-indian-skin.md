@@ -99,3 +99,5 @@ Yes, high PA ratings (PA++++ indicates high UVA defense) prevent melanin synthes
 
 ### Do I need to double cleanse to remove sunscreen?
 If you wear water-resistant sunscreen, using a micellar water or gentle oil-based wash first ensures all UV filters are removed without clogging pores.
+
+*Prices were checked on Amazon.in in March 2026 and change often. Check the current price before you buy.*

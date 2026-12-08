@@ -52,10 +52,6 @@ const priceChecked = picks[0]?.p.lastPriceChecked;
                         <div class="tpk-body">
                             <span class="tpk-brand">{p.brand}</span>
                             <h3 class="tpk-name"><a href={`/reviews/${p.id}/`}>{p.name}</a></h3>
-                            <div class="tpk-meta">
-                                <span class="star-meter" style={`--rating: ${p.amazonRating}`} aria-hidden="true"></span>
-                                <span>{p.amazonRating.toFixed(1)} <span class="tpk-count">({p.amazonReviews})</span></span>
-                            </div>
                             <div class="tpk-price-row">
                                 <span class="tpk-price">{p.priceEst}</span>
                                 <span class="tpk-score" title="OraeSkin Score out of 10">Score {p.oraeSkinScore.toFixed(1)}</span>

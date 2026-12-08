@@ -11,7 +11,6 @@ description: "Get tiny red bumps after waxing or dark dots ('strawberry legs') o
 topPickTitle: "Minimalist 2% Salicylic Acid Body Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BSN7LHC4"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹331"
 ---
 
@@ -56,7 +55,6 @@ Two distinct dermatological conditions cause rough, bumpy body skin:
 
 ### Minimalist 2% Salicylic Acid Body Wash
 - **Amazon Price**: ~₹399
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Body Wash on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21)
 
 A non-drying, sulfate-free body cleanser loaded with 2% Salicylic Acid and LHA. It clears dead skin and cleanses deep into pores across the arms, legs, and back, eliminating the bacteria that cause post-wax bumps.
@@ -73,7 +71,6 @@ A non-drying, sulfate-free body cleanser loaded with 2% Salicylic Acid and LHA. 
 
 ### Bioderma Atoderm Intensive Baume
 - **Amazon Price**: ~₹790
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 Freshly waxed skin is structurally compromised and inflamed. Bioderma's PEA-enriched medical balm immediately quenches the fiery stinging sensation and rebuilds the lipid barrier without clogging open follicles.
@@ -90,7 +87,6 @@ Freshly waxed skin is structurally compromised and inflamed. Bioderma's PEA-enri
 
 ### Minimalist 8% Glycolic Acid Exfoliating Liquid
 - **Amazon Price**: ~₹499
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist 8% Glycolic Acid Exfoliating Liquid on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21)
 
 The ultimate chemical exfoliant for stubborn strawberry legs and keratosis pilaris. Glycolic acid's small molecular size penetrates and dissolves the adhesive bonds between rough keratin plugs, revealing silky-smooth limbs.
@@ -124,3 +120,5 @@ No. Heavy body oils (like bio-oil, olive oil, or coconut oil) form an occlusive 
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

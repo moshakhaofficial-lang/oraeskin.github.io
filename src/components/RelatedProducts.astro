@@ -30,10 +30,6 @@ const { products, heading = 'Products We Recommend', eyebrow = 'Shop This Guide'
                     <div class="rp-body">
                         <span class="rp-brand">{p.brand}</span>
                         <h3 class="rp-name"><a href={`/reviews/${p.id}/`}>{p.name}</a></h3>
-                        <div class="rp-meta">
-                            <span class="rp-stars" aria-label={`${p.amazonRating} out of 5 stars on Amazon`}>★ {p.amazonRating.toFixed(1)}</span>
-                            <span class="rp-count">({p.amazonReviews})</span>
-                        </div>
                         <div class="rp-price-row">
                             <span class="rp-price">{p.priceEst}</span>
                             <span class="rp-size">{p.size}</span>

@@ -11,7 +11,6 @@ description: "Wash away heavy tropical grease and urban PM 2.5 pollution without
 topPickTitle: "CeraVe Foaming Facial Cleanser"
 topPickBrand: "CeraVe"
 topPickAsin: "B07C5SKVL7"
-topPickRating: "4.4 ★"
 topPickPrice: "~₹1,062"
 ---
 
@@ -29,7 +28,7 @@ A good foaming wash for oily skin removes sweat, sebum and sunscreen in one pass
 | **[Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/)** | Zinc PCA | Oily, Combination | ₹293 (150ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GFTYW6P1?tag=oraeskin-21) |
 | **[Neutrogena Oil-Free Acne Wash](/reviews/neutrogena-oilfree-acne-wash/)** | 2% Salicylic Acid (BHA) | Oily, Acne-Prone | ₹697 (175ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B006LXDMCS?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -40,7 +39,7 @@ Fragrance-free, with ceramides and niacinamide to offset the drying effect of fo
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Niacinamide, Hyaluronic Acid
 - **Texture & finish**: Clear Foaming Gel — fresh & clean without tightness
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,062 for 236ml (₹4.5/ml) · 4.4★ from 38,000+ Amazon India ratings
+- **Price**: ₹1,062 for 236ml (₹4.5/ml)
 - **Skip it if**: you have extremely dry, parched skin that does not tolerate any foam.
 
 **Pros:** Contains 3 skin-identical ceramides that prevent moisture loss during washing. **Cons:** Larger bottle size has a higher upfront price, though cost-per-ml is excellent.
@@ -56,7 +55,7 @@ An acid-free zinc gel that controls shine and is the safest partner for strong l
 - **Key actives**: Zinc PCA, La Roche-Posay Thermal Spring Water
 - **Texture & finish**: Clear Foaming Gel — clean & oil-free without squeaky tightness
 - **Fragrance**: Added Fragrance
-- **Price**: ₹1,330 for 200ml (₹6.7/ml) · 4.6★ from 7,300+ Amazon India ratings
+- **Price**: ₹1,330 for 200ml (₹6.7/ml)
 - **Skip it if**: you are on a tight budget, or your skin reacts to added fragrance.
 
 **Pros:** Acid-free, so it layers safely under strong leave-on acne treatments. **Cons:** Around ₹7 per ml — several times the price of Indian alternatives.
@@ -72,7 +71,7 @@ An unscented, soap-free foam with glycerin and plant lipids. A good fit for oily
 - **Key actives**: Glycerin, Sunflower Seed Oil, Shea Butter
 - **Texture & finish**: Soft Foaming Gel — clean & comfortable, not stripped
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹499 for 118ml (₹4.2/ml) · 4.2★ from 21,000+ Amazon India ratings
+- **Price**: ₹499 for 118ml (₹4.2/ml)
 - **Skip it if**: you want an acne-treating active in your cleanser; this one contains no salicylic acid.
 
 **Pros:** Unscented and soap-free, per the listing. **Cons:** No acne-treating active — breakouts need a separate BHA, benzoyl peroxide or retinoid.
@@ -88,7 +87,7 @@ Zinc PCA oil control in a soap- and sulphate-free base for under ₹300.
 - **Key actives**: Zinc PCA
 - **Texture & finish**: Clear Gel — shine-free & soft
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹293 for 150ml (₹2.0/ml) · 4★ from 2,900+ Amazon India ratings
+- **Price**: ₹293 for 150ml (₹2.0/ml)
 - **Skip it if**: you expect a single cleanser to clear active acne; there is no exfoliating acid here.
 
 **Pros:** Soap- and sulphate-free, non-comedogenic and paraben-free per the brand. **Cons:** No exfoliating acid, so blackheads need a separate BHA.
@@ -104,7 +103,7 @@ A rich foam with 2% salicylic acid, for resilient skin that wants an acne active
 - **Key actives**: 2% Salicylic Acid (BHA)
 - **Texture & finish**: Translucent Foaming Gel — squeaky-clean & matte
 - **Fragrance**: Added Fragrance
-- **Price**: ₹697 for 175ml (₹4.0/ml) · 4.2★ from 11,000+ Amazon India ratings
+- **Price**: ₹697 for 175ml (₹4.0/ml)
 - **Skip it if**: you have dry, sensitive or fragrance-reactive skin, or you already use a leave-on BHA or retinoid every night.
 
 **Pros:** Full 2% salicylic acid, the maximum commonly used in acne cleansers. **Cons:** Contains added fragrance — a common trigger for sensitive skin.
@@ -127,5 +126,3 @@ A rich foam with 2% salicylic acid, for resilient skin that wants an acne active
 ### Which is best for sensitive skin?
 [CeraVe Foaming Facial Cleanser](/reviews/cerave-foaming-cleanser/), [La Roche-Posay Effaclar Purifying Foaming Gel](/reviews/lrp-effaclar-purifying-gel/) and [Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/) are the picks here that suit sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[CeraVe Foaming Facial Cleanser](/reviews/cerave-foaming-cleanser/) has the most ratings of these picks, with 38,000+ at 4.4★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

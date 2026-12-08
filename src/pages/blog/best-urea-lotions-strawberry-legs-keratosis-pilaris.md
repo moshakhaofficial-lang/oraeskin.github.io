@@ -11,7 +11,6 @@ description: "What causes keratosis pilaris and strawberry legs, how urea and AH
 topPickTitle: "Be Bodywise 10% Urea Body Lotion"
 topPickBrand: "Be Bodywise"
 topPickAsin: "B0B5ZBRDZ8"
-topPickRating: "4.5 ★"
 topPickPrice: "~₹399"
 ---
 
@@ -37,18 +36,18 @@ KP can be controlled but not cured. **Expect improvement after 4–8 weeks of da
 | **[Be Bodywise 20% Urea Body Lotion](/reviews/bebodywise-urea-20-lotion/)** | Urea (20%) + Ceramides | Keratosis Pilaris, Rough Elbows & Knees | ₹599 (300ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FWRQ24KD?tag=oraeskin-21) |
 | **[Be Bodywise 1% Salicylic Acid Body Wash](/reviews/bebodywise-salicylic-bodywash/)** | Salicylic Acid (1%) + Chamomile Extract | Body Acne, Keratosis Pilaris | ₹699 (700ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CWPNGRR9?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. Be Bodywise 10% Urea Body Lotion — *Best Urea Body Lotion*
 
-10% urea with ceramides and plant butters, rated 4.4★.
+10% urea with ceramides and plant butters.
 
 - **Key actives**: Urea (10%), Ceramides, Kokum Butter, Mango Seed Butter
 - **Texture & finish**: Lotion — non-greasy
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹399 for 200ml (₹2.0/ml) · 4.5★ from 1,100+ Amazon India ratings
+- **Price**: ₹399 for 200ml (₹2.0/ml)
 - **Skip it if**: you have broken skin or eczema flares, as urea can sting.
 
 **Pros:** 10% urea, a well-studied level for dry skin and KP. **Cons:** The listing names only the key ingredients.
@@ -64,7 +63,7 @@ KP can be controlled but not cured. **Expect improvement after 4–8 weeks of da
 - **Key actives**: Glycolic + Lactic Acid (10% AHA), Salicylic Acid (1%), Niacinamide, Ceramide
 - **Texture & finish**: Lotion — light
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹384 for 200ml (₹1.9/ml) · 4.3★ from 5,300+ Amazon India ratings
+- **Price**: ₹384 for 200ml (₹1.9/ml)
 - **Skip it if**: you have sensitive skin or have just shaved.
 
 **Pros:** 10% AHA plus 1% BHA. **Cons:** Can sting on freshly shaved or broken skin.
@@ -80,10 +79,10 @@ A stronger 20% urea lotion for stubborn patches.
 - **Key actives**: Urea (20%), Ceramides, Kokum Butter, Mango Seed Butter
 - **Texture & finish**: Lotion — non-greasy
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹599 for 300ml (₹2.0/ml) · 4.2★ from 380+ Amazon India ratings
+- **Price**: ₹599 for 300ml (₹2.0/ml)
 - **Skip it if**: your skin is sensitive; start with 10% urea.
 
-**Pros:** 20% urea for stronger softening. **Cons:** Only 320+ ratings.
+**Pros:** 20% urea for stronger softening. **Cons:** A newer product with fewer buyer reviews so far.
 
 📖 **[Read our full Be Bodywise 20% Urea Body Lotion review](/reviews/bebodywise-urea-20-lotion/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0FWRQ24KD?tag=oraeskin-21)**
 
@@ -96,7 +95,7 @@ A 1% salicylic acid body wash to use in the shower before your lotion.
 - **Key actives**: Salicylic Acid (1%), Chamomile Extract
 - **Texture & finish**: Gel Wash — clean
 - **Fragrance**: Added Fragrance
-- **Price**: ₹699 for 700ml (₹1.0/ml) · 4.2★ from 12,000+ Amazon India ratings
+- **Price**: ₹699 for 700ml (₹1.0/ml)
 - **Skip it if**: you are sensitive to fragrance.
 
 **Pros:** 700ml, very good value. **Cons:** Contains fragrance and blue dye.
@@ -115,5 +114,3 @@ A 1% salicylic acid body wash to use in the shower before your lotion.
 ### Which suits oily or acne-prone skin?
 [WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/) and [Be Bodywise 1% Salicylic Acid Body Wash](/reviews/bebodywise-salicylic-bodywash/) are the picks here that suit oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Be Bodywise 1% Salicylic Acid Body Wash](/reviews/bebodywise-salicylic-bodywash/) has the most ratings of these picks, with 12,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

@@ -11,7 +11,6 @@ description: "Soothe intense summer heat rashes, calm post-sun burning, and acce
 topPickTitle: "Minimalist 10% Vitamin C Face Serum with Centella"
 topPickBrand: "Minimalist"
 topPickAsin: "B08MVBF4P8"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹575"
 ---
 
@@ -82,3 +81,5 @@ Centella stimulates collagen type I synthesis, accelerates micro-wound healing, 
 
 ### Can Cica help with active acne redness?
 Yes! Cica's anti-inflammatory properties significantly reduce the red halo (erythema) surrounding active acne papules.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

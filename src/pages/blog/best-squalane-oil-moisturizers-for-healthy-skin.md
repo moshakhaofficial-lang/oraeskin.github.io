@@ -11,7 +11,6 @@ description: "What squalane is, why it suits most skin types, how to use it, and
 topPickTitle: "Minimalist Squalane 100% (Plant Derived)"
 topPickBrand: "Minimalist"
 topPickAsin: "B08KSL2QNF"
-topPickRating: "4.4 ★"
 topPickPrice: "~₹648"
 ---
 
@@ -39,18 +38,18 @@ These are the squalane products we rate most highly.
 | **[Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/)** | 0.3% Pure Retinol + Plant-Derived Squalane | Fine Lines, Loss of Firmness | ₹545 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B091JG3GJ5?tag=oraeskin-21) |
 | **[The Ordinary Squalane + Amino Acids Lip Balm](/reviews/the-ordinary-squalane-lip-balm/)** | Squalane + Amino Acids | Dry Lips, Dry Cuticles | ₹855 (15ml) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D8CXZKF3?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. Minimalist Squalane 100% (Plant Derived) — *Best Squalane Oil*
 
-Fragrance-free, olive-derived squalane, rated 4.4★ by 1,900+ buyers.
+Fragrance-free, olive-derived squalane.
 
 - **Key actives**: Squalane (olive-derived)
 - **Texture & finish**: Weightless Oil — non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹648 for 30ml (₹21.6/ml) · 4.4★ from 2,000+ Amazon India ratings
+- **Price**: ₹648 for 30ml (₹21.6/ml)
 - **Skip it if**: you have fungal acne and want to be cautious with any oil.
 
 **Pros:** Light and non-greasy. **Cons:** ₹664 for 30ml.
@@ -66,7 +65,7 @@ A soap-free squalane balm that removes makeup and sunscreen gently.
 - **Key actives**: Squalane
 - **Texture & finish**: Balm-to-Oil — soft, non-stripping
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹945 for 50ml (₹18.9/ml) · 4.3★ from 3,900+ Amazon India ratings
+- **Price**: ₹945 for 50ml (₹18.9/ml)
 - **Skip it if**: you want a foaming wash; this is a soft balm.
 
 **Pros:** Soap-free, gentle on dry skin. **Cons:** ₹1,050 for 50ml.
@@ -82,7 +81,7 @@ A soap-free squalane balm that removes makeup and sunscreen gently.
 - **Key actives**: 0.3% Pure Retinol, Plant-Derived Squalane, 1% Coenzyme Q10
 - **Texture & finish**: Waterless Squalane Oil — silky nourished glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹545 for 30ml (₹18.2/ml) · 4.2★ from 9,800+ Amazon India ratings
+- **Price**: ₹545 for 30ml (₹18.2/ml)
 - **Skip it if**: you are currently pregnant or nursing (retinoids are strictly contraindicated).
 
 **Pros:** Waterless squalane base provides continuous lipid hydration to prevent peeling. **Cons:** Requires gradual introduction (1-2 nights a week) and nightly buffering with moisturizer.
@@ -98,7 +97,7 @@ Squalane and amino acids for lips, elbows and cuticles.
 - **Key actives**: Squalane, Amino Acids
 - **Texture & finish**: Balm — glossy
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹855 for 15ml (₹57.0/ml) · 4.3★ from 2,400+ Amazon India ratings
+- **Price**: ₹855 for 15ml (₹57.0/ml)
 - **Skip it if**: you want SPF in your lip balm.
 
 **Pros:** Multi-use: lips, elbows, cuticles. **Cons:** ₹950, pricey for a balm.
@@ -117,5 +116,3 @@ Squalane and amino acids for lips, elbows and cuticles.
 ### Which is best for sensitive skin?
 [Minimalist Squalane 100% (Plant Derived)](/reviews/minimalist-squalane-oil/) and [The Ordinary Squalane Cleanser](/reviews/the-ordinary-squalane-cleanser/) are the picks here that suit sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) has the most ratings of these picks, with 9,800+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

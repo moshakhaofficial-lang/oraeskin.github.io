@@ -11,7 +11,6 @@ description: "5% vs 10% Niacinamide: Which concentration tightens enlarged pores
 topPickTitle: "Minimalist 10% Niacinamide Face Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08F9MF314"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹479"
 ---
 
@@ -26,7 +25,7 @@ Niacinamide (vitamin B3) is a gentle multi-tasker: it can help with oiliness, th
 | **[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/)** | 10% Pure Niacinamide (Vitamin B3) + 1% Zinc PCA | Enlarged Pores, Midday Greasiness | ₹479 (30ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
 | **[The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/)** | 10% Niacinamide + Zinc PCA | Pore Texture, Acne Redness | ₹499 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TQGMWT1?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -37,7 +36,7 @@ Niacinamide (vitamin B3) is a gentle multi-tasker: it can help with oiliness, th
 - **Key actives**: 10% Pure Niacinamide (Vitamin B3), 1% Zinc PCA, EUGROL G
 - **Texture & finish**: Water Gel Fluid — non-sticky clean
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹479 for 30ml (₹16.0/ml) · 4.2★ from 27,000+ Amazon India ratings
+- **Price**: ₹479 for 30ml (₹16.0/ml)
 - **Skip it if**: your skin experiences temporary flushing from high-strength Vitamin B3 (start with 5% if sensitive).
 
 **Pros:** Helps reduce oiliness without drying the skin. **Cons:** 10% active concentration can cause mild flushing on ultra-dry, irritated skin.
@@ -53,7 +52,7 @@ Niacinamide (vitamin B3) is a gentle multi-tasker: it can help with oiliness, th
 - **Key actives**: 10% Niacinamide, Zinc PCA, Centella Asiatica
 - **Texture & finish**: Fluid Gel — smooth matte
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹499 for 30ml (₹16.6/ml) · 4.1★ from 17,000+ Amazon India ratings
+- **Price**: ₹499 for 30ml (₹16.6/ml)
 - **Skip it if**: you are allergic to Vitamin B3 complexes.
 
 **Pros:** Centella Asiatica calms irritation while Niacinamide balances sebum. **Cons:** Dropper can occasionally dispense too much product due to fluid viscosity.
@@ -69,5 +68,3 @@ Niacinamide (vitamin B3) is a gentle multi-tasker: it can help with oiliness, th
 ### Are any of these fragrance-free?
 [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) and [The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) has the most ratings of these picks, with 27,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

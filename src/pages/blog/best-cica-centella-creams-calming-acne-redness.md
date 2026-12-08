@@ -11,7 +11,6 @@ description: "How centella asiatica (cica) soothes redness and supports the skin
 topPickTitle: "SKIN1004 Madagascar Centella Soothing Cream"
 topPickBrand: "SKIN1004"
 topPickAsin: "B09B221Q7K"
-topPickRating: "4.4 ★"
 topPickPrice: "~₹1,125"
 ---
 
@@ -32,7 +31,7 @@ Look for centella high in the ingredient list, plus barrier ingredients such as 
 | **[Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum](/reviews/anua-azelaic-10-serum/)** | Azelaic Acid (10%, brand claim) + Hyaluronic Acid | Redness, Acne | ₹1,781 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DG1DQ2S7?tag=oraeskin-21) |
 | **[Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/)** | Lipigenium Complex + Skin Barrier Therapy Patent | Atopic Dermatitis, Extreme Itching | ₹535 (45ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -43,7 +42,7 @@ Look for centella high in the ingredient list, plus barrier ingredients such as 
 - **Key actives**: Centella Asiatica Extract (72%), 4 Ceramides, Tranexamic Acid (<2%)
 - **Texture & finish**: Light Gel-Cream — soft, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,125 for 75ml (₹15.0/ml) · 4.4★ from 3,400+ Amazon India ratings
+- **Price**: ₹1,125 for 75ml (₹15.0/ml)
 - **Skip it if**: you react to peppermint extract.
 
 **Pros:** 72% centella extract. **Cons:** Contains peppermint and ginger extracts, which can bother very sensitive skin.
@@ -54,15 +53,15 @@ Look for centella high in the ingredient list, plus barrier ingredients such as 
 
 ## 2. SKIN1004 Centella Probio-Cica Intensive Ampoule — *Best Cica Serum*
 
-Fermented centella and ceramides in a soothing ampoule, rated 4.5★.
+Fermented centella and ceramides in a soothing ampoule.
 
 - **Key actives**: Fermented Centella Asiatica, Probiotic Ferments, Ceramides
 - **Texture & finish**: Light Ampoule — dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,742 for 50ml (₹34.8/ml) · 4.5★ from 3,600+ Amazon India ratings
+- **Price**: ₹1,742 for 50ml (₹34.8/ml)
 - **Skip it if**: you prefer to see a full ingredient list before buying.
 
-**Pros:** 4.5★ from 3,500+ ratings. **Cons:** ₹1,538 for 50ml.
+**Pros:** Fragrance-free, with fermented centella and ceramides for calming. **Cons:** Premium price, and only key ingredients are listed.
 
 📖 **[Read our full SKIN1004 Centella Probio-Cica Intensive Ampoule review](/reviews/skin1004-probio-cica-ampoule/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0BTRWGQNV?tag=oraeskin-21)**
 
@@ -75,10 +74,10 @@ Azelaic acid with centella, for red, acne-prone skin.
 - **Key actives**: Azelaic Acid (10%, brand claim), Hyaluronic Acid, Centella Asiatica
 - **Texture & finish**: Light Gel Serum — hydrated, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,781 for 30ml (₹59.4/ml) · 4.5★ from 8,100+ Amazon India ratings
+- **Price**: ₹1,781 for 30ml (₹59.4/ml)
 - **Skip it if**: you have diagnosed rosacea; see a dermatologist, as prescription azelaic acid (15–20%) is usually stronger.
 
-**Pros:** Highest rating in this group (4.5★). **Cons:** ₹1,600 for 30ml.
+**Pros:** Azelaic acid and centella together, fragrance-free. **Cons:** Premium price for 30ml.
 
 📖 **[Read our full Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum review](/reviews/anua-azelaic-10-serum/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0DG1DQ2S7?tag=oraeskin-21)**
 
@@ -91,7 +90,7 @@ A rich, fragrance-free balm when a light cream isn't enough.
 - **Key actives**: Lipigenium Complex, Skin Barrier Therapy Patent, PEA Anti-Itching Agent
 - **Texture & finish**: Rich Emollient Balm — deeply protective cocoon
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹535 for 45ml (₹11.9/ml) · 4.3★ from 2,800+ Amazon India ratings
+- **Price**: ₹535 for 45ml (₹11.9/ml)
 - **Skip it if**: you have acne-prone oily skin; the heavy emollient base will clog pores.
 
 **Pros:** Soothing balm that helps with itchy, very dry skin. **Cons:** Pricier than local barrier creams, as it is imported.
@@ -110,5 +109,3 @@ A rich, fragrance-free balm when a light cream isn't enough.
 ### Which suits oily or acne-prone skin?
 [Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum](/reviews/anua-azelaic-10-serum/) is the pick here that suits oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum](/reviews/anua-azelaic-10-serum/) has the most ratings of these picks, with 8,100+ at 4.5★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

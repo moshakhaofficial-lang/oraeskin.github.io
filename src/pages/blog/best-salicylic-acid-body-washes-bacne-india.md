@@ -11,7 +11,6 @@ description: "How salicylic acid and benzoyl peroxide body washes treat back and
 topPickTitle: "Minimalist 2% Salicylic Acid Body Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BSN7LHC4"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹331"
 ---
 
@@ -40,7 +39,7 @@ Painful, deep or scarring body acne should be seen by a dermatologist. Itchy, un
 | **[Benzac AC 5% Gel Wash](/reviews/benzac-ac-5-wash/)** | Benzoyl Peroxide (5%) | Body Acne, Inflamed Acne | ₹503 (100ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CD1RSQLT?tag=oraeskin-21) |
 | **[WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/)** | Glycolic + Lactic Acid (10% AHA) + Salicylic Acid (1%) | Rough Skin, Keratosis Pilaris | ₹384 (200ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8X8XTC?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -51,7 +50,7 @@ Painful, deep or scarring body acne should be seen by a dermatologist. Itchy, un
 - **Key actives**: 2% Salicylic Acid (BHA), Betaine, Zinc PCA
 - **Texture & finish**: Silky Foaming Gel — smooth & decongested
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹331 for 200ml (₹1.7/ml) · 4.2★ from 3,000+ Amazon India ratings
+- **Price**: ₹331 for 200ml (₹1.7/ml)
 - **Skip it if**: you have severely compromised eczema plaques on your body.
 
 **Pros:** Clears active back and chest breakouts within 2-3 weeks of regular use. **Cons:** Must be left on the body for 60 seconds before rinsing for optimal BHA penetration.
@@ -62,12 +61,12 @@ Painful, deep or scarring body acne should be seen by a dermatologist. Itchy, un
 
 ## 2. Be Bodywise 1% Salicylic Acid Body Wash — *Best Value Body Wash*
 
-1% salicylic acid in a 700ml bottle, rated by 11,800+ buyers.
+1% salicylic acid in a 700ml bottle.
 
 - **Key actives**: Salicylic Acid (1%), Chamomile Extract
 - **Texture & finish**: Gel Wash — clean
 - **Fragrance**: Added Fragrance
-- **Price**: ₹699 for 700ml (₹1.0/ml) · 4.2★ from 12,000+ Amazon India ratings
+- **Price**: ₹699 for 700ml (₹1.0/ml)
 - **Skip it if**: you are sensitive to fragrance.
 
 **Pros:** 700ml, very good value. **Cons:** Contains fragrance and blue dye.
@@ -83,7 +82,7 @@ A 5% benzoyl peroxide wash for red, inflamed body acne.
 - **Key actives**: Benzoyl Peroxide (5%)
 - **Texture & finish**: Gel Wash — clean
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹503 for 100ml (₹5.0/ml) · 4.5★ from 240+ Amazon India ratings
+- **Price**: ₹503 for 100ml (₹5.0/ml)
 - **Skip it if**: you plan to use it daily on a sensitive face.
 
 **Pros:** 5% benzoyl peroxide. **Cons:** 5% is drier than 2.5% and not needed for most facial acne.
@@ -99,7 +98,7 @@ An AHA and BHA lotion for leftover bumps and rough texture.
 - **Key actives**: Glycolic + Lactic Acid (10% AHA), Salicylic Acid (1%), Niacinamide, Ceramide
 - **Texture & finish**: Lotion — light
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹384 for 200ml (₹1.9/ml) · 4.3★ from 5,300+ Amazon India ratings
+- **Price**: ₹384 for 200ml (₹1.9/ml)
 - **Skip it if**: you have sensitive skin or have just shaved.
 
 **Pros:** 10% AHA plus 1% BHA. **Cons:** Can sting on freshly shaved or broken skin.
@@ -115,5 +114,3 @@ An AHA and BHA lotion for leftover bumps and rough texture.
 ### Are any of these fragrance-free?
 [Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/) and [WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/) are fragrance-free. [Be Bodywise 1% Salicylic Acid Body Wash](/reviews/bebodywise-salicylic-bodywash/) contains added fragrance or flavour. The listing for Benzac AC 5% Gel Wash does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[Be Bodywise 1% Salicylic Acid Body Wash](/reviews/bebodywise-salicylic-bodywash/) has the most ratings of these picks, with 12,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

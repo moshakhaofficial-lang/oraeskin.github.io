@@ -11,7 +11,6 @@ description: "Thinnest to thickest rule, pH dependencies, and which active ingre
 topPickTitle: "Minimalist 10% Vitamin C Face Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08MVBF4P8"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹575"
 ---
 
@@ -32,7 +31,7 @@ A few combinations need care. **Don't use strong acids (AHA/BHA) and retinoids o
 | **[Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/)** | 2% Salicylic Acid (BHA) | Blackheads, Whiteheads | ₹475 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GG9M863?tag=oraeskin-21) |
 | **[Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/)** | 0.3% Pure Retinol + Plant-Derived Squalane | Fine Lines, Loss of Firmness | ₹545 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B091JG3GJ5?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -43,7 +42,7 @@ A gentle, stable 10% vitamin C derivative.
 - **Key actives**: 10% Ethyl Ascorbic Acid, 1% Centella Asiatica Extract, Polyhydroxy Acid (PHA)
 - **Texture & finish**: Silky Water Fluid — fast-absorbing satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹575 for 30ml (₹19.2/ml) · 4.1★ from 25,000+ Amazon India ratings
+- **Price**: ₹575 for 30ml (₹19.2/ml)
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
 **Pros:** 86% pure Vitamin C content in a thermally stable, non-oxidizing molecule. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
@@ -59,7 +58,7 @@ A gentle, stable 10% vitamin C derivative.
 - **Key actives**: 10% Pure Niacinamide (Vitamin B3), 1% Zinc PCA, EUGROL G
 - **Texture & finish**: Water Gel Fluid — non-sticky clean
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹479 for 30ml (₹16.0/ml) · 4.2★ from 27,000+ Amazon India ratings
+- **Price**: ₹479 for 30ml (₹16.0/ml)
 - **Skip it if**: your skin experiences temporary flushing from high-strength Vitamin B3 (start with 5% if sensitive).
 
 **Pros:** Helps reduce oiliness without drying the skin. **Cons:** 10% active concentration can cause mild flushing on ultra-dry, irritated skin.
@@ -75,7 +74,7 @@ A gentle, stable 10% vitamin C derivative.
 - **Key actives**: 2% Salicylic Acid (BHA)
 - **Texture & finish**: Light Serum — clean, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹475 for 30ml (₹15.8/ml) · 4.2★ from 27,000+ Amazon India ratings
+- **Price**: ₹475 for 30ml (₹15.8/ml)
 - **Skip it if**: you have dry or sensitised skin, or already use another strong exfoliant or retinoid every night.
 
 **Pros:** Full 2% salicylic acid in a leave-on serum for blackheads and whiteheads. **Cons:** Can dry or irritate if used daily from the start — begin every other night.
@@ -91,7 +90,7 @@ A gentle, stable 10% vitamin C derivative.
 - **Key actives**: 0.3% Pure Retinol, Plant-Derived Squalane, 1% Coenzyme Q10
 - **Texture & finish**: Waterless Squalane Oil — silky nourished glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹545 for 30ml (₹18.2/ml) · 4.2★ from 9,800+ Amazon India ratings
+- **Price**: ₹545 for 30ml (₹18.2/ml)
 - **Skip it if**: you are currently pregnant or nursing (retinoids are strictly contraindicated).
 
 **Pros:** Waterless squalane base provides continuous lipid hydration to prevent peeling. **Cons:** Requires gradual introduction (1-2 nights a week) and nightly buffering with moisturizer.
@@ -113,5 +112,3 @@ A gentle, stable 10% vitamin C derivative.
 ### Which suits oily or acne-prone skin?
 [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) and [Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) are the picks here that suit oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) and [Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) each have 27,000+ ratings. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

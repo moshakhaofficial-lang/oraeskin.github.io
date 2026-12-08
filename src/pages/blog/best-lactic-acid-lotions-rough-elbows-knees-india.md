@@ -11,7 +11,6 @@ description: "Why lactic acid is a gentle exfoliant for rough, dry body skin, ho
 topPickTitle: "Be Bodywise 5% AHA Lactic Acid Body Lotion"
 topPickBrand: "Be Bodywise"
 topPickAsin: "B0BFQX7MS9"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹399"
 ---
 
@@ -37,7 +36,7 @@ Expect smoother skin within 2–4 weeks. Darkening on elbows and knees fades mor
 | **[Be Bodywise 20% Urea Body Lotion](/reviews/bebodywise-urea-20-lotion/)** | Urea (20%) + Ceramides | Keratosis Pilaris, Rough Elbows & Knees | ₹599 (300ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FWRQ24KD?tag=oraeskin-21) |
 | **[WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/)** | SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M) + Niacinamide | Tanning, Sun Damage | ₹381 (200ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -48,7 +47,7 @@ Expect smoother skin within 2–4 weeks. Darkening on elbows and knees fades mor
 - **Key actives**: Lactic Acid (5%), Aloe Vera
 - **Texture & finish**: Lotion — light
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹399 for 200ml (₹2.0/ml) · 4.2★ from 1,100+ Amazon India ratings
+- **Price**: ₹399 for 200ml (₹2.0/ml)
 - **Skip it if**: you have just shaved or waxed, or have broken skin.
 
 **Pros:** 5% lactic acid, gentle enough for daily use. **Cons:** The listing does not show the full ingredient list.
@@ -64,7 +63,7 @@ Expect smoother skin within 2–4 weeks. Darkening on elbows and knees fades mor
 - **Key actives**: Glycolic + Lactic Acid (10% AHA), Salicylic Acid (1%), Niacinamide, Ceramide
 - **Texture & finish**: Lotion — light
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹384 for 200ml (₹1.9/ml) · 4.3★ from 5,300+ Amazon India ratings
+- **Price**: ₹384 for 200ml (₹1.9/ml)
 - **Skip it if**: you have sensitive skin or have just shaved.
 
 **Pros:** 10% AHA plus 1% BHA. **Cons:** Can sting on freshly shaved or broken skin.
@@ -80,10 +79,10 @@ Expect smoother skin within 2–4 weeks. Darkening on elbows and knees fades mor
 - **Key actives**: Urea (20%), Ceramides, Kokum Butter, Mango Seed Butter
 - **Texture & finish**: Lotion — non-greasy
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹599 for 300ml (₹2.0/ml) · 4.2★ from 380+ Amazon India ratings
+- **Price**: ₹599 for 300ml (₹2.0/ml)
 - **Skip it if**: your skin is sensitive; start with 10% urea.
 
-**Pros:** 20% urea for stronger softening. **Cons:** Only 320+ ratings.
+**Pros:** 20% urea for stronger softening. **Cons:** A newer product with fewer buyer reviews so far.
 
 📖 **[Read our full Be Bodywise 20% Urea Body Lotion review](/reviews/bebodywise-urea-20-lotion/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0FWRQ24KD?tag=oraeskin-21)**
 
@@ -96,7 +95,7 @@ SPF 50 PA++++ body lotion for exposed arms and legs.
 - **Key actives**: SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M), Niacinamide, Squalane
 - **Texture & finish**: Lotion — no white cast
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹381 for 200ml (₹1.9/ml) · 4.3★ from 11,000+ Amazon India ratings
+- **Price**: ₹381 for 200ml (₹1.9/ml)
 - **Skip it if**: you need water resistance for swimming.
 
 **Pros:** SPF 50 PA++++ with a modern UVA filter. **Cons:** Not labelled water-resistant.
@@ -115,5 +114,3 @@ SPF 50 PA++++ body lotion for exposed arms and legs.
 ### Which suits oily or acne-prone skin?
 [WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/) is the pick here that suits oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/) has the most ratings of these picks, with 11,000+ at 4.3★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

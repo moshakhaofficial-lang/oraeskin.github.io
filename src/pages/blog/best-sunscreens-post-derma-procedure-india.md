@@ -11,7 +11,6 @@ description: "Protect recovering skin from post-inflammatory hyperpigmentation a
 topPickTitle: "Dr. Sheth's Ceramide & Vitamin C Sunscreen"
 topPickBrand: "Dr. Sheth's"
 topPickAsin: "B0DVB9CGDS"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹409"
 ---
 
@@ -86,3 +85,5 @@ You should apply a gentle, fragrance-free ceramide sunscreen starting the very n
 
 ### Why is Indian skin more prone to post-laser dark spots?
 Higher baseline melanin concentrations mean melanocytes respond aggressively to any procedure-related inflammation by overproducing pigment (PIH). Strict sun protection is mandatory.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

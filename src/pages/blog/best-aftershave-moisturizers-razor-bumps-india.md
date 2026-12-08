@@ -11,7 +11,6 @@ description: "Throw away stinging alcohol aftershaves. Find gentle, soothing moi
 topPickTitle: "Minimalist Vitamin B5 10% Moisturizer"
 topPickBrand: "Minimalist"
 topPickAsin: "B0F6Y86BSD"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹237"
 ---
 
@@ -82,3 +81,5 @@ Alcohol causes intense vasoconstriction and triggers TRPV1 heat/pain receptors o
 
 ### How do I cure dark spots caused by razor bumps?
 Prevent ingrowns using Sebogel, and apply Minimalist SPF 50 every morning; UV rays darken post-inflammatory post-shave marks.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

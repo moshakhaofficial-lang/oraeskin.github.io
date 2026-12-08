@@ -10,7 +10,6 @@ description: "Hot steam or cold ice? What facial steamers and ice rollers really
 topPickTitle: "Aegon Silicone Ice Roller for Face"
 topPickBrand: "Aegon"
 topPickAsin: "B0C5MRP8S7"
-topPickRating: "3.9 ★"
 topPickPrice: "~₹129"
 ---
 
@@ -41,7 +40,7 @@ Facial steamers and ice rollers are both bestsellers on Amazon India, and they d
 | **[Dr Trust 3-in-1 Facial Steamer](/reviews/dr-trust-facial-steamer/)** | Electric facial steamer | Occasional At-Home Facial | ₹1,999 | 7.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07RM4GKYR?tag=oraeskin-21) |
 | **[Wonder Steam Inhaler](/reviews/wonder-steam-inhaler/)** | Steam vaporizer | Colds, Occasional Steam | ₹375 | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B074D1XD4V?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 26 November 2026 and change often.*
+*Prices were checked on Amazon.in on 26 November 2026 and change often.*
 
 ---
 
@@ -51,7 +50,7 @@ Facial steamers and ice rollers are both bestsellers on Amazon India, and they d
 
 A reusable gel mask with a strap. Chill it and lie back for 10 minutes to calm puffy eyes.
 
-- **Price**: ₹189 · 4★ from 5,300+ Amazon India ratings
+- **Price**: ₹189
 - **Skip it if**: you expect it to lighten brown, pigmented dark circles.
 
 **Pros:** Hands-free, reusable and the best-rated cold tool here. **Cons:** The effect is temporary.
@@ -62,7 +61,7 @@ A reusable gel mask with a strap. Chill it and lie back for 10 minutes to calm p
 
 Fill the silicone mould with water or green tea, freeze it, and glide it over your face.
 
-- **Price**: ₹129 · 3.9★ from 2,200+ Amazon India ratings
+- **Price**: ₹129
 - **Skip it if**: your skin reacts badly to cold, or you have rosacea.
 
 **Pros:** Cheap, washable silicone. **Cons:** The effect is temporary. Keep it moving.
@@ -73,7 +72,7 @@ Fill the silicone mould with water or green tea, freeze it, and glide it over yo
 
 The same idea, with a comfortable handle and a build the brand describes as unbreakable.
 
-- **Price**: ₹150 · 3.9★ from 1,400+ Amazon India ratings
+- **Price**: ₹150
 - **Skip it if**: you want to know the material; the listing doesn't state it.
 
 **Pros:** Cheap and comfortable to hold. **Cons:** Fewer ratings, and the material isn't stated.
@@ -84,7 +83,7 @@ The same idea, with a comfortable handle and a build the brand describes as unbr
 
 An ice mould with a scrubbing end attached.
 
-- **Price**: ₹129 · 3.8★ from 2,100+ Amazon India ratings
+- **Price**: ₹129
 - **Skip it if**: you have sensitive skin. Don't scrub and ice the same area in one go.
 
 **Pros:** Two uses for the price of one. **Cons:** The lowest-rated ice roller here.
@@ -99,7 +98,7 @@ An ice mould with a scrubbing end attached.
 
 A fine-mist steamer that also warms towels and works as a room humidifier, which is handy in dry AC rooms. Its fine mist is gentler than leaning over a pot of boiling water.
 
-- **Price**: ₹1,999 · 4.0★ from 10,000+ Amazon India ratings
+- **Price**: ₹1,999
 - **Skip it if**: you have melasma, rosacea, eczema or very sensitive skin.
 
 **Pros:** Fine, even mist, plus towel-warmer and humidifier modes. **Cons:** Steam doesn't "open" or deep-clean pores, and heat can worsen pigmentation and redness. ₹1,999 is a lot for an optional treat.
@@ -110,7 +109,7 @@ A fine-mist steamer that also warms towels and works as a room humidifier, which
 
 A basic steam vaporizer made mainly for colds and coughs, which many people also use on the face.
 
-- **Price**: ₹364 · 3.9★ from 12,000+ Amazon India ratings
+- **Price**: ₹364
 - **Skip it if**: you plan to steam your face often. It is designed as a cold inhaler.
 
 **Pros:** Cheap, and doubles as a cold inhaler. **Cons:** Hot steam can scald if you get too close. The brand says to use soft tap water, not RO or hard water.

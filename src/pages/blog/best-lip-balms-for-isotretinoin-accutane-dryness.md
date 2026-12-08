@@ -11,7 +11,6 @@ description: "Oral Isotretinoin (Accutane) causes debilitating cheilitis, deep b
 topPickTitle: "Bioderma Atoderm Intensive Baume"
 topPickBrand: "Bioderma"
 topPickAsin: "B07SGC46XW"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹535"
 ---
 
@@ -82,3 +81,5 @@ Isotretinoin shrinks sebaceous glands by up to 90% and accelerates epidermal she
 
 ### Will lip peeling stop once I finish my Accutane course?
 Yes! Natural epidermal turnover and lipid production return to normal within 2 to 4 weeks after discontinuing oral isotretinoin.
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

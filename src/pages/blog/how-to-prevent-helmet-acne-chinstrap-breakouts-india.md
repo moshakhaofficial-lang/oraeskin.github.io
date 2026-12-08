@@ -11,7 +11,6 @@ description: "Riding a motorcycle or scooter daily in Indian traffic and getting
 topPickTitle: "Sebogel Salicylic Acid & Nicotinamide Blemish Gel"
 topPickBrand: "Sebogel"
 topPickAsin: "B00U7CRJ00"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹200"
 ---
 
@@ -57,7 +56,6 @@ Unlike regular acne vulgaris driven purely by hormones and internal sebum, helme
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
 - **Amazon Price**: ~₹240
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 The ultimate pharmacy blemish gel for friction-induced helmet breakouts. Combining 2% keratolytic BHA with 6% anti-inflammatory nicotinamide in an oil-free aloe gel base, Sebogel visibly flattens sore jawline bumps within 24 to 48 hours.
@@ -74,7 +72,6 @@ The ultimate pharmacy blemish gel for friction-induced helmet breakouts. Combini
 
 ### Minimalist 2% Salicylic Acid Face Wash
 - **Amazon Price**: ~₹299
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Face Wash on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21)
 
 Formulated with encapsulated salicylic acid and zinc, this cleanser purges urban vehicle soot, diesel particulate matter, and trapped perspiration from pores without compromising the moisture barrier.
@@ -91,7 +88,6 @@ Formulated with encapsulated salicylic acid and zinc, this cleanser purges urban
 
 ### Simple Kind to Skin Refreshing Facial Wash
 - **Amazon Price**: ~₹249
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Simple Kind to Skin Refreshing Facial Wash on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21)
 
 A gentle, 100% soap-free cleanser that respects the delicate skin barrier before you put your helmet on. It removes excess nocturnal sebum without drying the skin or triggering friction sensitization.
@@ -125,3 +121,5 @@ South Asian skin has abundant, hyper-reactive melanocytes. The constant rubbing 
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

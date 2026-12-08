@@ -11,7 +11,6 @@ description: "A simple monsoon body care routine for sweat, body acne, fungal in
 topPickTitle: "Minimalist 2% Salicylic Acid Body Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BSN7LHC4"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹331"
 ---
 
@@ -37,7 +36,7 @@ The monsoon brings **high humidity, sweat and damp clothes**. Skin that stays da
 | **[WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/)** | Glycolic + Lactic Acid (10% AHA) + Salicylic Acid (1%) | Rough Skin, Keratosis Pilaris | ₹384 (200ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8X8XTC?tag=oraeskin-21) |
 | **[WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/)** | SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M) + Niacinamide | Tanning, Sun Damage | ₹381 (200ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -48,7 +47,7 @@ A 2% salicylic acid body wash to keep sweaty, clogged skin clear.
 - **Key actives**: 2% Salicylic Acid (BHA), Betaine, Zinc PCA
 - **Texture & finish**: Silky Foaming Gel — smooth & decongested
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹331 for 200ml (₹1.7/ml) · 4.2★ from 3,000+ Amazon India ratings
+- **Price**: ₹331 for 200ml (₹1.7/ml)
 - **Skip it if**: you have severely compromised eczema plaques on your body.
 
 **Pros:** Clears active back and chest breakouts within 2-3 weeks of regular use. **Cons:** Must be left on the body for 60 seconds before rinsing for optimal BHA penetration.
@@ -64,7 +63,7 @@ A 1% salicylic acid wash in a 700ml bottle for daily use.
 - **Key actives**: Salicylic Acid (1%), Chamomile Extract
 - **Texture & finish**: Gel Wash — clean
 - **Fragrance**: Added Fragrance
-- **Price**: ₹699 for 700ml (₹1.0/ml) · 4.2★ from 12,000+ Amazon India ratings
+- **Price**: ₹699 for 700ml (₹1.0/ml)
 - **Skip it if**: you are sensitive to fragrance.
 
 **Pros:** 700ml, very good value. **Cons:** Contains fragrance and blue dye.
@@ -80,7 +79,7 @@ A fragrance-free AHA and BHA lotion that moisturises and keeps bumps down.
 - **Key actives**: Glycolic + Lactic Acid (10% AHA), Salicylic Acid (1%), Niacinamide, Ceramide
 - **Texture & finish**: Lotion — light
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹384 for 200ml (₹1.9/ml) · 4.3★ from 5,300+ Amazon India ratings
+- **Price**: ₹384 for 200ml (₹1.9/ml)
 - **Skip it if**: you have sensitive skin or have just shaved.
 
 **Pros:** 10% AHA plus 1% BHA. **Cons:** Can sting on freshly shaved or broken skin.
@@ -96,7 +95,7 @@ A light SPF 50 PA++++ lotion for exposed arms and neck.
 - **Key actives**: SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M), Niacinamide, Squalane
 - **Texture & finish**: Lotion — no white cast
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹381 for 200ml (₹1.9/ml) · 4.3★ from 11,000+ Amazon India ratings
+- **Price**: ₹381 for 200ml (₹1.9/ml)
 - **Skip it if**: you need water resistance for swimming.
 
 **Pros:** SPF 50 PA++++ with a modern UVA filter. **Cons:** Not labelled water-resistant.
@@ -115,5 +114,3 @@ A light SPF 50 PA++++ lotion for exposed arms and neck.
 ### Which suits oily or acne-prone skin?
 [Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/), [Be Bodywise 1% Salicylic Acid Body Wash](/reviews/bebodywise-salicylic-bodywash/) and [WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/) are the picks here that suit oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Be Bodywise 1% Salicylic Acid Body Wash](/reviews/bebodywise-salicylic-bodywash/) has the most ratings of these picks, with 12,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

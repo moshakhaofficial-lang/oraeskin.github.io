@@ -11,7 +11,6 @@ description: "Chemical vs physical lip exfoliation, how often to exfoliate lips 
 topPickTitle: "The Ordinary PHA 5% Exfoliating Lip Serum"
 topPickBrand: "The Ordinary"
 topPickAsin: "B0FTZCWGSK"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹675"
 ---
 
@@ -36,7 +35,7 @@ Peeling that won't stop, or lips that keep cracking at the corners, may be cause
 | **[Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/)** | Shea Butter + Vitamin C | Chapped Lips, Dry Lips | ₹480 (8g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BPC8KG73?tag=oraeskin-21) |
 | **[Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/)** | Vitamin C (Ascorbyl Palmitate) + Vitamin E | Dry Flaking Lips, Dehydration Fissures | ₹207 (15ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08RX6S5D1?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -47,7 +46,7 @@ A leave-on 5% PHA lip serum that smooths flakes without scrubbing.
 - **Key actives**: Gluconolactone (PHA, 5%)
 - **Texture & finish**: Lip Serum — soft, hydrated
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹675 for 15ml (₹45.0/ml) · 4.2★ from 2,300+ Amazon India ratings
+- **Price**: ₹675 for 15ml (₹45.0/ml)
 - **Skip it if**: your lips are cracked, bleeding or have cold sores.
 
 **Pros:** Gentle 5% PHA, no scrubbing. **Cons:** The Amazon listing does not show the full ingredient list.
@@ -63,7 +62,7 @@ A sugar scrub in an oil and wax base, much gentler than shell scrubs.
 - **Key actives**: Sugar (Sucrose), Jojoba Oil, Shea Butter, Avocado Oil
 - **Texture & finish**: Sugar Scrub Stick — smooth
 - **Fragrance**: Added Fragrance
-- **Price**: ₹718 for 3g (₹239.3/g) · 4.5★ from 920+ Amazon India ratings
+- **Price**: ₹718 for 3g (₹239.3/g)
 - **Skip it if**: your lips are cracked or sensitive to fragrance.
 
 **Pros:** Sugar dissolves, so it is gentler than shell scrubs. **Cons:** Contains added fragrance.
@@ -79,7 +78,7 @@ A rich overnight mask to apply after exfoliating.
 - **Key actives**: Shea Butter, Vitamin C, Berry Fruit Complex
 - **Texture & finish**: Thick, Balmy Mask — glossy overnight layer
 - **Fragrance**: Added Fragrance
-- **Price**: ₹480 for 8g (₹60.0/g) · 4.4★ from 16,000+ Amazon India ratings
+- **Price**: ₹480 for 8g (₹60.0/g)
 - **Skip it if**: your lips react to fragrance or flavouring.
 
 **Pros:** Thick texture seals in moisture overnight. **Cons:** Only 8g for ₹510 — expensive per gram.
@@ -95,7 +94,7 @@ A shea butter and castor oil overnight lip mask for under ₹200.
 - **Key actives**: Vitamin C (Ascorbyl Palmitate), Vitamin E, Raw Shea Butter, Castor Oil
 - **Texture & finish**: Thick Velvety Butter — glossy moisture blanket
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹207 for 15ml (₹13.8/ml) · 4.1★ from 7,300+ Amazon India ratings
+- **Price**: ₹207 for 15ml (₹13.8/ml)
 - **Skip it if**: you want a daytime matte balm that sits flat under matte liquid lipstick.
 
 **Pros:** A thick overnight layer that leaves lips softer by morning. **Cons:** Rich buttery consistency is too thick for daytime outdoor use.
@@ -114,5 +113,3 @@ None of these picks is confirmed fragrance-free. [e.l.f. Lip Exfoliator](/review
 ### Which is best for sensitive skin?
 [Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/) has the most ratings of these picks, with 16,000+ at 4.4★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

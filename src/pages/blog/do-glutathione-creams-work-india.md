@@ -10,7 +10,6 @@ description: "Glutathione is everywhere on Amazon India. We read the ingredient 
 topPickTitle: "Foxtale 10% Vitamin C-Glutathione Serum"
 topPickBrand: "Foxtale"
 topPickAsin: "B0G5384VCG"
-topPickRating: "4.0 ★"
 topPickPrice: "~₹216"
 ---
 
@@ -38,7 +37,7 @@ Glutathione is now on the label of hundreds of creams, soaps, serums and body lo
 | **[Vaseline Gluta-Hya Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/)** | Niacinamide, Hyaluronic Acid | Not stated | ₹349 (330ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21) |
 | **[mCaffeine Glycolic Detan Body Wash](/reviews/mcaffeine-glycolic-detan-bodywash/)** | 1% Glycolic Acid, 2% Niacinamide, Kojic Acid | Not stated | ₹314 (300ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 1 December 2026 and change often.*
+*Prices were checked on Amazon.in on 1 December 2026 and change often.*
 
 ---
 
@@ -49,7 +48,7 @@ The real active is **10% 3-O-ethyl ascorbic acid**, a stable form of vitamin C t
 - **Key actives**: 10% Ethyl Ascorbic Acid, Glutathione, Squalane, Undecylenoyl Phenylalanine
 - **Texture**: Light serum — non-sticky
 - **Fragrance**: The spec table says fragrance-free, but the ingredient list includes allergen-free fragrance
-- **Price**: ₹216 for 10ml (₹21.6/ml) · 4.0★ from 1,800+ Amazon India ratings
+- **Price**: ₹216 for 10ml (₹21.6/ml)
 - **Skip it if**: you need a strictly fragrance-free serum.
 
 **Pros:** A stable, beginner-friendly vitamin C at a low price, with the full ingredient list printed. **Cons:** The glutathione strength isn't stated, and the bottle is small.
@@ -65,10 +64,10 @@ Four brightening ingredients with their strengths printed: **2% kojic acid, 2% n
 - **Key actives**: Kojic Acid, Niacinamide, Alpha Arbutin, Glutathione, Mulberry and Liquorice Extracts
 - **Texture**: Cream
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹139 for 15g (₹9.3/g) · 3.7★ from 14,000+ Amazon India ratings
+- **Price**: ₹139 for 15g (₹9.3/g)
 - **Skip it if**: you have sensitive skin; kojic acid can irritate.
 
-**Pros:** Strong on paper, and cheap. **Cons:** The 3.7★ rating shows mixed results and some irritation, and only key ingredients are listed. Patch-test first and use it at night.
+**Pros:** Strong on paper, and cheap. **Cons:** Some buyers report irritation, and only key ingredients are listed. Patch-test first and use it at night.
 
 📖 **[Read our full Kozicare DE-Tan Cream review](/reviews/kozicare-detan-cream/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B017HH9PMM?tag=oraeskin-21)**
 
@@ -81,10 +80,10 @@ A light, fast-absorbing body lotion with niacinamide, hyaluronic acid and glutat
 - **Key actives**: Niacinamide, Glutathione, Hyaluronic Acid
 - **Texture**: Light serum-lotion — non-sticky
 - **Fragrance**: Not stated on this listing; the 200ml listing describes a floral scent
-- **Price**: ₹349 for 330ml (₹1.1/ml) · 4.3★ from 10,700+ Amazon India ratings
+- **Price**: ₹349 for 330ml (₹1.1/ml)
 - **Skip it if**: you want a lotion with the full ingredient list printed, or need sun protection (it has no SPF).
 
-**Pros:** Feels nice, absorbs fast, and is the highest-rated product here. **Cons:** "Brighter skin from the first use" is mostly the dewy, hydrated look, not fading of a tan.
+**Pros:** Feels nice, absorbs fast, and is the most popular product here. **Cons:** "Brighter skin from the first use" is mostly the dewy, hydrated look, not fading of a tan.
 
 📖 **[Read our full Vaseline Gluta-Hya review](/reviews/vaseline-gluta-hya-dewy-lotion/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21)**
 
@@ -95,7 +94,7 @@ A light, fast-absorbing body lotion with niacinamide, hyaluronic acid and glutat
 A rinse-off body wash with glycolic acid, niacinamide and kojic acid. The glutathione here is mostly label appeal, since it rinses straight off, but the acids do help fade body tan with daily use.
 
 - **Key actives**: 1% Glycolic Acid, 2% Niacinamide, Kojic Acid, L-Glutathione
-- **Price**: ₹314 for 300ml · 4.2★ from 2,700+ Amazon India ratings
+- **Price**: ₹314 for 300ml
 
 📖 **[Read our full mCaffeine Detan Body Wash review](/reviews/mcaffeine-glycolic-detan-bodywash/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21)**
 

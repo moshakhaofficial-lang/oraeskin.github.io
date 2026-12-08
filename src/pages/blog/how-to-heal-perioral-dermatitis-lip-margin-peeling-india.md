@@ -11,7 +11,6 @@ description: "Have a red, burning, bumpy ring around your mouth or chronic peeli
 topPickTitle: "Cetaphil Gentle Skin Hydrating Cleanser"
 topPickBrand: "Cetaphil"
 topPickAsin: "B01CCGW4OE"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹354"
 ---
 
@@ -61,7 +60,6 @@ Perioral dermatitis is a distinct inflammatory facial dermatosis closely related
 
 ### Cetaphil Gentle Skin Hydrating Cleanser
 - **Amazon Price**: ~₹335
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Cetaphil Gentle Skin Hydrating Cleanser on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21)
 
 The undisputed gold standard medical cleanser for perioral dermatitis. Its soap-free, surfactant-gentle micellar base removes sweat and grime without stinging broken, burning skin around the mouth.
@@ -78,7 +76,6 @@ The undisputed gold standard medical cleanser for perioral dermatitis. Its soap-
 
 ### Bioderma Atoderm Intensive Baume
 - **Amazon Price**: ~₹790
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 Formulated with Palmitoylethanolamide (PEA), this dermatological balm targets the neuro-sensory burning and stinging characteristic of perioral flares while rebuilding lost intercellular lipids.
@@ -95,7 +92,6 @@ Formulated with Palmitoylethanolamide (PEA), this dermatological balm targets th
 
 ### Minimalist SPF 30 Lip Balm with Ceramides
 - **Amazon Price**: ~₹299
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist SPF 30 Lip Balm with Ceramides on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21)
 
 When perioral dermatitis affects the lip vermilion border, lips peel chronically. This treatment delivers pure Ceramides and SPF 30 to restore barrier integrity without irritating the adjacent skin.
@@ -129,3 +125,5 @@ With strict elimination of triggers ('zero-therapy') and gentle barrier support,
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

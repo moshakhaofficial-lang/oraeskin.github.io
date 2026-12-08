@@ -11,7 +11,6 @@ description: "Which lip balms are free of petroleum and mineral oil, which are t
 topPickTitle: "Plum Candy Melts Vegan Lip Balm"
 topPickBrand: "Plum"
 topPickAsin: "B08MC5MJ33"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹266"
 ---
 
@@ -34,18 +33,18 @@ Natural balms often include **essential oils or flavour**, which can irritate se
 | **[Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/)** | Shea Butter + Panthenol | Cracked Lips, Chapped Lips | ₹593 (10ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B004FHZKOA?tag=oraeskin-21) |
 | **[Forest Essentials Rose Lip Balm](/reviews/forest-essentials-rose-lip-balm/)** | Kokum Butter + Rose Petal Concentrate | Dryness, Chapped Lips | ₹850 (4g) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00V4JP4PM?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. Plum Candy Melts Vegan Lip Balm — *Best Vegan Lip Balm*
 
-Plant oils and butters with carnauba wax instead of beeswax or petroleum, rated by 7,200+ buyers.
+Plant oils and butters with carnauba wax instead of beeswax or petroleum.
 
 - **Key actives**: Castor Oil, Cocoa Butter, Shea Butter, Olive Oil, Carnauba Wax
 - **Texture & finish**: Tinted Balm Stick — soft tint
 - **Fragrance**: Added Flavour
-- **Price**: ₹266 for 12g (₹22.2/g) · 4.2★ from 7,200+ Amazon India ratings
+- **Price**: ₹266 for 12g (₹22.2/g)
 - **Skip it if**: you need sun protection; carrot seed oil is not an SPF.
 
 **Pros:** Vegan: no beeswax or petroleum. **Cons:** Contains added flavour.
@@ -61,7 +60,7 @@ Certified-organic oils and butters, petroleum-free, but it contains beeswax.
 - **Key actives**: Apricot Kernel Oil, Castor Oil, Rosehip Oil, Jojoba Oil, Cocoa Butter, Shea Butter
 - **Texture & finish**: Balm — glossy
 - **Fragrance**: Essential Oil (blood orange)
-- **Price**: ₹239 for 5g (₹47.8/g) · 4.1★ from 4,500+ Amazon India ratings
+- **Price**: ₹239 for 5g (₹47.8/g)
 - **Skip it if**: you are vegan (it has beeswax) or react to citrus oils.
 
 **Pros:** Petroleum-free, certified-organic oils. **Cons:** Contains beeswax, so not vegan.
@@ -77,7 +76,7 @@ Petroleum-free and fragrance-free, made for sensitive lips. It contains beeswax.
 - **Key actives**: Shea Butter, Panthenol, Glycerin, Bisabolol, Castor Oil
 - **Texture & finish**: Soft Balm (tube) — glossy, cushioned
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹593 for 10ml (₹59.3/ml) · 4.2★ from 43,000+ Amazon India ratings
+- **Price**: ₹593 for 10ml (₹59.3/ml)
 - **Skip it if**: you avoid beeswax.
 
 **Pros:** Fragrance-free, made for sensitive lips. **Cons:** No SPF, so pair with an SPF balm in the day.
@@ -93,7 +92,7 @@ An Ayurvedic kokum butter and rose balm. It contains honey, and the full ingredi
 - **Key actives**: Kokum Butter, Rose Petal Concentrate, Honey
 - **Texture & finish**: Balm (tin) — soft sheen
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹850 for 4g (₹212.5/g) · 4.2★ from 1,200+ Amazon India ratings
+- **Price**: ₹850 for 4g (₹212.5/g)
 - **Skip it if**: you are vegan (it contains honey) or on a budget.
 
 **Pros:** Petroleum-free. **Cons:** ₹850 for 4g, over ₹200 per gram.
@@ -112,5 +111,3 @@ An Ayurvedic kokum butter and rose balm. It contains honey, and the full ingredi
 ### Which is best for sensitive skin?
 [Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) has the most ratings of these picks, with 43,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

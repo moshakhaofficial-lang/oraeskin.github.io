@@ -11,7 +11,6 @@ description: "Are your acne scars red or dark brown? Treating them requires comp
 topPickTitle: "Minimalist 10% Niacinamide Face Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08F9MF314"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹479"
 ---
 
@@ -82,3 +81,5 @@ PIE (red marks) typically fades in 4 to 8 weeks with barrier care. PIH (deep bro
 
 ### Can you have both PIE and PIH together?
 Yes, on South Asian skin tones, an acne lesion frequently begins as vascular redness (PIE) that stimulates melanocytes to deposit dark pigment (PIH) over subsequent weeks.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

@@ -11,7 +11,6 @@ description: "Expecting mothers face hormonal acne and chloasma (pregnancy mask)
 topPickTitle: "Minimalist 10% Niacinamide Face Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08F9MF314"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹479"
 ---
 
@@ -82,3 +81,5 @@ Avoid topical retinoids (Tretinoin, Retinol, Retinaldehyde), Hydroquinone, high-
 
 ### Is Niacinamide safe during breastfeeding?
 Yes. Topical Niacinamide is a water-soluble form of Vitamin B3 that is naturally present in healthy breast milk and does not cross systemic thresholds in harmful quantities.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

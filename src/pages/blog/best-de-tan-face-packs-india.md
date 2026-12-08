@@ -10,11 +10,10 @@ description: "Four bestselling de-tan face packs on Amazon India compared by ing
 topPickTitle: "Raaga Professional De-Tan Cream (Kojic & Milk)"
 topPickBrand: "Raaga Professional"
 topPickAsin: "B01BLHM0BC"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹414"
 ---
 
-De-tan packs are a parlour favourite, and four of them have more than 5,000 ratings each on Amazon India. They can make skin look brighter and smoother the same day. **But a 15-minute pack cannot remove a real tan.**
+De-tan packs are a parlour favourite, and some of the best-selling ones on Amazon India are compared here. They can make skin look brighter and smoother the same day. **But a 15-minute pack cannot remove a real tan.**
 
 **What a de-tan pack does:**
 - Clay absorbs oil and dirt.
@@ -37,7 +36,7 @@ We compared four popular packs by their ingredients, price per gram and ratings,
 | **[Foxtale Detan Face Mask](/reviews/foxtale-detan-face-mask/)** | Kaolin, Lactic Acid, Glycerin | Dry or Normal Skin | ₹236 (12g) | 6.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FSY8FLCX?tag=oraeskin-21) |
 | **[O3+ D-TAN Pack](/reviews/o3-plus-dtan-pack/)** | Mint, Eucalyptus Oil | Cooling Salon Feel | ₹730 (50g) | 6.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B076499WTV?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 1 December 2026 and change often.*
+*Prices were checked on Amazon.in on 1 December 2026 and change often.*
 
 ---
 
@@ -48,7 +47,7 @@ The salon de-tan many parlours use, in six single-use sachets. It's the only pac
 - **Key ingredients**: Kojic Acid, Milk (only these are named on the listing)
 - **Texture**: Cream pack, left on for 10–15 minutes
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹414 for 6 x 12g sachets (₹5.8/g) · 4.1★ from 13,000+ Amazon India ratings
+- **Price**: ₹414 for 6 x 12g sachets (₹5.8/g)
 - **Skip it if**: your skin is sensitive or broken, or you already use strong acids or retinoids.
 
 **Pros:** Kojic acid, in hygienic sachets that also work on hands and feet. **Cons:** The kojic acid strength and full ingredient list aren't shown, and rinse-off contact time is short.
@@ -64,7 +63,7 @@ A simple Ayurvedic clay pack with fuller's earth (multani mitti), red ochre (ger
 - **Key ingredients**: Multani Mitti, Geru, Yashad Bhasma, Tomato and Pineapple Juice
 - **Texture**: Clay cream — fresh, matte
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹150 for 85g (₹1.8/g) · 4.0★ from 31,400+ Amazon India ratings
+- **Price**: ₹150 for 85g (₹1.8/g)
 - **Skip it if**: your skin is dry or sensitive; clay can leave it tight.
 
 **Pros:** Very cheap, and good at soaking up oil. **Cons:** No proven de-pigmenting ingredient, and only a partial ingredient list. The title says 75g, but the listing shows 85g for this pack.
@@ -80,7 +79,7 @@ Kaolin clay with glycerin, betaine and xylitol, so it cleans without the tight, 
 - **Key ingredients**: Kaolin, Glycerin, Betaine, Lactic Acid (low in the list)
 - **Texture**: Clay mask — soft, not tight
 - **Fragrance**: Added fragrance, plus menthol
-- **Price**: ₹236 for 12g (₹19.7/g) · 4.1★ from 5,500+ Amazon India ratings
+- **Price**: ₹236 for 12g (₹19.7/g)
 - **Skip it if**: you react to fragrance or menthol.
 
 **Pros:** Kind to drier skin, with transparent ingredients. **Cons:** Lactic acid is near the end of the list, so exfoliation is mild. The 12g size is expensive per gram; a 75g size is also listed.
@@ -91,12 +90,12 @@ Kaolin clay with glycerin, betaine and xylitol, so it cleans without the tight, 
 
 ## 4. O3+ D-TAN Pack — *Popular Salon Brand*
 
-A well-known parlour brand with a cooling mint and eucalyptus feel and more than 9,000 ratings.
+A well-known parlour brand with a cooling mint and eucalyptus feel.
 
 - **Key ingredients**: Mint, Eucalyptus Oil (no full ingredient list on the listing)
 - **Texture**: Cream pack — cooling
 - **Fragrance**: Essential oils (mint, eucalyptus)
-- **Price**: ₹730 for 50g (₹14.6/g) · 4.1★ from 9,100+ Amazon India ratings
+- **Price**: ₹730 for 50g (₹14.6/g)
 - **Skip it if**: you have sensitive skin; essential oils can sting.
 
 **Pros:** Popular, with a pleasant cooling feel. **Cons:** No proven de-tan ingredient named and no full ingredient list. It's also the most expensive here per gram, so you mostly pay for the brand.

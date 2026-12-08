@@ -11,7 +11,6 @@ description: "Seven SPF 50 sunscreens under ₹400 on Amazon India compared by U
 topPickTitle: "Deconstruct Gel Sunscreen SPF 50 PA++++"
 topPickBrand: "Deconstruct"
 topPickAsin: "B0B45RB1RV"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹367"
 ---
 
@@ -21,7 +20,7 @@ Daily sunscreen is the most effective anti-tanning and anti-ageing step, and a g
 
 **Quick answer:**
 - **Best overall:** [Deconstruct Gel Sunscreen](/reviews/deconstruct-gel-sunscreen-spf50/), with four modern UV filters, fragrance-free, ₹367.
-- **Most popular:** [Minimalist SPF 50](/reviews/minimalist-spf50/), with 37,000+ ratings, ₹358.
+- **Most popular:** [Minimalist SPF 50](/reviews/minimalist-spf50/), ₹358.
 - **Cheapest per gram:** [Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/), 100ml for ₹294.
 - **Under ₹300:** [Foxtale Glow](/reviews/foxtale-glow-sunscreen-spf50/), ₹308.
 
@@ -41,7 +40,7 @@ We scored each with our [formulation-based method](/how-we-review/).
 | **[Fixderma Invisible Sunscreen Stick](/reviews/fixderma-sunscreen-stick/)** | SPF 50 PA+++ | Reapplying Over Makeup | ₹359 (15g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21) |
 | **[Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/)** | SPF 50 PA+++, tinted | Cheapest per Gram, No White Cast | ₹294 (100ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B085T374WK?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 27 November 2026 and change often.*
+*Prices were checked on Amazon.in on 27 November 2026 and change often.*
 
 ---
 
@@ -52,7 +51,7 @@ Four modern, photostable UV filters in an unscented, non-greasy gel. It has the 
 - **UV filters**: DHHB (Uvinul A Plus), Ethylhexyl Triazone, Bemotrizinol, Bisoctrizole
 - **Texture & finish**: Light gel — non-greasy, natural
 - **Fragrance**: Fragrance-free
-- **Price**: ₹367 for 50g (₹7.3/g) · 4.2★ from 19,000+ Amazon India ratings
+- **Price**: ₹367 for 50g (₹7.3/g)
 - **Skip it if**: your skin is very dry; you'll need a moisturiser underneath.
 
 **Pros:** Broad, stable UVA and UVB protection with no fragrance. **Cons:** Not moisturising.
@@ -63,12 +62,12 @@ Four modern, photostable UV filters in an unscented, non-greasy gel. It has the 
 
 ## 2. Minimalist SPF 50 Multi-Vitamin Sunscreen — *Most Popular*
 
-A light, fragrance-free lotion with Uvinul A Plus and niacinamide. It is a dependable everyday pick for normal and combination skin, and the most-rated sunscreen here.
+A light, fragrance-free lotion with Uvinul A Plus and niacinamide. It is a dependable everyday pick for normal and combination skin, and the most popular sunscreen here.
 
 - **UV filters & extras**: Uvinul A Plus, Avobenzone, Niacinamide, Vitamin B5
 - **Texture & finish**: Light lotion — natural, slightly dewy
 - **Fragrance**: Fragrance-free
-- **Price**: ₹358 for 50g (₹7.2/g) · 4.1★ from 37,700+ Amazon India ratings
+- **Price**: ₹358 for 50g (₹7.2/g)
 - **Skip it if**: you want an ultra-matte finish on very oily skin.
 
 **Pros:** Little or no white cast on most Indian skin tones. **Cons:** Can feel slightly heavy on very oily skin in the monsoon.
@@ -84,7 +83,7 @@ New-gen filters with niacinamide and vitamin C for a radiant finish, under ₹30
 - **UV filters & extras**: DHHB, Ethylhexyl Triazone, Tris-Biphenyl Triazine, Niacinamide, Vitamin C
 - **Texture & finish**: Light lotion — dewy glow
 - **Fragrance**: Added fragrance (labelled allergen-free)
-- **Price**: ₹308 for 50ml (₹6.2/ml) · 4.2★ from 10,000+ Amazon India ratings
+- **Price**: ₹308 for 50ml (₹6.2/ml)
 - **Skip it if**: you have very oily skin that dislikes glow, or you avoid fragrance.
 
 **Pros:** Modern filters, no white cast, low price. **Cons:** Contains fragrance.
@@ -100,7 +99,7 @@ A gel-cream with watermelon and hyaluronic acid that feels cooling on hot days.
 - **UV protection**: SPF 50+ PA++++
 - **Texture & finish**: Fluid gel-cream — dewy
 - **Fragrance**: The listing's spec table says unscented
-- **Price**: ₹387 for 50g (₹7.7/g) · 4.3★ from 13,000+ Amazon India ratings
+- **Price**: ₹387 for 50g (₹7.7/g)
 - **Skip it if**: you want a flat, matte finish.
 
 **Pros:** Instant cooling feel and the highest rating here. **Cons:** Dewy finish can look shiny on oily skin by afternoon.
@@ -116,7 +115,7 @@ A hydrating gel with watermelon, niacinamide and hyaluronic acid for a luminous 
 - **UV protection**: SPF 50+ PA++++
 - **Texture & finish**: Hydrating gel — radiant
 - **Fragrance**: Subtle fragrance
-- **Price**: ₹371 for 50g (₹7.4/g) · 4.1★ from 10,000+ Amazon India ratings
+- **Price**: ₹371 for 50g (₹7.4/g)
 - **Skip it if**: you have very oily or acne-prone skin.
 
 **Pros:** Hydrating, with a glow and no greasiness. **Cons:** Can look shiny on oily skin after a few hours.
@@ -132,7 +131,7 @@ A clear stick you can swipe over makeup during the day. The listing says it is w
 - **UV filters**: Uvinul A Plus, Octocrylene (SPF 50 PA+++)
 - **Texture & finish**: Clear stick — natural, no white cast
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹359 for 15g · 4.2★ from 13,000+ Amazon India ratings
+- **Price**: ₹359 for 15g
 - **Skip it if**: you want it as your only morning layer; sticks are hard to apply thickly enough.
 
 **Pros:** Easy top-ups on the go. **Cons:** The listing names only some ingredients, and it needs several passes.
@@ -148,7 +147,7 @@ A large 100ml tube for about ₹3 per ml, with a light tint that hides white cas
 - **UV filters & extras**: Octinoxate, Zinc Oxide, Titanium Dioxide, Niacinamide, tint
 - **Texture & finish**: Light tinted lotion — even, natural
 - **Fragrance**: The ingredient list we reviewed includes perfume, though the listing's spec table says unscented
-- **Price**: ₹294 for 100ml (₹2.9/ml) · 4.1★ from 7,200+ Amazon India ratings
+- **Price**: ₹294 for 100ml (₹2.9/ml)
 - **Skip it if**: you have sensitive skin, or want the strongest UVA protection (it's PA+++).
 
 **Pros:** Half the price per ml of most picks, with no white cast. **Cons:** Older filter mix, and likely contains fragrance.

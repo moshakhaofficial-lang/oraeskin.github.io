@@ -11,7 +11,6 @@ description: "What makes skin look radiant overnight, which night cream ingredie
 topPickTitle: "Cetaphil Bright Healthy Radiance Night Comfort Cream"
 topPickBrand: "Cetaphil"
 topPickAsin: "B08L95888H"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹1,068"
 ---
 
@@ -36,7 +35,7 @@ Skin looks "glowing" when it is **well hydrated, smooth and even in tone**. A go
 | **[Pilgrim Korean Retinol Night Cream](/reviews/pilgrim-retinol-night-cream/)** | Retinol + Niacinamide | Fine Lines, Dullness | ₹488 (50g) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08WLSGJFC?tag=oraeskin-21) |
 | **[L'Oréal Paris Glycolic Bright Glowing Night Cream](/reviews/loreal-glycolic-night-cream/)** | Glycolic Acid | Dullness, Dark Spots | ₹279 (15ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B9QY2YHQ?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -47,7 +46,7 @@ Niacinamide and hyaluronic acid in a fragrance-free cream, with ingredients list
 - **Key actives**: Niacinamide, Hyaluronic Acid, Glycerin
 - **Texture & finish**: Rich Cream — comfortable, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,068 for 50g (₹21.4/g) · 4.1★ from 4,600+ Amazon India ratings
+- **Price**: ₹1,068 for 50g (₹21.4/g)
 - **Skip it if**: you have very oily skin, or are on a tight budget.
 
 **Pros:** Niacinamide is third on the ingredient list. **Cons:** ₹1,149 for 50g.
@@ -63,7 +62,7 @@ A gentle retinoid for smoother texture over time.
 - **Key actives**: 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate), Dimethyl Isosorbide
 - **Texture & finish**: Silky Emulsion Fluid — featherlight satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹629 for 30ml (₹21.0/ml) · 4.1★ from 4,800+ Amazon India ratings
+- **Price**: ₹629 for 30ml (₹21.0/ml)
 - **Skip it if**: you are pregnant or breastfeeding.
 
 **Pros:** Bypasses the enzymatic conversion cascade, binding directly to cellular receptors. **Cons:** Slightly higher price point than basic entry retinol serums.
@@ -79,7 +78,7 @@ Retinol, niacinamide and vitamin C in a 50g cream, though it contains fragrance.
 - **Key actives**: Retinol, Niacinamide, Vitamin C (Sodium Ascorbyl Phosphate), Panthenol
 - **Texture & finish**: Gel Cream — light
 - **Fragrance**: Added Fragrance
-- **Price**: ₹488 for 50g (₹9.8/g) · 4.1★ from 4,200+ Amazon India ratings
+- **Price**: ₹488 for 50g (₹9.8/g)
 - **Skip it if**: you have sensitive skin or avoid fragrance.
 
 **Pros:** Retinol plus niacinamide. **Cons:** Contains parfum.
@@ -95,7 +94,7 @@ A small glycolic acid night cream to try for ₹279.
 - **Key actives**: Glycolic Acid
 - **Texture & finish**: Light Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹279 for 15ml (₹18.6/ml) · 4.2★ from 2,700+ Amazon India ratings
+- **Price**: ₹279 for 15ml (₹18.6/ml)
 - **Skip it if**: you already use a retinoid or strong acid at night.
 
 **Pros:** Glycolic acid for gentle exfoliation. **Cons:** Only 15ml.
@@ -117,5 +116,3 @@ A small glycolic acid night cream to try for ₹279.
 ### Which suits oily or acne-prone skin?
 [L'Oréal Paris Glycolic Bright Glowing Night Cream](/reviews/loreal-glycolic-night-cream/) is the pick here that suits oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) has the most ratings of these picks, with 4,800+ at 4.1★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

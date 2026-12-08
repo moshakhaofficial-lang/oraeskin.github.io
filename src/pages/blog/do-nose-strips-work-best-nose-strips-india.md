@@ -10,7 +10,6 @@ description: "What nose strips actually do to blackheads, four popular strips on
 topPickTitle: "FURR Bamboo Charcoal Nose Strips"
 topPickBrand: "FURR"
 topPickAsin: "B09MTB6PCB"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹189"
 ---
 
@@ -28,14 +27,14 @@ We compared four popular nose strips and scored each with our [review method](/h
 
 ## Quick Comparison
 
-| Product | Strips | Price per Strip | Amazon Rating | OraeSkin Score | Amazon Link |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **[FURR Charcoal Nose Strips](/reviews/furr-charcoal-nose-strips/)** | 9 | About ₹21 | 4.1★ (1,700+) | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09MTB6PCB?tag=oraeskin-21) |
-| **[DR.RASHEL Vitamin C Nose Strips](/reviews/dr-rashel-vitamin-c-nose-strips/)** | 20 | About ₹10 | 3.9★ (1,700+) | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CTFLQ37M?tag=oraeskin-21) |
-| **[DR.RASHEL Charcoal Nose Strips](/reviews/dr-rashel-charcoal-nose-strips/)** | 20 | About ₹10 | 3.6★ (3,100+) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CVL4ZK4Y?tag=oraeskin-21) |
-| **[Sanfe Nose Strips](/reviews/sanfe-nose-strips/)** | 6 | About ₹17 | 3.7★ (5,100+) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09878ZR9L?tag=oraeskin-21) |
+| Product | Strips | Price per Strip | OraeSkin Score | Amazon Link |
+| :--- | :--- | :--- | :--- | :--- |
+| **[FURR Charcoal Nose Strips](/reviews/furr-charcoal-nose-strips/)** | 9 | About ₹21 | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09MTB6PCB?tag=oraeskin-21) |
+| **[DR.RASHEL Vitamin C Nose Strips](/reviews/dr-rashel-vitamin-c-nose-strips/)** | 20 | About ₹10 | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CTFLQ37M?tag=oraeskin-21) |
+| **[DR.RASHEL Charcoal Nose Strips](/reviews/dr-rashel-charcoal-nose-strips/)** | 20 | About ₹10 | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CVL4ZK4Y?tag=oraeskin-21) |
+| **[Sanfe Nose Strips](/reviews/sanfe-nose-strips/)** | 6 | About ₹17 | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09878ZR9L?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 26 November 2026 and change often.*
+*Prices were checked on Amazon.in on 26 November 2026 and change often.*
 
 ---
 
@@ -44,7 +43,7 @@ We compared four popular nose strips and scored each with our [review method](/h
 The best-rated strips here. The listing mentions charcoal, aloe, tea tree and witch hazel, though these extracts do little on a peel-off strip.
 
 - **Pack**: 9 strips
-- **Price**: ₹189 (about ₹21 per strip) · 4.1★ from 1,700+ Amazon India ratings
+- **Price**: ₹189 (about ₹21 per strip)
 - **Skip it if**: the skin on your nose is sensitive, sunburnt or broken, or you use retinoids.
 
 **Pros:** The highest rating, and easy to use. **Cons:** Costs the most per strip. Results are temporary.
@@ -58,7 +57,7 @@ The best-rated strips here. The listing mentions charcoal, aloe, tea tree and wi
 Twenty strips at about ₹10 each, rated better than the same brand's charcoal version.
 
 - **Pack**: 20 strips
-- **Price**: ₹195 (about ₹10 per strip) · 3.9★ from 1,700+ Amazon India ratings
+- **Price**: ₹195 (about ₹10 per strip)
 - **Skip it if**: you have sensitive skin on your nose.
 
 **Pros:** Cheapest per strip with decent ratings. **Cons:** The vitamin C and witch hazel on a strip do little. Results are temporary.
@@ -72,10 +71,10 @@ Twenty strips at about ₹10 each, rated better than the same brand's charcoal v
 The same price and pack size as pick 2, but with the lowest rating here.
 
 - **Pack**: 20 strips
-- **Price**: ₹195 (about ₹10 per strip) · 3.6★ from 3,100+ Amazon India ratings
+- **Price**: ₹195 (about ₹10 per strip)
 - **Skip it if**: you would rather pay the same for the better-rated Vitamin C version.
 
-**Pros:** Cheap per strip. **Cons:** Its 3.6★ shows mixed results.
+**Pros:** Cheap per strip. **Cons:** Mixed results in buyer reviews.
 
 📖 **[Read our full DR.RASHEL Charcoal Nose Strips review](/reviews/dr-rashel-charcoal-nose-strips/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0CVL4ZK4Y?tag=oraeskin-21)**
 
@@ -86,10 +85,10 @@ The same price and pack size as pick 2, but with the lowest rating here.
 The most-reviewed nose strip on Amazon India. A small pack of six is a cheap way to try strips.
 
 - **Pack**: 6 strips
-- **Price**: ₹102 (about ₹17 per strip) · 3.7★ from 5,100+ Amazon India ratings
+- **Price**: ₹102 (about ₹17 per strip)
 - **Skip it if**: you want the best results; ratings are mixed.
 
-**Pros:** Cheap to try, with many reviews. **Cons:** 3.7★, and the full ingredient list isn't on the listing.
+**Pros:** Cheap to try, with many reviews. **Cons:** The full ingredient list isn't on the listing.
 
 📖 **[Read our full Sanfe Nose Strips review](/reviews/sanfe-nose-strips/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B09878ZR9L?tag=oraeskin-21)**
 
@@ -117,7 +116,7 @@ No, but using them often can irritate and stretch the skin and cause redness. Po
 Often they are sebaceous filaments: normal oil-filled pores, not blackheads. They refill naturally and don't need removing. Salicylic acid can make them less visible.
 
 ### Which nose strip is the best value?
-The [DR.RASHEL Vitamin C strips](/reviews/dr-rashel-vitamin-c-nose-strips/) at about ₹10 per strip, with a 3.9★ rating. Prices were checked on Amazon.in on 26 November 2026 and change often.
+The [DR.RASHEL Vitamin C strips](/reviews/dr-rashel-vitamin-c-nose-strips/) at about ₹10 per strip. Prices were checked on Amazon.in on 26 November 2026 and change often.
 
 ### How often can I use nose strips?
 Once a week at most. More often can irritate skin, especially if you also use exfoliating acids or retinoids.

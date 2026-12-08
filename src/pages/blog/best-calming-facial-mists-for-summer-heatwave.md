@@ -11,7 +11,6 @@ description: "Relieve suffocating 40°C heat, restore trans-epidermal hydration,
 topPickTitle: "Minimalist 8% Glycolic Acid Exfoliating Liquid"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BNBXWVY3"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹449"
 ---
 
@@ -38,7 +37,7 @@ Formulated with small-molecule AHA at effective free-acid level buffered with so
 - **Key actives**: 8% Pure Glycolic Acid (AHA), Bamboo Water, Chamomile Extract
 - **Texture & finish**: Water Liquid — smooth glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹449 for 150ml (₹3.0/ml) · 4.3★ from 5,600+ Amazon India ratings
+- **Price**: ₹449 for 150ml (₹3.0/ml)
 - **Skip it if**: you have sensitive, broken, or actively stinging skin.
 
 **Pros:** 8% Glycolic Acid dissolves cemented dead skin cells on surface layer. **Cons:** Potent AHA formulation requires wearing daily sunscreen to prevent photosensitivity.
@@ -86,3 +85,5 @@ Yes, pure water mists will evaporate into dry air and pull skin moisture with th
 
 ### Can I mist over makeup and sunscreen?
 Yes, fine mist nozzles deposit microscopic droplets that set makeup and refresh the skin without dissolving your underlying sunscreen film.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

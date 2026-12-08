@@ -11,11 +11,10 @@ description: "Seven under-eye creams and serums on Amazon India compared by acti
 topPickTitle: "Minimalist Vitamin K + Retinal 0.1% Under Eye Cream"
 topPickBrand: "Minimalist"
 topPickAsin: "B0CHYR58VF"
-topPickRating: "4 ★"
 topPickPrice: "~₹449"
 ---
 
-There isn't one "best under-eye cream" for everyone, because dark circles have different causes. The best cream is the one whose ingredients match **your** type of dark circle. Choose wrong and even a well-made cream will disappoint, which is why most under-eye creams on Amazon India sit around 3.8 stars.
+There isn't one "best under-eye cream" for everyone, because dark circles have different causes. The best cream is the one whose ingredients match **your** type of dark circle. Choose wrong and even a well-made cream will disappoint, which is why under-eye creams get so many mixed reviews.
 
 **Quick answer:**
 - **Brown circles and fine lines:** a retinoid cream such as [Minimalist Vitamin K + Retinal 0.1%](/reviews/minimalist-caffeine-eye-serum/).
@@ -52,7 +51,7 @@ Most people have a mix. A retinoid cream at night plus sunscreen by day covers t
 | **[Mamaearth Bye Bye Dark Circle](/reviews/mamaearth-bye-bye-dark-circle/)** | Peptides, Cucumber, Daisy Extract | Mild Circles, Dry Under-Eyes | ₹347 (20g) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082FL9GB6?tag=oraeskin-21) |
 | **[mCaffeine Coffee Under Eye Cream Gel](/reviews/mcaffeine-coffee-eye-cream/)** | Caffeine, Hyaluronic Acid | Cheapest Caffeine Pick | ₹261 (15ml) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDLQM45X?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 27 November 2026 and change often.*
+*Prices were checked on Amazon.in on 27 November 2026 and change often.*
 
 ---
 
@@ -63,7 +62,7 @@ The most complete formula here for under ₹500. Retinal works on pigment, thin 
 - **Key actives**: Retinal 0.1%, 3% Caffeine, Palmitoyl Tripeptide-1 & Tetrapeptide-7, Vitamin K
 - **Texture & finish**: Lightweight cream — smooth, non-greasy
 - **Fragrance**: Fragrance-free
-- **Price**: ₹449 for 14g (₹32.1/g) · 4★ from 4,200+ Amazon India ratings
+- **Price**: ₹449 for 14g (₹32.1/g)
 - **Skip it if**: you are pregnant or breastfeeding, or your under-eye skin is very sensitive or eczema-prone.
 
 **Pros:** Retinal works faster than retinol, and the strength is stated. **Cons:** Can sting or flake at first, so start every other night. Evidence for vitamin K on dark circles is limited, and the tube is small.
@@ -79,7 +78,7 @@ A high 5% caffeine water serum with green tea EGCG. It is retinoid-free, so you 
 - **Key actives**: 5% Caffeine, EGCG (green tea), Hyaluronic Acid
 - **Texture & finish**: Watery serum — absorbs quickly
 - **Fragrance**: Fragrance-free
-- **Price**: ₹810 for 30ml (₹27/ml) · 4.1★ from 19,500+ Amazon India ratings
+- **Price**: ₹810 for 30ml (₹27/ml)
 - **Skip it if**: your main concern is brown circles or fine lines; caffeine mainly helps puffiness.
 
 **Pros:** High caffeine, gentle, and 30ml lasts months. **Cons:** Slightly tacky at first, and not moisturising enough alone for dry under-eyes.
@@ -95,7 +94,7 @@ A low dose of encapsulated retinal in a cushioning base of ceramide, cholesterol
 - **Key actives**: Encapsulated Retinal, Niacinamide, Ginseng Root Extract, Adenosine
 - **Texture & finish**: Silky serum-cream — soft and hydrated
 - **Fragrance**: Fragrance-free
-- **Price**: ₹1,278 for 30ml (₹42.6/ml) · 4.1★ from 19,000+ Amazon India ratings
+- **Price**: ₹1,278 for 30ml (₹42.6/ml)
 - **Skip it if**: you are pregnant or breastfeeding, or you want fast, strong results.
 
 **Pros:** Gentle, hydrating, and has a hygienic pump. **Cons:** Retinal is low in the ingredient list, so results are gradual, and it is the most expensive here.
@@ -111,7 +110,7 @@ A low dose of encapsulated retinal in a cushioning base of ceramide, cholesterol
 - **Key actives**: 5% Caffeine, 1% Hyaluronic Acid, Retinol Peptide Blend
 - **Texture & finish**: Fluid gel — cooling
 - **Fragrance**: Fragrance-free
-- **Price**: ₹509 for 15ml (₹33.9/ml) · 3.8★ from 1,100+ Amazon India ratings
+- **Price**: ₹509 for 15ml (₹33.9/ml)
 - **Skip it if**: you have broken or irritated skin around the eye.
 
 **Pros:** The cold roller gives an instant de-puffing feel. **Cons:** Only 15ml, so the cost per ml is high, and it has fewer ratings.
@@ -127,7 +126,7 @@ Retinol, caffeine and two peptides in an unscented gel cream with a cooling roll
 - **Key actives**: Retinol, Caffeine, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7
 - **Texture & finish**: Gel cream with roller — cooling
 - **Fragrance**: Fragrance-free
-- **Price**: ₹327 for 15ml (₹21.8/ml) · 3.8★ from 1,600+ Amazon India ratings
+- **Price**: ₹327 for 15ml (₹21.8/ml)
 - **Skip it if**: you are pregnant or breastfeeding, or have very sensitive eyelids.
 
 **Pros:** The cheapest retinoid option here, and unscented. **Cons:** The retinol strength isn't stated.
@@ -143,7 +142,7 @@ A comfortable cream with two peptides and plant extracts, with the full ingredie
 - **Key actives**: Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Cucumber, Daisy Flower Extract
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Added fragrance (stated as allergen-free)
-- **Price**: ₹347 for 20g (₹17.4/g) · 3.8★ from 13,000+ Amazon India ratings
+- **Price**: ₹347 for 20g (₹17.4/g)
 - **Skip it if**: your circles are deep and hereditary, or fragrance irritates your eyes.
 
 **Pros:** Moisturising, and the ingredients are transparent. **Cons:** Contains fragrance, and the reviews are mixed.
@@ -159,7 +158,7 @@ A light caffeine gel for morning puffiness at the lowest price here.
 - **Key actives**: Caffeine, Coffee Extract, Hyaluronic Acid, Vitamin E
 - **Texture & finish**: Cream gel — light
 - **Fragrance**: Added fragrance (coffee)
-- **Price**: ₹261 for 15ml (₹17.4/ml) · 3.7★ from 4,600+ Amazon India ratings
+- **Price**: ₹261 for 15ml (₹17.4/ml)
 - **Skip it if**: your circles are mainly brown pigment.
 
 **Pros:** Cheap and light. **Cons:** The caffeine strength isn't stated, the full ingredient list isn't on the listing, and it contains fragrance.

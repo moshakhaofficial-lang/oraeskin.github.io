@@ -11,7 +11,6 @@ description: "Tired of greasy films, chalky beard residue, and stinging eyes? Di
 topPickTitle: "Minimalist SPF 50 Multi-Vitamin Sunscreen"
 topPickBrand: "Minimalist"
 topPickAsin: "B09FPS9D5T"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹338"
 ---
 
@@ -86,3 +85,5 @@ No, provided you choose an oil-free, non-comedogenic formulation. Breakouts typi
 
 ### Can I apply sunscreen directly over my beard?
 Yes, but use fluid formulations like Minimalist SPF 50 or Derma Co Aqua Gel. Massage thoroughly through hair shafts down to the skin barrier underneath.
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

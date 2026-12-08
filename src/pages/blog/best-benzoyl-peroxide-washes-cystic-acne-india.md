@@ -11,7 +11,6 @@ description: "How benzoyl peroxide washes work as short-contact therapy, how to 
 topPickTitle: "The Derma Co 2.5% Benzoyl Peroxide Gel Face Wash"
 topPickBrand: "The Derma Co"
 topPickAsin: "B0DZ7L2RD1"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹269"
 ---
 
@@ -38,7 +37,7 @@ For the face, **2.5% is usually enough**. The stronger 5% is better kept for the
 | **[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** | 2% Salicylic Acid (BHA) + Capryloyl Salicylic Acid (LHA) | Blackheads, Whiteheads | ₹269 (100ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
 | **[Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/)** | 2% Salicylic Acid (BHA) + Betaine | Back Acne (Bacne), Strawberry Legs (KP) | ₹331 (200ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -49,7 +48,7 @@ For the face, **2.5% is usually enough**. The stronger 5% is better kept for the
 - **Key actives**: Benzoyl Peroxide (2.5%), Ceramides (5 types), Aloe Vera
 - **Texture & finish**: Gel Cleanser — clean, non-stripping
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹269 for 100ml (₹2.7/ml) · 4.1★ from 1,700+ Amazon India ratings
+- **Price**: ₹269 for 100ml (₹2.7/ml)
 - **Skip it if**: you use white towels you care about, or your skin is very dry.
 
 **Pros:** 2.5% benzoyl peroxide with ceramides. **Cons:** Will bleach towels and clothing.
@@ -60,12 +59,12 @@ For the face, **2.5% is usually enough**. The stronger 5% is better kept for the
 
 ## 2. Benzac AC 5% Gel Wash — *Best for Back & Chest Acne*
 
-A 5% benzoyl peroxide gel wash from Galderma, rated 4.5★.
+A 5% benzoyl peroxide gel wash from Galderma.
 
 - **Key actives**: Benzoyl Peroxide (5%)
 - **Texture & finish**: Gel Wash — clean
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹503 for 100ml (₹5.0/ml) · 4.5★ from 240+ Amazon India ratings
+- **Price**: ₹503 for 100ml (₹5.0/ml)
 - **Skip it if**: you plan to use it daily on a sensitive face.
 
 **Pros:** 5% benzoyl peroxide. **Cons:** 5% is drier than 2.5% and not needed for most facial acne.
@@ -81,7 +80,7 @@ A 2% salicylic acid cleanser for blackheads and clogged pores rather than red pi
 - **Key actives**: 2% Salicylic Acid (BHA), Capryloyl Salicylic Acid (LHA), Zinc PCA
 - **Texture & finish**: Lightweight Gel — deeply clarified & matte
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹269 for 100ml (₹2.7/ml) · 4.2★ from 29,000+ Amazon India ratings
+- **Price**: ₹269 for 100ml (₹2.7/ml)
 - **Skip it if**: you have dry, wind-chapped skin or an actively compromised stinging barrier.
 
 **Pros:** 2% Salicylic Acid dissolves stubborn oxidized sebum and dead keratin plugs. **Cons:** Daily 2x usage can be drying for combination skin; best used once daily at night.
@@ -97,7 +96,7 @@ A salicylic acid body wash for bumpy, clogged skin on the back and arms.
 - **Key actives**: 2% Salicylic Acid (BHA), Betaine, Zinc PCA
 - **Texture & finish**: Silky Foaming Gel — smooth & decongested
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹331 for 200ml (₹1.7/ml) · 4.2★ from 3,000+ Amazon India ratings
+- **Price**: ₹331 for 200ml (₹1.7/ml)
 - **Skip it if**: you have severely compromised eczema plaques on your body.
 
 **Pros:** Clears active back and chest breakouts within 2-3 weeks of regular use. **Cons:** Must be left on the body for 60 seconds before rinsing for optimal BHA penetration.
@@ -113,5 +112,3 @@ A salicylic acid body wash for bumpy, clogged skin on the back and arms.
 ### Are any of these fragrance-free?
 [The Derma Co 2.5% Benzoyl Peroxide Gel Face Wash](/reviews/dermaco-bpo-facewash/), [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) and [Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/) are fragrance-free. The listing for Benzac AC 5% Gel Wash does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) has the most ratings of these picks, with 30,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

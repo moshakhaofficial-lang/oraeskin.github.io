@@ -11,7 +11,6 @@ description: "How salicylic acid clears blackheads and clogged pores, how often 
 topPickTitle: "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant"
 topPickBrand: "Paula's Choice"
 topPickAsin: "B07C5SS6YD"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹1,140"
 ---
 
@@ -32,18 +31,18 @@ Salicylic acid is a **beta hydroxy acid (BHA)**. Unlike AHAs, it is oil-soluble,
 | **[NIVEA Derma Skin Clear Toner](/reviews/nivea-derma-skin-clear-toner/)** | Salicylic Acid + Niacinamide | Blackheads, Oiliness | ₹351 (200ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B97B7GLK?tag=oraeskin-21) |
 | **[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** | 10% Vitamin B5 (Panthenol) + Zinc Gluconate | Acne Flare-Ups, Greasy T-Zone | ₹237 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant — *Best BHA Exfoliant*
 
-A fragrance-free 2% BHA with over 1,00,000 ratings. This listing is the 30ml travel size.
+A fragrance-free 2% BHA. This listing is the 30ml travel size.
 
 - **Key actives**: Salicylic Acid (2%), Green Tea Extract
 - **Texture & finish**: Thin Liquid — weightless
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,140 for 30ml (₹38.0/ml) · 4.3★ from 1,09,000+ Amazon India ratings
+- **Price**: ₹1,140 for 30ml (₹38.0/ml)
 - **Skip it if**: your skin is dry, sensitive or already irritated by other exfoliants.
 
 **Pros:** 2% salicylic acid in a short, fragrance-free formula. **Cons:** This listing is the 30ml travel size, so ₹40 per ml.
@@ -59,7 +58,7 @@ A 2% salicylic acid serum at a fraction of the price.
 - **Key actives**: 2% Salicylic Acid (BHA)
 - **Texture & finish**: Light Serum — clean, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹475 for 30ml (₹15.8/ml) · 4.2★ from 27,000+ Amazon India ratings
+- **Price**: ₹475 for 30ml (₹15.8/ml)
 - **Skip it if**: you have dry or sensitised skin, or already use another strong exfoliant or retinoid every night.
 
 **Pros:** Full 2% salicylic acid in a leave-on serum for blackheads and whiteheads. **Cons:** Can dry or irritate if used daily from the start — begin every other night.
@@ -70,12 +69,12 @@ A 2% salicylic acid serum at a fraction of the price.
 
 ## 3. NIVEA Derma Skin Clear Toner — *Best Gentle Daily Toner*
 
-Salicylic acid and niacinamide in a large 200ml bottle, rated 4.5★.
+Salicylic acid and niacinamide in a large 200ml bottle.
 
 - **Key actives**: Salicylic Acid, Niacinamide
 - **Texture & finish**: Watery Toner — fresh
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹351 for 200ml (₹1.8/ml) · 4.4★ from 2,000+ Amazon India ratings
+- **Price**: ₹351 for 200ml (₹1.8/ml)
 - **Skip it if**: you need a strong exfoliant for stubborn blackheads.
 
 **Pros:** 200ml for ₹316. **Cons:** The listing does not give the salicylic acid percentage or full ingredients.
@@ -91,7 +90,7 @@ An oil-free gel to stop BHA drying your skin.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹237 for 30g (₹7.9/g) · 4.2★ from 17,000+ Amazon India ratings
+- **Price**: ₹237 for 30g (₹7.9/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -110,5 +109,3 @@ An oil-free gel to stop BHA drying your skin.
 ### Which is best for sensitive skin?
 [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) has the most ratings of these picks, with 27,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

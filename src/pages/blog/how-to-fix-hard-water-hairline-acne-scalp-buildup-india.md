@@ -11,7 +11,6 @@ description: "Living in Bengaluru, Chennai, or Hyderabad and breaking out along 
 topPickTitle: "Minimalist 2% Salicylic Acid Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B096PJMGPL"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹269"
 ---
 
@@ -59,7 +58,6 @@ The transition zone between the scalp and facial skin is an anatomical vulnerabi
 
 ### Minimalist 2% Salicylic Acid Face Wash
 - **Amazon Price**: ~₹299
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Face Wash on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21)
 
 Salicylic acid acts as an effective chelating and exfoliating agent. Its oil-soluble lipophilic nature breaks through both hard water calcium soap deposits and trapped scalp sebum.
@@ -76,7 +74,6 @@ Salicylic acid acts as an effective chelating and exfoliating agent. Its oil-sol
 
 ### Simple Kind to Skin Refreshing Facial Wash
 - **Amazon Price**: ~₹249
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Simple Kind to Skin Refreshing Facial Wash on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21)
 
 Formulated with triple-purified water and 100% soap-free syndet technology, this cleanser does not interact with calcium ions to form soap scum, making it ideal for morning face washing in hard-water cities.
@@ -93,7 +90,6 @@ Formulated with triple-purified water and 100% soap-free syndet technology, this
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
 - **Amazon Price**: ~₹240
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 The premier targeted treatment for painful hairline pimples and razor bumps around the temples. Its 6% Nicotinamide and 2% BHA complex stops follicular infection without migrating into hair.
@@ -127,3 +123,5 @@ Yes! Hair conditioners contain cationic surfactants (like cetrimonium chloride) 
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

@@ -11,7 +11,6 @@ description: "Why frequent washing dries out hands, what to look for in a hand c
 topPickTitle: "Neutrogena Norwegian Formula Concentrated Hand Cream (Fragrance-Free)"
 topPickBrand: "Neutrogena"
 topPickAsin: "B0006SQ9CE"
-topPickRating: "4.5 ★"
 topPickPrice: "~₹449"
 ---
 
@@ -41,18 +40,18 @@ Itchy, blistering or persistently cracked hands may be hand eczema, which can ne
 | **[Charmis Vit C & Hyaluronic Hand Cream](/reviews/charmis-hand-cream/)** | Vitamin C + Hyaluronic Acid | Dry Hands | ₹149 (150g) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08PVDWT4Q?tag=oraeskin-21) |
 | **[Fixderma Hand Cream with Cocoa Butter](/reviews/fixderma-hand-cream/)** | Cocoa Butter + Sea Buckthorn Oil | Dry Hands, Dry Cuticles | ₹234 (30g) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CG5L3VZG?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. Neutrogena Norwegian Formula Concentrated Hand Cream (Fragrance-Free) — *Best Hand Cream for Dry Hands*
 
-A concentrated, fragrance-free glycerin cream rated 4.5★ by 5,900+ buyers.
+A concentrated, fragrance-free glycerin cream.
 
 - **Key actives**: Glycerin (high concentration)
 - **Texture & finish**: Thick, Concentrated Cream — slightly tacky, then soft
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹449 for 50ml (₹9.0/ml) · 4.5★ from 5,900+ Amazon India ratings
+- **Price**: ₹449 for 50ml (₹9.0/ml)
 - **Skip it if**: you dislike a slightly tacky feel right after applying.
 
 **Pros:** Fragrance-free, suits sensitive and eczema-prone hands. **Cons:** Feels tacky for a minute or two.
@@ -63,15 +62,15 @@ A concentrated, fragrance-free glycerin cream rated 4.5★ by 5,900+ buyers.
 
 ## 2. O'Keeffe's Working Hands Hand Cream — *Best for Cracked Hands*
 
-A thick barrier cream for split fingertips and knuckles, rated 4.7★ by 79,000+ buyers.
+A thick barrier cream for split fingertips and knuckles.
 
 - **Key actives**: Glycerin, Protective Barrier Layer
 - **Texture & finish**: Thick Cream (jar) — non-greasy barrier
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹1,425 for 100ml (₹14.3/ml) · 4.7★ from 79,000+ Amazon India ratings
+- **Price**: ₹1,425 for 100ml (₹14.3/ml)
 - **Skip it if**: you want a budget option; it is imported.
 
-**Pros:** 4.7★ from 79,000+ ratings. **Cons:** ₹1,195 because it is imported.
+**Pros:** A thick, non-greasy barrier for split fingertips. **Cons:** Pricey, because it is imported.
 
 📖 **[Read our full O'Keeffe's Working Hands Hand Cream review](/reviews/okeeffes-working-hands/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B00121UVU0?tag=oraeskin-21)**
 
@@ -84,7 +83,7 @@ A light, non-sticky everyday cream in a 150g tube for ₹170.
 - **Key actives**: Vitamin C, Hyaluronic Acid
 - **Texture & finish**: Light Cream — non-sticky
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹149 for 150g (₹1.0/g) · 4.2★ from 2,100+ Amazon India ratings
+- **Price**: ₹149 for 150g (₹1.0/g)
 - **Skip it if**: your hands are badly cracked; it is a light cream.
 
 **Pros:** 150g for ₹170. **Cons:** The listing names only vitamin C and hyaluronic acid, not the full formula.
@@ -100,7 +99,7 @@ Cocoa butter and sea buckthorn oil in a small tube for knuckles and cuticles.
 - **Key actives**: Cocoa Butter, Sea Buckthorn Oil, Bakuchiol, Biotin
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹234 for 30g (₹7.8/g) · 4.1★ from 1,000+ Amazon India ratings
+- **Price**: ₹234 for 30g (₹7.8/g)
 - **Skip it if**: you want a large tube; this is 30g.
 
 **Pros:** Cocoa butter for richer moisture. **Cons:** Only 30g.
@@ -119,5 +118,3 @@ Cocoa butter and sea buckthorn oil in a small tube for knuckles and cuticles.
 ### Which is best for sensitive skin?
 [Neutrogena Norwegian Formula Concentrated Hand Cream (Fragrance-Free)](/reviews/neutrogena-norwegian-hand-cream/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[O'Keeffe's Working Hands Hand Cream](/reviews/okeeffes-working-hands/) has the most ratings of these picks, with 79,000+ at 4.7★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

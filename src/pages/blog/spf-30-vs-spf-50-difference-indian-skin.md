@@ -11,7 +11,6 @@ description: "Demystifying UVB percentages, UVA PA++++ ratings, and whether upgr
 topPickTitle: "Deconstruct Gel Sunscreen SPF 50 PA++++"
 topPickBrand: "Deconstruct"
 topPickAsin: "B0B45RB1RV"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹367"
 ---
 
@@ -31,7 +30,7 @@ These are the SPF 50 PA++++ sunscreens on Amazon India we rate most highly.
 | **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | ₹338 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 | **[Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+](/reviews/dotkey-strawberry-dew-tinted-spf50/)** | New-Gen Filters (DHHB, Ethylhexyl Triazone, Bemotrizinol) + Titanium Dioxide | Sun Protection, Uneven Tone | ₹480 (50ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CX1YQ764?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -42,7 +41,7 @@ Four photostable filters in a light gel under ₹400.
 - **Key actives**: DHHB (Uvinul A Plus), Ethylhexyl Triazone, Bemotrizinol, Bisoctrizole (MBBT)
 - **Texture & finish**: Lightweight Gel — non-greasy, natural
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹367 for 50g (₹7.3/g) · 4.2★ from 19,000+ Amazon India ratings
+- **Price**: ₹367 for 50g (₹7.3/g)
 - **Skip it if**: your skin is very dry and needs a richer, moisturising sunscreen.
 
 **Pros:** Four modern, photostable UV filters for broad UVA/UVB coverage. **Cons:** Not very moisturising — dry skin will need a moisturiser underneath.
@@ -58,7 +57,7 @@ SPF 50 with Uvinul A Plus for strong UVA coverage.
 - **Key actives**: Uvinul A Plus, Avobenzone, Niacinamide (Vitamin B3), Vitamin B5
 - **Texture & finish**: Lightweight Lotion — natural dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹338 for 50g (₹6.8/g) · 4.1★ from 37,000+ Amazon India ratings
+- **Price**: ₹338 for 50g (₹6.8/g)
 - **Skip it if**: you have very oily skin and want an ultra-matte, powdery finish.
 
 **Pros:** Little or no white cast on most Indian skin tones. **Cons:** Dewy finish can feel slightly heavy on extremely oily skin in humid monsoons.
@@ -74,7 +73,7 @@ Adds visible-light protection from tint, which is useful for pigmentation.
 - **Key actives**: New-Gen Filters (DHHB, Ethylhexyl Triazone, Bemotrizinol), Titanium Dioxide, Tint
 - **Texture & finish**: Lightweight Tinted Fluid — dewy, even-toned
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹480 for 50ml (₹9.6/ml) · 4.3★ from 5,300+ Amazon India ratings
+- **Price**: ₹480 for 50ml (₹9.6/ml)
 - **Skip it if**: you have very oily skin that dislikes dewy finishes.
 
 **Pros:** New-gen filters with PA++++. **Cons:** Single beige shade won't suit every tone.
@@ -96,5 +95,3 @@ Adds visible-light protection from tint, which is useful for pigmentation.
 ### Which suits oily or acne-prone skin?
 [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) is the pick here that suits oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) has the most ratings of these picks, with 37,000+ at 4.1★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

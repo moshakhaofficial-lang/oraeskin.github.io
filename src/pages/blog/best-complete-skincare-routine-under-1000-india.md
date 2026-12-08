@@ -11,7 +11,6 @@ description: "You don't need to spend thousands on luxury brands for glowing ski
 topPickTitle: "Simple Kind to Skin Refreshing Facial Wash"
 topPickBrand: "Simple"
 topPickAsin: "B0FJMB2NZM"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹481"
 ---
 
@@ -82,3 +81,5 @@ For many people, this 3-step routine is enough to maintain clear, healthy skin. 
 
 ### How long does this ₹1,000 kit last?
 With standard daily use, all three products last between 6 to 8 weeks, giving you clinical skincare for approximately ₹15 per day.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

@@ -10,11 +10,10 @@ description: "Five bestselling under-eye creams on Amazon India compared by ingr
 topPickTitle: "Conscious Chemist Retinol Peptide Under Eye Cream"
 topPickBrand: "Conscious Chemist"
 topPickAsin: "B0CS6QCFH1"
-topPickRating: "3.8 ★"
 topPickPrice: "~₹327"
 ---
 
-Under-eye creams are among Amazon India's most-reviewed skin care products. They are also among the lowest-rated: most of the bestsellers here sit between 3.7 and 3.8 stars. The reason is usually expectations, not bad products.
+Under-eye creams are among Amazon India's most-reviewed skin care products. They also get some of the most mixed reviews. The reason is usually expectations, not bad products.
 
 **Dark circles have different causes:**
 - **Pigmented (brown) circles** are common in South Asian skin and often hereditary. Creams can soften them slightly over months but rarely remove them.
@@ -38,7 +37,7 @@ We read the ingredients of five popular eye creams and scored each with our [for
 | **[Himalaya Under Eye Cream](/reviews/himalaya-under-eye-cream/)** | Wheat Germ Oil, Vitamin E | Dry Under-Eyes, Budget | ₹174 (15ml) | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0041J4E9Y?tag=oraeskin-21) |
 | **[Bella Vita EyeLift Under Eye Cream](/reviews/bella-vita-eyelift-cream/)** | Cucumber, Aloe Vera | Cooling Tired Eyes | ₹189 (20ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CS5DQ6N?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 22 November 2026 and change often.*
+*Prices were checked on Amazon.in on 22 November 2026 and change often.*
 
 ---
 
@@ -49,7 +48,7 @@ Retinol, caffeine and two peptides in one unscented gel cream, with a cooling me
 - **Key actives**: Retinol, Caffeine, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7
 - **Texture & finish**: Gel cream with roller — cooling
 - **Fragrance**: Fragrance-free
-- **Price**: ₹327 for 15ml (₹21.8/ml) · 3.8★ from 1,600+ Amazon India ratings
+- **Price**: ₹327 for 15ml (₹21.8/ml)
 - **Skip it if**: you are pregnant or breastfeeding, or your eyelids are very sensitive.
 
 **Pros:** The most useful combination of actives here, and unscented. **Cons:** The retinol strength isn't stated, and it has fewer ratings than the big brands. If you are new to retinol, start every other night.
@@ -65,10 +64,10 @@ A comfortable cream with two peptides and plant extracts, with the full ingredie
 - **Key actives**: Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Daisy Flower Extract, Cucumber Extract
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Allergen-free fragrance (as stated on the listing)
-- **Price**: ₹347 for 20g (₹17.4/g) · 3.8★ from 13,000+ Amazon India ratings
+- **Price**: ₹347 for 20g (₹17.4/g)
 - **Skip it if**: your dark circles are deep and hereditary.
 
-**Pros:** Peptides plus a moisturising base, and full transparency. **Cons:** Its 3.8★ shows mixed results, and fragrance isn't ideal near the eyes.
+**Pros:** Peptides plus a moisturising base, and full transparency. **Cons:** Fragrance isn't ideal near the eyes.
 
 📖 **[Read our full Mamaearth Bye Bye Dark Circle Eye Cream review](/reviews/mamaearth-bye-bye-dark-circle/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B082FL9GB6?tag=oraeskin-21)**
 
@@ -81,7 +80,7 @@ Caffeine can briefly tighten puffy under-eyes, which makes this the most sensibl
 - **Key actives**: Caffeine, Coffee Extract, Hyaluronic Acid, Vitamin E
 - **Texture & finish**: Cream gel — light
 - **Fragrance**: Added fragrance (coffee)
-- **Price**: ₹262 for 15ml (₹17.5/ml) · 3.7★ from 4,600+ Amazon India ratings
+- **Price**: ₹262 for 15ml (₹17.5/ml)
 - **Skip it if**: your circles are mainly brown pigment rather than puffiness.
 
 **Pros:** Caffeine in a light gel. **Cons:** The caffeine strength isn't stated, and the full ingredient list isn't on the listing.
@@ -97,7 +96,7 @@ A nourishing herbal cream with wheat germ oil and vitamin E for dry under-eye sk
 - **Key actives**: Wheat Germ Oil, Vitamin E, Cipadessa Baccifera, Winter Begonia
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Added fragrance (floral)
-- **Price**: ₹174 for 15ml (₹11.6/ml) · 3.8★ from 9,300+ Amazon India ratings
+- **Price**: ₹174 for 15ml (₹11.6/ml)
 - **Skip it if**: you want proven ingredients for dark circles, or have a wheat allergy.
 
 **Pros:** Very cheap, and fine for dryness. **Cons:** Its herbal actives have little evidence for dark circles, and the full ingredient list isn't on the listing.
@@ -108,12 +107,12 @@ A nourishing herbal cream with wheat germ oil and vitamin E for dry under-eye sk
 
 ## 5. Bella Vita EyeLift Under Eye Cream — *Cooling Gel*
 
-The most-rated eye product of the five, with more than 20,000 ratings. It is a cucumber and aloe gel that feels cooling on tired eyes.
+The most popular eye product of the five. It is a cucumber and aloe gel that feels cooling on tired eyes.
 
 - **Key actives**: Cucumber, Aloe Vera, Almond Oil
 - **Texture & finish**: Gel — cooling
 - **Fragrance**: Added fragrance (cucumber)
-- **Price**: ₹189 for 20ml (₹9.4/ml) · 3.7★ from 20,000+ Amazon India ratings
+- **Price**: ₹189 for 20ml (₹9.4/ml)
 - **Skip it if**: you want a real treatment for lines or dark circles.
 
 **Pros:** Cheap and soothing. **Cons:** The listing names retinol as an active, but its description mentions only cucumber, aloe and almond oil, and the full ingredient list isn't printed. It has the lowest rating here.

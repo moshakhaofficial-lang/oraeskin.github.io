@@ -11,7 +11,6 @@ description: "How sulfur and calamine drying lotions work on surface whiteheads,
 topPickTitle: "The Pink Foundry Acne Spot Corrector"
 topPickBrand: "The Pink Foundry"
 topPickAsin: "B09S6MJRTX"
-topPickRating: "3.9 ★"
 topPickPrice: "~₹465"
 ---
 
@@ -37,7 +36,7 @@ The alcohol base can dry the skin around the spot, so keep it on the pimple. The
 | **[De La Cruz 10% Sulfur Ointment](/reviews/de-la-cruz-sulfur-ointment/)** | Sulfur (10%) | Whiteheads, Inflamed Acne | ₹778 (6g) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07952C372?tag=oraeskin-21) |
 | **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | ₹132 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -48,7 +47,7 @@ Sulfur, calamine and salicylic acid with the full ingredient list, at about a fi
 - **Key actives**: Sulfur, Salicylic Acid, Calamine, Zinc Oxide
 - **Texture & finish**: Two-Layer Liquid (pink sediment) — dries to a pink dot
 - **Fragrance**: No Added Fragrance (contains camphor)
-- **Price**: ₹465 for 15ml (₹31.0/ml) · 3.9★ from 1,400+ Amazon India ratings
+- **Price**: ₹465 for 15ml (₹31.0/ml)
 - **Skip it if**: you have sensitive or dry skin, as it is alcohol-based.
 
 **Pros:** Full ingredient list on the listing. **Cons:** Isopropyl alcohol is the first ingredient, so it is drying.
@@ -59,15 +58,15 @@ Sulfur, calamine and salicylic acid with the full ingredient list, at about a fi
 
 ## 2. Mario Badescu Drying Lotion — *Best-Known Drying Lotion*
 
-The original pink drying lotion, with 30,500+ ratings on Amazon India.
+The original pink drying lotion.
 
 - **Key actives**: Sulfur, Salicylic Acid (1%), Calamine, Zinc Oxide
 - **Texture & finish**: Two-Layer Liquid (pink sediment) — dries to a pink dot
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹2,135 for 29ml (₹73.6/ml) · 4.5★ from 30,000+ Amazon India ratings
+- **Price**: ₹2,135 for 29ml (₹73.6/ml)
 - **Skip it if**: you have deep, under-the-skin pimples or very dry skin.
 
-**Pros:** 30,500+ ratings and a 4.5★ average. **Cons:** ₹2,301 for an imported 29ml bottle.
+**Pros:** The original sulfur and calamine formula, with salicylic acid. **Cons:** Pricey for an imported 29ml bottle.
 
 📖 **[Read our full Mario Badescu Drying Lotion review](/reviews/mario-badescu-drying-lotion/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0017SWIU4?tag=oraeskin-21)**
 
@@ -80,7 +79,7 @@ The original pink drying lotion, with 30,500+ ratings on Amazon India.
 - **Key actives**: Sulfur (10%)
 - **Texture & finish**: Ointment — matte, yellowish
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹778 for 6g (₹129.7/g) · 4.1★ from 1,400+ Amazon India ratings
+- **Price**: ₹778 for 6g (₹129.7/g)
 - **Skip it if**: you dislike the smell of sulfur.
 
 **Pros:** 10% sulfur, no alcohol. **Cons:** Only 6g for ₹778, as it is imported.
@@ -96,7 +95,7 @@ A hydrocolloid patch to cover a whitehead during the day.
 - **Key actives**: Hydrocolloid, Salicylic Acid
 - **Texture & finish**: Thin Hydrocolloid Patch — discreet
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹132 for 36 Patches · 4.1★ from 2,500+ Amazon India ratings
+- **Price**: ₹132 for 36 Patches
 - **Skip it if**: you're treating deep cysts with no visible head — patches can't reach them.
 
 **Pros:** Under ₹4 per patch — excellent value. **Cons:** Works on surface whiteheads, not deep or blind pimples.
@@ -115,5 +114,3 @@ A hydrocolloid patch to cover a whitehead during the day.
 ### Which is best for sensitive skin?
 [De La Cruz 10% Sulfur Ointment](/reviews/de-la-cruz-sulfur-ointment/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Mario Badescu Drying Lotion](/reviews/mario-badescu-drying-lotion/) has the most ratings of these picks, with 30,000+ at 4.5★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

@@ -11,7 +11,6 @@ description: "How much body sunscreen you need, how to stop arm and neck tanning
 topPickTitle: "WishCare Sunscreen Body Lotion SPF 50 PA++++"
 topPickBrand: "WishCare"
 topPickAsin: "B0BG8W7PJ7"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹381"
 ---
 
@@ -35,18 +34,18 @@ None of these picks are labelled water-resistant, so reapply after swimming. Cov
 | **[SunScoop 5% Niacinamide Sunscreen Body Lotion SPF 50+](/reviews/sunscoop-body-sunscreen-spf50/)** | SPF 50+ PA++++ (Octocrylene, Octisalate, Avobenzone, Tinosorb M) + Niacinamide (5%) | Tanning, Sun Damage | ₹379 (200ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DYV56LD9?tag=oraeskin-21) |
 | **[Vaseline Sun Protect SPF 50 PA++++ Lotion](/reviews/vaseline-sun-protect-spf50/)** | SPF 50 PA++++ + Niacinamide | Tanning, Sun Damage | ₹595 (400ml) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GLZSD24R?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. WishCare Sunscreen Body Lotion SPF 50 PA++++ — *Best Body Sunscreen*
 
-SPF 50 PA++++ with Tinosorb M, with its full ingredient list and 11,000+ ratings.
+SPF 50 PA++++ with Tinosorb M, with its full ingredient list.
 
 - **Key actives**: SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M), Niacinamide, Squalane
 - **Texture & finish**: Lotion — no white cast
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹381 for 200ml (₹1.9/ml) · 4.3★ from 11,000+ Amazon India ratings
+- **Price**: ₹381 for 200ml (₹1.9/ml)
 - **Skip it if**: you need water resistance for swimming.
 
 **Pros:** SPF 50 PA++++ with a modern UVA filter. **Cons:** Not labelled water-resistant.
@@ -62,7 +61,7 @@ SPF 50+ PA++++ with four named UV filters and 5% niacinamide.
 - **Key actives**: SPF 50+ PA++++ (Octocrylene, Octisalate, Avobenzone, Tinosorb M), Niacinamide (5%), Oat Extract
 - **Texture & finish**: Light Lotion — no white cast
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹379 for 200ml (₹1.9/ml) · 4.2★ from 4,100+ Amazon India ratings
+- **Price**: ₹379 for 200ml (₹1.9/ml)
 - **Skip it if**: you need water resistance.
 
 **Pros:** Four named UV filters. **Cons:** Not labelled water-resistant.
@@ -78,7 +77,7 @@ SPF 50 PA++++ in a 400ml bottle, about ₹1.2 per ml.
 - **Key actives**: SPF 50 PA++++, Niacinamide, Vitamin C & E
 - **Texture & finish**: Serum-Lotion — non-sticky
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹595 for 400ml (₹1.5/ml) · 4.3★ from 720+ Amazon India ratings
+- **Price**: ₹595 for 400ml (₹1.5/ml)
 - **Skip it if**: you want to check the UV filters before buying.
 
 **Pros:** 400ml for ₹479, about ₹1.2 per ml. **Cons:** The listing does not show the ingredient list or UV filters.
@@ -102,5 +101,3 @@ SPF 50 PA++++ in a 400ml bottle, about ₹1.2 per ml.
 ### Are any of these fragrance-free?
 [WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/) is fragrance-free. The listings for SunScoop 5% Niacinamide Sunscreen Body Lotion SPF 50+ and Vaseline Sun Protect SPF 50 PA++++ Lotion do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/) has the most ratings of these picks, with 11,000+ at 4.3★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

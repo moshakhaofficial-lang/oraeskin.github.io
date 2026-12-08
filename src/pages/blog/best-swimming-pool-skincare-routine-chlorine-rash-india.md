@@ -11,7 +11,6 @@ description: "Love swimming in Indian club or society pools but left with itchy,
 topPickTitle: "Bioderma Atoderm Intensive Baume"
 topPickBrand: "Bioderma"
 topPickAsin: "B07SGC46XW"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹535"
 ---
 
@@ -61,7 +60,6 @@ Swimming pool water affects your epidermal physiology through multiple destructi
 
 ### Bioderma Atoderm Intensive Baume
 - **Amazon Price**: ~₹790
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 The gold-standard medical emollient for chlorine rash and chemically compromised skin barriers. Packed with Palmitoylethanolamide (PEA) to halt severe itching alongside Lipigenium lipids to replace washed-away ceramides.
@@ -78,7 +76,6 @@ The gold-standard medical emollient for chlorine rash and chemically compromised
 
 ### Cetaphil Gentle Skin Hydrating Cleanser
 - **Amazon Price**: ~₹335
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Cetaphil Gentle Skin Hydrating Cleanser on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21)
 
 Standard soaps make chlorine damage worse by further raising skin pH. Cetaphil uses a soap-free, non-foaming micellar formula that gently removes residual pool chemicals while depositing glycerin and panthenol.
@@ -95,7 +92,6 @@ Standard soaps make chlorine damage worse by further raising skin pH. Cetaphil u
 
 ### Dr. Sheth's Ceramide & Vitamin C Sunscreen
 - **Amazon Price**: ~₹499
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Dr. Sheth's Ceramide & Vitamin C Sunscreen on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21)
 
 Essential for outdoor pools where water reflections amplify UV radiation. Formulated with 1% Ceramide Complex, it shields delicate swimmer's skin from solar erythema while reinforcing surface moisture.
@@ -129,3 +125,5 @@ Mild chlorine rash usually calms within 24 to 48 hours once pool chemicals are t
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

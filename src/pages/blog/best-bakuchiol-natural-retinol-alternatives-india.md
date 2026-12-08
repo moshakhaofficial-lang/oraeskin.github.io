@@ -11,7 +11,6 @@ description: "What bakuchiol can do compared with retinol, who it suits, and the
 topPickTitle: "EQQUALBERRY Bakuchiol Plumping Serum"
 topPickBrand: "EQQUALBERRY"
 topPickAsin: "B0D8W2W8C2"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹1,999"
 ---
 
@@ -32,7 +31,7 @@ Bakuchiol comes from the babchi plant (*Psoralea corylifolia*), long used in Ayu
 | **[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/)** | 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate) + Dimethyl Isosorbide | Crow's Feet, Dull Tone | ₹629 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21) |
 | **[Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/)** | Matrixyl 3000 (7%) + Bio-Placenta (plant peptides, 3%) | Fine Lines, Firmness | ₹629 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08MVD6T8V?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -43,7 +42,7 @@ Bakuchiol comes from the babchi plant (*Psoralea corylifolia*), long used in Ayu
 - **Key actives**: Bakuchiol (0.5%), Niacinamide (4%), Peptides, Ceramides
 - **Texture & finish**: Light Serum — plump, dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,999 for 30ml (₹66.6/ml) · 4.3★ from 4,300+ Amazon India ratings
+- **Price**: ₹1,999 for 30ml (₹66.6/ml)
 - **Skip it if**: you can tolerate retinoids and want the strongest results for the money.
 
 **Pros:** Bakuchiol at a studied 0.5% level. **Cons:** ₹2,100 for 30ml.
@@ -59,7 +58,7 @@ An oil-based babchi serum. The listing does not give the exact bakuchiol content
 - **Key actives**: Bakuchi (Babchi) Oil, Ayurvedic Herb Blend
 - **Texture & finish**: Oil Serum — slightly oily
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹700 for 30ml (₹23.3/ml) · 4.3★ from 670+ Amazon India ratings
+- **Price**: ₹700 for 30ml (₹23.3/ml)
 - **Skip it if**: you have acne-prone or sensitive skin, or want a fully disclosed formula.
 
 **Pros:** Much cheaper than other bakuchiol serums. **Cons:** The listing gives "10 Ayurvedic herbs" instead of a full ingredient list.
@@ -75,7 +74,7 @@ If you can tolerate a mild retinoid, granactive retinoid has stronger evidence.
 - **Key actives**: 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate), Dimethyl Isosorbide
 - **Texture & finish**: Silky Emulsion Fluid — featherlight satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹629 for 30ml (₹21.0/ml) · 4.1★ from 4,800+ Amazon India ratings
+- **Price**: ₹629 for 30ml (₹21.0/ml)
 - **Skip it if**: you are pregnant or breastfeeding.
 
 **Pros:** Bypasses the enzymatic conversion cascade, binding directly to cellular receptors. **Cons:** Slightly higher price point than basic entry retinol serums.
@@ -91,7 +90,7 @@ A fragrance-free peptide serum that pairs well with bakuchiol.
 - **Key actives**: Matrixyl 3000 (7%), Bio-Placenta (plant peptides, 3%), Hyaluronic Acid
 - **Texture & finish**: Light Serum — smooth, slightly tacky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹629 for 30ml (₹21.0/ml) · 4.3★ from 4,200+ Amazon India ratings
+- **Price**: ₹629 for 30ml (₹21.0/ml)
 - **Skip it if**: you expect retinoid-level results; peptide evidence is more modest.
 
 **Pros:** Non-irritating, can be used daily. **Cons:** Peptide evidence is weaker than for retinoids.
@@ -110,5 +109,3 @@ A fragrance-free peptide serum that pairs well with bakuchiol.
 ### Which is best for sensitive skin?
 [EQQUALBERRY Bakuchiol Plumping Serum](/reviews/eqqualberry-bakuchiol-serum/), [Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) and [Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/) are the picks here that suit sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) has the most ratings of these picks, with 4,800+ at 4.1★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

@@ -11,7 +11,6 @@ description: "Achieve radiant, hydrated glass skin with verified K-beauty essent
 topPickTitle: "The Face Shop Rice Water Bright Foaming Cleanser"
 topPickBrand: "The Face Shop"
 topPickAsin: "B0DRYQ6274"
-topPickRating: "4.5 ★"
 topPickPrice: "~₹809"
 ---
 
@@ -50,7 +49,7 @@ A short, fragrance-free formula built around snail mucin with hyaluronate, panth
 - **Key actives**: 96% Snail Secretion Filtrate, Sodium Hyaluronate, Panthenol, Allantoin
 - **Texture & finish**: Light, Stretchy Essence — dewy & plump
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,378 for 100ml (₹13.8/ml) · 4.3★ from 1,04,000+ Amazon India ratings
+- **Price**: ₹1,378 for 100ml (₹13.8/ml)
 - **Skip it if**: you are vegan or avoid animal-derived ingredients, or you dislike a slightly slippery texture.
 
 **Pros:** Very short, fragrance-free ingredient list. **Cons:** Animal-derived — not suitable for vegans.
@@ -86,3 +85,5 @@ Yes. Korean formulas emphasize lightweight water-rich textures, soothing botanic
 
 ### How do I avoid counterfeit K-beauty on Amazon India?
 Always verify that the seller is an authorized Indian brand distributor, look for 'Fulfilled by Amazon' badges, and check verified batch stickers upon delivery.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

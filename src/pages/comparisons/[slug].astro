@@ -119,10 +119,6 @@ const breadcrumbSchema = {
                             <span class="score-sub">OraeSkin</span>
                             <span class="score-main">{productA.oraeSkinScore.toFixed(1)}/10</span>
                         </div>
-                        <div class="vs-amazon-badge">
-                            <span class="score-sub">Amazon</span>
-                            <span class="score-main">{productA.rating}/5</span>
-                        </div>
                     </div>
 
                     <div class="vs-price">₹{productA.price} <span class="vs-size">({productA.size})</span></div>
@@ -156,10 +152,6 @@ const breadcrumbSchema = {
                         <div class="vs-score-badge">
                             <span class="score-sub">OraeSkin</span>
                             <span class="score-main">{productB.oraeSkinScore.toFixed(1)}/10</span>
-                        </div>
-                        <div class="vs-amazon-badge">
-                            <span class="score-sub">Amazon</span>
-                            <span class="score-main">{productB.rating}/5</span>
                         </div>
                     </div>
 
@@ -201,11 +193,6 @@ const breadcrumbSchema = {
                                 <td><strong>OraeSkin Score</strong></td>
                                 <td><span class="table-score-highlight">{productA.oraeSkinScore.toFixed(1)}/10</span></td>
                                 <td><span class="table-score-highlight">{productB.oraeSkinScore.toFixed(1)}/10</span></td>
-                            </tr>
-                            <tr>
-                                <td><strong>Amazon Rating</strong></td>
-                                <td>{productA.rating}/5 ({productA.reviewCount})</td>
-                                <td>{productB.rating}/5 ({productB.reviewCount})</td>
                             </tr>
                             <tr>
                                 <td><strong>Estimated Price</strong></td>

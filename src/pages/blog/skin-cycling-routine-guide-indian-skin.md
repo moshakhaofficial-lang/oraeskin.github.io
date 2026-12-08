@@ -11,7 +11,6 @@ description: "Prevent barrier damage, peeling, and chemical burns. Master the de
 topPickTitle: "Minimalist Granactive Retinoid 2% (0.2% HPR)"
 topPickBrand: "Minimalist"
 topPickAsin: "B08F8W91F8"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹629"
 ---
 
@@ -50,7 +49,7 @@ PHAs have larger molecular structures that gently dissolve surface debris withou
 - **Key actives**: 3% Gluconolactone (PHA), Multi-Biotics (Pre & Probiotics), Polyglutamic Acid
 - **Texture & finish**: Hydrating Essence Water — plump dewy smoothness
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹358 for 150ml (₹2.4/ml) · 4.2★ from 9,600+ Amazon India ratings
+- **Price**: ₹358 for 150ml (₹2.4/ml)
 - **Skip it if**: you require aggressive pore-clearing for deep cystic acne nodules.
 
 **Pros:** PHAs are among the gentlest acids, so stinging is less likely than with glycolic acid. **Cons:** Exfoliates more gradually compared to strong 8% Glycolic acid.
@@ -86,3 +85,5 @@ The rotation takes 4 nights, after which you immediately repeat the cycle starti
 
 ### Can beginners do skin cycling?
 Yes! Skin Cycling was specifically created by dermatologists for beginners to introduce powerful actives safely without burning or flaking.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

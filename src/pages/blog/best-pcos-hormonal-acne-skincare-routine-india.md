@@ -11,7 +11,6 @@ description: "Struggling with painful jawline cysts and hormonal breakouts from 
 topPickTitle: "Sebogel Salicylic Acid & Nicotinamide Blemish Gel"
 topPickBrand: "Sebogel"
 topPickAsin: "B00U7CRJ00"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹200"
 ---
 
@@ -59,7 +58,6 @@ When *Cutibacterium acnes* bacteria thrive in this oxygen-deprived sebum plug, y
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
 - **Amazon Price**: ~₹240
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 The undisputed gold standard pharmacy blemish gel in India. Formulated with 2% Salicylic Acid and 6% Nicotinamide in an aloe-rich water gel base, Sebogel accelerates cyst resolution within 48 to 72 hours without causing epidermal peeling.
@@ -77,7 +75,6 @@ The undisputed gold standard pharmacy blemish gel in India. Formulated with 2% S
 
 ### Minimalist 10% Niacinamide Face Serum
 - **Amazon Price**: ~₹599
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist 10% Niacinamide Face Serum on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21)
 
 A powerhouse daily serum infused with pure pharmaceutical-grade Vitamin B3, Zinc PCA, and patented Matmarine biotechnology. It normalizes sebum production in PCOS-affected sebaceous glands and actively prevents dark marks from settling after pimples resolve.
@@ -94,7 +91,6 @@ A powerhouse daily serum infused with pure pharmaceutical-grade Vitamin B3, Zinc
 
 ### Minimalist 2% Salicylic Acid Face Wash
 - **Amazon Price**: ~₹299
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Face Wash on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21)
 
 Unlike harsh alkaline acne cleansers that disrupt skin pH, this gentle sulfate-free cleanser uses encapsulated 2% Salicylic Acid along with LHA (Capryloyl Salicylic Acid) to gently clear follicular plugs without leaving skin tight or parched.
@@ -128,3 +124,5 @@ Never. Hormonal cysts are located deep within the dermis and do not have an open
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

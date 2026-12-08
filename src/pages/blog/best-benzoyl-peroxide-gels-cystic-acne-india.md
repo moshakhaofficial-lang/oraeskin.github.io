@@ -11,7 +11,6 @@ description: "Why 2.5% benzoyl peroxide is usually enough, how to start without 
 topPickTitle: "Benzac AC 2.5% Benzoyl Peroxide Gel"
 topPickBrand: "Benzac"
 topPickAsin: "B08TBBDRYZ"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹150"
 ---
 
@@ -38,7 +37,7 @@ Studies comparing strengths have found **2.5% works about as well as 5% or 10% f
 | **[Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/)** | 2% Salicylic Acid + 6% Nicotinamide (Niacinamide) | Under-the-Skin Bumps, Inflamed Acne | ₹200 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
 | **[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** | 10% Vitamin B5 (Panthenol) + Zinc Gluconate | Acne Flare-Ups, Greasy T-Zone | ₹237 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -49,7 +48,7 @@ Plain 2.5% benzoyl peroxide in a glycerin gel, with the full formula on the list
 - **Key actives**: Benzoyl Peroxide (2.5%)
 - **Texture & finish**: Water-Based Gel — dries clear
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹150 for 20g (₹7.5/g) · 4.1★ from 140+ Amazon India ratings
+- **Price**: ₹150 for 20g (₹7.5/g)
 - **Skip it if**: you have very dry or eczema-prone skin, or are pregnant and have not checked with your doctor.
 
 **Pros:** 2.5% benzoyl peroxide, the gentlest effective strength. **Cons:** Bleaches towels, pillowcases and clothes.
@@ -65,7 +64,7 @@ Plain 2.5% benzoyl peroxide in a glycerin gel, with the full formula on the list
 - **Key actives**: Benzoyl Peroxide (2.5%)
 - **Texture & finish**: Gel — dries clear
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹102 for 30g (₹3.4/g) · 4★ from 200+ Amazon India ratings
+- **Price**: ₹102 for 30g (₹3.4/g)
 - **Skip it if**: you have very dry or sensitive skin.
 
 **Pros:** 2.5% benzoyl peroxide. **Cons:** The listing gives only the active ingredient, not the full formula.
@@ -81,7 +80,7 @@ Salicylic acid and niacinamide, for skin that cannot tolerate benzoyl peroxide.
 - **Key actives**: 2% Salicylic Acid, 6% Nicotinamide (Niacinamide), Allantoin
 - **Texture & finish**: Targeted Clear Gel — quick-drying film
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹200 for 30g (₹6.7/g) · 4.1★ from 5,300+ Amazon India ratings
+- **Price**: ₹200 for 30g (₹6.7/g)
 - **Skip it if**: you plan to slather it across the entire face like a regular moisturizer.
 
 **Pros:** High 6% Nicotinamide concentration quickly subdues inflammatory redness. **Cons:** Can cause localized flaking if applied too aggressively more than twice daily.
@@ -97,7 +96,7 @@ A light, oil-free gel moisturiser to offset benzoyl peroxide dryness.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹237 for 30g (₹7.9/g) · 4.2★ from 17,000+ Amazon India ratings
+- **Price**: ₹237 for 30g (₹7.9/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -116,5 +115,3 @@ A light, oil-free gel moisturiser to offset benzoyl peroxide dryness.
 ### Which is best for sensitive skin?
 [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) has the most ratings of these picks, with 17,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

@@ -11,7 +11,6 @@ description: "Why lips need sun protection, how to choose a tinted SPF lip balm,
 topPickTitle: "Deconstruct Brightening Tinted Lip Balm SPF 50"
 topPickBrand: "Deconstruct"
 topPickAsin: "B0F3XJ3JTV"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹229"
 ---
 
@@ -36,7 +35,7 @@ A **tinted lip balm with SPF** gives you sun protection and a little colour in o
 | **[Dot & Key Meltie Lip Balm SPF 50+](/reviews/dotkey-meltie-lip-balm-spf50/)** | SPF 50+ + Kojic Acid (2%) | Lip Pigmentation, Sun Damage | ₹237 (4g) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FNN8WXTM?tag=oraeskin-21) |
 | **[Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/)** | Avobenzone & Uvinul Filters + Ceramide Complex | Lip Pigmentation, Sun Damage | ₹268 (8g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -47,7 +46,7 @@ SPF 50 with three UV filters named on the listing, plus 1% vitamin C, at ₹229.
 - **Key actives**: SPF 50 (Octocrylene, Octinoxate, Avobenzone), Vitamin C (1%), Shea & Cocoa Butter
 - **Texture & finish**: Tinted Balm Stick — sheer tint
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹229 for 4g (₹57.3/g) · 4.2★ from 1,500+ Amazon India ratings
+- **Price**: ₹229 for 4g (₹57.3/g)
 - **Skip it if**: you want a strong colour payoff.
 
 **Pros:** SPF 50 with filters named on the listing. **Cons:** Sheer tint, so not a lipstick replacement.
@@ -56,14 +55,14 @@ SPF 50 with three UV filters named on the listing, plus 1% vitamin C, at ₹229.
 
 ---
 
-## 2. WishCare Tinted Lip Balm SPF 50 — *Most-Rated Tinted SPF Balm*
+## 2. WishCare Tinted Lip Balm SPF 50 — *Most Popular Tinted SPF Balm*
 
-SPF 50 PA++++ in a sheer tint, with 15,000+ ratings.
+SPF 50 PA++++ in a sheer tint.
 
 - **Key actives**: SPF 50 PA++++, Kojic Acid, Niacinamide
 - **Texture & finish**: Smooth Stick — natural pink tint
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹239 for 5g (₹47.8/g) · 4.3★ from 16,000+ Amazon India ratings
+- **Price**: ₹239 for 5g (₹47.8/g)
 - **Skip it if**: your lips react to flavoured balms.
 
 **Pros:** Natural pink tint with SPF 50 PA++++. **Cons:** Watermelon flavouring.
@@ -79,7 +78,7 @@ A berry-tinted SPF 50+ balm with kojic acid and vitamin C.
 - **Key actives**: SPF 50+, Kojic Acid (2%), Vitamin C
 - **Texture & finish**: Tinted Balm Stick — sheer berry tint
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹237 for 4g (₹59.3/g) · 4.3★ from 3,500+ Amazon India ratings
+- **Price**: ₹237 for 4g (₹59.3/g)
 - **Skip it if**: you want to check the UV filters before buying.
 
 **Pros:** SPF 50+. **Cons:** The listing does not show the ingredient list or UV filters.
@@ -95,7 +94,7 @@ A clear SPF 30 balm with ceramides, if you prefer no colour.
 - **Key actives**: Avobenzone & Uvinul Filters, Ceramide Complex, Hyaluronic Acid
 - **Texture & finish**: Non-Sticky Butter Balm — natural sheen
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹268 for 8g (₹33.5/g) · 4.2★ from 3,500+ Amazon India ratings
+- **Price**: ₹268 for 8g (₹33.5/g)
 - **Skip it if**: you strictly prefer sweet flavored or strongly tinted colored lip glosses.
 
 **Pros:** Certified SPF 30 broad spectrum UV protection specifically for lips. **Cons:** Requires reapplication every 2 hours if drinking hot beverages.
@@ -114,5 +113,3 @@ A clear SPF 30 balm with ceramides, if you prefer no colour.
 ### Which is best for sensitive skin?
 [Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[WishCare Tinted Lip Balm SPF 50](/reviews/wishcare-tinted-lip-balm-spf50/) has the most ratings of these picks, with 16,000+ at 4.3★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

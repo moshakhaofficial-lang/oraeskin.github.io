@@ -11,7 +11,6 @@ description: "Working night shifts in IT, BPO, or healthcare? Inverted sleep cyc
 topPickTitle: "Plum 15% Vitamin C Face Serum"
 topPickBrand: "Plum"
 topPickAsin: "B095PRGHDX"
-topPickRating: "4 ★"
 topPickPrice: "~₹449"
 ---
 
@@ -63,7 +62,6 @@ When you work under fluorescent lights all night in air-conditioned offices:
 
 ### Plum 15% Vitamin C Face Serum
 - **Amazon Price**: ~₹550
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Plum 15% Vitamin C Face Serum on Amazon.in](https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21)
 
 Formulated with 15% Ethyl Ascorbic Acid (a highly stable, non-oxidizing Vitamin C derivative) and Japanese Mandarin, this serum directly addresses the sallow, grayish fatigue tone typical of night-shift workers.
@@ -85,7 +83,7 @@ A simple, fragrance-free water serum with a high 5% caffeine level and green tea
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (₹30.0/ml) · 4.2★ from 19,000+ Amazon India ratings
+- **Price**: ₹900 for 30ml (₹30.0/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.
@@ -96,7 +94,6 @@ A simple, fragrance-free water serum with a high 5% caffeine level and green tea
 
 ### Dot & Key Rice Water & Ceramide Hydrating Cream
 - **Amazon Price**: ~₹395
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Dot & Key Rice Water & Ceramide Hydrating Cream on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21)
 
 Combats the aggressive drying effect of corporate IT office air conditioning. Fermented rice water restores bounce and probiotics, while ceramides keep the moisture barrier resilient through cold office air.
@@ -130,3 +127,5 @@ High-energy visible (HEV) blue light penetrates into the deeper dermis, generati
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

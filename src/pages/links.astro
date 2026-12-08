@@ -9,7 +9,7 @@ const spotlightProduct = {
     name: spotlight.name,
     badge: spotlight.badge || "Editor's Choice",
     price: `₹${spotlight.price}`,
-    rating: spotlight.amazonRating || 4.8,
+    score: spotlight.oraeSkinScore,
     image: spotlight.image,
     reviewUrl: `/reviews/${spotlight.id}/`,
     amazonUrl: spotlight.affiliateUrl || `https://www.amazon.in/dp/${spotlight.asin}?tag=oraeskin-21`
@@ -93,7 +93,7 @@ const links = [
                     <img src={spotlightProduct.image} alt={spotlightProduct.name} class="spotlight-image" width="400" height="400" loading="lazy" decoding="async" />
                     <div class="spotlight-info">
                         <h3>{spotlightProduct.name}</h3>
-                        <p class="spotlight-rating">⭐ {spotlightProduct.rating}/5.0 • <span class="badge-text">{spotlightProduct.badge}</span></p>
+                        <p class="spotlight-rating">OraeSkin Score {spotlightProduct.score?.toFixed(1)}/10 • <span class="badge-text">{spotlightProduct.badge}</span></p>
                         <div class="spotlight-actions">
                             <a href={spotlightProduct.reviewUrl} class="btn-review">Read Our Review</a>
                             <a href={spotlightProduct.amazonUrl} target="_blank" rel="sponsored nofollow noopener noreferrer" class="btn-amazon" data-placement="links_spotlight">

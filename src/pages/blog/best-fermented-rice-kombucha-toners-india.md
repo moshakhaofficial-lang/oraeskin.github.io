@@ -11,7 +11,6 @@ description: "Unlock translucent Korean glass skin with fermented rice nutrients
 topPickTitle: "The Face Shop Rice Water Bright Foaming Cleanser"
 topPickBrand: "The Face Shop"
 topPickAsin: "B0DRYQ6274"
-topPickRating: "4.5 ★"
 topPickPrice: "~₹809"
 ---
 
@@ -62,7 +61,7 @@ PHAs have larger molecular structures that gently dissolve surface debris withou
 - **Key actives**: 3% Gluconolactone (PHA), Multi-Biotics (Pre & Probiotics), Polyglutamic Acid
 - **Texture & finish**: Hydrating Essence Water — plump dewy smoothness
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹358 for 150ml (₹2.4/ml) · 4.2★ from 9,600+ Amazon India ratings
+- **Price**: ₹358 for 150ml (₹2.4/ml)
 - **Skip it if**: you require aggressive pore-clearing for deep cystic acne nodules.
 
 **Pros:** PHAs are among the gentlest acids, so stinging is less likely than with glycolic acid. **Cons:** Exfoliates more gradually compared to strong 8% Glycolic acid.
@@ -86,3 +85,5 @@ Fermentation uses microorganisms to break active molecules into tiny sizes that 
 
 ### Can fermented skincare cause breakouts?
 Many people find fermented toners hydrating and glow-boosting. However, those with active Malassezia folliculitis (fungal acne) should patch-test first.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

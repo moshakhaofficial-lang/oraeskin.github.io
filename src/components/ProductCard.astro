@@ -66,11 +66,6 @@ const affiliateUrl = getAmazonAffiliateUrl(asinOrUrl);
             <h3 class="product-title">{title}</h3>
 
             <div class="product-meta-row">
-                <div class="star-rating" title={`Amazon Customer Rating: ${rating} out of 5 stars`}>
-                    <span class="star-meter" style={`--rating: ${rating}`} aria-hidden="true"></span>
-                    <span class="rating-score">{rating}/5</span>
-                    <span class="review-count">({reviewCount} Amazon reviews)</span>
-                </div>
                 {priceEstimate && <span class="price-pill">{priceEstimate}</span>}
             </div>
 

@@ -11,7 +11,6 @@ description: "Banish persistent underarm odor, clear ingrown hairs, and lighten 
 topPickTitle: "Minimalist 8% Glycolic Acid Exfoliating Liquid"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BNBXWVY3"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹449"
 ---
 
@@ -82,3 +81,5 @@ Yes! For many people, applying glycolic acid twice a week stops body odor comple
 
 ### How long does it take for dark underarms to lighten?
 With consistent gentle chemical exfoliation, avoidance of friction, and eliminating alcohol sprays, visible lightening typically occurs within 6 to 8 weeks.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

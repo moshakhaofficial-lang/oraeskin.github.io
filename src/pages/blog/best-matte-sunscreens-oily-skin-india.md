@@ -11,7 +11,6 @@ description: "Matte and non-greasy SPF 50 sunscreens on Amazon India for oily an
 topPickTitle: "Re'equil Ultra Matte Dry Touch Sunscreen Gel"
 topPickBrand: "Re'equil"
 topPickAsin: "B07VP5JFRB"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹580"
 ---
 
@@ -27,7 +26,7 @@ If sunscreen leaves your face shiny by noon, the formula is the problem, not you
 | **[Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/)** | DHHB (Uvinul A Plus) + Ethylhexyl Triazone | Sun Protection, Tanning | ₹367 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
 | **[The Derma Co 1% Hyaluronic Sunscreen Aqua Gel](/reviews/dermaco-hyaluronic-spf50/)** | 1% Hyaluronic Acid + Vitamin E | Clogged Pores, Midday Shine | ₹511 (50g) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BVWDJTHF?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -38,7 +37,7 @@ An anhydrous velvet gel with a powdery matte finish, for the oiliest skin.
 - **Key actives**: Zinc Oxide, Titanium Dioxide, Uvinul A Plus, Tinosorb S
 - **Texture & finish**: Anhydrous Velvet Gel — ultra matte powder finish
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹580 for 50g (₹11.6/g) · 4.2★ from 11,000+ Amazon India ratings
+- **Price**: ₹580 for 50g (₹11.6/g)
 - **Skip it if**: you dislike silicone-primer textures or have severely dry, flaky skin.
 
 **Pros:** Certified water and sweat resistant for up to 80 minutes. **Cons:** Requires double cleansing (micellar water or cleansing oil) to remove thoroughly at night.
@@ -54,7 +53,7 @@ An unscented, non-greasy gel with four new-gen filters, under ₹400.
 - **Key actives**: DHHB (Uvinul A Plus), Ethylhexyl Triazone, Bemotrizinol, Bisoctrizole (MBBT)
 - **Texture & finish**: Lightweight Gel — non-greasy, natural
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹367 for 50g (₹7.3/g) · 4.2★ from 19,000+ Amazon India ratings
+- **Price**: ₹367 for 50g (₹7.3/g)
 - **Skip it if**: your skin is very dry and needs a richer, moisturising sunscreen.
 
 **Pros:** Four modern, photostable UV filters for broad UVA/UVB coverage. **Cons:** Not very moisturising — dry skin will need a moisturiser underneath.
@@ -70,7 +69,7 @@ A water-burst gel with a weightless semi-matte finish, for oily skin that still 
 - **Key actives**: 1% Hyaluronic Acid, Vitamin E, Zinc Oxide, Titanium Dioxide
 - **Texture & finish**: Water-Burst Gel — weightless semi-matte
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹511 for 50g (₹10.2/g) · 4.2★ from 43,000+ Amazon India ratings
+- **Price**: ₹511 for 50g (₹10.2/g)
 - **Skip it if**: you have severely compromised dry skin needing rich lipid barrier restoration.
 
 **Pros:** Ultra-light water gel texture that absorbs in under 10 seconds. **Cons:** May require a separate hydrating moisturizer underneath on dry skin patches.
@@ -93,5 +92,3 @@ A water-burst gel with a weightless semi-matte finish, for oily skin that still 
 ### Which is best for sensitive skin?
 [The Derma Co 1% Hyaluronic Sunscreen Aqua Gel](/reviews/dermaco-hyaluronic-spf50/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[The Derma Co 1% Hyaluronic Sunscreen Aqua Gel](/reviews/dermaco-hyaluronic-spf50/) has the most ratings of these picks, with 43,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

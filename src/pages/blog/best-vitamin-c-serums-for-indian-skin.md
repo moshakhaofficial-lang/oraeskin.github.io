@@ -10,7 +10,6 @@ description: "Which vitamin C form suits Indian heat, how to use vitamin C for d
 topPickTitle: "Minimalist 10% Vitamin C Face Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08MVBF4P8"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹575"
 updated: "2026-12-01"
 ---
@@ -40,7 +39,7 @@ updated: "2026-12-01"
 | **[WishCare Super Bright C16 Vitamin C Serum](/reviews/wishcare-c16-vitc-serum/)** | Vitamin C (10%) + Niacinamide (4%) | Dark Spots, Dullness | ₹570 (30ml) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DGGPFD1H?tag=oraeskin-21) |
 | **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | ₹338 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -51,7 +50,7 @@ updated: "2026-12-01"
 - **Key actives**: 10% Ethyl Ascorbic Acid, 1% Centella Asiatica Extract, Polyhydroxy Acid (PHA)
 - **Texture & finish**: Silky Water Fluid — fast-absorbing satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹575 for 30ml (₹19.2/ml) · 4.1★ from 25,000+ Amazon India ratings
+- **Price**: ₹575 for 30ml (₹19.2/ml)
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
 **Pros:** 86% pure Vitamin C content in a thermally stable, non-oxidizing molecule. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
@@ -67,7 +66,7 @@ updated: "2026-12-01"
 - **Key actives**: Ethyl Ascorbic Acid (10% Vitamin C), Niacinamide (5%), Ferulic Acid, Hyaluronic Acid
 - **Texture & finish**: Watery Serum — light
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹559 for 30ml (₹18.6/ml) · 4★ from 15,000+ Amazon India ratings
+- **Price**: ₹559 for 30ml (₹18.6/ml)
 - **Skip it if**: your skin is reactive to niacinamide or vitamin C.
 
 **Pros:** Stable vitamin C form plus niacinamide. **Cons:** Fragrance status not stated on the listing.
@@ -83,7 +82,7 @@ updated: "2026-12-01"
 - **Key actives**: 15% Ethyl Ascorbic Acid, Kakadu Plum Extract, Japanese Mandarin Extract
 - **Texture & finish**: Lightweight Viscous Liquid — hydrated glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹449 for 20ml (₹22.4/ml) · 4★ from 15,000+ Amazon India ratings
+- **Price**: ₹449 for 20ml (₹22.4/ml)
 - **Skip it if**: you have inflamed active cystic breakouts or ultra-reactive skin.
 
 **Pros:** Potent 15% active concentration speeds up hyperpigmentation reduction. **Cons:** May cause mild tingling for first-time users; best introduced 3 times weekly.
@@ -99,7 +98,7 @@ Vitamin C with niacinamide, kojic acid and butylresorcinol.
 - **Key actives**: Vitamin C (10%), Niacinamide (4%), Kojic Acid (1%), Ferulic Acid (0.5%), 4-n-Butylresorcinol
 - **Texture & finish**: Serum — light
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹570 for 30ml (₹19.0/ml) · 4.4★ from 1,700+ Amazon India ratings
+- **Price**: ₹570 for 30ml (₹19.0/ml)
 - **Skip it if**: you have sensitive skin; kojic acid and butylresorcinol can irritate.
 
 **Pros:** Several pigment-fighting actives. **Cons:** More actives means more chance of irritation.
@@ -115,7 +114,7 @@ Vitamin C works best with daily SPF 50.
 - **Key actives**: Uvinul A Plus, Avobenzone, Niacinamide (Vitamin B3), Vitamin B5
 - **Texture & finish**: Lightweight Lotion — natural dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹338 for 50g (₹6.8/g) · 4.1★ from 37,000+ Amazon India ratings
+- **Price**: ₹338 for 50g (₹6.8/g)
 - **Skip it if**: you have very oily skin and want an ultra-matte, powdery finish.
 
 **Pros:** Little or no white cast on most Indian skin tones. **Cons:** Dewy finish can feel slightly heavy on extremely oily skin in humid monsoons.
@@ -137,5 +136,3 @@ Vitamin C works best with daily SPF 50.
 ### Which suits oily or acne-prone skin?
 [The Derma Co 10% Vitamin C Face Serum with 5% Niacinamide](/reviews/dermaco-vitc-10/), [Plum 15% Vitamin C Face Serum](/reviews/plum-vitc-mandarin/) and [WishCare Super Bright C16 Vitamin C Serum](/reviews/wishcare-c16-vitc-serum/) are the picks here that suit oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) has the most ratings of these picks, with 37,000+ at 4.1★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

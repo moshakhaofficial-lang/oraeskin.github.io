@@ -11,7 +11,6 @@ description: "What under-eye patches can and cannot do, how to use them before a
 topPickTitle: "Mizon Snail Intensive Gold Eye Gel Patch"
 topPickBrand: "Mizon"
 topPickAsin: "B07KGMWBHM"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹899"
 ---
 
@@ -38,21 +37,21 @@ For longer-term dark circle care, an eye cream with caffeine, retinoids or niaci
 | **[mCaffeine Coffee Hydrogel Under Eye Patches](/reviews/mcaffeine-coffee-eye-patches/)** | Caffeine (Coffee) + Hyaluronic Acid | Puffiness, Tired Eyes | ₹399 (30 patches) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CR44H3PC?tag=oraeskin-21) |
 | **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | ₹900 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
-## 1. Mizon Snail Intensive Gold Eye Gel Patch — *Most-Rated Eye Patches*
+## 1. Mizon Snail Intensive Gold Eye Gel Patch — *Most Popular Eye Patches*
 
-Snail mucin hydrogel patches, 30 pairs, rated by 13,800+ buyers.
+Snail mucin hydrogel patches, 30 pairs.
 
 - **Key actives**: Snail Mucin, Gold
 - **Texture & finish**: Hydrogel Patch — hydrated, cool
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹899 for 60 patches · 4.2★ from 13,000+ Amazon India ratings
+- **Price**: ₹899 for 60 patches
 - **Skip it if**: you expect them to remove dark circles.
 
-**Pros:** 13,800+ ratings. **Cons:** Effects are temporary, mainly hydration and cooling.
+**Pros:** Cooling snail mucin hydrogel, 30 pairs in a jar. **Cons:** Effects are temporary, mainly hydration and cooling.
 
 📖 **[Read our full Mizon Snail Intensive Gold Eye Gel Patch review](/reviews/mizon-snail-gold-eye-patch/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B07KGMWBHM?tag=oraeskin-21)**
 
@@ -65,10 +64,10 @@ Hyaluronic acid and niacinamide patches, 30 pairs for ₹623.
 - **Key actives**: Watermelon Extract, Hyaluronic Acid, Niacinamide
 - **Texture & finish**: Hydrogel Patch — cool, hydrated
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹695 for 60 patches · 4.2★ from 690+ Amazon India ratings
+- **Price**: ₹695 for 60 patches
 - **Skip it if**: you want a strong dark-circle treatment.
 
-**Pros:** Hyaluronic acid and niacinamide. **Cons:** Only 660+ ratings.
+**Pros:** Hyaluronic acid and niacinamide. **Cons:** A newer product with fewer buyer reviews so far.
 
 📖 **[Read our full Dot & Key Watermelon Cooling Hydrogel Under Eye Patches review](/reviews/dotkey-watermelon-eye-patches/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0C5HPRVP7?tag=oraeskin-21)**
 
@@ -81,7 +80,7 @@ Caffeine hydrogel patches for puffy, tired eyes.
 - **Key actives**: Caffeine (Coffee), Hyaluronic Acid
 - **Texture & finish**: Hydrogel Patch — cool
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹399 for 30 patches · 4.2★ from 520+ Amazon India ratings
+- **Price**: ₹399 for 30 patches
 - **Skip it if**: you need many uses; 15 pairs go quickly.
 
 **Pros:** Caffeine for puffiness. **Cons:** Only 15 pairs, about ₹27 a pair.
@@ -97,7 +96,7 @@ A caffeine eye serum for longer-term care between events.
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (₹30.0/ml) · 4.2★ from 19,000+ Amazon India ratings
+- **Price**: ₹900 for 30ml (₹30.0/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.
@@ -123,5 +122,3 @@ A caffeine eye serum for longer-term care between events.
 ### Which suits oily or acne-prone skin?
 [The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/) is the pick here that suits oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/) has the most ratings of these picks, with 19,000+ at 4.1★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

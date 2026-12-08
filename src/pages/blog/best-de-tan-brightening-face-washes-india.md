@@ -10,7 +10,6 @@ description: "Six bestselling de-tan and brightening face washes on Amazon India
 topPickTitle: "Foxtale Super Glow Detan Face Wash"
 topPickBrand: "Foxtale"
 topPickAsin: "B0F6444T7P"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹214"
 ---
 
@@ -38,7 +37,7 @@ We read the full ingredient list of each wash and scored it with our [formulatio
 | **[DERMATOUCH Bye Bye Pigmentation Face Wash](/reviews/dermatouch-bye-bye-pigmentation-facewash/)** | 2% Salicylic, Kojic, Glutathione | Oily, Acne-Prone Skin with Marks | ₹225 (70g) | 7.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BJQK51SM?tag=oraeskin-21) |
 | **[Ghar Soaps De-Tan Face Wash](/reviews/ghar-soaps-detan-facewash/)** | Lactic Acid, Saffron | Fans of Herbal Washes | ₹249 (100ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GYCT961V?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 19 November 2026 (Foxtale rechecked on 1 December 2026) and change often.*
+*Prices were checked on Amazon.in on 19 November 2026 (Foxtale rechecked on 1 December 2026) and change often.*
 
 ---
 
@@ -49,7 +48,7 @@ This is the only wash here that is both sulphate-free and soap-free. It uses pap
 - **Key actives**: 3-O-Ethyl Ascorbic Acid (Vitamin C), Papain (Papaya Enzyme), Sodium Hyaluronate
 - **Texture & finish**: Gel — soft, not tight
 - **Fragrance**: Allergen-free fragrance (as stated on the listing)
-- **Price**: ₹214 for 100ml (₹2.1/ml) · 4.1★ from 4,100+ Amazon India ratings
+- **Price**: ₹214 for 100ml (₹2.1/ml)
 - **Skip it if**: you want a strong exfoliating wash for very oily skin.
 
 **Pros:** Cleans without stripping, and the full ingredient list is on the listing. **Cons:** Fewer ratings than the big brands, and it contains added colourants.
@@ -65,7 +64,7 @@ A large 200g tube of creamy face wash with niacinamide, and the cheapest per gra
 - **Key actives**: Niacinamide (Vitamin B3), Glycerin
 - **Texture & finish**: Creamy foam — soft, clean
 - **Fragrance**: Added fragrance (floral)
-- **Price**: ₹250 for 200g (₹1.3/g) · 4.3★ from 15,000+ Amazon India ratings
+- **Price**: ₹250 for 200g (₹1.3/g)
 - **Skip it if**: you have oily, acne-prone skin, or need to check every ingredient. The listing names only three.
 
 **Pros:** Great value and pleasant to use. **Cons:** The niacinamide strength isn't stated, and it is fragranced.
@@ -81,7 +80,7 @@ This wash contains three exfoliating acids (salicylic, glycolic and lactic) plus
 - **Key actives**: Salicylic Acid (0.5%), Glycolic Acid, Lactic Acid, Niacinamide, Kojic Acid
 - **Texture & finish**: Gel-cream foam — matte
 - **Fragrance**: Added fragrance
-- **Price**: ₹195 for 70g (₹2.8/g) · 4★ from 10,000+ Amazon India ratings
+- **Price**: ₹195 for 70g (₹2.8/g)
 - **Skip it if**: you prefer to avoid triclosan.
 
 **Pros:** The most exfoliating ingredients of any wash here, at a low price. **Cons:** Contains **triclosan**, an antibacterial that regulators in the US and EU have restricted in consumer washes. It is also soap-based, so dry skin may feel tight.
@@ -97,7 +96,7 @@ A foamy, lemon-scented cream wash with kaolin clay and a little salicylic acid, 
 - **Key actives**: Ascorbyl Glucoside (Vitamin C), Kaolin, Salicylic Acid, Lemon Extract
 - **Texture & finish**: Cream foam — matte, clean
 - **Fragrance**: Added fragrance (lemon), with several listed allergens
-- **Price**: ₹215 for 160g (₹1.3/g) · 4.2★ from 15,000+ Amazon India ratings
+- **Price**: ₹215 for 160g (₹1.3/g)
 - **Skip it if**: your skin is dry or sensitive.
 
 **Pros:** Full ingredient list on the listing; kaolin helps oily skin feel clean. **Cons:** Soap-based and fragranced, so it can dry out skin.
@@ -113,7 +112,7 @@ The stronger sibling of pick 3, with a full 2% salicylic acid for breakouts, plu
 - **Key actives**: Salicylic Acid (2%), Glycolic Acid, Lactic Acid, Kojic Acid, Glutathione, Niacinamide
 - **Texture & finish**: Gel-cream foam — matte
 - **Fragrance**: Added fragrance
-- **Price**: ₹225 for 70g (₹3.2/g) · 4★ from 7,100+ Amazon India ratings
+- **Price**: ₹225 for 70g (₹3.2/g)
 - **Skip it if**: your skin is dry or sensitive, or you want to avoid triclosan.
 
 **Pros:** 2% salicylic acid helps with blackheads and breakouts. **Cons:** Also contains triclosan. The listing says it suits normal to dry skin, but 2% salicylic acid in a soap base is better suited to oily skin.
@@ -129,7 +128,7 @@ This wash is climbing the bestseller list quickly. It includes lactic acid, a mi
 - **Key actives**: Lactic Acid, Provitamin B5, Saffron
 - **Texture & finish**: Gel — clean
 - **Fragrance**: Added fragrance
-- **Price**: ₹249 for 100ml (₹2.5/ml) · 4.1★ from 3,100+ Amazon India ratings
+- **Price**: ₹249 for 100ml (₹2.5/ml)
 - **Skip it if**: you want to know exactly what you are putting on your skin.
 
 **Pros:** Lactic acid is a sensible de-tan ingredient. **Cons:** Without the full ingredient list we can't judge the cleansing base or strengths. The listing copy mentions glutathione, but it isn't in the printed ingredients. It is also the priciest per ml here.
@@ -171,5 +170,3 @@ Not on its own. Exfoliating ingredients can make tanned skin look brighter a lit
 ### What is triclosan, and should I avoid it?
 Triclosan is an antibacterial ingredient. The US and EU have restricted it in many consumer washes because there is little evidence it helps more than plain soap, along with ongoing questions about its safety. Both DERMATOUCH washes contain it. If you would rather avoid it, choose another pick from this list.
 
-### Which is the most popular on Amazon India?
-[Pond's Bright Beauty](/reviews/ponds-bright-beauty-facewash/) and [Garnier Bright Complete](/reviews/garnier-bright-complete-vitc-facewash/) each have 15,000+ ratings. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

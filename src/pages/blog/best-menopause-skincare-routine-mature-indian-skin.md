@@ -11,7 +11,6 @@ description: "Going through perimenopause or menopause? Combat sudden hormonal s
 topPickTitle: "Minimalist Granactive Retinoid 2% (0.2% HPR)"
 topPickBrand: "Minimalist"
 topPickAsin: "B08F8W91F8"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹629"
 ---
 
@@ -59,7 +58,6 @@ Estrogen plays a vital role in stimulating dermal fibroblasts, maintaining glyco
 
 ### Minimalist Granactive Retinoid 2% (0.2% HPR)
 - **Amazon Price**: ~₹699
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist Granactive Retinoid 2% (0.2% HPR) on Amazon.in](https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21)
 
 The ultimate anti-aging solution for fragile, mature Indian skin. Hydroxypinacolone Retinoate directly binds retinoic receptors without requiring metabolic conversion, stimulating pro-collagen production while suspended in soothing plant squalane.
@@ -76,7 +74,6 @@ The ultimate anti-aging solution for fragile, mature Indian skin. Hydroxypinacol
 
 ### CeraVe Moisturizing Cream with Ceramides
 - **Amazon Price**: ~₹420
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy CeraVe Moisturizing Cream with Ceramides on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21)
 
 Gold standard emollient cream that replenishes the exact 3 physiological ceramides (1, 3, 6-II) that drop drastically after menopause. Rich, restorative, and completely non-comedogenic.
@@ -93,7 +90,6 @@ Gold standard emollient cream that replenishes the exact 3 physiological ceramid
 
 ### Dr. Sheth's Ceramide & Vitamin C Sunscreen
 - **Amazon Price**: ~₹499
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Dr. Sheth's Ceramide & Vitamin C Sunscreen on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21)
 
 Mature Indian skin is prone to solar elastosis and persistent melasma. This sunscreen provides high broad-spectrum UV protection alongside ceramides to soothe age-induced inflammation.
@@ -127,3 +123,5 @@ Topical retinoids, peptides, and ceramides significantly improve epidermal thick
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

@@ -11,7 +11,6 @@ description: "Tinted SPF 50 sunscreens on Amazon India that avoid white cast and
 topPickTitle: "Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+"
 topPickBrand: "Dot & Key"
 topPickAsin: "B0CX1YQ764"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹480"
 ---
 
@@ -27,7 +26,7 @@ Tinted sunscreens hide white cast and even out skin tone. The iron oxides that g
 | **[Re'equil Sheer Zinc Tinted Sunscreen SPF 50](/reviews/reequil-sheer-zinc-tinted-spf50/)** | Zinc Oxide (100% mineral) + Tint | Sun Protection, Melasma | ₹532 (50g) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TMFC5BN?tag=oraeskin-21) |
 | **[Lakmē Sun Expert Tinted Sunscreen SPF 50](/reviews/lakme-tinted-sunscreen-spf50/)** | Octinoxate + Zinc Oxide + Titanium Dioxide + Niacinamide | Sun Protection, Uneven Tone | ₹294 (100ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B085T374WK?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -38,7 +37,7 @@ Modern, photostable filters with PA++++ and a dewy beige tint.
 - **Key actives**: New-Gen Filters (DHHB, Ethylhexyl Triazone, Bemotrizinol), Titanium Dioxide, Tint
 - **Texture & finish**: Lightweight Tinted Fluid — dewy, even-toned
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹480 for 50ml (₹9.6/ml) · 4.3★ from 5,300+ Amazon India ratings
+- **Price**: ₹480 for 50ml (₹9.6/ml)
 - **Skip it if**: you have very oily skin that dislikes dewy finishes.
 
 **Pros:** New-gen filters with PA++++. **Cons:** Single beige shade won't suit every tone.
@@ -54,7 +53,7 @@ A zinc oxide-only formula with a tint, fragrance-free.
 - **Key actives**: Zinc Oxide (100% mineral), Tint
 - **Texture & finish**: Tinted Cream — sheer tint, no white cast
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹532 for 50g (₹10.6/g) · 4.1★ from 2,200+ Amazon India ratings
+- **Price**: ₹532 for 50g (₹10.6/g)
 - **Skip it if**: your skin is very deep and the single tint shade looks ashy, or you dislike any tint.
 
 **Pros:** Mineral (zinc oxide) filters, often better tolerated by sensitive skin. **Cons:** One tint shade won't suit every skin tone.
@@ -70,7 +69,7 @@ A 100ml tinted sunscreen with niacinamide for under ₹300. It contains perfume.
 - **Key actives**: Octinoxate + Zinc Oxide + Titanium Dioxide, Niacinamide, Tint
 - **Texture & finish**: Light Tinted Lotion — even-toned, natural
 - **Fragrance**: Added Fragrance
-- **Price**: ₹294 for 100ml (₹2.9/ml) · 4.1★ from 7,200+ Amazon India ratings
+- **Price**: ₹294 for 100ml (₹2.9/ml)
 - **Skip it if**: you have sensitive skin or avoid fragrance, or want strong, modern UVA filters.
 
 **Pros:** 100ml for under ₹300 — easy to use generously. **Cons:** Contains perfume and an older filter mix (octinoxate).
@@ -96,5 +95,3 @@ A 100ml tinted sunscreen with niacinamide for under ₹300. It contains perfume.
 ### Which suits oily or acne-prone skin?
 [Lakmē Sun Expert Tinted Sunscreen SPF 50](/reviews/lakme-tinted-sunscreen-spf50/) is the pick here that suits oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Lakmē Sun Expert Tinted Sunscreen SPF 50](/reviews/lakme-tinted-sunscreen-spf50/) has the most ratings of these picks, with 7,200+ at 4.1★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

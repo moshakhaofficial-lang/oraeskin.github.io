@@ -11,7 +11,6 @@ description: "Puberty and school stress trigger sudden forehead breakouts and oi
 topPickTitle: "Minimalist 2% Salicylic Acid Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B096PJMGPL"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹269"
 ---
 
@@ -82,3 +81,5 @@ A basic routine (gentle cleanser, light moisturizer, sunscreen) can be started a
 
 ### Can teenagers use Retinol?
 No. Unless prescribed by a dermatologist for severe cystic acne, teenagers should avoid anti-aging retinoids and stick to Salicylic acid and Niacinamide.
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

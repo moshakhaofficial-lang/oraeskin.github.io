@@ -11,7 +11,6 @@ description: "100% mineral, zinc oxide sunscreens on Amazon India for sensitive 
 topPickTitle: "Re'equil Sheer Zinc Tinted Sunscreen SPF 50"
 topPickBrand: "Re'equil"
 topPickAsin: "B08TMFC5BN"
-topPickRating: "4.1 ★"
 topPickPrice: "~₹532"
 ---
 
@@ -26,7 +25,7 @@ Mineral sunscreens use zinc oxide (and sometimes titanium dioxide) instead of ch
 | **[Re'equil Sheer Zinc Tinted Sunscreen SPF 50](/reviews/reequil-sheer-zinc-tinted-spf50/)** | Zinc Oxide (100% mineral) + Tint | Sun Protection, Melasma | ₹532 (50g) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TMFC5BN?tag=oraeskin-21) |
 | **[La Shield Fisico Mineral Sunscreen SPF 50+](/reviews/lashield-fisico-mineral-spf50/)** | Zinc Oxide (100% mineral) + Silicone Matte Base | Sun Protection, Sensitive Skin | ₹600 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G8J6ZD4?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -37,7 +36,7 @@ A zinc oxide sunscreen with a tint that hides the usual mineral white cast.
 - **Key actives**: Zinc Oxide (100% mineral), Tint
 - **Texture & finish**: Tinted Cream — sheer tint, no white cast
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹532 for 50g (₹10.6/g) · 4.1★ from 2,200+ Amazon India ratings
+- **Price**: ₹532 for 50g (₹10.6/g)
 - **Skip it if**: your skin is very deep and the single tint shade looks ashy, or you dislike any tint.
 
 **Pros:** Mineral (zinc oxide) filters, often better tolerated by sensitive skin. **Cons:** One tint shade won't suit every skin tone.
@@ -53,7 +52,7 @@ Zinc oxide as the only UV filter, in a fragrance-free silicone gel with a matte 
 - **Key actives**: Zinc Oxide (100% mineral), Silicone Matte Base, Vitamin E
 - **Texture & finish**: Silicone Gel — matte
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹600 for 50g (₹12.0/g) · 3.9★ from 7,500+ Amazon India ratings
+- **Price**: ₹600 for 50g (₹12.0/g)
 - **Skip it if**: you have deep skin and dislike any white cast, or very dry skin.
 
 **Pros:** Zinc oxide is the only UV filter — gentle for reactive skin. **Cons:** Can leave a mild white cast on deeper skin.
@@ -83,5 +82,3 @@ Zinc oxide as the only UV filter, in a fragrance-free silicone gel with a matte 
 ### Which suits oily or acne-prone skin?
 [La Shield Fisico Mineral Sunscreen SPF 50+](/reviews/lashield-fisico-mineral-spf50/) and [Re'equil Ultra Matte Dry Touch Sunscreen Gel](/reviews/reequil-ultra-matte-spf50/) are the picks here that suit oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[La Shield Fisico Mineral Sunscreen SPF 50+](/reviews/lashield-fisico-mineral-spf50/) has the most ratings of these picks, with 7,500+ at 3.9★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

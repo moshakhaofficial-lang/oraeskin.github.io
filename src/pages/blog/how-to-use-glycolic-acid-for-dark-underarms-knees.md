@@ -11,7 +11,6 @@ description: "A step-by-step guide to using glycolic acid toner on underarms, kn
 topPickTitle: "The Ordinary Glycolic Acid 7% Exfoliating Toner"
 topPickBrand: "The Ordinary"
 topPickAsin: "B0DMTDN158"
-topPickRating: "4.4 ★"
 topPickPrice: "~₹810"
 ---
 
@@ -37,18 +36,18 @@ Darker underarms, knees and elbows are very common in Indian skin. Usual causes 
 | **[Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/)** | 2% Salicylic Acid (BHA) + Betaine | Back Acne (Bacne), Strawberry Legs (KP) | ₹331 (200ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21) |
 | **[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/)** | 3 Essential Ceramides (1, 3, 6-II) + Hyaluronic Acid | Severe Dryness, Eczema | ₹375 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. The Ordinary Glycolic Acid 7% Exfoliating Toner — *Best Glycolic Toner for Body*
 
-7% glycolic acid, 100ml, rated 4.4★ by 16,000+ buyers.
+7% glycolic acid, 100ml.
 
 - **Key actives**: Glycolic Acid (7%), Tasmanian Pepperberry, Aloe Vera
 - **Texture & finish**: Watery Toner — slight tingle
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹810 for 100ml (₹8.1/ml) · 4.4★ from 17,000+ Amazon India ratings
+- **Price**: ₹810 for 100ml (₹8.1/ml)
 - **Skip it if**: you have sensitive skin, eczema, or freshly shaved or waxed skin.
 
 **Pros:** 7% glycolic acid. **Cons:** Stings on broken or freshly shaved skin.
@@ -64,7 +63,7 @@ A cheaper glycolic toner that works the same way.
 - **Key actives**: 8% Pure Glycolic Acid (AHA), Bamboo Water, Chamomile Extract
 - **Texture & finish**: Water Liquid — smooth glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹449 for 150ml (₹3.0/ml) · 4.3★ from 5,600+ Amazon India ratings
+- **Price**: ₹449 for 150ml (₹3.0/ml)
 - **Skip it if**: you have sensitive, broken, or actively stinging skin.
 
 **Pros:** 8% Glycolic Acid dissolves cemented dead skin cells on surface layer. **Cons:** Potent AHA formulation requires wearing daily sunscreen to prevent photosensitivity.
@@ -80,7 +79,7 @@ A salicylic acid body wash for bumpy, rough skin on the arms and back.
 - **Key actives**: 2% Salicylic Acid (BHA), Betaine, Zinc PCA
 - **Texture & finish**: Silky Foaming Gel — smooth & decongested
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹331 for 200ml (₹1.7/ml) · 4.2★ from 3,000+ Amazon India ratings
+- **Price**: ₹331 for 200ml (₹1.7/ml)
 - **Skip it if**: you have severely compromised eczema plaques on your body.
 
 **Pros:** Clears active back and chest breakouts within 2-3 weeks of regular use. **Cons:** Must be left on the body for 60 seconds before rinsing for optimal BHA penetration.
@@ -96,7 +95,7 @@ A fragrance-free ceramide cream to keep treated skin comfortable.
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Hyaluronic Acid, MVE Delivery Technology
 - **Texture & finish**: Rich Velvety Cream — comforting non-greasy shield
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹375 for 50ml (₹7.5/ml) · 4.2★ from 22,000+ Amazon India ratings
+- **Price**: ₹375 for 50ml (₹7.5/ml)
 - **Skip it if**: you have heavily congested oily skin prone to sebaceous filaments in hot weather.
 
 **Pros:** Contains three ceramides plus cholesterol and fatty acids, the lipids found in healthy skin. **Cons:** Too rich for daytime use on combination skin during hot summer months.
@@ -118,5 +117,3 @@ A fragrance-free ceramide cream to keep treated skin comfortable.
 ### Which suits oily or acne-prone skin?
 [The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/), [Minimalist 8% Glycolic Acid Exfoliating Liquid](/reviews/minimalist-glycolic-toner/) and [Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/) are the picks here that suit oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) has the most ratings of these picks, with 22,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

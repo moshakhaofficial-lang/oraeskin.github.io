@@ -11,7 +11,6 @@ description: "What helps cracked lips and sore mouth corners heal, when to see a
 topPickTitle: "Aquaphor Lip Repair"
 topPickBrand: "Aquaphor"
 topPickAsin: "B004FHZKOA"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹593"
 ---
 
@@ -39,18 +38,18 @@ These are the balms we rate most highly.
 | **[WishCare Lip Balm SPF 50 (Untinted)](/reviews/wishcare-ceramide-lip-balm-spf50/)** | SPF 50 PA++++ + Kojic Acid | Dark Lips, Sun Protection | ₹239 (5g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CND4C95T?tag=oraeskin-21) |
 | **[Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/)** | Shea Butter + Vitamin C | Chapped Lips, Dry Lips | ₹480 (8g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BPC8KG73?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. Aquaphor Lip Repair — *Best for Cracked Lips*
 
-A fragrance-free repair balm with panthenol, shea butter and bisabolol, rated by 43,000+ buyers.
+A fragrance-free repair balm with panthenol, shea butter and bisabolol.
 
 - **Key actives**: Shea Butter, Panthenol, Glycerin, Bisabolol, Castor Oil
 - **Texture & finish**: Soft Balm (tube) — glossy, cushioned
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹593 for 10ml (₹59.3/ml) · 4.2★ from 43,000+ Amazon India ratings
+- **Price**: ₹593 for 10ml (₹59.3/ml)
 - **Skip it if**: you avoid beeswax.
 
 **Pros:** Fragrance-free, made for sensitive lips. **Cons:** No SPF, so pair with an SPF balm in the day.
@@ -66,7 +65,7 @@ Ceramides and hyaluronic acid with SPF 30 for daytime.
 - **Key actives**: Avobenzone & Uvinul Filters, Ceramide Complex, Hyaluronic Acid
 - **Texture & finish**: Non-Sticky Butter Balm — natural sheen
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹268 for 8g (₹33.5/g) · 4.2★ from 3,500+ Amazon India ratings
+- **Price**: ₹268 for 8g (₹33.5/g)
 - **Skip it if**: you strictly prefer sweet flavored or strongly tinted colored lip glosses.
 
 **Pros:** Certified SPF 30 broad spectrum UV protection specifically for lips. **Cons:** Requires reapplication every 2 hours if drinking hot beverages.
@@ -82,7 +81,7 @@ A ceramide balm with SPF 50 PA++++.
 - **Key actives**: SPF 50 PA++++, Kojic Acid, Niacinamide
 - **Texture & finish**: Smooth Stick — natural, untinted
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹239 for 5g (₹47.8/g) · 4.3★ from 6,100+ Amazon India ratings
+- **Price**: ₹239 for 5g (₹47.8/g)
 - **Skip it if**: you want a rich overnight treatment rather than a daytime balm.
 
 **Pros:** SPF 50 PA++++ in a lip balm. **Cons:** Despite the 'ceramide' product name, the listed ingredients mention only kojic acid and niacinamide.
@@ -98,7 +97,7 @@ A thick overnight layer while lips heal. It contains fragrance, so skip it if yo
 - **Key actives**: Shea Butter, Vitamin C, Berry Fruit Complex
 - **Texture & finish**: Thick, Balmy Mask — glossy overnight layer
 - **Fragrance**: Added Fragrance
-- **Price**: ₹480 for 8g (₹60.0/g) · 4.4★ from 16,000+ Amazon India ratings
+- **Price**: ₹480 for 8g (₹60.0/g)
 - **Skip it if**: your lips react to fragrance or flavouring.
 
 **Pros:** Thick texture seals in moisture overnight. **Cons:** Only 8g for ₹510 — expensive per gram.
@@ -117,5 +116,3 @@ A thick overnight layer while lips heal. It contains fragrance, so skip it if yo
 ### Which is best for sensitive skin?
 [Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) and [Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/) are the picks here that suit sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) has the most ratings of these picks, with 43,000+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

@@ -10,7 +10,6 @@ description: "Five bestselling soaps and body washes on Amazon India compared fo
 topPickTitle: "Dove Nourishing Body Wash"
 topPickBrand: "Dove"
 topPickAsin: "B07S7R626P"
-topPickRating: "4.4 ★"
 topPickPrice: "~₹377"
 ---
 
@@ -36,7 +35,7 @@ We compared five of the most popular bars and body washes on Amazon India and sc
 | **[Pears Glycerin Soap](/reviews/pears-glycerin-soap/)** | Glycerin soap | Normal Skin, Classic Bar | ₹246 (5 x 125g) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0744K8LWY?tag=oraeskin-21) |
 | **[Mysore Sandal Soap](/reviews/mysore-sandal-soap/)** | Traditional soap | Normal to Oily Skin | ₹201 (3 x 150g) | 7.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00BMR071W?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 22 November 2026 and change often.*
+*Prices were checked on Amazon.in on 22 November 2026 and change often.*
 
 ---
 
@@ -47,7 +46,7 @@ Mild, sulphate-free cleansers (cocamidopropyl betaine, sodium methyl lauroyl tau
 - **Key ingredients**: Cocamidopropyl Betaine, Sodium Methyl Lauroyl Taurate, Sodium Lauroyl Isethionate, Glycerin
 - **Texture & finish**: Creamy gel — soft, not tight
 - **Fragrance**: Added fragrance (floral)
-- **Price**: ₹377 for 800ml (₹0.5/ml) · 4.4★ from 31,000+ Amazon India ratings
+- **Price**: ₹377 for 800ml (₹0.5/ml)
 - **Skip it if**: you are sensitive to fragrance.
 
 **Pros:** Gentle on dry skin, good value, and very well rated. **Cons:** Fragranced, and the listing prints only the main ingredients.
@@ -63,7 +62,7 @@ This is a syndet bar: its main cleanser is sodium cocoyl isethionate, not soap. 
 - **Key ingredients**: Sodium Cocoyl Isethionate, Stearic Acid, Glycerin
 - **Texture & finish**: Cream bar — soft
 - **Fragrance**: Added fragrance (milk), with several listed allergens
-- **Price**: ₹220 for 3 x 125g (about ₹73 a bar) · 4.4★ from 11,000+ Amazon India ratings
+- **Price**: ₹220 for 3 x 125g (about ₹73 a bar)
 - **Skip it if**: you react to fragrance.
 
 **Pros:** The right kind of bar for dry skin, and full ingredient transparency. **Cons:** Fragranced, and the "serum" isn't a separate ingredient you can identify.
@@ -79,7 +78,7 @@ A soap-free, paraben-free shower gel at about ₹0.38 per ml.
 - **Key ingredients**: Glycerin, Natural Oils
 - **Texture & finish**: Gel — clean
 - **Fragrance**: Added fragrance (musky sandal)
-- **Price**: ₹249 for 750ml (₹0.3/ml) · 4.4★ from 13,000+ Amazon India ratings
+- **Price**: ₹249 for 750ml (₹0.3/ml)
 - **Skip it if**: you want to see the full ingredient list.
 
 **Pros:** Soap-free and cheap. **Cons:** The full ingredient list isn't on the listing, and it is fragranced.
@@ -95,7 +94,7 @@ The famous transparent glycerin bar. Most people find it less drying than ordina
 - **Key ingredients**: Glycerin, Natural Oils
 - **Texture & finish**: Transparent bar — clean, not tight
 - **Fragrance**: Added fragrance
-- **Price**: ₹246 for 5 x 125g (about ₹49 a bar) · 4.4★ from 33,000+ Amazon India ratings
+- **Price**: ₹246 for 5 x 125g (about ₹49 a bar)
 - **Skip it if**: you have eczema or very dry skin.
 
 **Pros:** A gentler soap, and very popular. **Cons:** Still a true soap. The "98% pure glycerin" wording refers to the glycerin used, not to what the bar is made of. The full ingredient list isn't on the listing.
@@ -111,7 +110,7 @@ A classic Indian soap scented with real sandalwood oil.
 - **Key ingredients**: Sandalwood Oil
 - **Texture & finish**: Soap bar — clean
 - **Fragrance**: Natural sandalwood oil
-- **Price**: ₹201 for 3 x 150g (about ₹67 a bar) · 4.4★ from 38,000+ Amazon India ratings
+- **Price**: ₹201 for 3 x 150g (about ₹67 a bar)
 - **Skip it if**: your skin is dry, sensitive or eczema-prone.
 
 **Pros:** A beloved scent and good value. **Cons:** Traditional soap is the most drying option here, and the full ingredient list isn't on the listing.

@@ -11,7 +11,6 @@ description: "How 2% alpha arbutin fades dark spots and acne marks, how long it 
 topPickTitle: "Minimalist 2% Alpha Arbutin Face Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08GGDRRQ8"
-topPickRating: "4 ★"
 topPickPrice: "~₹481"
 ---
 
@@ -32,18 +31,18 @@ Alpha arbutin slows **tyrosinase**, the enzyme skin uses to make melanin. That m
 | **[Beauty of Joseon Glow Deep Serum Rice + Arbutin](/reviews/boj-glow-deep-serum/)** | Rice Bran Water + Alpha Arbutin (2%) | Dullness, Dark Spots | ₹1,147 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09DLFCB69?tag=oraeskin-21) |
 | **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | ₹338 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. Minimalist 2% Alpha Arbutin Face Serum — *Best Value Alpha Arbutin*
 
-2% alpha arbutin at the lowest price in this group, with 18,000+ ratings.
+2% alpha arbutin at the lowest price in this group.
 
 - **Key actives**: 2% Alpha Arbutin, 1% Hyaluronic Acid, Hydroxyphenoxy Propionic Acid (HPA)
 - **Texture & finish**: Featherlight Serum — bare-skin hydrated
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹481 for 30ml (₹16.0/ml) · 4★ from 18,000+ Amazon India ratings
+- **Price**: ₹481 for 30ml (₹16.0/ml)
 - **Skip it if**: you are looking for active exfoliation or pore unclogging (use Salicylic Acid instead).
 
 **Pros:** One of the safest, most effective dark spot ingredients for melanin-rich skin. **Cons:** Requires strict daily sunscreen use to prevent UV from reversing fading progress.
@@ -59,7 +58,7 @@ A focused 2% arbutin with hyaluronic acid, gentle and fragrance-free.
 - **Key actives**: Alpha Arbutin (2%), Hyaluronic Acid
 - **Texture & finish**: Light Gel Serum — slightly tacky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹948 for 30ml (₹31.6/ml) · 4.2★ from 8,600+ Amazon India ratings
+- **Price**: ₹948 for 30ml (₹31.6/ml)
 - **Skip it if**: you want quick results; arbutin needs 8–12 weeks.
 
 **Pros:** 2% alpha arbutin, the most-used strength. **Cons:** Results are gradual (2–3 months).
@@ -75,7 +74,7 @@ Arbutin plus niacinamide in a hydrating rice-water base.
 - **Key actives**: Rice Bran Water, Alpha Arbutin (2%), Niacinamide
 - **Texture & finish**: Light Essence-Serum — dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,147 for 30ml (₹38.2/ml) · 4.3★ from 10,000+ Amazon India ratings
+- **Price**: ₹1,147 for 30ml (₹38.2/ml)
 - **Skip it if**: you want the strongest single-active spot treatment.
 
 **Pros:** Arbutin and niacinamide together. **Cons:** ₹1,080 for 30ml.
@@ -91,7 +90,7 @@ Arbutin will not work without daily sun protection.
 - **Key actives**: Uvinul A Plus, Avobenzone, Niacinamide (Vitamin B3), Vitamin B5
 - **Texture & finish**: Lightweight Lotion — natural dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹338 for 50g (₹6.8/g) · 4.1★ from 37,000+ Amazon India ratings
+- **Price**: ₹338 for 50g (₹6.8/g)
 - **Skip it if**: you have very oily skin and want an ultra-matte, powdery finish.
 
 **Pros:** Little or no white cast on most Indian skin tones. **Cons:** Dewy finish can feel slightly heavy on extremely oily skin in humid monsoons.
@@ -114,5 +113,3 @@ Arbutin will not work without daily sun protection.
 ### Which is best for sensitive skin?
 [Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/), [The Ordinary Alpha Arbutin 2% + HA](/reviews/the-ordinary-alpha-arbutin-2/) and [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) are the picks here that suit sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) has the most ratings of these picks, with 37,000+ at 4.1★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

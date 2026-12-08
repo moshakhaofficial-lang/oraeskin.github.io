@@ -11,7 +11,6 @@ description: "Seven water- and sweat-resistant sunscreens on Amazon India compar
 topPickTitle: "Dot & Key Lime Rush Swim + Sports Sunscreen SPF 50+"
 topPickBrand: "Dot & Key"
 topPickAsin: "B0CTT91H5J"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹470"
 ---
 
@@ -52,7 +51,7 @@ For an office day indoors, a regular sunscreen is fine. See our [best sunscreens
 | **[La Shield Fisico Mineral SPF 50+](/reviews/lashield-fisico-mineral-spf50/)** | Water-resistant (brand claims up to 8 hours) | Mineral-Only, Reactive Skin | ₹600 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G8J6ZD4?tag=oraeskin-21) |
 | **[Fixderma Invisible Sunscreen Stick](/reviews/fixderma-sunscreen-stick/)** | Water-resistant | Reapplying on the Go | ₹359 (15g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in on 27 November 2026 and change often.*
+*Prices were checked on Amazon.in on 27 November 2026 and change often.*
 
 ---
 
@@ -63,7 +62,7 @@ SPF 50+ PA++++ with modern UVA filters and the longest water-resistance claim he
 - **UV filters**: Octinoxate, Uvinul A Plus, Tinosorb M (SPF 50+ PA++++)
 - **Texture & finish**: Lotion — non-greasy
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹470 for 50g (₹9.4/g) · 4.2★ from 660+ Amazon India ratings
+- **Price**: ₹470 for 50g (₹9.4/g)
 - **Skip it if**: you only need light protection for an indoor day.
 
 **Pros:** The longest water and sweat claim, with modern filters. **Cons:** Few ratings so far, and you still need to reapply after towelling.
@@ -79,7 +78,7 @@ A fragrance-free, silicone-based gel that dries to a powdery matte finish and ho
 - **UV filters**: Zinc Oxide, Titanium Dioxide, Uvinul A Plus, Tinosorb S (SPF 50 PA++++)
 - **Texture & finish**: Velvet gel — ultra matte
 - **Fragrance**: Fragrance-free
-- **Price**: ₹580 for 50g (₹11.6/g) · 4.2★ from 12,300+ Amazon India ratings
+- **Price**: ₹580 for 50g (₹11.6/g)
 - **Skip it if**: your skin is dry or flaky, or you dislike primer-like textures.
 
 **Pros:** Stays matte in humidity, with strong UVA filters. **Cons:** Needs a double cleanse to remove at night.
@@ -95,7 +94,7 @@ Five well-regarded UV filters, including Tinosorb S and M, in a fragrance-free, 
 - **UV filters**: Tinosorb S, Tinosorb M, Uvinul A Plus, Uvinul T 150, Octinoxate
 - **Texture & finish**: Light gel — non-sticky
 - **Fragrance**: Fragrance-free
-- **Price**: ₹899 for 50ml (₹18.0/ml) · 4.2★ from 5,000+ Amazon India ratings
+- **Price**: ₹899 for 50ml (₹18.0/ml)
 - **Skip it if**: you want the full ingredient list before buying; the listing prints only the UV filters.
 
 **Pros:** Strong modern filters, fragrance-free. **Cons:** The most expensive here, and no PA rating is shown on the listing.
@@ -111,7 +110,7 @@ A fragrance-free, oil-free lotion with ceramides and a vitamin C derivative. The
 - **Key extras**: 1% Ceramide Complex, 2% Vitamin C (Ascorbyl Glucoside), Hyaluronic Acid (SPF 50+ PA++++)
 - **Texture & finish**: Lotion — natural satin
 - **Fragrance**: Fragrance-free
-- **Price**: ₹409 for 50g (₹8.2/g) · 4.2★ from 1,000+ Amazon India ratings
+- **Price**: ₹409 for 50g (₹8.2/g)
 - **Skip it if**: you want a powdery matte finish.
 
 **Pros:** Gentle on sensitive skin, at the lowest price here for a full-size tube. **Cons:** The listing doesn't say how long the water resistance lasts.
@@ -120,14 +119,14 @@ A fragrance-free, oil-free lotion with ceramides and a vitamin C derivative. The
 
 ---
 
-## 5. Neutrogena Ultra Sheer Sunscreen SPF 50+ — *Most-Rated Water-Resistant Option*
+## 5. Neutrogena Ultra Sheer Sunscreen SPF 50+ — *Most Popular Water-Resistant Option*
 
-A long-running water-resistant sunscreen with a dry-touch finish and more than 24,000 ratings.
+A long-running water-resistant sunscreen with a dry-touch finish.
 
 - **UV filters**: Homosalate, Octisalate, Oxybenzone, Octocrylene, Avobenzone (SPF 50+ PA++++)
 - **Texture & finish**: Light lotion — dry-touch
 - **Fragrance**: Added fragrance
-- **Price**: ₹579 for 80ml (₹7.2/ml) · 4.2★ from 24,400+ Amazon India ratings
+- **Price**: ₹579 for 80ml (₹7.2/ml)
 - **Skip it if**: you're sensitive to fragrance or prefer to avoid oxybenzone.
 
 **Pros:** Trusted, and a generous 80ml tube. **Cons:** Older filters that can sting if sweat carries them into your eyes, and it contains fragrance.
@@ -143,7 +142,7 @@ Zinc oxide is the only UV filter, in a silky, fragrance-free silicone base that 
 - **UV filter**: Zinc Oxide (SPF 50+ PA++++)
 - **Texture & finish**: Silicone gel — matte
 - **Fragrance**: Fragrance-free
-- **Price**: ₹600 for 50g (₹12.0/g) · 3.9★ from 7,500+ Amazon India ratings
+- **Price**: ₹600 for 50g (₹12.0/g)
 - **Skip it if**: you have deep skin and dislike any white cast.
 
 **Pros:** Gentle, short ingredient list. **Cons:** The listing claims water resistance "up to eight hours", far beyond the standard 40- and 80-minute tests, so reapply as you would any sunscreen. It can leave a mild white cast and has the lowest rating here.
@@ -159,7 +158,7 @@ A clear, water-resistant stick to swipe on during a match, ride or day out, incl
 - **UV filters**: Uvinul A Plus, Octocrylene (SPF 50 PA+++)
 - **Texture & finish**: Clear stick — no white cast
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹359 for 15g · 4.2★ from 13,000+ Amazon India ratings
+- **Price**: ₹359 for 15g
 - **Skip it if**: you want it as your only layer; sticks are hard to apply thickly enough.
 
 **Pros:** Quick, mess-free top-ups. **Cons:** The listing names only some ingredients.

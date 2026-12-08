@@ -11,7 +11,6 @@ description: "Embarrassed by white beard flakes on your shirt collar and painful
 topPickTitle: "Minimalist 2% Salicylic Acid Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B096PJMGPL"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹269"
 ---
 
@@ -60,7 +59,6 @@ The skin beneath your beard is anatomically distinct: it contains a high density
 
 ### Minimalist 2% Salicylic Acid Face Wash
 - **Amazon Price**: ~₹299
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Face Wash on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21)
 
 Salicylic acid is lipid-soluble, meaning it penetrates deep into the sebum-rich hair follicles of the beard, dissolving the sticky keratin and oleic acid crusts that cause beardruff flakes.
@@ -77,7 +75,6 @@ Salicylic acid is lipid-soluble, meaning it penetrates deep into the sebum-rich 
 
 ### Minimalist Vitamin B5 10% Moisturizer
 - **Amazon Price**: ~₹349
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 The biggest mistake bearded men make is neglecting moisturizer because creams get stuck in facial hair. This oil-free, gel-based moisturizer contains 10% Panthenol and Zinc PCA, absorbing instantly without any greasy beard residue.
@@ -94,7 +91,6 @@ The biggest mistake bearded men make is neglecting moisturizer because creams ge
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
 - **Amazon Price**: ~₹240
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 A staple pharmacy spot treatment that knocks out razor bumps, pseudofolliculitis, and inflamed pustules under the beard. The 6% Nicotinamide pacifies redness while 2% BHA clears trapped ingrown hair loops.
@@ -128,3 +124,5 @@ Always shave in the direction of hair growth using a sharp, clean blade and plen
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

@@ -11,7 +11,6 @@ description: "Affordable lip balms and lip masks under ₹200 on Amazon India, c
 topPickTitle: "Deconstruct Brightening Lip Balm SPF 50"
 topPickBrand: "Deconstruct"
 topPickAsin: "B0BV34LQRP"
-topPickRating: "4 ★"
 topPickPrice: "~₹193"
 ---
 
@@ -27,7 +26,7 @@ You don't need to spend much on lip care. Every pick below is under ₹200 on Am
 | **[Dot & Key Barrier Repair Hydrating Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/)** | SPF 50 (Uvinul A Plus + Octinoxate) + Shea Butter | Dry Lips, Sun Protection | ₹199 (4.5g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DCBCL72R?tag=oraeskin-21) |
 | **[Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/)** | Vitamin C (Ascorbyl Palmitate) + Vitamin E | Dry Flaking Lips, Dehydration Fissures | ₹207 (15ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08RX6S5D1?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -38,7 +37,7 @@ SPF 50 with vitamin C and resorcinol, unflavoured, for ₹193.
 - **Key actives**: SPF 50, Vitamin C, Resorcinol, Murumuru & Cupuaçu Butter
 - **Texture & finish**: Smooth Stick — natural
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹193 for 4.5g (₹42.9/g) · 4★ from 9,300+ Amazon India ratings
+- **Price**: ₹193 for 4.5g (₹42.9/g)
 - **Skip it if**: you are pregnant (the brand advises discretion) or your lips are cracked and stinging.
 
 **Pros:** SPF 50 with brightening vitamin C and resorcinol. **Cons:** Brightening is gradual — weeks of daily use.
@@ -54,7 +53,7 @@ SPF 50 with shea butter and avocado oil, for ₹199.
 - **Key actives**: SPF 50 (Uvinul A Plus + Octinoxate), Shea Butter, Avocado Oil, Petrolatum
 - **Texture & finish**: Waxy Stick — natural, non-tinted
 - **Fragrance**: Added Fragrance
-- **Price**: ₹199 for 4.5g (₹44.2/g) · 4.3★ from 3,800+ Amazon India ratings
+- **Price**: ₹199 for 4.5g (₹44.2/g)
 - **Skip it if**: you prefer petrolatum-free or flavour-free lip care.
 
 **Pros:** SPF 50 with Uvinul A Plus for UVA. **Cons:** Contains petrolatum and flavouring.
@@ -70,7 +69,7 @@ A shea butter lip mask with vitamins C and E, for ₹194.
 - **Key actives**: Vitamin C (Ascorbyl Palmitate), Vitamin E, Raw Shea Butter, Castor Oil
 - **Texture & finish**: Thick Velvety Butter — glossy moisture blanket
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹207 for 15ml (₹13.8/ml) · 4.1★ from 7,300+ Amazon India ratings
+- **Price**: ₹207 for 15ml (₹13.8/ml)
 - **Skip it if**: you want a daytime matte balm that sits flat under matte liquid lipstick.
 
 **Pros:** A thick overnight layer that leaves lips softer by morning. **Cons:** Rich buttery consistency is too thick for daytime outdoor use.
@@ -89,5 +88,3 @@ A shea butter lip mask with vitamins C and E, for ₹194.
 ### Which is best for sensitive skin?
 [Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[Deconstruct Brightening Lip Balm SPF 50](/reviews/deconstruct-brightening-lip-balm-spf50/) has the most ratings of these picks, with 9,300+ at 4★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

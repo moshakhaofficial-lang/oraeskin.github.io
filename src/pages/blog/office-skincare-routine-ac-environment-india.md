@@ -11,7 +11,6 @@ description: "Spending 8+ hours in air-conditioned cubicles dehydrates skin whil
 topPickTitle: "Dot & Key Rice Water & Ceramide Hydrating Cream"
 topPickBrand: "Dot & Key"
 topPickAsin: "B0BDVG99J5"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹336"
 ---
 
@@ -62,7 +61,7 @@ A simple, fragrance-free water serum with a high 5% caffeine level and green tea
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (₹30.0/ml) · 4.2★ from 19,000+ Amazon India ratings
+- **Price**: ₹900 for 30ml (₹30.0/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.
@@ -86,3 +85,5 @@ Yes! UVA rays penetrate standard office window glass, and close-proximity blue l
 
 ### Why does my face get oily by afternoon in AC?
 AC dries out your skin surface. Dehydrated skin signals sebaceous glands to overproduce sebum as an emergency protective barrier, causing afternoon shine.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

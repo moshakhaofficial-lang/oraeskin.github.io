@@ -11,7 +11,6 @@ description: "Living with diabetes in India and struggling with relentless skin 
 topPickTitle: "CeraVe Moisturizing Cream with Ceramides"
 topPickBrand: "CeraVe"
 topPickAsin: "B07CH8F17Q"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹375"
 ---
 
@@ -61,7 +60,6 @@ Elevated systemic glucose levels cause profound biochemical changes throughout a
 
 ### CeraVe Moisturizing Cream with Ceramides
 - **Amazon Price**: ~₹420
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy CeraVe Moisturizing Cream with Ceramides on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21)
 
 The premier emollient cream for diabetic xerosis. Packed with 3 physiological ceramides and hyaluronic acid, its MVE sustained-release technology ensures continuous barrier hydration throughout the day without greasy residue.
@@ -78,7 +76,6 @@ The premier emollient cream for diabetic xerosis. Packed with 3 physiological ce
 
 ### Bioderma Atoderm Intensive Baume
 - **Amazon Price**: ~₹790
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 Diabetic pruritus (itching) can be relentless and neuropathic. Bioderma incorporates Palmitoylethanolamide (PEA), a biological lipid that suppresses neuro-itch receptors, breaking the destructive scratch-tear-infection cycle.
@@ -95,7 +92,6 @@ Diabetic pruritus (itching) can be relentless and neuropathic. Bioderma incorpor
 
 ### Cetaphil Gentle Skin Hydrating Cleanser
 - **Amazon Price**: ~₹335
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Cetaphil Gentle Skin Hydrating Cleanser on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21)
 
 Diabetic skin is thin and easily traumatized by friction. This soap-free, non-foaming cleanser purges debris while keeping the skin's acidic pH intact and reinforcing hydration with panthenol and glycerin.
@@ -129,3 +125,5 @@ Bathing softens the stratum corneum and temporarily hydrates it. However, within
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

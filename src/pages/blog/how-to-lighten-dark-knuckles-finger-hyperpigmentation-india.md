@@ -11,7 +11,6 @@ description: "Struggling with noticeably darker knuckles, elbows, and finger joi
 topPickTitle: "Minimalist 8% Glycolic Acid Exfoliating Liquid"
 topPickBrand: "Minimalist"
 topPickAsin: "B0BNBXWVY3"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹449"
 ---
 
@@ -60,7 +59,6 @@ Hyperpigmentation on knuckles and finger joints is biologically distinct from fa
 
 ### Minimalist 8% Glycolic Acid Exfoliating Liquid
 - **Amazon Price**: ~₹499
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist 8% Glycolic Acid Exfoliating Liquid on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21)
 
 The undisputed gold-standard chemical exfoliant for rough, darkened body joints. Its 8% free-acid concentration breaks apart dense, calloused keratin sheets on knuckles and elbows without physical tearing.
@@ -77,7 +75,6 @@ The undisputed gold-standard chemical exfoliant for rough, darkened body joints.
 
 ### Bioderma Atoderm Intensive Baume
 - **Amazon Price**: ~₹790
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 Friction on dry skin is the primary driver of knuckle darkening. Bioderma restores biomimetic lipids and uses PEA to eliminate micro-inflammation, preventing melanocytes from firing defensive melanin.
@@ -94,7 +91,6 @@ Friction on dry skin is the primary driver of knuckle darkening. Bioderma restor
 
 ### Minimalist 10% Niacinamide Face Serum
 - **Amazon Price**: ~₹599
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist 10% Niacinamide Face Serum on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21)
 
 A high-purity Vitamin B3 serum that suppresses melanosome transport. When layered under a barrier balm on freshly exfoliated knuckles, it prevents new dark pigment from reaching surface skin cells.
@@ -128,3 +124,5 @@ Because the skin on hand joints has a thicker stratum corneum, visible improveme
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

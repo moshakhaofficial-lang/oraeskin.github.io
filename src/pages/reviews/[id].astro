@@ -162,7 +162,7 @@ const formulaFaqs = [
     },
     {
         q: `How does the OraeSkin Score differ from Amazon customer reviews?`,
-        a: `Amazon ratings (${product.rating}/5 from ${product.reviewCount} users) measure general customer satisfaction and delivery experience. The OraeSkin Score (${product.oraeSkinScore}/10) is our proprietary editorial evaluation weighing active ingredients (25%), skin suitability (20%), scientific evidence (20%), user sentiment (15%), value (10%), and availability (10%).`
+        a: `Amazon's star rating (shown in the rating box above, checked ${product.lastPriceChecked}) measures general customer satisfaction and delivery experience. The OraeSkin Score (${product.oraeSkinScore}/10) is our proprietary editorial evaluation weighing active ingredients (25%), skin suitability (20%), scientific evidence (20%), user sentiment (15%), value (10%), and availability (10%).`
     }
 ];
 
@@ -184,7 +184,7 @@ const toolFaqs = [
     },
     {
         q: `How does the OraeSkin Score work for tools?`,
-        a: `Amazon ratings (${product.rating}/5 from ${product.reviewCount} users) measure general customer satisfaction. The OraeSkin Score (${product.oraeSkinScore}/10) is our editorial evaluation weighing ${isHairTool ? 'design and heat control (25%), hair safety (20%)' : 'design and materials (25%), skin safety (20%)'}, evidence for the claimed benefit (20%), user sentiment (15%), value (10%), and ${isHairTool ? 'availability and warranty' : 'availability and build quality'} (10%).`
+        a: `Amazon's star rating (shown in the rating box above, checked ${product.lastPriceChecked}) measures general customer satisfaction. The OraeSkin Score (${product.oraeSkinScore}/10) is our editorial evaluation weighing ${isHairTool ? 'design and heat control (25%), hair safety (20%)' : 'design and materials (25%), skin safety (20%)'}, evidence for the claimed benefit (20%), user sentiment (15%), value (10%), and ${isHairTool ? 'availability and warranty' : 'availability and build quality'} (10%).`
     }
 ];
 
@@ -209,7 +209,7 @@ const seoTitle = product.seoTitle
     : reviewBase.length <= 56 ? `${reviewBase} (2026)` : reviewBase);
 const actives = product.keyActives.slice(0, 2).join(' + ');
 const verdictLead = product.verdict.length <= 110 ? product.verdict : (actives ? `${actives}.` : '');
-const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${product.priceEst} for ${product.size} on Amazon India (${product.amazonRating}★, ${product.amazonReviews} ratings).`.replace(/\s+/g, ' ');
+const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${product.priceEst} for ${product.size} on Amazon India (checked ${product.lastPriceChecked}).`.replace(/\s+/g, ' ');
 ---
 
 <Layout 
@@ -311,7 +311,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
                                 <span class="score-denom">/5</span>
                             </div>
                             <span class="score-rating-stars"><span class="star-meter" style={`--rating: ${product.rating}`} aria-hidden="true"></span></span>
-                            <span class="score-desc">{product.reviewCount} verified consumer reviews</span>
+                            <span class="score-desc">{product.reviewCount} ratings · checked {product.lastPriceChecked}</span>
                         </div>
                     </div>
 

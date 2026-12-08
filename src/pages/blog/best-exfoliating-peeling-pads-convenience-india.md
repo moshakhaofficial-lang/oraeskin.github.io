@@ -11,7 +11,6 @@ description: "Are exfoliating pads worth it compared with a toner and cotton pad
 topPickTitle: "Anua Heartleaf 77 Clear Pad"
 topPickBrand: "Anua"
 topPickAsin: "B08JLMRTZS"
-topPickRating: "4.4 ★"
 topPickPrice: "~₹2,000"
 ---
 
@@ -31,18 +30,18 @@ Exfoliating pads are cotton pads pre-soaked in an acid toner. They're convenient
 | **[mCaffeine 2% Salicylic Acid Acne Pads](/reviews/mcaffeine-salicylic-acne-pads/)** | Salicylic Acid (2%) + Zinc PCA | Acne, Blackheads | ₹335 (40 pads) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CS3KJZXF?tag=oraeskin-21) |
 | **[The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/)** | Glycolic Acid (7%) + Tasmanian Pepperberry | Dullness, Texture | ₹810 (100ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DMTDN158?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
 ## 1. Anua Heartleaf 77 Clear Pad — *Best Gentle Pads*
 
-PHA pads with soothing heartleaf extract, rated 4.4★, at about ₹23 a pad.
+PHA pads with soothing heartleaf extract, at about ₹23 a pad.
 
 - **Key actives**: Heartleaf (Houttuynia Cordata) Extract (77%), PHA (Gluconolactone)
 - **Texture & finish**: Embossed Cotton Pads — fresh
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹2,000 for 70 pads · 4.4★ from 4,000+ Amazon India ratings
+- **Price**: ₹2,000 for 70 pads
 - **Skip it if**: you need a strong exfoliant for heavy blackheads.
 
 **Pros:** Gentle enough for daily use. **Cons:** ₹1,600 for 70 pads, about ₹23 a pad.
@@ -58,10 +57,10 @@ PHA pads with soothing heartleaf extract, rated 4.4★, at about ₹23 a pad.
 - **Key actives**: Salicylic Acid (2%), Zinc PCA, Matcha (Green Tea)
 - **Texture & finish**: Soaked Cotton Pads — fresh
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹335 for 40 pads · 4★ from 190+ Amazon India ratings
+- **Price**: ₹335 for 40 pads
 - **Skip it if**: your skin is dry or sensitive.
 
-**Pros:** 2% salicylic acid. **Cons:** Only 180+ ratings.
+**Pros:** 2% salicylic acid. **Cons:** A newer product with fewer buyer reviews so far.
 
 📖 **[Read our full mCaffeine 2% Salicylic Acid Acne Pads review](/reviews/mcaffeine-salicylic-acne-pads/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0CS3KJZXF?tag=oraeskin-21)**
 
@@ -74,7 +73,7 @@ A 7% glycolic toner to use on your own cotton pads for much less per use.
 - **Key actives**: Glycolic Acid (7%), Tasmanian Pepperberry, Aloe Vera
 - **Texture & finish**: Watery Toner — slight tingle
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹810 for 100ml (₹8.1/ml) · 4.4★ from 17,000+ Amazon India ratings
+- **Price**: ₹810 for 100ml (₹8.1/ml)
 - **Skip it if**: you have sensitive skin, eczema, or freshly shaved or waxed skin.
 
 **Pros:** 7% glycolic acid. **Cons:** Stings on broken or freshly shaved skin.
@@ -93,5 +92,3 @@ A 7% glycolic toner to use on your own cotton pads for much less per use.
 ### Which is best for sensitive skin?
 [Anua Heartleaf 77 Clear Pad](/reviews/anua-heartleaf-77-clear-pad/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/) has the most ratings of these picks, with 17,000+ at 4.4★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

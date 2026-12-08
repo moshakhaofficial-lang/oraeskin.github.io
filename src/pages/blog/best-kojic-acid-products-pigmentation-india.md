@@ -10,7 +10,6 @@ description: "Kojic acid creams, serums, roll-ons and soaps on Amazon India comp
 topPickTitle: "DERMATOUCH Kojic Acid 2% Brightening Cream"
 topPickBrand: "DERMATOUCH"
 topPickAsin: "B0FD3WNYRZ"
-topPickRating: "4.0 ★"
 topPickPrice: "~₹99"
 ---
 
@@ -37,7 +36,7 @@ Kojic acid is one of the most searched pigmentation ingredients in India right n
 | **[Kozicare Skin Brightening Soap](/reviews/kozicare-kojic-soap/)** | Wash-off soap, kojic acid 0.5% | Budget Body Soap | ₹174 (3 x 75g) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00JZF78DS?tag=oraeskin-21) |
 | **[Seoulskin Kojic & Rice Water Soap](/reviews/seoulskin-kojic-rice-soap/)** | Wash-off soap, kojic dipalmitate | Rough Body Skin | ₹225 (3 x 100g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G7ZK6GJ8?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often.*
+*Prices were checked on Amazon.in in December 2026 and change often.*
 
 ---
 
@@ -48,10 +47,10 @@ A leave-on cream with a kojic acid ester, niacinamide and alpha arbutin. At ₹9
 - **Key actives**: Kojic Acid Dipalmitate (2%), Niacinamide, Alpha Arbutin, Tyrostat
 - **Texture & finish**: Light cream — non-greasy
 - **Fragrance**: Added fragrance (citrus)
-- **Price**: ₹99 for 15g (₹6.6/g) · 4.0★ from 2,200+ Amazon India ratings
+- **Price**: ₹99 for 15g (₹6.6/g)
 - **Skip it if**: you have very oily, acne-prone skin (it contains almond oil) or avoid fragranced face products.
 
-**Pros:** Stays on the skin, and combines three pigment-targeting ingredients. **Cons:** Uses the dipalmitate ester rather than pure kojic acid, and has only about 2,200 ratings so far.
+**Pros:** Stays on the skin, and combines three pigment-targeting ingredients. **Cons:** Uses the dipalmitate ester rather than pure kojic acid.
 
 📖 **[Read our full DERMATOUCH Kojic Acid 2% Brightening Cream review](/reviews/dermatouch-kojic-acid-cream/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0FD3WNYRZ?tag=oraeskin-21)**
 
@@ -63,7 +62,7 @@ This serum lists pure kojic acid at 1% alongside 10% vitamin C and 4% niacinamid
 
 - **Key actives**: Vitamin C (10%), Niacinamide (4%), Kojic Acid (1%), Ferulic Acid (0.5%)
 - **Texture & finish**: Light serum
-- **Price**: ₹570 for 30ml (₹19.0/ml) · 4.4★ from 1,700+ Amazon India ratings
+- **Price**: ₹570 for 30ml (₹19.0/ml)
 - **Skip it if**: you only want to spot-treat a few marks, as a ₹99 cream is enough for that.
 
 **Pros:** Pure kojic acid at a stated strength, with well-studied partners. **Cons:** The most expensive option here.
@@ -79,7 +78,7 @@ Lactic, mandelic and salicylic acids exfoliate and lower underarm pH, which limi
 - **Key actives**: Lactic Acid (4%), Mandelic Acid (1%), Salicylic Acid (1%), Kojic Acid
 - **Texture & finish**: Liquid roll-on — dries clear
 - **Fragrance**: Added fragrance (Flora)
-- **Price**: ₹399 for 50ml (₹8.0/ml) · 4.3★ from 18,000+ Amazon India ratings
+- **Price**: ₹399 for 50ml (₹8.0/ml)
 - **Skip it if**: you have just shaved or waxed. Wait a day, as the acids will sting.
 
 **Pros:** Treats odour and darkening in one step, with no alcohol or aluminium. **Cons:** It is a deodorant, not an antiperspirant, so it will not reduce sweating. The full ingredient list is not on the listing.
@@ -88,14 +87,14 @@ Lactic, mandelic and salicylic acids exfoliate and lower underarm pH, which limi
 
 ---
 
-## 4. Kozicare Skin Brightening Soap — *Most-Rated Kojic Soap*
+## 4. Kozicare Skin Brightening Soap — *Most Popular Kojic Soap*
 
 Kozicare is the most-reviewed kojic soap on Amazon India and states the percentage of each active. Those percentages are low, and the soap is rinsed off quickly.
 
 - **Key actives**: Kojic Acid (0.5%), Arbutin (0.5%), Vitamin C (0.5%), Glutathione (0.3%)
 - **Texture & finish**: Soap bar
 - **Fragrance**: Added fragrance
-- **Price**: ₹174 for 3 x 75g (about ₹58 a bar) · 3.8★ from 19,000+ Amazon India ratings
+- **Price**: ₹174 for 3 x 75g (about ₹58 a bar)
 - **Skip it if**: you expect it to fade dark spots, or your skin is dry or sensitive.
 
 **Pros:** Cheap, and honest about strengths. **Cons:** Low strength plus short contact time means any effect on pigment is likely to be small. It has the lowest rating in this guide.
@@ -111,7 +110,7 @@ This soap prints its complete ingredient list, which includes salicylic acid, ni
 - **Key actives**: Kojic Acid Dipalmitate, Fermented Rice Water, Salicylic Acid, Niacinamide, Glutathione
 - **Texture & finish**: Soap bar with scrub particles
 - **Fragrance**: Added fragrance (musk)
-- **Price**: ₹225 for 3 x 100g (about ₹75 a bar) · 3.9★ from 2,200+ Amazon India ratings
+- **Price**: ₹225 for 3 x 100g (about ₹75 a bar)
 - **Skip it if**: you want to use it on your face. Walnut scrub particles and soap are too harsh there.
 
 **Pros:** Full ingredient transparency; the scrub helps with rough elbows and knees. **Cons:** Wash-off contact time limits the actives, and it has few ratings.

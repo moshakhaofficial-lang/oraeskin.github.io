@@ -11,7 +11,6 @@ description: "Why PHAs like gluconolactone are the gentlest chemical exfoliants,
 topPickTitle: "Minimalist PHA 3% Alcohol-Free Face Toner"
 topPickBrand: "Minimalist"
 topPickAsin: "B08S581RXJ"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹358"
 ---
 
@@ -31,7 +30,7 @@ Even with a gentle acid, stop if your skin burns or stays red. A compromised bar
 | **[Anua Heartleaf 77 Clear Pad](/reviews/anua-heartleaf-77-clear-pad/)** | Heartleaf (Houttuynia Cordata) Extract (77%) + PHA (Gluconolactone) | Texture, Dullness | ₹2,000 (70 pads) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08JLMRTZS?tag=oraeskin-21) |
 | **[Hyphen 7% Ceramides-NMF Milky Toner Essence](/reviews/hyphen-ceramide-milky-toner/)** | Ceramides (5 types) + NMF (Urea, Sodium PCA, Sodium Lactate) | Dehydration, Barrier Repair | ₹446 (100ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DMPDCBLH?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -42,7 +41,7 @@ Even with a gentle acid, stop if your skin burns or stays red. A compromised bar
 - **Key actives**: 3% Gluconolactone (PHA), Multi-Biotics (Pre & Probiotics), Polyglutamic Acid
 - **Texture & finish**: Hydrating Essence Water — plump dewy smoothness
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹358 for 150ml (₹2.4/ml) · 4.2★ from 9,600+ Amazon India ratings
+- **Price**: ₹358 for 150ml (₹2.4/ml)
 - **Skip it if**: you require aggressive pore-clearing for deep cystic acne nodules.
 
 **Pros:** PHAs are among the gentlest acids, so stinging is less likely than with glycolic acid. **Cons:** Exfoliates more gradually compared to strong 8% Glycolic acid.
@@ -58,7 +57,7 @@ Gentle PHA pads with soothing heartleaf extract. Expensive per pad.
 - **Key actives**: Heartleaf (Houttuynia Cordata) Extract (77%), PHA (Gluconolactone)
 - **Texture & finish**: Embossed Cotton Pads — fresh
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹2,000 for 70 pads · 4.4★ from 4,000+ Amazon India ratings
+- **Price**: ₹2,000 for 70 pads
 - **Skip it if**: you need a strong exfoliant for heavy blackheads.
 
 **Pros:** Gentle enough for daily use. **Cons:** ₹1,600 for 70 pads, about ₹23 a pad.
@@ -74,7 +73,7 @@ A ceramide milky toner for the nights you are not exfoliating.
 - **Key actives**: Ceramides (5 types), NMF (Urea, Sodium PCA, Sodium Lactate), Rice Water, Oat Extract
 - **Texture & finish**: Milky Essence — soft, dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹446 for 100ml (₹4.5/ml) · 4.4★ from 670+ Amazon India ratings
+- **Price**: ₹446 for 100ml (₹4.5/ml)
 - **Skip it if**: you have very oily skin that dislikes any emollient feel.
 
 **Pros:** Five ceramides plus NMFs. **Cons:** Only 100ml.
@@ -97,5 +96,3 @@ A ceramide milky toner for the nights you are not exfoliating.
 ### Which suits oily or acne-prone skin?
 [Anua Heartleaf 77 Clear Pad](/reviews/anua-heartleaf-77-clear-pad/) is the pick here that suits oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
 
-### Which is the most popular on Amazon India?
-[Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) has the most ratings of these picks, with 9,600+ at 4.2★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

@@ -11,7 +11,6 @@ description: "No more tight, stretched skin after washing. Creamy hydrating clea
 topPickTitle: "Cetaphil Gentle Skin Hydrating Cleanser"
 topPickBrand: "Cetaphil"
 topPickAsin: "B01CCGW4OE"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹354"
 ---
 
@@ -26,7 +25,7 @@ Dry skin needs a cleanser that cleans without stripping the lipids it's already 
 | **[Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/)** | Niacinamide (Vitamin B3) + Panthenol (Pro-Vitamin B5) | Dryness, Burning / Stinging | ₹354 (118ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
 | **[Simple Kind to Skin Refreshing Facial Wash](/reviews/simple-refreshing-wash/)** | Pro-Vitamin B5 + Vitamin E | Daily Cleansing, Redness | ₹481 (250ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -37,7 +36,7 @@ A soap-free, sulphate-free hydrating cleanser with niacinamide and vitamin B5.
 - **Key actives**: Niacinamide (Vitamin B3), Panthenol (Pro-Vitamin B5), Glycerin
 - **Texture & finish**: Non-Foaming Cream Lotion — ultra soft & calmed
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹354 for 118ml (₹3.0/ml) · 4.3★ from 72,000+ Amazon India ratings
+- **Price**: ₹354 for 118ml (₹3.0/ml)
 - **Skip it if**: you want a squeaky clean foaming feeling to remove heavy grease.
 
 **Pros:** Sulphate-free, low-foaming and non-stripping. **Cons:** Cannot remove heavy waterproof silicone sunscreens on its own.
@@ -53,7 +52,7 @@ A mild, soap-free gel with glycerin and vitamin E, in a large 250ml bottle.
 - **Key actives**: Pro-Vitamin B5, Vitamin E, Triple Purified Water
 - **Texture & finish**: Crystal Clear Gel — pure clean refreshment
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹481 for 250ml (₹1.9/ml) · 4.3★ from 39,000+ Amazon India ratings
+- **Price**: ₹481 for 250ml (₹1.9/ml)
 - **Skip it if**: you need strong active chemical exfoliation for deep stubborn cysts.
 
 **Pros:** Soap-free, gentle cleansing base. **Cons:** Does not contain active exfoliating acids for targeted acne treatment.
@@ -69,5 +68,3 @@ A mild, soap-free gel with glycerin and vitamin E, in a large 250ml bottle.
 ### Are any of these fragrance-free?
 [Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/) and [Simple Kind to Skin Refreshing Facial Wash](/reviews/simple-refreshing-wash/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
-### Which is the most popular on Amazon India?
-[Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/) has the most ratings of these picks, with 72,000+ at 4.3★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.

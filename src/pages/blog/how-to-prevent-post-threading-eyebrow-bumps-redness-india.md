@@ -11,7 +11,6 @@ description: "Get tiny red pimples, intense burning, or flaky peeling skin aroun
 topPickTitle: "Bioderma Atoderm Intensive Baume"
 topPickBrand: "Bioderma"
 topPickAsin: "B07SGC46XW"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹535"
 ---
 
@@ -60,7 +59,6 @@ The skin along the superciliary arch (eyebrow ridge) is thin, highly vascularize
 
 ### Bioderma Atoderm Intensive Baume
 - **Amazon Price**: ~₹790
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 The ultimate anti-inflammatory rescue balm for post-threading burns. It contains Palmitoylethanolamide (PEA), which calms neuro-sensory burning and redness within minutes, alongside soothing lipids that protect open hair follicles.
@@ -77,7 +75,6 @@ The ultimate anti-inflammatory rescue balm for post-threading burns. It contains
 
 ### Simple Kind to Skin Refreshing Facial Wash
 - **Amazon Price**: ~₹249
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Simple Kind to Skin Refreshing Facial Wash on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21)
 
 A 100% soap-free cleanser that purges excess sebum from brow hair follicles before threading. Formulated with Pro-Vitamin B5, it preps the skin without leaving it dry or sensitized.
@@ -94,7 +91,6 @@ A 100% soap-free cleanser that purges excess sebum from brow hair follicles befo
 
 ### Minimalist Vitamin B5 10% Moisturizer
 - **Amazon Price**: ~₹349
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 If you are prone to oily skin or clogged pores around the T-zone, this oil-free gel provides 10% Panthenol to accelerate micro-wound healing along the brow bone without triggering acne.
@@ -128,3 +124,5 @@ Fresh raw aloe vera contains aloin and latex compounds just beneath the rind, wh
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in November 2026 and change often. Check the current price before you buy.*

@@ -11,7 +11,6 @@ description: "Working demanding hours in corporate India and breaking out in dee
 topPickTitle: "Minimalist 10% Niacinamide Face Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08F9MF314"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹479"
 ---
 
@@ -59,7 +58,6 @@ The skin and the nervous system share an embryonic origin (both develop from the
 
 ### Minimalist 10% Niacinamide Face Serum
 - **Amazon Price**: ~₹599
-- **Customer Rating**: 4.8 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist 10% Niacinamide Face Serum on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21)
 
 The ultimate multi-tasking daily serum for adult stress acne. Formulated with high-purity Vitamin B3, Zinc PCA, and biotechnology marine extracts, it directly targets cortisol-stimulated sebum while calming inflammatory redness.
@@ -76,7 +74,6 @@ The ultimate multi-tasking daily serum for adult stress acne. Formulated with hi
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
 - **Amazon Price**: ~₹240
-- **Customer Rating**: 4.6 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 Adult stress bumps are typically deep, sore, and non-draining. Sebogel penetrates into the deep pore lining with 2% BHA while 6% nicotinamide brings down painful throbbing inflammation overnight.
@@ -93,7 +90,6 @@ Adult stress bumps are typically deep, sore, and non-draining. Sebogel penetrate
 
 ### Minimalist Vitamin B5 10% Moisturizer
 - **Amazon Price**: ~₹349
-- **Customer Rating**: 4.7 ★ (Amazon India)
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 Cortisol severely impairs skin barrier recovery. This oil-free moisturizer delivers a high 10% concentration of Panthenol to stimulate fibroblast repair and re-hydrate stressed skin without clogging pores.
@@ -127,3 +123,5 @@ Yes. Sleep deprivation elevates nocturnal cortisol and suppresses growth hormone
 ---
 
 *Disclaimer: This editorial guide is for informational purposes and does not substitute for personalized medical diagnosis from a registered dermatologist. When purchasing through our verified links, OraeSkin may earn an affiliate commission at no extra cost to you.*
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

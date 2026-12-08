@@ -11,7 +11,6 @@ description: "Avoid last-minute salon chemical burns and breakout panics. Follow
 topPickTitle: "Plum 15% Vitamin C Face Serum with Mandarin"
 topPickBrand: "Plum"
 topPickAsin: "B095PRGHDX"
-topPickRating: "4 ★"
 topPickPrice: "~₹449"
 ---
 
@@ -82,3 +81,5 @@ A gentle hydrating facial should be done 7 to 10 days before the wedding, never 
 
 ### How can I avoid breakouts from wedding stress?
 Keep a bottle of gentle salicylic spot treatment handy, sleep 7+ hours, and avoid introducing untested high-strength active serums in the final month.
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

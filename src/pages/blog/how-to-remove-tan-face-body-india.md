@@ -10,7 +10,6 @@ description: "A realistic plan to fade a sun tan on your face, hands, arms and f
 topPickTitle: "Deconstruct Gel Sunscreen SPF 50 PA++++"
 topPickBrand: "Deconstruct"
 topPickAsin: "B0B45RB1RV"
-topPickRating: "4.2 ★"
 topPickPrice: "~₹367"
 ---
 
@@ -52,7 +51,7 @@ Leave-on products stay on your skin for hours, so they do far more than a wash o
 
 | Pick | Why | Price | Amazon Link |
 | :--- | :--- | :--- | :--- |
-| **[Minimalist 2% Alpha Arbutin Serum](/reviews/minimalist-alpha-arbutin/)** | Face: gentle and well tolerated, with 19,000+ ratings | ₹494 (30ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GGDRRQ8?tag=oraeskin-21) |
+| **[Minimalist 2% Alpha Arbutin Serum](/reviews/minimalist-alpha-arbutin/)** | Face: gentle and well tolerated | ₹494 (30ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GGDRRQ8?tag=oraeskin-21) |
 | **[The Derma Co Tran-Zelaic Serum](/reviews/dermaco-tran-zelaic/)** | Face: 10% azelaic + 3% tranexamic acid for stubborn patches | ₹454 (30ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D45NXZDZ?tag=oraeskin-21) |
 | **[Foxtale 10% Vitamin C-Glutathione Serum](/reviews/foxtale-vitc-glutathione-serum/)** | Face: stable vitamin C on a budget | ₹216 (10ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G5384VCG?tag=oraeskin-21) |
 | **[DERMATOUCH Kojic Acid 2% Cream](/reviews/dermatouch-kojic-acid-cream/)** | Face, hands, knuckles: kojic acid, niacinamide, arbutin | ₹118 (15g) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FD3WNYRZ?tag=oraeskin-21) |
@@ -125,3 +124,5 @@ Curd (lactic acid) is mild and mostly harmless. Lemon juice is acidic and can ir
 
 ### Are de-tan packs worth it?
 As an occasional boost, yes; as the main treatment, no. They brighten the surface for a few days. Read our [de-tan face pack comparison](/blog/best-de-tan-face-packs-india/).
+
+*Prices were checked on Amazon.in in December 2026 and change often. Check the current price before you buy.*

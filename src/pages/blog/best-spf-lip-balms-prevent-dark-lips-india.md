@@ -11,7 +11,6 @@ description: "SPF lip balms on Amazon India that protect lips from sun darkening
 topPickTitle: "WishCare Lip Balm SPF 50 (Untinted)"
 topPickBrand: "WishCare"
 topPickAsin: "B0CND4C95T"
-topPickRating: "4.3 ★"
 topPickPrice: "~₹239"
 ---
 
@@ -29,7 +28,7 @@ Lips tan and darken in the sun just like skin, but most people never protect the
 | **[Dot & Key Barrier Repair Hydrating Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/)** | SPF 50 (Uvinul A Plus + Octinoxate) + Shea Butter | Dry Lips, Sun Protection | ₹199 (4.5g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DCBCL72R?tag=oraeskin-21) |
 | **[Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/)** | Avobenzone & Uvinul Filters + Ceramide Complex | Lip Pigmentation, Sun Damage | ₹268 (8g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21) |
 
-*Prices and ratings were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
+*Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
 ---
 
@@ -40,7 +39,7 @@ SPF 50 PA++++ with kojic acid and niacinamide in an untinted stick.
 - **Key actives**: SPF 50 PA++++, Kojic Acid, Niacinamide
 - **Texture & finish**: Smooth Stick — natural, untinted
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹239 for 5g (₹47.8/g) · 4.3★ from 6,100+ Amazon India ratings
+- **Price**: ₹239 for 5g (₹47.8/g)
 - **Skip it if**: you want a rich overnight treatment rather than a daytime balm.
 
 **Pros:** SPF 50 PA++++ in a lip balm. **Cons:** Despite the 'ceramide' product name, the listed ingredients mention only kojic acid and niacinamide.
@@ -56,7 +55,7 @@ SPF 50 with vitamin C and resorcinol for active brightening. It's unflavoured.
 - **Key actives**: SPF 50, Vitamin C, Resorcinol, Murumuru & Cupuaçu Butter
 - **Texture & finish**: Smooth Stick — natural
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹193 for 4.5g (₹42.9/g) · 4★ from 9,300+ Amazon India ratings
+- **Price**: ₹193 for 4.5g (₹42.9/g)
 - **Skip it if**: you are pregnant (the brand advises discretion) or your lips are cracked and stinging.
 
 **Pros:** SPF 50 with brightening vitamin C and resorcinol. **Cons:** Brightening is gradual — weeks of daily use.
@@ -72,7 +71,7 @@ The same SPF 50 formula with a natural pink tint for everyday wear.
 - **Key actives**: SPF 50 PA++++, Kojic Acid, Niacinamide
 - **Texture & finish**: Smooth Stick — natural pink tint
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹239 for 5g (₹47.8/g) · 4.3★ from 16,000+ Amazon India ratings
+- **Price**: ₹239 for 5g (₹47.8/g)
 - **Skip it if**: your lips react to flavoured balms.
 
 **Pros:** Natural pink tint with SPF 50 PA++++. **Cons:** Watermelon flavouring.
@@ -88,7 +87,7 @@ SPF 50 with Uvinul A Plus in a moisturising shea and avocado base, under ₹200.
 - **Key actives**: SPF 50 (Uvinul A Plus + Octinoxate), Shea Butter, Avocado Oil, Petrolatum
 - **Texture & finish**: Waxy Stick — natural, non-tinted
 - **Fragrance**: Added Fragrance
-- **Price**: ₹199 for 4.5g (₹44.2/g) · 4.3★ from 3,800+ Amazon India ratings
+- **Price**: ₹199 for 4.5g (₹44.2/g)
 - **Skip it if**: you prefer petrolatum-free or flavour-free lip care.
 
 **Pros:** SPF 50 with Uvinul A Plus for UVA. **Cons:** Contains petrolatum and flavouring.
@@ -104,7 +103,7 @@ SPF 30 with ceramides and hyaluronic acid, for everyday indoor use.
 - **Key actives**: Avobenzone & Uvinul Filters, Ceramide Complex, Hyaluronic Acid
 - **Texture & finish**: Non-Sticky Butter Balm — natural sheen
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹268 for 8g (₹33.5/g) · 4.2★ from 3,500+ Amazon India ratings
+- **Price**: ₹268 for 8g (₹33.5/g)
 - **Skip it if**: you strictly prefer sweet flavored or strongly tinted colored lip glosses.
 
 **Pros:** Certified SPF 30 broad spectrum UV protection specifically for lips. **Cons:** Requires reapplication every 2 hours if drinking hot beverages.
@@ -127,5 +126,3 @@ SPF 30 with ceramides and hyaluronic acid, for everyday indoor use.
 ### Which is best for sensitive skin?
 [Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
-### Which is the most popular on Amazon India?
-[WishCare Tinted Lip Balm SPF 50](/reviews/wishcare-tinted-lip-balm-spf50/) has the most ratings of these picks, with 16,000+ at 4.3★. Ratings show popularity, not whether a product suits your skin, so check the "Skip it if" note for each pick above.
