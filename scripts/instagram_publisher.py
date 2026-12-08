@@ -5,6 +5,7 @@ OraeSkin Multi-Channel Social Automation Engine (Buffer API)
 Automatically queues products and clinical guides to:
   📸 Instagram (@oraeskincosmetics)
   🐦 Twitter / X (@OraeSkin)
+  📘 Facebook (OraeSkin page)
   📌 Pinterest (@OraeSkinCosmetics)
 
 * With full deduplication: never repeats a product or blog post
@@ -350,6 +351,11 @@ def post_to_buffer(token, channel, post_data, mode='addToQueue'):
         if len(tweet_text) > 275:
             tweet_text = tweet_text[:270] + "..."
         post_input['text'] = tweet_text
+    elif service == 'facebook':
+        # Buffer requires metadata.facebook.type. Facebook links are clickable,
+        # so swap Instagram's "link in bio" line for the full URL.
+        post_input['text'] = re.sub(r'👉 Check the link in bio or visit: \S+', f'👉 {link}', caption)
+        post_input['metadata'] = {'facebook': {'type': 'post'}}
     elif service == 'pinterest':
         boards = get_pinterest_boards(token, channel['id'])
         if not boards:
