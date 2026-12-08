@@ -2,7 +2,7 @@
 """
 OraeSkin Multi-Channel Social Automation Engine (Buffer API)
 ------------------------------------------------------------
-Automatically queues products and clinical guides to:
+Automatically queues products and skincare guides to:
   📸 Instagram (@oraeskincosmetics)
   🐦 Twitter / X (@OraeSkin)
   📘 Facebook (OraeSkin page)
@@ -186,7 +186,7 @@ def generate_product_post(p):
     caption = f"""✨ PRODUCT SPOTLIGHT: {p['name']}
 🏆 Badge: {p['badge']}
 
-Dermat-approved & tested for Indian skin & humid climate conditions 🇮🇳
+Ingredient-checked for Indian skin & humid weather 🇮🇳
 
 🔍 Why we rate it on OraeSkin:
 • {p['summary']}
@@ -194,7 +194,7 @@ Dermat-approved & tested for Indian skin & humid climate conditions 🇮🇳
 💡 Verdict:
 {p['verdict']}
 
-🔗 Detailed clinical breakdown & verified Amazon India link:
+🔗 Full ingredient breakdown & Amazon India link:
 👉 Check the link in bio or visit: oraeskin.in/reviews/{p['id']}/
 
 ---
@@ -218,7 +218,7 @@ def generate_blog_post(b):
 
 {b['description']}
 
-✨ Tested & verified for Indian climate conditions 🇮🇳
+✨ Ingredient-checked for Indian skin & weather 🇮🇳
 
 🔗 Read the full guide on OraeSkin:
 👉 Check the link in bio or visit: oraeskin.in/blog/{b['slug']}/
@@ -347,7 +347,7 @@ def post_to_buffer(token, channel, post_data, mode='addToQueue'):
         }
     elif service == 'twitter':
         # 280-char limit for Twitter/X
-        tweet_text = f"✨ {title}\n\nClinical test & Amazon India guide: {link}\n\n#IndianSkincare #SkincareIndia"
+        tweet_text = f"✨ {title}\n\nIngredient review & Amazon India guide: {link}\n\n#IndianSkincare #SkincareIndia"
         if len(tweet_text) > 275:
             tweet_text = tweet_text[:270] + "..."
         post_input['text'] = tweet_text
