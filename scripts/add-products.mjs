@@ -5,6 +5,7 @@
 import fs from 'fs';
 import path from 'path';
 import { pathToFileURL } from 'url';
+import { execFileSync } from 'child_process';
 
 const FILE = 'src/data/products.ts';
 const SITE = 'src/config/site.ts';
@@ -41,10 +42,13 @@ const fresh = items.filter(i => !existing.has(i.id)).map(make);
 for (const p of fresh) {
     for (const a of p.alternatives)
         if (!existing.has(a.productId) && !items.some(i => i.id === a.productId)) throw new Error(`${p.id}: unknown alternative ${a.productId}`);
-    if (!fs.existsSync('public' + p.image)) throw new Error('missing image public' + p.image);
 }
 const block = fresh.map(p => JSON.stringify(p, null, 4).split('\n').map(l => '    ' + l).join('\n')).join(',\n');
-if (fresh.length) fs.writeFileSync(FILE, src.replace(marker, ',\n' + block + marker));
+if (fresh.length) {
+    fs.writeFileSync(FILE, src.replace(marker, ',\n' + block + marker));
+    // Product images are OraeSkin cards, never photos copied from Amazon (Associates rules).
+    execFileSync('python3', ['scripts/make-product-cards.py', ...fresh.map(p => p.id)], { stdio: 'inherit' });
+}
 
 let site = fs.readFileSync(SITE, 'utf8');
 const add = fresh.filter(p => !site.includes(`'${p.asin}'`)).map(p => `    '${p.asin}', // ${p.title}`).join('\n');
