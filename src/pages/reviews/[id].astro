@@ -127,10 +127,10 @@ const hasWhiteCast = product.whiteCast && product.whiteCast !== 'Not Applicable'
 const isHairTool = product.category === 'hair-tools';
 const isTool = product.category === 'tools' || isHairTool;
 const scoreLabels = isHairTool
-    ? ['Design & Heat Control (25%)', 'Hair Safety & Suitability (20%)', 'Evidence for the Claimed Benefit (20%)', 'Verified Consumer Feedback (15%)', 'Value for Money (10%)', 'Availability & Warranty (10%)']
+    ? ['Design & Heat Control (25%)', 'Hair Safety & Suitability (20%)', 'Evidence for the Claimed Benefit (20%)', 'Buyer Feedback (15%)', 'Value for Money (10%)', 'Availability & Warranty (10%)']
     : isTool
-    ? ['Design & Materials (25%)', 'Skin Safety & Suitability (20%)', 'Evidence for the Claimed Benefit (20%)', 'Verified Consumer Feedback (15%)', 'Value for Money (10%)', 'Availability & Build Quality (10%)']
-    : ['Formula & Hero Actives (25%)', 'Skin Suitability & Climate (20%)', 'Scientific Evidence Backing (20%)', 'Verified Consumer Feedback (15%)', 'Value for Money & Economics (10%)', 'Availability & Packaging Quality (10%)'];
+    ? ['Design & Materials (25%)', 'Skin Safety & Suitability (20%)', 'Evidence for the Claimed Benefit (20%)', 'Buyer Feedback (15%)', 'Value for Money (10%)', 'Availability & Build Quality (10%)']
+    : ['Formula & Hero Actives (25%)', 'Skin Suitability & Climate (20%)', 'Scientific Evidence Backing (20%)', 'Buyer Feedback (15%)', 'Value for Money & Economics (10%)', 'Availability & Packaging Quality (10%)'];
 
 // Plain-language answer to the most common search: "is it good or bad?"
 const productName = `${product.brand} ${product.name}`;
@@ -162,7 +162,7 @@ const formulaFaqs = [
     },
     {
         q: `How does the OraeSkin Score differ from Amazon customer reviews?`,
-        a: `Amazon's star rating (shown in the rating box above, checked ${product.lastPriceChecked}) measures general customer satisfaction and delivery experience. The OraeSkin Score (${product.oraeSkinScore}/10) is our proprietary editorial evaluation weighing active ingredients (25%), skin suitability (20%), scientific evidence (20%), user sentiment (15%), value (10%), and availability (10%).`
+        a: `Amazon's star ratings, which you can see on the product's Amazon page, reflect general customer satisfaction, including delivery and packaging. The OraeSkin Score (${product.oraeSkinScore}/10) is our proprietary editorial evaluation weighing active ingredients (25%), skin suitability (20%), scientific evidence (20%), user sentiment (15%), value (10%), and availability (10%).`
     }
 ];
 
@@ -184,7 +184,7 @@ const toolFaqs = [
     },
     {
         q: `How does the OraeSkin Score work for tools?`,
-        a: `Amazon's star rating (shown in the rating box above, checked ${product.lastPriceChecked}) measures general customer satisfaction. The OraeSkin Score (${product.oraeSkinScore}/10) is our editorial evaluation weighing ${isHairTool ? 'design and heat control (25%), hair safety (20%)' : 'design and materials (25%), skin safety (20%)'}, evidence for the claimed benefit (20%), user sentiment (15%), value (10%), and ${isHairTool ? 'availability and warranty' : 'availability and build quality'} (10%).`
+        a: `Amazon's star ratings, which you can see on the product's Amazon page, reflect general customer satisfaction. The OraeSkin Score (${product.oraeSkinScore}/10) is our editorial evaluation weighing ${isHairTool ? 'design and heat control (25%), hair safety (20%)' : 'design and materials (25%), skin safety (20%)'}, evidence for the claimed benefit (20%), user sentiment (15%), value (10%), and ${isHairTool ? 'availability and warranty' : 'availability and build quality'} (10%).`
     }
 ];
 
@@ -293,7 +293,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
 
                 <!-- Right: Dual Scorecard & Editorial Verdict -->
                 <div class="hero-score-box">
-                    <!-- Proprietary OraeSkin Score vs Marketplace Rating -->
+                    <!-- OraeSkin Score only: Amazon star ratings may only be shown via the Product Advertising API (Associates rule 28) -->
                     <div class="dual-rating-banner">
                         <div class="score-column oraeskin-score-col">
                             <span class="score-badge-title">OraeSkin Editorial Score</span>
@@ -304,15 +304,6 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
                             <span class="score-desc">Weighted score from our review method</span>
                         </div>
 
-                        <div class="score-column amazon-rating-col">
-                            <span class="score-badge-title">Amazon Customer Rating</span>
-                            <div class="big-score">
-                                <span class="score-num">{product.rating.toFixed(1)}</span>
-                                <span class="score-denom">/5</span>
-                            </div>
-                            <span class="score-rating-stars"><span class="star-meter" style={`--rating: ${product.rating}`} aria-hidden="true"></span></span>
-                            <span class="score-desc">{product.reviewCount} ratings · checked {product.lastPriceChecked}</span>
-                        </div>
                     </div>
 
                     <!-- 6-Factor OraeSkin Breakdown Progress Bars -->
@@ -865,7 +856,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
     /* Dual Rating Banner */
     .dual-rating-banner {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr;
         gap: 12px;
         margin-bottom: 14px;
     }
