@@ -16,6 +16,7 @@
     "cetaphil-oily-skin-cleanser",
     "cosrx-ahabha-toner",
     "cosrx-snail-96-essence",
+    "cureskin-urea-foot-cream",
     "dabur-gulabari-rose-water",
     "de-la-cruz-sulfur-ointment",
     "deconstruct-brightening-lip-balm-spf50",
@@ -99,6 +100,7 @@
     "best-foaming-face-washes-oily-skin-india",
     "best-foot-creams-cracked-heels-urea-salicylic",
     "best-gentle-cleansers-for-dry-skin-india",
+    "best-hot-air-brushes-india",
     "best-hyaluronic-acid-serums-dehydrated-skin-india",
     "best-hydrating-eye-gels-screen-fatigue-india",
     "best-hydrating-milky-toners-glass-skin-india",
@@ -149,26 +151,6 @@
     "winter-smog-pollution-skincare-routine-delhi-ncr-india"
   ],
   "history": [
-    {
-      "id": "dermaco-5-caffeine-serum",
-      "type": "product",
-      "title": "5% Caffeine Under-Eye Serum with Roller",
-      "date": "2026-09-26T09:26:27.004006+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-complete-skincare-routine-under-1000-india",
-      "type": "blog",
-      "title": "Best Complete 3-Step Skincare Routine Under \u20b91,000 on Amazon India (Cleanser + Moisturizer + SPF)",
-      "date": "2026-09-26T09:26:27.971110+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "plum-greentea-toner",
       "type": "product",
@@ -1144,6 +1126,26 @@
       "type": "blog",
       "title": "How to Prevent Helmet Acne & Chinstrap Breakouts for Bike Commuters in India",
       "date": "2026-12-07T15:53:38.536612+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "cureskin-urea-foot-cream",
+      "type": "product",
+      "title": "10% Urea Foot Cream",
+      "date": "2026-12-08T15:44:30.840261+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-hot-air-brushes-india",
+      "type": "blog",
+      "title": "Best Hot Air Brushes in India (2026): Dry and Style in One Step",
+      "date": "2026-12-08T15:44:32.120156+00:00",
       "channels": [
         "twitter",
         "instagram"
