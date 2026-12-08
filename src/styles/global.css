@@ -19,10 +19,11 @@
     --accent-soft: #f6ebe1;
     --good: #23703a;
     --good-soft: #eaf5ec;
-    /* Reserved for "buy on Amazon" actions only, so the buy button always looks the same */
-    --buy: #ffc531;
-    --buy-hover: #f5b400;
-    --buy-ink: #1d1a14;
+    /* Reserved for "buy on Amazon" actions only, so the buy button always looks the same.
+       Brand terracotta, not Amazon yellow: Associates rules forbid mimicking Amazon's styling. */
+    --buy: #a8562f;
+    --buy-hover: #8a4424;
+    --buy-ink: #ffffff;
     --radius: 14px;
     --shadow: 0 6px 24px rgba(34, 29, 25, 0.06);
 }
