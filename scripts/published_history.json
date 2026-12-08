@@ -55,6 +55,7 @@
     "minimalist-spf30-lipbalm",
     "minimalist-spf50",
     "minimalist-vitc-10",
+    "neutrogena-oilfree-acne-wash",
     "nivea-nourishing-body-milk",
     "persol-ac-2-5-gel",
     "pink-foundry-spot-corrector",
@@ -145,32 +146,13 @@
     "most-popular-lip-balms-india-compared",
     "office-skincare-routine-ac-environment-india",
     "rice-water-vitamin-e-benefits",
+    "skin-cycling-routine-guide-indian-skin",
     "transformative-power-facewash",
     "ultimate-anti-aging-skincare-routine-guide-india",
     "when-should-you-start-using-retinol-in-india",
     "winter-smog-pollution-skincare-routine-delhi-ncr-india"
   ],
   "history": [
-    {
-      "id": "plum-greentea-toner",
-      "type": "product",
-      "title": "Green Tea Alcohol-Free Toner",
-      "date": "2026-09-27T10:06:22.390984+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-aha-exfoliating-face-washes-dull-skin",
-      "type": "blog",
-      "title": "Best AHA Exfoliating Face Washes for Dullness & Rough Texture",
-      "date": "2026-09-27T10:06:24.125728+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "drsheths-ceramide-vitc-spf50",
       "type": "product",
@@ -1147,6 +1129,28 @@
       "title": "Best Hot Air Brushes in India (2026): Dry and Style in One Step",
       "date": "2026-12-08T15:44:32.120156+00:00",
       "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "neutrogena-oilfree-acne-wash",
+      "type": "product",
+      "title": "Oil-Free Acne Wash",
+      "date": "2026-12-08T16:55:44.415806+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "skin-cycling-routine-guide-indian-skin",
+      "type": "blog",
+      "title": "The Complete Skin Cycling Routine Guide for Indian Skin: 4-Night Protocol for Zero Irritation",
+      "date": "2026-12-08T16:55:46.501158+00:00",
+      "channels": [
+        "facebook",
         "twitter",
         "instagram"
       ]
