@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 // Tell Bing, Yandex, Seznam, Naver and other IndexNow search engines which pages changed.
 //
-//   node scripts/indexnow.mjs --all             submit every URL in public/sitemap.xml
+//   node scripts/indexnow.mjs --all --force     submit every URL in public/sitemap.xml (avoid:
+//                                               Bing flags big batches as "batch mode"; only use
+//                                               after a domain move or similar one-off event)
 //   node scripts/indexnow.mjs --since <commit>  submit pages changed since that commit
 //   node scripts/indexnow.mjs --dry-run ...     print the URLs without submitting
 //
@@ -37,7 +39,14 @@ function changedUrls(since) {
 }
 
 let urls;
-if (args.includes('--all')) urls = sitemapUrls;
+if (args.includes('--all')) {
+    if (!args.includes('--force')) {
+        console.error('IndexNow: --all sends every URL at once, which Bing reports as "batch mode".');
+        console.error('Submit only changed pages (--since <commit>); the deploy workflow does this automatically.');
+        process.exit(1);
+    }
+    urls = sitemapUrls;
+}
 else {
     const i = args.indexOf('--since');
     if (i === -1 || !args[i + 1]) {
