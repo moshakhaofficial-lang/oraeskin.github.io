@@ -6,7 +6,7 @@ date: "2026-12-01"
 updated: "2026-12-01"
 category: "Tan Removal"
 keywords: "best de tan face pack, de tan pack for face, raaga de tan review, o3+ d tan pack review, biotique fruit face pack review, foxtale detan face mask, tan removal face pack, does de tan pack work"
-description: "Four bestselling de-tan face packs on Amazon India compared by ingredients, price per gram and ratings, and what a 15-minute de-tan pack can and can't do for a tan."
+description: "Four bestselling de-tan face packs on Amazon India compared by ingredients and price per gram, and what a 15-minute de-tan pack can and can't do for a tan."
 topPickTitle: "Raaga Professional De-Tan Cream (Kojic & Milk)"
 topPickBrand: "Raaga Professional"
 topPickAsin: "B01BLHM0BC"
@@ -23,7 +23,7 @@ De-tan packs are a parlour favourite, and some of the best-selling ones on Amazo
 
 **What it can't do:** reverse the extra melanin your skin made in the sun. That fades over 4–8 weeks as skin renews, faster with **daily sunscreen** and a **leave-on** brightening product. See our full guide on [how to remove tan from face and body](/blog/how-to-remove-tan-face-body-india/).
 
-We compared four popular packs by their ingredients, price per gram and ratings, and scored each with our [review method](/how-we-review/).
+We compared four popular packs by their ingredients and price per gram, and scored each with our [review method](/how-we-review/).
 
 ---
 

@@ -7,7 +7,7 @@ updated: "2026-12-01"
 category: "Cleansers & Facewash"
 rating: 4.8
 keywords: "best face wash for oily skin, best cleanser for oily skin india, face wash for oily skin and pimples, best face wash for acne prone skin, foaming cleanser for oily skin, salicylic acid face wash, cerave foaming cleanser review, minimalist salicylic acid face wash"
-description: "Eight face washes for oily and acne-prone skin on Amazon India compared by active, strength, price per ml and ratings, plus which one to use morning vs night."
+description: "Eight face washes for oily and acne-prone skin on Amazon India compared by active, strength and price per ml, plus which one to use morning vs night."
 topPickTitle: "Minimalist 2% Salicylic Acid Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B096PJMGPL"
@@ -22,7 +22,7 @@ Oily skin needs a face wash that removes oil, sweat and sunscreen **without stri
 - **Oily and sensitive skin:** [CeraVe Foaming Cleanser](/reviews/cerave-foaming-cleanser/) (₹1,062 for 236ml).
 - **Red, inflamed pimples:** [The Derma Co 2.5% Benzoyl Peroxide](/reviews/dermaco-bpo-facewash/) (₹269).
 
-We compared eight popular face washes by their actives, price per ml and Amazon India ratings, and scored each with our [formulation-based method](/how-we-review/).
+We compared eight popular face washes by their actives and price per ml, and scored each with our [formulation-based method](/how-we-review/).
 
 ---
 
@@ -117,7 +117,7 @@ An acid-free foaming gel with zinc PCA. Because it doesn't exfoliate, it's safe 
 - **Price**: ₹1,330 for 200ml (₹6.7/ml)
 - **Skip it if**: you're on a budget or react to fragrance.
 
-**Pros:** Pairs safely with strong treatments, and is very well rated. **Cons:** Expensive, and doesn't unclog pores by itself.
+**Pros:** Pairs safely with strong treatments. **Cons:** Expensive, and doesn't unclog pores by itself.
 
 📖 **[Read our full La Roche-Posay Effaclar review](/reviews/lrp-effaclar-purifying-gel/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B002P3L99G?tag=oraeskin-21)**
 

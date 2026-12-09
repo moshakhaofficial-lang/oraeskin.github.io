@@ -47,7 +47,7 @@ For an office day indoors, a regular sunscreen is fine. See our [best sunscreens
 | **[Re'equil Ultra Matte Dry Touch](/reviews/reequil-ultra-matte-spf50/)** | Water & sweat resistant | Oily Skin, Heavy Sweating | ₹580 (50g) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07VP5JFRB?tag=oraeskin-21) |
 | **[Cetaphil Sun SPF 50+ Light Gel](/reviews/cetaphil-sun-spf50-gel/)** | Water & sweat resistant | Sensitive Skin | ₹899 (50ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G7L7SQP?tag=oraeskin-21) |
 | **[Dr. Sheth's Ceramide & Vitamin C](/reviews/drsheths-ceramide-vitc-spf50/)** | Water-resistant | Budget, Sensitive Skin | ₹409 (50g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
-| **[Neutrogena Ultra Sheer SPF 50+](/reviews/neutrogena-ultra-sheer-spf50/)** | Water-resistant | Most Ratings, Dry-Touch | ₹579 (80ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082PFY9S7?tag=oraeskin-21) |
+| **[Neutrogena Ultra Sheer SPF 50+](/reviews/neutrogena-ultra-sheer-spf50/)** | Water-resistant | Popular, Dry-Touch | ₹579 (80ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082PFY9S7?tag=oraeskin-21) |
 | **[La Shield Fisico Mineral SPF 50+](/reviews/lashield-fisico-mineral-spf50/)** | Water-resistant (brand claims up to 8 hours) | Mineral-Only, Reactive Skin | ₹600 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G8J6ZD4?tag=oraeskin-21) |
 | **[Fixderma Invisible Sunscreen Stick](/reviews/fixderma-sunscreen-stick/)** | Water-resistant | Reapplying on the Go | ₹359 (15g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21) |
 
@@ -65,7 +65,7 @@ SPF 50+ PA++++ with modern UVA filters and the longest water-resistance claim he
 - **Price**: ₹470 for 50g (₹9.4/g)
 - **Skip it if**: you only need light protection for an indoor day.
 
-**Pros:** The longest water and sweat claim, with modern filters. **Cons:** Few ratings so far, and you still need to reapply after towelling.
+**Pros:** The longest water and sweat claim, with modern filters. **Cons:** Newer to the market, and you still need to reapply after towelling.
 
 📖 **[Read our full Dot & Key Lime Rush review](/reviews/dotkey-lime-rush-sports-spf50/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0CTT91H5J?tag=oraeskin-21)**
 

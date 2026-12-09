@@ -61,7 +61,7 @@ It states 10% ethyl ascorbic acid and 5% niacinamide, is fragrance-free, and pri
 - **Price**: ₹239 for 10ml (₹23.9/ml)
 - **Skip it if**: you would rather buy from a bigger brand with more reviews.
 
-**Pros:** Two pigment-targeting ingredients at stated strengths, and fragrance-free. **Cons:** Small bottle, with fewer ratings.
+**Pros:** Two pigment-targeting ingredients at stated strengths, and fragrance-free. **Cons:** Small bottle.
 
 📖 **[Read our full Chemist At Play 10% Vitamin C Serum review](/reviews/chemist-at-play-10-vitc-serum/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0DRVVTBRP?tag=oraeskin-21)**
 

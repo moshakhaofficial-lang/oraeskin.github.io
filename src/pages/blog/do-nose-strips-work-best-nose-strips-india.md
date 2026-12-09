@@ -80,9 +80,9 @@ The same price and pack size as pick 2, but with the lowest rating here.
 
 ---
 
-## 4. Sanfe Deep Purifying Nose Strips — *Most Reviewed*
+## 4. Sanfe Deep Purifying Nose Strips — *Easiest to Try*
 
-The most-reviewed nose strip on Amazon India. A small pack of six is a cheap way to try strips.
+A well-known Indian brand. A small pack of six is a cheap way to try strips.
 
 - **Pack**: 6 strips
 - **Price**: ₹102 (about ₹17 per strip)

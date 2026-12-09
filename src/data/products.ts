@@ -1137,7 +1137,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "pros": [
             "Soap-free, gentle cleansing base",
             "No added perfume or drying alcohol",
-            "Affordable 150ml tube that lasts 2-3 months of daily use"
+            "250ml bottle lasts months of daily use"
         ],
         "cons": [
             "Does not contain active exfoliating acids for targeted acne treatment"
@@ -2864,7 +2864,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "pros": [
             "A thick overnight layer that leaves lips softer by morning",
             "Vitamin C gently promotes brighter, pinker natural lip tone",
-            "Generous 20g jar lasts over 6 months of daily bedtime use"
+            "15ml jar lasts months of bedtime use"
         ],
         "cons": [
             "Rich buttery consistency is too thick for daytime outdoor use"
@@ -5163,7 +5163,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "A little goes a long way"
         ],
         "cons": [
-            "Only 8g for ₹510 — expensive per gram",
+            "Only 8g, so expensive per gram",
             "Contains fragrance/flavouring",
             "No SPF — not for daytime sun protection"
         ],
@@ -6362,7 +6362,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "Contains fragrance and a red colourant",
-            "Smaller 70g pot, fewer ratings (500+)"
+            "Smaller 70g pot"
         ],
         "verdict": "A well-liked balm. Plum's is better value per gram.",
         "alternatives": [
@@ -11424,7 +11424,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "avoidIf": "Your hands are badly cracked; it is a light cream.",
         "whyWeLikeIt": "A large 150g tube of light, non-sticky hand cream for ₹170.",
         "pros": [
-            "150g for ₹170",
+            "Large 150g tube at a low price",
             "Light and non-sticky"
         ],
         "cons": [
@@ -12489,7 +12489,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "Not labelled water-resistant",
-            "Fewer ratings than WishCare"
+            "Newer on Amazon India, with a shorter track record"
         ],
         "verdict": "A solid alternative to WishCare.",
         "alternatives": [
@@ -18011,7 +18011,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "cons": [
             "₹41 per ml, the most expensive here",
             "The listing gives a citrus scent",
-            "Fewer ratings than the other premium picks"
+            "Newer on Amazon India, with a shorter track record"
         ],
         "verdict": "The most complete formula here, especially for melasma, but expensive to use in the right amount.",
         "alternatives": [
@@ -18318,7 +18318,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "The listing names only the UV filters, not the full ingredient list",
-            "Fewer ratings than older bestsellers"
+            "Newer on Amazon India, with a shorter track record"
         ],
         "verdict": "The best value in this guide; most people do not need to spend more.",
         "alternatives": [
@@ -18909,7 +18909,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "First-time serum users who want an inexpensive 30ml bottle from a familiar brand.",
         "avoidIf": "You want to know the vitamin C form and strength, or have fragrance-sensitive skin.",
-        "whyWeLikeIt": "The cheapest per ml of the popular vitamin C serums, with more ratings than any other.",
+        "whyWeLikeIt": "The cheapest per ml of the popular vitamin C serums, and one of the most widely bought.",
         "pros": [
             "About ₹10 per ml",
             "Light, easy texture"
@@ -19138,7 +19138,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "10ml lasts about a month",
-            "Fewer ratings than the bigger brands"
+            "Newer on Amazon India, with a shorter track record"
         ],
         "verdict": "A well-formulated budget option, especially for marks.",
         "alternatives": [
@@ -20191,7 +20191,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "cons": [
             "The listing does not state the material",
             "Effects are temporary",
-            "Fewer ratings than some rivals"
+            "Newer on Amazon India, with a shorter track record"
         ],
         "verdict": "Fine if you want an ice roller; pick on price and colour.",
         "alternatives": [
@@ -21555,7 +21555,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "pros": [
             "Hydrocolloid has good evidence for surfaced pimples",
             "About ₹2.5 per patch",
-            "More ratings than any other skincare product we cover"
+            "One of the most widely bought skincare products we cover"
         ],
         "cons": [
             "The title mentions salicylic acid, tea tree and hyaluronic acid, but the bullets describe pure hydrocolloid and the ingredient field lists only hydrocolloid",
@@ -22118,7 +22118,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "No cool shot listed",
-            "Fewer ratings than older models"
+            "Newer on Amazon India, with a shorter track record"
         ],
         "verdict": "A good light budget alternative to the Philips compact dryer.",
         "alternatives": [
@@ -22491,7 +22491,7 @@ export const PRODUCTS: SkincareProduct[] = [
         ],
         "cons": [
             "Less sleek than a flat iron",
-            "₹1,749"
+            "₹2,699"
         ],
         "verdict": "Great for frizz control and everyday smoothing.",
         "alternatives": [
@@ -22851,7 +22851,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whiteCast": "Not Applicable",
         "bestFor": "Volume and a smooth finish on a budget.",
         "avoidIf": "You need a straightening brush head; this has one oval brush head.",
-        "whyWeLikeIt": "Three heat settings and an oval barrel for volume, with the most ratings of the hot air brushes here.",
+        "whyWeLikeIt": "Three heat settings and an oval barrel for volume.",
         "pros": [
             "Three heat settings",
             "₹1,599"
@@ -23041,7 +23041,7 @@ export const PRODUCTS: SkincareProduct[] = [
             "Four modes"
         ],
         "cons": [
-            "Fewer ratings (1,200+)",
+            "Newer brand with a shorter track record",
             "₹1,999"
         ],
         "verdict": "The most versatile pick if you want several looks.",
@@ -23054,7 +23054,7 @@ export const PRODUCTS: SkincareProduct[] = [
             {
                 "label": "Most Popular",
                 "productId": "urban-yog-3-in-1-hot-air-brush",
-                "reason": "More ratings, larger barrel."
+                "reason": "Better known, larger barrel."
             }
         ],
         "lastPriceChecked": "December 2026",

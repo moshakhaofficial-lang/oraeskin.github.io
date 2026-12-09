@@ -14,7 +14,7 @@ topPickAsin: "B07C5SKVL7"
 topPickPrice: "~₹1,062"
 ---
 
-A good foaming wash for oily skin removes sweat, sebum and sunscreen in one pass without the tight, squeaky feeling that triggers rebound oiliness. We compared the formulas, prices and Amazon India ratings of the most popular options and ranked them by how well they balance oil removal with barrier comfort.
+A good foaming wash for oily skin removes sweat, sebum and sunscreen in one pass without the tight, squeaky feeling that triggers rebound oiliness. We compared the formulas and prices of the most popular options and ranked them by how well they balance oil removal with barrier comfort.
 
 ---
 

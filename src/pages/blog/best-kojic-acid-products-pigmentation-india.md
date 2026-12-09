@@ -89,7 +89,7 @@ Lactic, mandelic and salicylic acids exfoliate and lower underarm pH, which limi
 
 ## 4. Kozicare Skin Brightening Soap — *Most Popular Kojic Soap*
 
-Kozicare is the most-reviewed kojic soap on Amazon India and states the percentage of each active. Those percentages are low, and the soap is rinsed off quickly.
+Kozicare is one of the best-known kojic soaps in India and states the percentage of each active. Those percentages are low, and the soap is rinsed off quickly.
 
 - **Key actives**: Kojic Acid (0.5%), Arbutin (0.5%), Vitamin C (0.5%), Glutathione (0.3%)
 - **Texture & finish**: Soap bar

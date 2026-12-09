@@ -13,7 +13,7 @@ topPickAsin: "B01N33BLDT"
 topPickPrice: "~₹998"
 ---
 
-A good hair dryer doesn't need to cost much. The six most popular dryers on Amazon India all cost under ₹1,500, and between them they have more than 2.6 lakh ratings. The differences that matter are heat control and safety, not big wattage numbers.
+A good hair dryer doesn't need to cost much. The six most popular dryers on Amazon India all cost under ₹1,500. The differences that matter are heat control and safety, not big wattage numbers.
 
 **What to look for:**
 - **At least two heat settings plus a cool setting.** Lower heat means less damage. A cool shot at the end helps set the style and reduce frizz.
@@ -122,7 +122,7 @@ Very light at about 240 g, with two heat and two speed settings, for under ₹70
 - **Price**: ₹697
 - **Skip it if**: you want a cool shot.
 
-**Pros:** Very light and cheap. **Cons:** No cool shot is listed, and it has fewer ratings than older models.
+**Pros:** Very light and cheap. **Cons:** No cool shot is listed, and it is newer than the older models.
 
 📖 **[Read our full Havells HD1702 review](/reviews/havells-hd1702-hair-dryer/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0H5L55GJY?tag=oraeskin-21)**
 

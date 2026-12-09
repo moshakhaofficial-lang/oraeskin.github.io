@@ -103,7 +103,7 @@ A rinse-off body wash with glycolic acid, niacinamide and kojic acid. The glutat
 ## What We Left Out
 
 - **APLB Glutathione Niacinamide Cream (55ml, ₹655):** its full ingredient list shows glutathione at 1,000 ppm (0.1%), with 2% niacinamide and centella doing most of the work. It was also nearly out of stock when we checked.
-- **Unbranded "skin whitening" glutathione creams** with very few ratings and no full ingredient list. We can't tell what's in them.
+- **Unbranded "skin whitening" glutathione creams** from little-known sellers with no full ingredient list. We can't tell what's in them.
 - **Glutathione soaps:** a soap rinses off in seconds, so any glutathione has almost no time on your skin.
 
 ---

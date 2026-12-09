@@ -49,7 +49,7 @@ Mild, sulphate-free cleansers (cocamidopropyl betaine, sodium methyl lauroyl tau
 - **Price**: ₹377 for 800ml (₹0.5/ml)
 - **Skip it if**: you are sensitive to fragrance.
 
-**Pros:** Gentle on dry skin, good value, and very well rated. **Cons:** Fragranced, and the listing prints only the main ingredients.
+**Pros:** Gentle on dry skin, good value. **Cons:** Fragranced, and the listing prints only the main ingredients.
 
 📖 **[Read our full Dove Nourishing Body Wash review](/reviews/dove-nourishing-body-wash/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B07S7R626P?tag=oraeskin-21)**
 

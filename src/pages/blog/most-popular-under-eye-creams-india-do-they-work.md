@@ -13,7 +13,7 @@ topPickAsin: "B0CS6QCFH1"
 topPickPrice: "~₹327"
 ---
 
-Under-eye creams are among Amazon India's most-reviewed skin care products. They also get some of the most mixed reviews. The reason is usually expectations, not bad products.
+Under-eye creams are among the most-bought skin care products on Amazon India, and among the most likely to disappoint. The reason is usually expectations, not bad products.
 
 **Dark circles have different causes:**
 - **Pigmented (brown) circles** are common in South Asian skin and often hereditary. Creams can soften them slightly over months but rarely remove them.
@@ -51,7 +51,7 @@ Retinol, caffeine and two peptides in one unscented gel cream, with a cooling me
 - **Price**: ₹327 for 15ml (₹21.8/ml)
 - **Skip it if**: you are pregnant or breastfeeding, or your eyelids are very sensitive.
 
-**Pros:** The most useful combination of actives here, and unscented. **Cons:** The retinol strength isn't stated, and it has fewer ratings than the big brands. If you are new to retinol, start every other night.
+**Pros:** The most useful combination of actives here, and unscented. **Cons:** The retinol strength isn't stated, and it is less established than the big brands. If you are new to retinol, start every other night.
 
 📖 **[Read our full Conscious Chemist Retinol Peptide Eye Cream review](/reviews/conscious-chemist-retinol-eye-cream/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0CS6QCFH1?tag=oraeskin-21)**
 

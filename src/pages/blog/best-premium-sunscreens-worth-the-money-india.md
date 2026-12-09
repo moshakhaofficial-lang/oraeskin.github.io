@@ -50,7 +50,7 @@ Mexoryl 400 is a newer filter that protects against the longest UVA rays, which 
 - **Price**: ₹1,330 for 50ml (₹26.6/ml)
 - **Skip it if**: the price would make you apply less than you should.
 
-**Pros:** Long-UVA protection, a matte finish for oily skin, and excellent ratings. **Cons:** About four times the price of a good Indian sunscreen, and the full ingredient list isn't on Amazon.
+**Pros:** Long-UVA protection, and a matte finish for oily skin. **Cons:** About four times the price of a good Indian sunscreen, and the full ingredient list isn't on Amazon.
 
 📖 **[Read our full La Roche-Posay Anthelios UVMune 400 review](/reviews/laroche-posay-uvmune-400/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B01N9GJVM3?tag=oraeskin-21)**
 
@@ -66,7 +66,7 @@ Modern filters (Tinosorb M and Uvinul A Plus), SPF 56 confirmed in an independen
 - **Price**: ₹448 for 50ml (₹9.0/ml)
 - **Skip it if**: you want a strongly matte finish.
 
-**Pros:** Premium-level filters at a fraction of the price, and unscented. **Cons:** The listing names only the UV filters, and it has fewer ratings than older bestsellers.
+**Pros:** Premium-level filters at a fraction of the price, and unscented. **Cons:** The listing names only the UV filters, and it is newer than older bestsellers.
 
 📖 **[Read our full Minimalist Light Fluid Sunscreen review](/reviews/minimalist-light-fluid-spf50/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0CX1YY234?tag=oraeskin-21)**
 

@@ -7,7 +7,7 @@ updated: "2026-12-01"
 category: "Under-Eye Treatments"
 rating: 4.7
 keywords: "best under eye cream for dark circles, best eye cream for dark circles india, best under eye cream, under eye cream for puffiness, minimalist vitamin k retinal eye cream review, the ordinary caffeine solution, best product for dark circles, under eye cream for women"
-description: "Seven under-eye creams and serums on Amazon India compared by actives, price and ratings, matched to your type of dark circle: brown, puffy or fine lines."
+description: "Seven under-eye creams and serums on Amazon India compared by actives and price, matched to your type of dark circle: brown, puffy or fine lines."
 topPickTitle: "Minimalist Vitamin K + Retinal 0.1% Under Eye Cream"
 topPickBrand: "Minimalist"
 topPickAsin: "B0CHYR58VF"
@@ -21,7 +21,7 @@ There isn't one "best under-eye cream" for everyone, because dark circles have d
 - **Morning puffiness:** a caffeine serum such as [The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/).
 - **Tight budget:** [Conscious Chemist Retinol Peptide](/reviews/conscious-chemist-retinol-eye-cream/), at about ₹280.
 
-We compared seven popular under-eye products by their ingredients, price and Amazon India ratings, and scored each with our [formulation-based method](/how-we-review/).
+We compared seven popular under-eye products by their ingredients and price, and scored each with our [formulation-based method](/how-we-review/).
 
 ---
 
@@ -113,7 +113,7 @@ A low dose of encapsulated retinal in a cushioning base of ceramide, cholesterol
 - **Price**: ₹509 for 15ml (₹33.9/ml)
 - **Skip it if**: you have broken or irritated skin around the eye.
 
-**Pros:** The cold roller gives an instant de-puffing feel. **Cons:** Only 15ml, so the cost per ml is high, and it has fewer ratings.
+**Pros:** The cold roller gives an instant de-puffing feel. **Cons:** Only 15ml, so the cost per ml is high.
 
 📖 **[Read our full Derma Co 5% Caffeine Serum review](/reviews/dermaco-5-caffeine-serum/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B08TTW5RJG?tag=oraeskin-21)**
 

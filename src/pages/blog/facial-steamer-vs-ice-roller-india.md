@@ -75,7 +75,7 @@ The same idea, with a comfortable handle and a build the brand describes as unbr
 - **Price**: ₹150
 - **Skip it if**: you want to know the material; the listing doesn't state it.
 
-**Pros:** Cheap and comfortable to hold. **Cons:** Fewer ratings, and the material isn't stated.
+**Pros:** Cheap and comfortable to hold. **Cons:** A lesser-known brand, and the material isn't stated.
 
 📖 **[Read our full ANTIL'S Ice Roller review](/reviews/antils-ice-roller/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0F2J3736Y?tag=oraeskin-21)**
 

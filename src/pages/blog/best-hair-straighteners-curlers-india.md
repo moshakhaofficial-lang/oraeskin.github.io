@@ -122,7 +122,7 @@ An automatic rotating curler with left and right buttons, four temperature setti
 - **Price**: ₹2,699
 - **Skip it if**: your hair is very long and thick; feed in small sections so it doesn't tangle.
 
-**Pros:** Easy for beginners, with fewer burns. **Cons:** Fewer and lower ratings, and the most expensive here.
+**Pros:** Easy for beginners, with fewer burns. **Cons:** The most expensive here.
 
 📖 **[Read our full Urban Yog Automatic Curler review](/reviews/urban-yog-automatic-hair-curler/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0D9B4XH9S?tag=oraeskin-21)**
 

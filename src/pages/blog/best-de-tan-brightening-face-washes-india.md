@@ -51,7 +51,7 @@ This is the only wash here that is both sulphate-free and soap-free. It uses pap
 - **Price**: ₹214 for 100ml (₹2.1/ml)
 - **Skip it if**: you want a strong exfoliating wash for very oily skin.
 
-**Pros:** Cleans without stripping, and the full ingredient list is on the listing. **Cons:** Fewer ratings than the big brands, and it contains added colourants.
+**Pros:** Cleans without stripping, and the full ingredient list is on the listing. **Cons:** Less established than the big brands, and it contains added colourants.
 
 📖 **[Read our full Foxtale Super Glow Detan Face Wash review](/reviews/foxtale-super-glow-detan-facewash/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0F6444T7P?tag=oraeskin-21)**
 

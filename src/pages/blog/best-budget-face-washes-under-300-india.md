@@ -7,7 +7,7 @@ updated: "2026-11-01"
 category: "Facial Cleansers"
 rating: 4.8
 keywords: "best face wash under 300, cheap facewash amazon india, simple refreshing wash review"
-description: "Three affordable face washes and cleansers under ₹300 on Amazon India for oily and acne-prone skin, compared by formula, price per ml and ratings."
+description: "Three affordable face washes and cleansers under ₹300 on Amazon India for oily and acne-prone skin, compared by formula and price per ml."
 topPickTitle: "The Derma Co 1% Salicylic Acid Gel Face Wash"
 topPickBrand: "The Derma Co"
 topPickAsin: "B095J52W7P"
