@@ -21,6 +21,7 @@
     "de-la-cruz-sulfur-ointment",
     "deconstruct-brightening-lip-balm-spf50",
     "deconstruct-gel-sunscreen-spf50",
+    "deconstruct-tinted-lip-balm-spf50",
     "dermaco-10-niacinamide",
     "dermaco-5-caffeine-serum",
     "dermaco-acne-patch",
@@ -149,6 +150,7 @@
     "office-skincare-routine-ac-environment-india",
     "rice-water-vitamin-e-benefits",
     "skin-cycling-routine-guide-indian-skin",
+    "skin-fasting-guide-when-to-reset-overwhelmed-skin-india",
     "transformative-power-facewash",
     "ultimate-anti-aging-skincare-routine-guide-india",
     "when-should-you-start-using-retinol-in-india",
@@ -156,39 +158,10 @@
   ],
   "published_reels": [
     "cetaphil-moisturising-lotion",
+    "foxtale-hula-hoop-detan-bodywash",
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "reequil-ultra-matte-spf50",
-      "type": "product",
-      "title": "Ultra Matte Dry Touch Sunscreen Gel",
-      "date": "2026-09-30T10:36:06.365202+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-non-comedogenic-moisturizers-acne-prone-skin",
-      "type": "blog",
-      "title": "Best Non-Comedogenic Moisturizers That Will Never Clog Your Pores",
-      "date": "2026-09-30T10:36:07.772134+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "minimalist-caffeine-eye-serum",
-      "type": "product",
-      "title": "5% Caffeine Under-Eye Serum",
-      "date": "2026-10-01T11:04:15.574150+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-fermented-rice-kombucha-toners-india",
       "type": "blog",
@@ -1158,6 +1131,38 @@
       "type": "reel",
       "title": "Hydro Boost Water Gel",
       "date": "2026-12-09T18:11:02.766371+00:00",
+      "channels": [
+        "facebook",
+        "instagram"
+      ]
+    },
+    {
+      "id": "deconstruct-tinted-lip-balm-spf50",
+      "type": "product",
+      "title": "Brightening Tinted Lip Balm SPF 50",
+      "date": "2026-12-10T19:57:28.045754+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "skin-fasting-guide-when-to-reset-overwhelmed-skin-india",
+      "type": "blog",
+      "title": "Skin Fasting Guide: When & How to Reset Overwhelmed, Sensitized Indian Skin",
+      "date": "2026-12-10T19:57:29.779920+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "foxtale-hula-hoop-detan-bodywash",
+      "type": "reel",
+      "title": "Hula Hoop 8% De-Tan Body Wash",
+      "date": "2026-12-10T19:57:40.108374+00:00",
       "channels": [
         "facebook",
         "instagram"
