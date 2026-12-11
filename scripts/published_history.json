@@ -49,6 +49,7 @@
     "minimalist-caffeine-eye-serum",
     "minimalist-glycolic-toner",
     "minimalist-granactive-retinoid-2",
+    "minimalist-multi-peptide",
     "minimalist-niacinamide-10",
     "minimalist-pha-toner",
     "minimalist-retinol-03",
@@ -83,6 +84,7 @@
     "best-aftershave-moisturizers-razor-bumps-india",
     "best-aha-exfoliating-face-washes-dull-skin",
     "best-alcohol-free-toners-under-400-india",
+    "best-bakuchiol-natural-retinol-alternatives-india",
     "best-beginner-retinol-serums-indian-skin",
     "best-bha-toners-for-strawberry-pores-blackheads",
     "best-body-oils-for-glowing-skin-post-shower",
@@ -159,39 +161,10 @@
   "published_reels": [
     "cetaphil-moisturising-lotion",
     "foxtale-hula-hoop-detan-bodywash",
+    "minimalist-salicylic-cleanser",
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "best-fermented-rice-kombucha-toners-india",
-      "type": "blog",
-      "title": "Best Fermented Rice & Kombucha Toners for Glass Skin Radiance in India",
-      "date": "2026-10-01T11:04:16.804133+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "dotkey-rice-ceramide-cream",
-      "type": "product",
-      "title": "Rice Water & Ceramide Hydrating Cream",
-      "date": "2026-10-02T10:36:51.283089+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-salicylic-acid-spot-gels-urgent-breakouts",
-      "type": "blog",
-      "title": "Top 5 Salicylic Acid Spot Gels in India for Emergency Breakouts",
-      "date": "2026-10-02T10:36:53.103648+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "simple-refreshing-wash",
       "type": "product",
@@ -1163,6 +1136,38 @@
       "type": "reel",
       "title": "Hula Hoop 8% De-Tan Body Wash",
       "date": "2026-12-10T19:57:40.108374+00:00",
+      "channels": [
+        "facebook",
+        "instagram"
+      ]
+    },
+    {
+      "id": "minimalist-multi-peptide",
+      "type": "product",
+      "title": "Multi Peptide Serum (7% Matrixyl 3000)",
+      "date": "2026-12-11T21:09:04.212981+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-bakuchiol-natural-retinol-alternatives-india",
+      "type": "blog",
+      "title": "Best Bakuchiol Serums in India: A Gentle Retinol Alternative",
+      "date": "2026-12-11T21:09:05.311027+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "minimalist-salicylic-cleanser",
+      "type": "reel",
+      "title": "2% Salicylic Acid Face Wash",
+      "date": "2026-12-11T21:09:14.535673+00:00",
       "channels": [
         "facebook",
         "instagram"
