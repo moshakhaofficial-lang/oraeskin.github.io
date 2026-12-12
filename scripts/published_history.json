@@ -71,6 +71,7 @@
     "seoulskin-kojic-rice-soap",
     "simple-refreshing-wash",
     "skin1004-probio-cica-ampoule",
+    "sunscoop-body-sunscreen-spf50",
     "the-ordinary-squalane-cleanser",
     "theordinary-salicylic-solution-2",
     "vaseline-daily-brightening-lotion",
@@ -123,6 +124,7 @@
     "best-retinol-eye-creams-fine-lines-crow-feet",
     "best-salicylic-acid-body-washes-bacne-india",
     "best-salicylic-acid-spot-gels-urgent-breakouts",
+    "best-skincare-routine-for-facial-seborrheic-dermatitis-india",
     "best-spf-lip-balms-prevent-dark-lips-india",
     "best-sunscreen-for-bike-commuters-traffic-pollution",
     "best-sunscreen-for-rosacea-and-redness-india",
@@ -159,42 +161,13 @@
     "winter-smog-pollution-skincare-routine-delhi-ncr-india"
   ],
   "published_reels": [
+    "aegon-ice-roller",
     "cetaphil-moisturising-lotion",
     "foxtale-hula-hoop-detan-bodywash",
     "minimalist-salicylic-cleanser",
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "simple-refreshing-wash",
-      "type": "product",
-      "title": "Kind to Skin Refreshing Facial Wash",
-      "date": "2026-10-03T09:57:12.099413+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "transformative-power-facewash",
-      "type": "blog",
-      "title": "The Transformative Power of the Right Facewash (Indian Weather Guide)",
-      "date": "2026-10-03T09:57:13.243052+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "aqualogica-radiance-spf50",
-      "type": "product",
-      "title": "Radiance+ Dewy Sunscreen SPF 50+",
-      "date": "2026-10-04T10:40:30.952328+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "how-to-fix-hair-oil-acne-forehead-temples-india",
       "type": "blog",
@@ -1168,6 +1141,38 @@
       "type": "reel",
       "title": "2% Salicylic Acid Face Wash",
       "date": "2026-12-11T21:09:14.535673+00:00",
+      "channels": [
+        "facebook",
+        "instagram"
+      ]
+    },
+    {
+      "id": "sunscoop-body-sunscreen-spf50",
+      "type": "product",
+      "title": "5% Niacinamide Sunscreen Body Lotion SPF 50+",
+      "date": "2026-12-12T19:54:27.323712+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-skincare-routine-for-facial-seborrheic-dermatitis-india",
+      "type": "blog",
+      "title": "Best Skincare Routine for Facial Seborrheic Dermatitis: Calming Flaking Nose Creases & Eyebrows",
+      "date": "2026-12-12T19:54:28.761084+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "aegon-ice-roller",
+      "type": "reel",
+      "title": "Silicone Ice Roller for Face",
+      "date": "2026-12-12T19:54:35.458304+00:00",
       "channels": [
         "facebook",
         "instagram"
