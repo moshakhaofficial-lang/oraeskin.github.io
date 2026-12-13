@@ -40,6 +40,7 @@
     "fixderma-sunscreen-stick",
     "forest-essentials-rose-lip-balm",
     "garnier-micellar-water",
+    "garnier-vitamin-c-serum",
     "laneige-lip-sleeping-mask",
     "lashield-fisico-mineral-spf50",
     "mcaffeine-salicylic-acne-pads",
@@ -85,6 +86,7 @@
     "best-aftershave-moisturizers-razor-bumps-india",
     "best-aha-exfoliating-face-washes-dull-skin",
     "best-alcohol-free-toners-under-400-india",
+    "best-anti-pollution-antioxidant-serums-delhi-mumbai",
     "best-bakuchiol-natural-retinol-alternatives-india",
     "best-beginner-retinol-serums-indian-skin",
     "best-bha-toners-for-strawberry-pores-blackheads",
@@ -164,40 +166,11 @@
     "aegon-ice-roller",
     "cetaphil-moisturising-lotion",
     "foxtale-hula-hoop-detan-bodywash",
+    "minimalist-ala-glycolic-facewash",
     "minimalist-salicylic-cleanser",
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "how-to-fix-hair-oil-acne-forehead-temples-india",
-      "type": "blog",
-      "title": "How to Fix Hair Oil Acne & Pomade Breakouts on Forehead & Temples in India",
-      "date": "2026-10-04T10:40:32.650363+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "minimalist-salicylic-bodywash",
-      "type": "product",
-      "title": "2% Salicylic Acid Body Wash",
-      "date": "2026-10-05T11:41:43.250023+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-tranexamic-acid-serums-stubborn-pigmentation-india",
-      "type": "blog",
-      "title": "Best Tranexamic Acid Serums for Stubborn Sun Spots & PIH in India",
-      "date": "2026-10-05T11:41:44.113944+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "minimalist-granactive-retinoid-2",
       "type": "product",
@@ -1175,6 +1148,35 @@
       "date": "2026-12-12T19:54:35.458304+00:00",
       "channels": [
         "facebook",
+        "instagram"
+      ]
+    },
+    {
+      "id": "garnier-vitamin-c-serum",
+      "type": "product",
+      "title": "Bright Complete Vitamin C Serum",
+      "date": "2026-12-13T19:19:11.338118+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-anti-pollution-antioxidant-serums-delhi-mumbai",
+      "type": "blog",
+      "title": "Best Anti-Pollution Antioxidant Serums for High Smog Cities in India",
+      "date": "2026-12-13T19:19:12.574548+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "minimalist-ala-glycolic-facewash",
+      "type": "reel",
+      "title": "7% ALA + Glycolic Brightening Face Wash",
+      "date": "2026-12-13T19:19:21.302143+00:00",
+      "channels": [
         "instagram"
       ]
     }
