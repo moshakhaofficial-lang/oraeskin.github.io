@@ -41,6 +41,7 @@
     "forest-essentials-rose-lip-balm",
     "garnier-micellar-water",
     "garnier-vitamin-c-serum",
+    "glam21-silicone-face-brush",
     "laneige-lip-sleeping-mask",
     "lashield-fisico-mineral-spf50",
     "mcaffeine-salicylic-acne-pads",
@@ -108,6 +109,7 @@
     "best-foaming-face-washes-oily-skin-india",
     "best-foot-creams-cracked-heels-urea-salicylic",
     "best-gentle-cleansers-for-dry-skin-india",
+    "best-hand-creams-for-dry-cracked-cuticles-india",
     "best-hot-air-brushes-india",
     "best-hyaluronic-acid-serums-dehydrated-skin-india",
     "best-hydrating-eye-gels-screen-fatigue-india",
@@ -165,42 +167,13 @@
   "published_reels": [
     "aegon-ice-roller",
     "cetaphil-moisturising-lotion",
+    "drsheths-ceramide-vitc-spf50",
     "foxtale-hula-hoop-detan-bodywash",
     "minimalist-ala-glycolic-facewash",
     "minimalist-salicylic-cleanser",
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "minimalist-granactive-retinoid-2",
-      "type": "product",
-      "title": "Granactive Retinoid 2% (0.2% HPR)",
-      "date": "2026-10-29T14:47:20.304328+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "how-to-lighten-pigmented-dark-lips-skincare-guide",
-      "type": "blog",
-      "title": "How to Lighten Dark, Pigmented Lips: Causes & Treatment Guide",
-      "date": "2026-10-29T14:47:21.878809+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "faceshop-rice-cleanser",
-      "type": "product",
-      "title": "Rice Water Bright Foaming Cleanser",
-      "date": "2026-10-29T14:50:22.098263+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-gentle-cleansers-for-dry-skin-india",
       "type": "blog",
@@ -1176,6 +1149,35 @@
       "type": "reel",
       "title": "7% ALA + Glycolic Brightening Face Wash",
       "date": "2026-12-13T19:19:21.302143+00:00",
+      "channels": [
+        "instagram"
+      ]
+    },
+    {
+      "id": "glam21-silicone-face-brush",
+      "type": "product",
+      "title": "Silicone Face Brush 2-in-1",
+      "date": "2026-12-14T21:19:46.878724+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-hand-creams-for-dry-cracked-cuticles-india",
+      "type": "blog",
+      "title": "Best Hand Creams in India for Dry, Washed Hands & Cracked Cuticles",
+      "date": "2026-12-14T21:19:48.070127+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "drsheths-ceramide-vitc-spf50",
+      "type": "reel",
+      "title": "Ceramide & Vitamin C Sunscreen",
+      "date": "2026-12-14T21:19:54.798617+00:00",
       "channels": [
         "instagram"
       ]
