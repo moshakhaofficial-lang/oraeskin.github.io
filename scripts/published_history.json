@@ -44,6 +44,7 @@
     "glam21-silicone-face-brush",
     "laneige-lip-sleeping-mask",
     "lashield-fisico-mineral-spf50",
+    "mcaffeine-coffee-eye-cream",
     "mcaffeine-salicylic-acne-pads",
     "minimalist-ala-glycolic-facewash",
     "minimalist-alpha-arbutin",
@@ -90,6 +91,7 @@
     "best-anti-pollution-antioxidant-serums-delhi-mumbai",
     "best-bakuchiol-natural-retinol-alternatives-india",
     "best-beginner-retinol-serums-indian-skin",
+    "best-benzoyl-peroxide-washes-cystic-acne-india",
     "best-bha-toners-for-strawberry-pores-blackheads",
     "best-body-oils-for-glowing-skin-post-shower",
     "best-brightening-body-lotions-sun-tanned-arms",
@@ -174,26 +176,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "best-gentle-cleansers-for-dry-skin-india",
-      "type": "blog",
-      "title": "Best Non-Foaming Gentle Cleansers for Dry & Dehydrated Skin",
-      "date": "2026-10-29T14:50:23.524831+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "bebodywise-lactic-5-lotion",
-      "type": "product",
-      "title": "5% AHA Lactic Acid Body Lotion",
-      "date": "2026-10-30T10:56:51.765572+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-bha-toners-for-strawberry-pores-blackheads",
       "type": "blog",
@@ -1179,6 +1161,26 @@
       "title": "Ceramide & Vitamin C Sunscreen",
       "date": "2026-12-14T21:19:54.798617+00:00",
       "channels": [
+        "instagram"
+      ]
+    },
+    {
+      "id": "mcaffeine-coffee-eye-cream",
+      "type": "product",
+      "title": "Coffee Under Eye Cream Gel",
+      "date": "2026-12-16T00:35:29.008164+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-benzoyl-peroxide-washes-cystic-acne-india",
+      "type": "blog",
+      "title": "Best Benzoyl Peroxide Face & Body Washes for Acne in India",
+      "date": "2026-12-16T00:35:30.719514+00:00",
+      "channels": [
+        "twitter",
         "instagram"
       ]
     }
