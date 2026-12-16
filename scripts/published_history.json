@@ -75,6 +75,7 @@
     "simple-refreshing-wash",
     "skin1004-probio-cica-ampoule",
     "sunscoop-body-sunscreen-spf50",
+    "swiss-beauty-dip-tint-lip-oil",
     "the-ordinary-squalane-cleanser",
     "theordinary-salicylic-solution-2",
     "vaseline-daily-brightening-lotion",
@@ -121,6 +122,7 @@
     "best-micro-dart-patches-deep-blind-pimples",
     "best-mineral-physical-sunscreens-india",
     "best-moisturizers-for-combination-skin-tzone",
+    "best-niacinamide-serums-open-pores-india",
     "best-night-creams-for-glowing-radiant-skin-india",
     "best-non-comedogenic-moisturizers-acne-prone-skin",
     "best-pcos-hormonal-acne-skincare-routine-india",
@@ -176,26 +178,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "best-bha-toners-for-strawberry-pores-blackheads",
-      "type": "blog",
-      "title": "Best BHA (Salicylic Acid) Toners & Exfoliants for Blackheads in India",
-      "date": "2026-10-30T10:56:52.878988+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "benzac-ac-5-wash",
-      "type": "product",
-      "title": "AC 5% Gel Wash",
-      "date": "2026-10-31T10:29:09.442386+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-hydrating-milky-toners-glass-skin-india",
       "type": "blog",
@@ -1179,6 +1161,27 @@
       "type": "blog",
       "title": "Best Benzoyl Peroxide Face & Body Washes for Acne in India",
       "date": "2026-12-16T00:35:30.719514+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "swiss-beauty-dip-tint-lip-oil",
+      "type": "product",
+      "title": "Dip Tint Lip Oil",
+      "date": "2026-12-16T15:30:50.371286+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-niacinamide-serums-open-pores-india",
+      "type": "blog",
+      "title": "Best Niacinamide Serums for Open Pores & Oil Control in India",
+      "date": "2026-12-16T15:30:51.925661+00:00",
       "channels": [
         "twitter",
         "instagram"
