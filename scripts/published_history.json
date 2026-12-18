@@ -46,6 +46,7 @@
     "laneige-lip-sleeping-mask",
     "lashield-fisico-mineral-spf50",
     "mcaffeine-coffee-eye-cream",
+    "mcaffeine-glycolic-detan-bodywash",
     "mcaffeine-salicylic-acne-pads",
     "minimalist-ala-glycolic-facewash",
     "minimalist-alpha-arbutin",
@@ -133,6 +134,7 @@
     "best-post-workout-face-washes-sweat-acne",
     "best-retinol-eye-creams-fine-lines-crow-feet",
     "best-salicylic-acid-body-washes-bacne-india",
+    "best-salicylic-acid-serums-acne-whiteheads-india",
     "best-salicylic-acid-spot-gels-urgent-breakouts",
     "best-skincare-routine-for-facial-seborrheic-dermatitis-india",
     "best-spf-lip-balms-prevent-dark-lips-india",
@@ -180,26 +182,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "best-budget-face-washes-under-300-india",
-      "type": "blog",
-      "title": "Best Face Washes Under \u20b9300 on Amazon India",
-      "date": "2026-11-01T11:23:51.378855+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "theordinary-salicylic-solution-2",
-      "type": "product",
-      "title": "Salicylic Acid 2% Solution",
-      "date": "2026-11-02T12:42:27.876963+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-budget-moisturizers-under-350-india",
       "type": "blog",
@@ -1188,6 +1170,26 @@
       "channels": [
         "twitter",
         "instagram"
+      ]
+    },
+    {
+      "id": "mcaffeine-glycolic-detan-bodywash",
+      "type": "product",
+      "title": "1% Glycolic Acid Detan Body Wash with Niacinamide & Kojic Acid",
+      "date": "2026-12-18T10:41:21.687802+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-salicylic-acid-serums-acne-whiteheads-india",
+      "type": "blog",
+      "title": "Best Salicylic Acid Serums for Acne & Whiteheads in India",
+      "date": "2026-12-18T10:41:23.261665+00:00",
+      "channels": [
+        "twitter"
       ]
     }
   ]
