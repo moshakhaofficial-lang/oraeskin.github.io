@@ -82,6 +82,7 @@
     "theordinary-salicylic-solution-2",
     "vaseline-daily-brightening-lotion",
     "vaseline-deep-moisture-lotion",
+    "vaseline-lip-therapy-rosy",
     "wishcare-body-sunscreen-spf50",
     "wishcare-c16-vitc-serum",
     "wishcare-tinted-lip-balm-spf50"
@@ -138,6 +139,7 @@
     "best-salicylic-acid-spot-gels-urgent-breakouts",
     "best-skincare-routine-for-facial-seborrheic-dermatitis-india",
     "best-spf-lip-balms-prevent-dark-lips-india",
+    "best-squalane-oil-moisturizers-for-healthy-skin",
     "best-sunscreen-for-bike-commuters-traffic-pollution",
     "best-sunscreen-for-rosacea-and-redness-india",
     "best-sunscreens-post-derma-procedure-india",
@@ -182,26 +184,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "best-budget-moisturizers-under-350-india",
-      "type": "blog",
-      "title": "Best Budget Moisturizers Under \u20b9350 in India",
-      "date": "2026-11-02T12:42:28.974241+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "dabur-gulabari-rose-water",
-      "type": "product",
-      "title": "Gulabari Premium Rose Water",
-      "date": "2026-11-03T12:08:15.156650+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-aftershave-moisturizers-razor-bumps-india",
       "type": "blog",
@@ -1188,6 +1170,25 @@
       "type": "blog",
       "title": "Best Salicylic Acid Serums for Acne & Whiteheads in India",
       "date": "2026-12-18T10:41:23.261665+00:00",
+      "channels": [
+        "twitter"
+      ]
+    },
+    {
+      "id": "vaseline-lip-therapy-rosy",
+      "type": "product",
+      "title": "Lip Therapy Rosy Lips",
+      "date": "2026-12-19T10:12:57.405297+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-squalane-oil-moisturizers-for-healthy-skin",
+      "type": "blog",
+      "title": "Best Squalane Oils & Products for Hydrated, Healthy Skin in India",
+      "date": "2026-12-19T10:12:58.655831+00:00",
       "channels": [
         "twitter"
       ]
