@@ -3340,7 +3340,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "pros": [
             "High 6% Nicotinamide concentration quickly subdues inflammatory redness",
             "2% Salicylic Acid unclogs deep follicular plugs",
-            "Legendary pharmacy staple available for just ₹240 on Amazon India"
+            "A long-standing pharmacy staple at a low price"
         ],
         "cons": [
             "Can cause localized flaking if applied too aggressively more than twice daily"
