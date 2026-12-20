@@ -78,6 +78,7 @@
     "skin1004-probio-cica-ampoule",
     "sunscoop-body-sunscreen-spf50",
     "swiss-beauty-dip-tint-lip-oil",
+    "the-ordinary-alpha-arbutin-2",
     "the-ordinary-squalane-cleanser",
     "theordinary-salicylic-solution-2",
     "vaseline-daily-brightening-lotion",
@@ -154,6 +155,7 @@
     "best-vitamin-c-under-eye-creams-brightening",
     "complete-body-skincare-routine-indian-monsoon",
     "do-kojic-acid-soaps-work-seoulskin-vs-kozicare",
+    "do-nose-strips-work-best-nose-strips-india",
     "how-to-fix-hair-oil-acne-forehead-temples-india",
     "how-to-heal-skin-barrier-after-salon-bleach-facial-burns",
     "how-to-lighten-dark-knuckles-finger-hyperpigmentation-india",
@@ -176,6 +178,7 @@
   ],
   "published_reels": [
     "aegon-ice-roller",
+    "bebodywise-aha-bha-detan-bodywash",
     "cetaphil-moisturising-lotion",
     "drsheths-ceramide-vitc-spf50",
     "foxtale-hula-hoop-detan-bodywash",
@@ -184,36 +187,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "best-aftershave-moisturizers-razor-bumps-india",
-      "type": "blog",
-      "title": "Best Soothing Aftershave Moisturizers for Men: Eliminating Razor Bumps & Burn",
-      "date": "2026-11-03T12:08:16.058533+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "pink-foundry-spot-corrector",
-      "type": "product",
-      "title": "Acne Spot Corrector",
-      "date": "2026-11-04T12:21:01.119868+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "how-to-treat-hereditary-dark-circles-south-asian-skin",
-      "type": "blog",
-      "title": "How to Treat Hereditary Dark Circles in South Asian Skin",
-      "date": "2026-11-04T12:21:02.217232+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "minimalist-ala-glycolic-facewash",
       "type": "product",
@@ -1191,6 +1164,35 @@
       "date": "2026-12-19T10:12:58.655831+00:00",
       "channels": [
         "twitter"
+      ]
+    },
+    {
+      "id": "the-ordinary-alpha-arbutin-2",
+      "type": "product",
+      "title": "Alpha Arbutin 2% + HA",
+      "date": "2026-12-20T10:17:31.965345+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "do-nose-strips-work-best-nose-strips-india",
+      "type": "blog",
+      "title": "Do Nose Strips Work? Best Nose Strips in India Compared (and the Better Long-Term Fix)",
+      "date": "2026-12-20T10:17:32.892936+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "bebodywise-aha-bha-detan-bodywash",
+      "type": "reel",
+      "title": "5% AHA BHA De-Tan Exfoliating Body Wash",
+      "date": "2026-12-20T10:17:38.692260+00:00",
+      "channels": [
+        "instagram"
       ]
     }
   ]
