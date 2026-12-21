@@ -3,6 +3,8 @@
 // Single Source of Truth for Products, Reviews, Comparisons & Routine Finder
 // ============================================================================
 
+import liveImages from './amazon-live.json';
+
 export type SkinType = 'All' | 'All Skin Types' | 'Oily' | 'Dry' | 'Very Dry' | 'Dehydrated' | 'Combination' | 'Sensitive' | 'Normal' | 'Acne-Prone';
 
 export interface ProductScoreBreakdown {
@@ -24477,6 +24479,18 @@ export const PRODUCTS: SkincareProduct[] = [
         }
     }
 ];
+
+// Live Amazon image links (hotlinked, never stored). scripts/refresh-amazon-images.mjs fills this file during the
+// deploy build. Links older than 36 hours are ignored, so the site falls back to its own product cards.
+// Edited in place (not re-assigned) so scripts that parse this file as text keep working.
+const LIVE_IMAGE_MAX_AGE_MS = 36 * 60 * 60 * 1000;
+const liveAge = liveImages.updatedAt ? Date.now() - Date.parse(liveImages.updatedAt) : Infinity;
+if (liveAge < LIVE_IMAGE_MAX_AGE_MS) {
+    for (const p of PRODUCTS) {
+        const url = (liveImages.items as Record<string, string>)[p.asin];
+        if (url) p.image = url;
+    }
+}
 
 // Helper Query Functions
 export function getAllProducts(): SkincareProduct[] {

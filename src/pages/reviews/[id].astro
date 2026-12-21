@@ -54,7 +54,7 @@ const productSchema = {
     "@context": "https://schema.org/",
     "@type": "Product",
     "name": `${product.brand} ${product.name}`,
-    "image": `${SITE_CONFIG.url}${product.image}`,
+    "image": product.image.startsWith('http') ? product.image : `${SITE_CONFIG.url}${product.image}`,
     "description": product.whyWeLikeIt,
     "brand": {
         "@type": "Brand",

@@ -4,6 +4,9 @@ on:
   push:
     branches: [ main, master ]
   workflow_dispatch:
+  # Twice a day, so Amazon image links never get older than the 24 hours the Associates licence allows
+  schedule:
+    - cron: '15 2,14 * * *'
 
 permissions:
   contents: read
@@ -21,7 +24,20 @@ jobs:
     steps:
       - name: Checkout your repository using git
         uses: actions/checkout@v4
-      
+
+      # Pulls fresh product image links from the Amazon Creators API. Never fails the build: without secrets or
+      # access it leaves the file empty and the site uses its own drawn product cards.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Refresh Amazon image links
+        continue-on-error: true
+        env:
+          AMAZON_CREDENTIAL_ID: ${{ secrets.AMAZON_CREDENTIAL_ID }}
+          AMAZON_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREDENTIAL_SECRET }}
+          AMAZON_API_VERSION: ${{ secrets.AMAZON_API_VERSION }}
+        run: node scripts/refresh-amazon-images.mjs
+
       - name: Install, build, and upload your site
         uses: withastro/action@v2
         # with:
