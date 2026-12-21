@@ -5,6 +5,7 @@
     "aquaoat-moisturizing-cream",
     "bblunt-hot-shot-heat-protection-mist",
     "bebodywise-lactic-5-lotion",
+    "bebodywise-urea-10-lotion",
     "benzac-ac-2-5-gel",
     "benzac-ac-5-wash",
     "bioderma-atoderm-baume",
@@ -171,6 +172,7 @@
     "rice-water-vitamin-e-benefits",
     "skin-cycling-routine-guide-indian-skin",
     "skin-fasting-guide-when-to-reset-overwhelmed-skin-india",
+    "spf-30-vs-spf-50-difference-indian-skin",
     "transformative-power-facewash",
     "ultimate-anti-aging-skincare-routine-guide-india",
     "when-should-you-start-using-retinol-in-india",
@@ -187,26 +189,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "minimalist-ala-glycolic-facewash",
-      "type": "product",
-      "title": "7% ALA + Glycolic Brightening Face Wash",
-      "date": "2026-11-05T12:35:05.043319+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-vitamin-c-under-eye-creams-brightening",
-      "type": "blog",
-      "title": "Best Under-Eye Creams for Brown, Pigmented Dark Circles in India",
-      "date": "2026-11-05T12:35:05.890523+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "fixderma-sunscreen-stick",
       "type": "product",
@@ -1193,6 +1175,25 @@
       "date": "2026-12-20T10:17:38.692260+00:00",
       "channels": [
         "instagram"
+      ]
+    },
+    {
+      "id": "bebodywise-urea-10-lotion",
+      "type": "product",
+      "title": "10% Urea Body Lotion",
+      "date": "2026-12-21T12:06:35.856506+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "spf-30-vs-spf-50-difference-indian-skin",
+      "type": "blog",
+      "title": "SPF 30 vs SPF 50: What's the Real Difference for Indian Skin?",
+      "date": "2026-12-21T12:06:37.371250+00:00",
+      "channels": [
+        "twitter"
       ]
     }
   ]
