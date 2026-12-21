@@ -1,6 +1,6 @@
 ---
 import { SITE_CONFIG } from '../config/site';
-import { PRODUCTS } from '../data/products';
+import { PRODUCTS, approxPrice } from '../data/products';
 
 const amazonTag = SITE_CONFIG.amazon.tag;
 // Live price/rating/ASIN from the product database, applied over the catalog below
@@ -8,6 +8,7 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
     name: p.name,
     brand: p.brand,
     price: p.price,
+    priceLabel: approxPrice(p.price),
     asin: p.asin,
     oraeSkinScore: p.oraeSkinScore,
 }]));
@@ -467,7 +468,7 @@ const liveProducts = Object.fromEntries(PRODUCTS.map(p => [p.id, {
                     <div class="prod-brand">${prod.brand}</div>
                     <h4 class="prod-title">${prod.name}</h4>
                     <div class="prod-meta">
-                        <span class="prod-price">₹${prod.price}</span>
+                        <span class="prod-price">${prod.priceLabel}</span>
                     </div>
 
                     <div class="why-we-chose-box">

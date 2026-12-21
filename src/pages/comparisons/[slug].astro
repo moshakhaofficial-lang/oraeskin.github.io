@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import { COMPARISONS, type ComparisonItem } from '../../data/comparisons';
-import { getProductById, type SkincareProduct } from '../../data/products';
+import { getProductById, approxPrice, approxUnitPrice, type SkincareProduct } from '../../data/products';
 import { getAmazonAffiliateUrl, SITE_CONFIG } from '../../config/site';
 
 export async function getStaticPaths() {
@@ -40,7 +40,7 @@ function unitPrice(p: SkincareProduct) {
 const unitA = unitPrice(productA);
 const unitB = unitPrice(productB);
 const describe = (p: SkincareProduct, u: ReturnType<typeof unitPrice>) =>
-    `${p.brand} at ${p.priceEst} for ${p.size}${u ? ` (₹${u.per.toFixed(1)}/${u.unit})` : ''}`;
+    `${p.brand} at ${p.priceEst} for ${p.size}${u ? ` (${approxUnitPrice(u.per)}/${u.unit})` : ''}`;
 const valueVerdict = unitA && unitB && unitA.unit === unitB.unit
     ? `${describe(productA, unitA)} vs ${describe(productB, unitB)}: ${Math.abs(unitA.per - unitB.per) < 0.5 ? 'roughly the same value per ' + unitA.unit : (unitA.per < unitB.per ? productA.brand : productB.brand) + ' is cheaper per ' + unitA.unit}. Prices checked on Amazon.in in ${productA.lastPriceChecked}.`
     : `${describe(productA, unitA)} vs ${describe(productB, unitB)}. Prices checked on Amazon.in in ${productA.lastPriceChecked}.`;
@@ -121,7 +121,7 @@ const breadcrumbSchema = {
                         </div>
                     </div>
 
-                    <div class="vs-price">₹{productA.price} <span class="vs-size">({productA.size})</span></div>
+                    <div class="vs-price">{approxPrice(productA.price)} <span class="vs-size">({productA.size})</span></div>
 
                     <div class="vs-actions">
                         <a 
@@ -155,7 +155,7 @@ const breadcrumbSchema = {
                         </div>
                     </div>
 
-                    <div class="vs-price">₹{productB.price} <span class="vs-size">({productB.size})</span></div>
+                    <div class="vs-price">{approxPrice(productB.price)} <span class="vs-size">({productB.size})</span></div>
 
                     <div class="vs-actions">
                         <a 
@@ -196,8 +196,8 @@ const breadcrumbSchema = {
                             </tr>
                             <tr>
                                 <td><strong>Estimated Price</strong></td>
-                                <td>₹{productA.price}</td>
-                                <td>₹{productB.price}</td>
+                                <td>{approxPrice(productA.price)}</td>
+                                <td>{approxPrice(productB.price)}</td>
                             </tr>
                             <tr>
                                 <td><strong>Bottle / Tube Size</strong></td>

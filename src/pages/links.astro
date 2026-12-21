@@ -1,14 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { SITE_CONFIG } from '../config/site';
-import { PRODUCTS } from '../data/products';
+import { PRODUCTS, approxPrice } from '../data/products';
 
 // Today's Instagram featured spotlight product
 const spotlight = PRODUCTS.find(p => p.id === 'minimalist-retinol-03') || PRODUCTS[0];
 const spotlightProduct = {
     name: spotlight.name,
     badge: spotlight.badge || "Editor's Choice",
-    price: `₹${spotlight.price}`,
+    price: approxPrice(spotlight.price),
     score: spotlight.oraeSkinScore,
     image: spotlight.image,
     reviewUrl: `/reviews/${spotlight.id}/`,

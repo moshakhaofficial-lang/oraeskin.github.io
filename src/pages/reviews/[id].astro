@@ -5,6 +5,8 @@ import Footer from '../../components/Footer.astro';
 import { 
     PRODUCTS, 
     getAlternativeProducts,
+    approxPrice,
+    approxUnitPrice,
     type Product 
 } from '../../data/products';
 import { getAmazonAffiliateUrl, SITE_CONFIG } from '../../config/site';
@@ -45,7 +47,7 @@ if (numMatch && product.price > 0) {
     const unit = numMatch[2].toLowerCase().replace('gm', 'g');
     if (qty > 0) {
         const perUnit = (product.price / qty).toFixed(1);
-        pricePerUnit = `₹${perUnit} per ${unit}`;
+        pricePerUnit = `${approxUnitPrice(product.price / qty)} per ${unit}`;
     }
 }
 
@@ -61,13 +63,7 @@ const productSchema = {
         "name": product.brand
     },
     // No aggregateRating: Amazon's star ratings aren't reviews collected on this site
-    "offers": {
-        "@type": "Offer",
-        "priceCurrency": "INR",
-        "price": product.price.toString(),
-        "availability": product.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-        ...(product.inStock ? { "url": affiliateUrl } : {})
-    },
+    // No "offers" price: Amazon prices change daily, so we don't publish an exact price in structured data
     "review": {
         "@type": "Review",
         "reviewRating": {
@@ -259,7 +255,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
                     </div>
 
                     <div class="price-box">
-                        <div class="price-val">₹{product.price}</div>
+                        <div class="price-val">{approxPrice(product.price)}</div>
                         <div class="price-meta">
                             <span>Size: {product.size}</span>
                             {pricePerUnit && <span class="unit-price">({pricePerUnit})</span>}
@@ -552,7 +548,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
                 {product.inStock && (
                     <div class="mid-buy-row">
                         <a href={affiliateUrl} target="_blank" rel="nofollow sponsored noopener" class="btn-buy" data-placement="review_after_pros_cons" data-product={product.id}>
-                            Check today's price on Amazon · ₹{product.price}{'\u00a0→'}
+                            Check today's price on Amazon · {approxPrice(product.price)}{'\u00a0→'}
                         </a>
                         <span>Price last checked {product.lastPriceChecked}. Affiliate link.</span>
                     </div>
@@ -564,7 +560,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
                 <section class="review-section">
                     <h2>4. Value for Money</h2>
                     <p>
-                        At about <strong>₹{product.price}</strong> for {product.size}, this sits in the <strong>{isHairTool ? (product.price <= 1000 ? 'Budget' : product.price <= 2000 ? 'Mid-Range' : 'Premium') : (product.price <= 300 ? 'Budget' : product.price <= 1000 ? 'Mid-Range' : 'Premium')}</strong> range for {isHairTool ? 'hair styling tools' : 'skincare tools'} on Amazon India.
+                        At about <strong>{approxPrice(product.price)}</strong> for {product.size}, this sits in the <strong>{isHairTool ? (product.price <= 1000 ? 'Budget' : product.price <= 2000 ? 'Mid-Range' : 'Premium') : (product.price <= 300 ? 'Budget' : product.price <= 1000 ? 'Mid-Range' : 'Premium')}</strong> range for {isHairTool ? 'hair styling tools' : 'skincare tools'} on Amazon India.
                     </p>
                     <p>
                         {isHairTool
@@ -580,7 +576,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
                 <section class="review-section">
                     <h2>4. Value for Money & Daily Cost-Per-Use</h2>
                     <p>
-                        At approximately <strong>₹{product.price}</strong> for {product.size} {pricePerUnit ? `(${pricePerUnit})` : ''}, this formulation sits in the <strong>{product.price <= 450 ? 'Budget' : product.price <= 800 ? 'Mid-Range Value' : 'Premium'}</strong> tier of the Indian skincare market.
+                        At approximately <strong>{approxPrice(product.price)}</strong> for {product.size} {pricePerUnit ? `(${pricePerUnit})` : ''}, this formulation sits in the <strong>{product.price <= 450 ? 'Budget' : product.price <= 800 ? 'Mid-Range Value' : 'Premium'}</strong> tier of the Indian skincare market.
                     </p>
                     <p>
                         Given standard application amounts (e.g. 1/4 teaspoon for sunscreens, 3-4 drops for serums, pea-sized for moisturizers), a single container should last between <strong>6 to 10 weeks</strong> of daily twice-a-day application.
@@ -617,7 +613,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
                                                 data-placement="review_alternative"
                                                 data-product={alt.product.id}
                                             >
-                                                ₹{alt.product.price} on Amazon
+                                                {approxPrice(alt.product.price)} on Amazon
                                             </a>
                                         </div>
                                     </div>
@@ -658,7 +654,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
                         </div>
                         <div class="sticky-score">
                             <span>Score: <strong>{product.oraeSkinScore.toFixed(1)}/10</strong></span>
-                            <span class="sticky-price">₹{product.price}</span>
+                            <span class="sticky-price">{approxPrice(product.price)}</span>
                         </div>
                         {product.inStock && (
                             <a 

@@ -24480,11 +24480,22 @@ export const PRODUCTS: SkincareProduct[] = [
     }
 ];
 
+// Prices on this site are approximate on purpose: Amazon prices change daily and Amazon limits how long price data may
+// be stored, so we show a rounded "~" figure and send readers to Amazon.in for the exact, current price.
+export function approxPrice(n: number): string {
+    const step = n < 100 ? 10 : n < 1000 ? 50 : 100;
+    return `~₹${(Math.round(n / step) * step).toLocaleString('en-IN')}`;
+}
+export function approxUnitPrice(perUnit: number): string {
+    return `~₹${perUnit >= 3 ? Math.round(perUnit) : perUnit.toFixed(1)}`;
+}
+
 // Live Amazon image links (hotlinked, never stored). scripts/refresh-amazon-images.mjs fills this file during the
 // deploy build. Links older than 36 hours are ignored, so the site falls back to its own product cards.
 // Edited in place (not re-assigned) so scripts that parse this file as text keep working.
 const LIVE_IMAGE_MAX_AGE_MS = 36 * 60 * 60 * 1000;
 const liveAge = liveImages.updatedAt ? Date.now() - Date.parse(liveImages.updatedAt) : Infinity;
+for (const p of PRODUCTS) p.priceEst = approxPrice(p.price); // every page that shows priceEst shows the rounded figure
 if (liveAge < LIVE_IMAGE_MAX_AGE_MS) {
     for (const p of PRODUCTS) {
         const url = (liveImages.items as Record<string, string>)[p.asin];
