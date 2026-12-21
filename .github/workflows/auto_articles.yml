@@ -1,0 +1,60 @@
+name: Auto Articles
+
+# Writes and publishes one buying guide, with no human involved: Amazon Creators API finds in-stock products,
+# Google Gemini writes the guide from those facts only, and strict automatic checks decide whether it goes live.
+# See docs/AUTO_ARTICLES.md. To pause it: Actions, Auto Articles, "..." menu, Disable workflow.
+
+on:
+  schedule:
+    - cron: '0 5 * * 1,3,5'   # Mon, Wed, Fri at 10:30 IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run: write the article into the log only, publish nothing'
+        type: boolean
+        default: true
+      topic:
+        description: 'Optional: a specific slug from src/data/article-queue.json'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: auto-articles
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install image library
+        run: pip install pillow
+      - name: Write the article
+        env:
+          AMAZON_CREDENTIAL_ID: ${{ secrets.AMAZON_CREDENTIAL_ID }}
+          AMAZON_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREDENTIAL_SECRET }}
+          AMAZON_API_VERSION: ${{ secrets.AMAZON_API_VERSION }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+          TOPIC: ${{ github.event.inputs.topic }}
+        run: node scripts/auto-article.mjs
+      - name: Commit and deploy
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Nothing to publish."; exit 0; fi
+          git config user.name "oraeskin-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add src/pages/blog src/data/article-queue.json public/images/products public/sitemap.xml
+          git commit -m "chore(articles): auto-published guide [skip ci]"
+          git pull --rebase -q origin main
+          git push -q origin main
+          gh workflow run deploy.yml

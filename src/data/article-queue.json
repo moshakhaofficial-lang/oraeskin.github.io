@@ -1,0 +1,149 @@
+{
+  "note": "Topics the auto-article job picks from, in order. Edit freely: slug must be new, searchKeywords is what is searched on Amazon.in. status becomes 'published' or 'skipped' automatically.",
+  "topics": [
+    {
+      "slug": "best-hair-crimpers-india",
+      "title": "Best Hair Crimpers in India",
+      "searchKeywords": "hair crimper",
+      "searchIndex": "Beauty",
+      "cardCategory": "hair-tools",
+      "cardSub": "hair crimp",
+      "status": "pending"
+    },
+    {
+      "slug": "best-mini-travel-hair-straighteners-india",
+      "title": "Best Mini Hair Straighteners for Travel in India",
+      "searchKeywords": "mini hair straightener",
+      "searchIndex": "Beauty",
+      "cardCategory": "hair-tools",
+      "cardSub": "hair straightener",
+      "status": "pending"
+    },
+    {
+      "slug": "best-hair-dryers-with-diffuser-curly-hair-india",
+      "title": "Best Hair Dryers with a Diffuser for Curly Hair",
+      "searchKeywords": "hair dryer diffuser",
+      "searchIndex": "Beauty",
+      "cardCategory": "hair-tools",
+      "cardSub": "hair dryer",
+      "status": "pending"
+    },
+    {
+      "slug": "best-curling-wands-waves-india",
+      "title": "Best Curling Wands for Loose Waves in India",
+      "searchKeywords": "curling wand",
+      "searchIndex": "Beauty",
+      "cardCategory": "hair-tools",
+      "cardSub": "hair curler",
+      "status": "pending"
+    },
+    {
+      "slug": "best-ionic-hair-dryers-india",
+      "title": "Best Ionic Hair Dryers in India: Worth the Extra?",
+      "searchKeywords": "ionic hair dryer",
+      "searchIndex": "Beauty",
+      "cardCategory": "hair-tools",
+      "cardSub": "hair dryer",
+      "status": "pending"
+    },
+    {
+      "slug": "best-hair-straightening-brushes-india",
+      "title": "Best Hair Straightening Brushes in India",
+      "searchKeywords": "hair straightening brush",
+      "searchIndex": "Beauty",
+      "cardCategory": "hair-tools",
+      "cardSub": "hair straightener",
+      "status": "pending"
+    },
+    {
+      "slug": "best-travel-hair-dryers-foldable-india",
+      "title": "Best Foldable Travel Hair Dryers in India",
+      "searchKeywords": "foldable travel hair dryer",
+      "searchIndex": "Beauty",
+      "cardCategory": "hair-tools",
+      "cardSub": "hair dryer",
+      "status": "pending"
+    },
+    {
+      "slug": "best-hot-brushes-short-hair-india",
+      "title": "Best Hot Air Brushes for Short Hair in India",
+      "searchKeywords": "hot air brush",
+      "searchIndex": "Beauty",
+      "cardCategory": "hair-tools",
+      "cardSub": "hair straightener",
+      "status": "pending"
+    },
+    {
+      "slug": "best-electric-face-cleansing-brushes-india",
+      "title": "Best Electric Face Cleansing Brushes in India",
+      "searchKeywords": "electric face cleansing brush",
+      "searchIndex": "Beauty",
+      "cardCategory": "tools",
+      "cardSub": "device",
+      "status": "pending"
+    },
+    {
+      "slug": "best-gua-sha-face-roller-sets-india",
+      "title": "Best Gua Sha and Face Roller Sets in India",
+      "searchKeywords": "gua sha face roller",
+      "searchIndex": "Beauty",
+      "cardCategory": "tools",
+      "cardSub": "roller",
+      "status": "pending"
+    },
+    {
+      "slug": "best-peel-off-masks-blackheads-india",
+      "title": "Best Peel-Off Masks for Blackheads in India",
+      "searchKeywords": "peel off mask blackheads",
+      "searchIndex": "Beauty",
+      "cardCategory": "cleansers",
+      "cardSub": "clay face pack",
+      "status": "pending"
+    },
+    {
+      "slug": "best-overnight-face-masks-india",
+      "title": "Best Overnight Face Masks in India",
+      "searchKeywords": "overnight face mask",
+      "searchIndex": "Beauty",
+      "cardCategory": "moisturizers",
+      "cardSub": "jar",
+      "status": "pending"
+    },
+    {
+      "slug": "best-cleansing-wipes-makeup-remover-india",
+      "title": "Best Makeup Remover Wipes in India",
+      "searchKeywords": "makeup remover wipes",
+      "searchIndex": "Beauty",
+      "cardCategory": "tools",
+      "cardSub": "pads",
+      "status": "pending"
+    },
+    {
+      "slug": "best-reusable-cleansing-pads-cotton-india",
+      "title": "Best Cotton Pads and Cleansing Pads in India",
+      "searchKeywords": "cotton pads face",
+      "searchIndex": "Beauty",
+      "cardCategory": "tools",
+      "cardSub": "pads",
+      "status": "pending"
+    },
+    {
+      "slug": "best-vitamin-c-face-masks-india",
+      "title": "Best Vitamin C Face Masks in India",
+      "searchKeywords": "vitamin c face mask",
+      "searchIndex": "Beauty",
+      "cardCategory": "cleansers",
+      "cardSub": "clay face pack",
+      "status": "pending"
+    },
+    {
+      "slug": "best-body-scrubs-exfoliating-india",
+      "title": "Best Body Scrubs for Smooth Skin in India",
+      "searchKeywords": "body scrub",
+      "searchIndex": "Beauty",
+      "cardCategory": "body-care",
+      "cardSub": "jar",
+      "status": "pending"
+    }
+  ]
+}
