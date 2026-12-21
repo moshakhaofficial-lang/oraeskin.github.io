@@ -33,6 +33,7 @@ const BANNED = [
     [/\b(clinically (proven|tested)|dermatologist[- ]recommended|doctor[- ]approved|guaranteed|miracle|cures?|permanent(ly)?)\b/i, 'unsupported medical/absolute claim'],
     [/\b(price drop|price alert|lowest price|all[- ]time low|limited[- ]time|hurry|deal ends|flash sale|coupon)\b/i, 'price tracking / urgency wording'],
     [/<\/?[a-z][^>]*>/i, 'raw HTML'],
+    [/\b(all (three|four|five|these|of these|of them)|every (one|product|model)|explicitly|each of the (products|listings))\b/i, 'over-broad claim across products (say which products, not "all")'],
 ];
 const normMoney = (s) => String(s).replace(/[₹,\s]/g, '').replace(/\.0+$/, '').replace(/(\.\d)0$/, '$1');
 
@@ -86,6 +87,7 @@ if (process.argv.includes('--selftest')) {
         ['we tested fails', good + ' We tested this for a week.', 1],
         ['foreign link fails', good + ' [x](https://example.com/a)', 2],
         ['best seller fails', good + ' The best-selling pick.', 1],
+        ['all four claim fails', good + ' All four have a swivel cord.', 1],
         ['too short fails', '## a\n' + 'word '.repeat(10), 1],
     ];
     let bad = 0;
@@ -188,7 +190,9 @@ ABSOLUTE RULES:
 - Use only the exact prices given (price and M.R.P.), written like ₹399. Do not compute other money amounts.
 - Do not make medical claims. For acne or skin conditions say a dermatologist should be seen for persistent problems.
 - Plain, honest, practical tone. Say who each product suits and who should skip it. Mention real limits (for example: a listing does not mention a feature).
-- General how-to advice (how to use, mistakes to avoid) is allowed if conservative and widely accepted.
+- General how-to advice (how to use, mistakes to avoid, FAQ answers about technique) is allowed if conservative and widely accepted, but present it as general advice ("as a general rule"). NEVER attribute general advice to the listings, and never write that "the listings state/specify/say" something unless the PRODUCT FACTS for the product(s) you name actually say it.
+- Do not generalise across products (no "all four", "every model", "explicitly"). Name the specific products a fact applies to.
+- Proofread: no typos or garbled words.
 OUTPUT FORMAT, exactly:
 DESCRIPTION: <one sentence under 150 characters>
 KEYWORDS: <8 comma-separated search phrases>
@@ -216,7 +220,7 @@ for (let attempt = 1; attempt <= 3 && !article; attempt++) {
     const errs = validate(body, facts);
     if (errs.length) { feedback = errs.map((e) => `- ${e}`).join('\n'); log(`attempt ${attempt}: failed checks:\n${feedback}`); continue; }
     const verdict = await gemini(
-        'You are a strict fact-checker. Compare the ARTICLE with the PRODUCT FACTS. List every product claim in the article (ingredient, spec, size, feature, certification, result, price) that is NOT supported by the facts, and every sentence implying the writer tested a product or citing ratings/reviews. If there are none, answer exactly: PASS. Otherwise answer FAIL followed by one line per problem.',
+        'You are a strict fact-checker. Compare the ARTICLE with the PRODUCT FACTS. List every product claim in the article (ingredient, spec, size, feature, certification, result, price) that is NOT supported by the facts, and every sentence implying the writer tested a product or citing ratings/reviews. Check especially every sentence that says what "the listing(s)" state, every sentence that generalises across products ("all", "every"), and any typo or garbled word. If there are none, answer exactly: PASS. Otherwise answer FAIL followed by one line per problem.',
         `PRODUCT FACTS\n${factsBlock}\n\nARTICLE\n${body}`);
     if (!/^PASS\b/.test(verdict)) { feedback = `A fact-check found unsupported claims:\n${verdict.slice(0, 1500)}`; log(`attempt ${attempt}: fact-check failed:\n${verdict.slice(0, 800)}`); continue; }
     article = { description: description.trim().slice(0, 158), keywords: keywords.trim(), pick: Math.min(Math.max(parseInt(pick, 10) || 1, 1), facts.length) - 1, body: body.trim() };
@@ -251,7 +255,17 @@ topPickPrice: ${q('~' + pick.price.replace(/\.00$/, ''))}
 ---
 
 `;
-const finalMd = front + article.body.replaceAll('{{PRICE_NOTE}}', note) + '\n';
+const STOP = new Set(['best', 'india', 'the', 'and', 'for', 'with', 'in', 'of', 'to', 'a', 'on']);
+const toks = (x) => new Set(x.toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter((w) => w.length > 2 && !STOP.has(w)));
+const mine = toks(`${topic.title} ${topic.searchKeywords}`);
+const related = readdirSync(BLOG).filter((f) => f.endsWith('.md') && f !== `${topic.slug}.md`).map((f) => {
+    const txt = readFileSync(`${BLOG}/${f}`, 'utf8');
+    const title = (txt.match(/^title:\s*"(.*)"/m) || [])[1];
+    const score = title ? [...toks(f.replace(/\.md$/, '').replace(/-/g, ' ') + ' ' + title)].filter((w) => mine.has(w)).length : 0;
+    return { slug: f.replace(/\.md$/, ''), title, score };
+}).filter((r) => r.title && r.score >= 2).sort((a, b) => b.score - a.score).slice(0, 3);
+const relatedMd = related.length ? `\n\n## Related Guides\n\n${related.map((r) => `- [${r.title}](/blog/${r.slug}/)`).join('\n')}` : '';
+const finalMd = front + article.body.replaceAll('{{PRICE_NOTE}}', note) + relatedMd + '\n';
 
 if (DRY) { log('\n===== DRY RUN: would publish =====\n' + finalMd); process.exit(0); }
 
