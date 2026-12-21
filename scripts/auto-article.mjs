@@ -153,18 +153,31 @@ if (facts.length < 3) stop(`only ${facts.length} usable in-stock products found 
 log(`Products: ${facts.map((f) => `${f.brand} ${f.price}`).join(' | ')}`);
 
 // ───────────────────────────── Gemini ─────────────────────────────
+const MODELS = [...new Set([MODEL, 'gemini-3.6-flash', 'gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'])];
+let workingModel = null;
 async function gemini(system, user) {
-    for (let i = 0; i < 3; i++) {
-        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, {
-            method: 'POST', headers: { 'x-goog-api-key': gkey, 'Content-Type': 'application/json' },
-            body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { maxOutputTokens: 8192 } }),
-        });
-        if (r.status === 429 || r.status >= 500) { await sleep(5000 * 2 ** i); continue; }
-        const j = await r.json().catch(() => ({}));
-        if (!r.ok) stop(`Gemini error HTTP ${r.status}: ${JSON.stringify(j).slice(0, 300)}`);
-        return (j.candidates?.[0]?.content?.parts ?? []).map((p) => p.text || '').join('').trim();
+    const order = workingModel ? [workingModel] : MODELS;
+    let last = '';
+    for (let round = 0; round < 3; round++) {
+        for (const model of order) {
+            const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+                method: 'POST', headers: { 'x-goog-api-key': gkey, 'Content-Type': 'application/json' },
+                body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { maxOutputTokens: 8192 } }),
+            });
+            const j = await r.json().catch(() => ({}));
+            if (r.ok) {
+                const text = (j.candidates?.[0]?.content?.parts ?? []).map((p) => p.text || '').join('').trim();
+                if (text) { workingModel = model; return text; }
+                last = `${model}: empty reply (${j.candidates?.[0]?.finishReason || j.promptFeedback?.blockReason || 'unknown reason'})`;
+            } else {
+                last = `${model}: HTTP ${r.status} ${(j.error?.message || JSON.stringify(j)).slice(0, 220)}`;
+            }
+            log(`Gemini problem -> ${last}`);
+            if (r.status === 400 || r.status === 401 || r.status === 403) continue; // bad request or key: try the next model
+        }
+        await sleep(8000 * 2 ** round);
     }
-    stop('Gemini kept rate-limiting or failing');
+    stop(`Gemini failed on every model. Last: ${last}`);
 }
 
 const SYSTEM = `You write buying guides for OraeSkin, an independent Indian skincare and hair-styling-tools site. Readers are in India.
