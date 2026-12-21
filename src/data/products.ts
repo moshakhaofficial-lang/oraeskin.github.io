@@ -3,7 +3,7 @@
 // Single Source of Truth for Products, Reviews, Comparisons & Routine Finder
 // ============================================================================
 
-import liveImages from './amazon-live.json';
+import liveImages from './amazon-live.json' with { type: 'json' };
 
 export type SkinType = 'All' | 'All Skin Types' | 'Oily' | 'Dry' | 'Very Dry' | 'Dehydrated' | 'Combination' | 'Sensitive' | 'Normal' | 'Acne-Prone';
 

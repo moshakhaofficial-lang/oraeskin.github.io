@@ -39,18 +39,20 @@ const res = await fetch('https://creatorsapi.amazon/catalog/v1/getItems', {
         itemIdType: 'ASIN',
         marketplace: 'www.amazon.in',
         partnerTag: 'oraeskin-21',
-        resources: ['images.primary.large', 'itemInfo.title', 'itemInfo.byLineInfo', 'offersV2.listings.price', 'offersV2.listings.availability'],
+        resources: ['images.primary.large', 'itemInfo.title', 'itemInfo.byLineInfo', 'offersV2.listings.price', 'offersV2.listings.availability', 'offersV2.listings.isBuyBoxWinner', 'itemInfo.features'],
     }),
 });
 const data = await res.json().catch(() => ({}));
 console.log(`GetItems HTTP ${res.status}`);
 if (data.errors?.length) console.log('Errors:', JSON.stringify(data.errors, null, 2));
 for (const it of data.itemsResult?.items ?? []) {
-    const listing = it.offersV2?.listings?.[0];
+    const listing = it.offersV2?.listings?.find((l) => l.isBuyBoxWinner) ?? it.offersV2?.listings?.[0];
     console.log('\n' + it.asin, '|', it.itemInfo?.title?.displayValue);
     console.log('  image :', it.images?.primary?.large?.url ?? '(none)');
-    console.log('  price :', JSON.stringify(listing?.price ?? null));
-    console.log('  stock :', JSON.stringify(listing?.availability ?? null));
+    console.log('  price :', listing?.price?.money?.displayAmount ?? 'null');
+    console.log('  stock :', listing?.availability?.message ?? 'null');
+    console.log('  mrp   :', listing?.price?.savingBasis?.money?.displayAmount ?? '(none)');
+    for (const f of it.itemInfo?.features?.displayValues ?? []) console.log('  feat  :', f);
     console.log('  link  :', it.detailPageURL);
 }
 if (process.env.SHOW_RAW) console.log('\nRAW:', JSON.stringify(data, null, 2));

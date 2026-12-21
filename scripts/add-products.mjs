@@ -35,7 +35,7 @@ const make = p => {
 };
 
 let src = fs.readFileSync(FILE, 'utf8');
-const marker = '\n];\n\n// Helper Query Functions';
+const marker = '\n];\n\n// Live Amazon image links';
 if (!src.includes(marker)) throw new Error('end-of-PRODUCTS marker not found in ' + FILE);
 const existing = new Set([...src.matchAll(/"id": "([^"]+)"/g)].map(m => m[1]));
 const fresh = items.filter(i => !existing.has(i.id)).map(make);
