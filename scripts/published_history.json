@@ -44,6 +44,7 @@
     "garnier-micellar-water",
     "garnier-vitamin-c-serum",
     "glam21-silicone-face-brush",
+    "kozicare-detan-cream",
     "laneige-lip-sleeping-mask",
     "lashield-fisico-mineral-spf50",
     "mcaffeine-coffee-eye-cream",
@@ -168,6 +169,7 @@
     "loofah-vs-silicone-body-scrubber-india",
     "morning-vs-night-cleanser-should-you-wash-twice",
     "most-popular-lip-balms-india-compared",
+    "most-popular-under-eye-creams-india-do-they-work",
     "office-skincare-routine-ac-environment-india",
     "rice-water-vitamin-e-benefits",
     "skin-cycling-routine-guide-indian-skin",
@@ -184,41 +186,12 @@
     "cetaphil-moisturising-lotion",
     "drsheths-ceramide-vitc-spf50",
     "foxtale-hula-hoop-detan-bodywash",
+    "kroywen-silicone-body-scrubber-set",
     "minimalist-ala-glycolic-facewash",
     "minimalist-salicylic-cleanser",
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "fixderma-sunscreen-stick",
-      "type": "product",
-      "title": "Shadow Invisible Sunscreen Stick SPF 50",
-      "date": "2026-11-06T12:17:54.955411+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "how-to-lighten-dark-knuckles-finger-hyperpigmentation-india",
-      "type": "blog",
-      "title": "How to Lighten Dark Knuckles & Finger Hyperpigmentation: Clinical Routine for Indian Hands",
-      "date": "2026-11-06T12:17:55.893527+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "skin1004-probio-cica-ampoule",
-      "type": "product",
-      "title": "Centella Probio-Cica Intensive Ampoule",
-      "date": "2026-11-07T11:12:51.255952+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-under-eye-serums-metal-roller-applicator",
       "type": "blog",
@@ -1194,6 +1167,35 @@
       "date": "2026-12-21T12:06:37.371250+00:00",
       "channels": [
         "twitter"
+      ]
+    },
+    {
+      "id": "kozicare-detan-cream",
+      "type": "product",
+      "title": "DE-Tan Cream with Kojic Acid, Glutathione, Niacinamide & Arbutin",
+      "date": "2026-12-22T11:53:39.751882+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "most-popular-under-eye-creams-india-do-they-work",
+      "type": "blog",
+      "title": "India's Most Popular Under-Eye Creams: Do They Really Work? (Mamaearth, Bella Vita, Himalaya, mCaffeine)",
+      "date": "2026-12-22T11:53:40.928010+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "kroywen-silicone-body-scrubber-set",
+      "type": "reel",
+      "title": "Silicone Bath Brush Set",
+      "date": "2026-12-22T11:53:46.925489+00:00",
+      "channels": [
+        "instagram"
       ]
     }
   ]
