@@ -85,6 +85,7 @@
     "theordinary-salicylic-solution-2",
     "vaseline-daily-brightening-lotion",
     "vaseline-deep-moisture-lotion",
+    "vaseline-gluta-hya-dewy-lotion",
     "vaseline-lip-therapy-rosy",
     "wishcare-body-sunscreen-spf50",
     "wishcare-c16-vitc-serum",
@@ -164,6 +165,7 @@
     "how-to-lighten-pigmented-dark-lips-skincare-guide",
     "how-to-prevent-helmet-acne-chinstrap-breakouts-india",
     "how-to-prevent-post-waxing-bumps-strawberry-skin-india",
+    "how-to-prevent-under-eye-milia-seeds-skincare",
     "how-to-treat-hereditary-dark-circles-south-asian-skin",
     "how-to-use-glycolic-acid-toner-safely-melanin-skin",
     "loofah-vs-silicone-body-scrubber-india",
@@ -192,26 +194,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "best-under-eye-serums-metal-roller-applicator",
-      "type": "blog",
-      "title": "Best Under-Eye Serums with Metal Roller Applicators in India",
-      "date": "2026-11-07T11:12:52.317522+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "plum-vanilla-caramello-lotion",
-      "type": "product",
-      "title": "BodyLovin' Vanilla Caramello Body Lotion",
-      "date": "2026-11-08T11:24:36.142652+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-hydrating-eye-gels-screen-fatigue-india",
       "type": "blog",
@@ -1195,6 +1177,27 @@
       "title": "Silicone Bath Brush Set",
       "date": "2026-12-22T11:53:46.925489+00:00",
       "channels": [
+        "instagram"
+      ]
+    },
+    {
+      "id": "vaseline-gluta-hya-dewy-lotion",
+      "type": "product",
+      "title": "Gluta-Hya Dewy Radiance Body Lotion",
+      "date": "2026-12-23T11:41:52.495932+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "how-to-prevent-under-eye-milia-seeds-skincare",
+      "type": "blog",
+      "title": "How to Prevent Under-Eye Milia (Those Tiny White Bumps)",
+      "date": "2026-12-23T11:41:54.209801+00:00",
+      "channels": [
+        "twitter",
         "instagram"
       ]
     }
