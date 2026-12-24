@@ -9,6 +9,7 @@
     "benzac-ac-2-5-gel",
     "benzac-ac-5-wash",
     "bioderma-atoderm-baume",
+    "biotique-fruit-detan-face-pack",
     "biotique-morning-nectar-lotion",
     "cerave-eye-repair",
     "cerave-foaming-cleanser",
@@ -142,6 +143,7 @@
     "best-salicylic-acid-serums-acne-whiteheads-india",
     "best-salicylic-acid-spot-gels-urgent-breakouts",
     "best-skincare-routine-for-facial-seborrheic-dermatitis-india",
+    "best-snail-mucin-essences-india-glass-skin",
     "best-spf-lip-balms-prevent-dark-lips-india",
     "best-squalane-oil-moisturizers-for-healthy-skin",
     "best-sunscreen-for-bike-commuters-traffic-pollution",
@@ -185,6 +187,7 @@
   "published_reels": [
     "aegon-ice-roller",
     "bebodywise-aha-bha-detan-bodywash",
+    "boj-revive-eye-serum",
     "cetaphil-moisturising-lotion",
     "drsheths-ceramide-vitc-spf50",
     "foxtale-hula-hoop-detan-bodywash",
@@ -194,36 +197,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "best-hydrating-eye-gels-screen-fatigue-india",
-      "type": "blog",
-      "title": "Best Lightweight Eye Serums for Screen Fatigue & Tired Eyes in India",
-      "date": "2026-11-08T11:24:37.196352+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "persol-ac-2-5-gel",
-      "type": "product",
-      "title": "AC 2.5 Benzoyl Peroxide Gel",
-      "date": "2026-11-09T13:08:03.514114+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-tinted-lip-balms-spf-daily-college-office",
-      "type": "blog",
-      "title": "Best Tinted Lip Balms with SPF for Daily College & Office Wear",
-      "date": "2026-11-09T13:08:04.767078+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "earth-rhythm-vitc-sunstick",
       "type": "product",
@@ -1198,6 +1171,36 @@
       "date": "2026-12-23T11:41:54.209801+00:00",
       "channels": [
         "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "biotique-fruit-detan-face-pack",
+      "type": "product",
+      "title": "Fruit Brightening Depigmentation & Tan Removal Face Pack",
+      "date": "2026-12-24T11:47:08.122530+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-snail-mucin-essences-india-glass-skin",
+      "type": "blog",
+      "title": "Best Snail Mucin Essences & Creams in India for Dewy Skin",
+      "date": "2026-12-24T11:47:09.648169+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "boj-revive-eye-serum",
+      "type": "reel",
+      "title": "Revive Eye Serum: Ginseng + Retinal",
+      "date": "2026-12-24T11:47:19.412215+00:00",
+      "channels": [
         "instagram"
       ]
     }
