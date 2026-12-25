@@ -30,10 +30,10 @@ topPickPrice: "~₹475"
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Aveeno Baby Soothing Relief Moisture Cream](/reviews/aveeno-baby-soothing-cream/)** | Colloidal Oat (Oat Kernel Flour) + Petrolatum | Itching, Eczema-Prone Skin | ₹475 (100g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DCVLFTVL?tag=oraeskin-21) |
-| **[Aquaoat Aqua Oat Moisturizing Cream](/reviews/aquaoat-moisturizing-cream/)** | Colloidal Oatmeal + Ceramides | Itching, Dryness | ₹477 (100g) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSLF2RXJ?tag=oraeskin-21) |
-| **[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/)** | 3 Essential Ceramides (1, 3, 6-II) + Hyaluronic Acid | Severe Dryness, Eczema | ₹375 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
-| **[Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/)** | Lipigenium Complex + Skin Barrier Therapy Patent | Atopic Dermatitis, Extreme Itching | ₹535 (45ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
+| **[Aveeno Baby Soothing Relief Moisture Cream](/reviews/aveeno-baby-soothing-cream/)** | Colloidal Oat (Oat Kernel Flour) + Petrolatum | Itching, Eczema-Prone Skin | \~₹500 (100g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DCVLFTVL?tag=oraeskin-21) |
+| **[Aquaoat Aqua Oat Moisturizing Cream](/reviews/aquaoat-moisturizing-cream/)** | Colloidal Oatmeal + Ceramides | Itching, Dryness | \~₹500 (100g) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSLF2RXJ?tag=oraeskin-21) |
+| **[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/)** | 3 Essential Ceramides (1, 3, 6-II) + Hyaluronic Acid | Severe Dryness, Eczema | \~₹400 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
+| **[Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/)** | Lipigenium Complex + Skin Barrier Therapy Patent | Atopic Dermatitis, Extreme Itching | \~₹550 (45ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -46,7 +46,7 @@ Colloidal oat with glycerin and petrolatum, fragrance-free, for adults and child
 - **Key actives**: Colloidal Oat (Oat Kernel Flour), Petrolatum, Glycerin, Dimethicone
 - **Texture & finish**: Rich Cream — protective
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹475 for 100g (₹4.8/g)
+- **Price**: \~₹500 for 100g (\~₹5/g)
 - **Skip it if**: you dislike a rich, slightly occlusive feel.
 
 **Pros:** Colloidal oat plus occlusives. **Cons:** Rich, may feel heavy in humid weather.
@@ -62,7 +62,7 @@ Colloidal oatmeal with ceramides and shea butter.
 - **Key actives**: Colloidal Oatmeal, Ceramides, Shea Butter, Glycerin
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹477 for 100g (₹4.8/g)
+- **Price**: \~₹500 for 100g (\~₹5/g)
 - **Skip it if**: you want to read the full formula first.
 
 **Pros:** Colloidal oatmeal plus ceramides. **Cons:** A newer product with fewer buyer reviews so far.
@@ -78,7 +78,7 @@ A fragrance-free ceramide cream for very dry, sensitive skin.
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Hyaluronic Acid, MVE Delivery Technology
 - **Texture & finish**: Rich Velvety Cream — comforting non-greasy shield
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹375 for 50ml (₹7.5/ml)
+- **Price**: \~₹400 for 50ml (\~₹8/ml)
 - **Skip it if**: you have heavily congested oily skin prone to sebaceous filaments in hot weather.
 
 **Pros:** Contains three ceramides plus cholesterol and fatty acids, the lipids found in healthy skin. **Cons:** Too rich for daytime use on combination skin during hot summer months.
@@ -94,7 +94,7 @@ A rich restorative balm for very dry, rough patches.
 - **Key actives**: Lipigenium Complex, Skin Barrier Therapy Patent, PEA Anti-Itching Agent
 - **Texture & finish**: Rich Emollient Balm — deeply protective cocoon
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹535 for 45ml (₹11.9/ml)
+- **Price**: \~₹550 for 45ml (\~₹12/ml)
 - **Skip it if**: you have acne-prone oily skin; the heavy emollient base will clog pores.
 
 **Pros:** Soothing balm that helps with itchy, very dry skin. **Cons:** Pricier than local barrier creams, as it is imported.
@@ -109,7 +109,7 @@ A rich restorative balm for very dry, rough patches.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Aveeno Baby Soothing Relief Moisture Cream](/reviews/aveeno-baby-soothing-cream/) works out cheapest at about ₹4.8 per g (₹475 for 100g). [Aquaoat Aqua Oat Moisturizing Cream](/reviews/aquaoat-moisturizing-cream/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
+[Aveeno Baby Soothing Relief Moisture Cream](/reviews/aveeno-baby-soothing-cream/) works out cheapest at about ₹4.8 per g (\~₹500 for 100g). [Aquaoat Aqua Oat Moisturizing Cream](/reviews/aquaoat-moisturizing-cream/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Aveeno Baby Soothing Relief Moisture Cream](/reviews/aveeno-baby-soothing-cream/), [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) and [Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/) are fragrance-free. The listing for Aquaoat Aqua Oat Moisturizing Cream does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

@@ -31,10 +31,10 @@ Expect smoother skin within 2–4 weeks. Darkening on elbows and knees fades mor
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Be Bodywise 5% AHA Lactic Acid Body Lotion](/reviews/bebodywise-lactic-5-lotion/)** | Lactic Acid (5%) + Aloe Vera | Rough Skin, Keratosis Pilaris | ₹399 (200ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BFQX7MS9?tag=oraeskin-21) |
-| **[WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/)** | Glycolic + Lactic Acid (10% AHA) + Salicylic Acid (1%) | Rough Skin, Keratosis Pilaris | ₹384 (200ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8X8XTC?tag=oraeskin-21) |
-| **[Be Bodywise 20% Urea Body Lotion](/reviews/bebodywise-urea-20-lotion/)** | Urea (20%) + Ceramides | Keratosis Pilaris, Rough Elbows & Knees | ₹599 (300ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FWRQ24KD?tag=oraeskin-21) |
-| **[WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/)** | SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M) + Niacinamide | Tanning, Sun Damage | ₹381 (200ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21) |
+| **[Be Bodywise 5% AHA Lactic Acid Body Lotion](/reviews/bebodywise-lactic-5-lotion/)** | Lactic Acid (5%) + Aloe Vera | Rough Skin, Keratosis Pilaris | \~₹400 (200ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BFQX7MS9?tag=oraeskin-21) |
+| **[WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/)** | Glycolic + Lactic Acid (10% AHA) + Salicylic Acid (1%) | Rough Skin, Keratosis Pilaris | \~₹400 (200ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8X8XTC?tag=oraeskin-21) |
+| **[Be Bodywise 20% Urea Body Lotion](/reviews/bebodywise-urea-20-lotion/)** | Urea (20%) + Ceramides | Keratosis Pilaris, Rough Elbows & Knees | \~₹600 (300ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FWRQ24KD?tag=oraeskin-21) |
+| **[WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/)** | SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M) + Niacinamide | Tanning, Sun Damage | \~₹400 (200ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -47,7 +47,7 @@ Expect smoother skin within 2–4 weeks. Darkening on elbows and knees fades mor
 - **Key actives**: Lactic Acid (5%), Aloe Vera
 - **Texture & finish**: Lotion — light
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹399 for 200ml (₹2.0/ml)
+- **Price**: \~₹400 for 200ml (₹2.0/ml)
 - **Skip it if**: you have just shaved or waxed, or have broken skin.
 
 **Pros:** 5% lactic acid, gentle enough for daily use. **Cons:** The listing does not show the full ingredient list.
@@ -63,7 +63,7 @@ Expect smoother skin within 2–4 weeks. Darkening on elbows and knees fades mor
 - **Key actives**: Glycolic + Lactic Acid (10% AHA), Salicylic Acid (1%), Niacinamide, Ceramide
 - **Texture & finish**: Lotion — light
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹384 for 200ml (₹1.9/ml)
+- **Price**: \~₹400 for 200ml (₹1.9/ml)
 - **Skip it if**: you have sensitive skin or have just shaved.
 
 **Pros:** 10% AHA plus 1% BHA. **Cons:** Can sting on freshly shaved or broken skin.
@@ -79,7 +79,7 @@ Expect smoother skin within 2–4 weeks. Darkening on elbows and knees fades mor
 - **Key actives**: Urea (20%), Ceramides, Kokum Butter, Mango Seed Butter
 - **Texture & finish**: Lotion — non-greasy
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹599 for 300ml (₹2.0/ml)
+- **Price**: \~₹600 for 300ml (₹2.0/ml)
 - **Skip it if**: your skin is sensitive; start with 10% urea.
 
 **Pros:** 20% urea for stronger softening. **Cons:** A newer product with fewer buyer reviews so far.
@@ -95,7 +95,7 @@ SPF 50 PA++++ body lotion for exposed arms and legs.
 - **Key actives**: SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M), Niacinamide, Squalane
 - **Texture & finish**: Lotion — no white cast
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹381 for 200ml (₹1.9/ml)
+- **Price**: \~₹400 for 200ml (₹1.9/ml)
 - **Skip it if**: you need water resistance for swimming.
 
 **Pros:** SPF 50 PA++++ with a modern UVA filter. **Cons:** Not labelled water-resistant.
@@ -106,7 +106,7 @@ SPF 50 PA++++ body lotion for exposed arms and legs.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/) works out cheapest at about ₹1.9 per ml (₹384 for 200ml). [WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
+[WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/) works out cheapest at about ₹1.9 per ml (\~₹400 for 200ml). [WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/) and [WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/) are fragrance-free. The listings for Be Bodywise 5% AHA Lactic Acid Body Lotion and Be Bodywise 20% Urea Body Lotion do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

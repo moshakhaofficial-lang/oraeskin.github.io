@@ -22,9 +22,9 @@ PCOS-driven hormonal acne is one of the most stubborn dermatological challenges 
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Sebogel — Salicylic Acid & Nicotinamide Gel** | 2% Salicylic Acid + 6% Nicotinamide | Deep Inflamed Cysts & Fast Spot Treatment | ~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
-| **Minimalist — 10% Niacinamide Face Serum** | 10% Niacinamide + Matmarine + Zinc PCA | Regulating Hormonal Sebum & Fading Jawline PIH | ~₹475 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
-| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Encapsulated Salicylic Acid + LHA + Zinc | Daily Deep-Pore Cleansing Without Irritation | ~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **Sebogel — Salicylic Acid & Nicotinamide Gel** | 2% Salicylic Acid + 6% Nicotinamide | Deep Inflamed Cysts & Fast Spot Treatment | \~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
+| **Minimalist — 10% Niacinamide Face Serum** | 10% Niacinamide + Matmarine + Zinc PCA | Regulating Hormonal Sebum & Fading Jawline PIH | \~₹475 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
+| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Encapsulated Salicylic Acid + LHA + Zinc | Daily Deep-Pore Cleansing Without Irritation | \~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
 
 ---
 
@@ -57,7 +57,7 @@ When *Cutibacterium acnes* bacteria thrive in this oxygen-deprived sebum plug, y
 ## In-Depth Clinical Product Reviews
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
-- **Amazon Price**: ~₹240
+- **Amazon Price**: \~₹240
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 The undisputed gold standard pharmacy blemish gel in India. Formulated with 2% Salicylic Acid and 6% Nicotinamide in an aloe-rich water gel base, Sebogel accelerates cyst resolution within 48 to 72 hours without causing epidermal peeling.
@@ -74,7 +74,7 @@ The undisputed gold standard pharmacy blemish gel in India. Formulated with 2% S
 ---
 
 ### Minimalist 10% Niacinamide Face Serum
-- **Amazon Price**: ~₹599
+- **Amazon Price**: \~₹599
 - **Direct Amazon Link**: [Buy Minimalist 10% Niacinamide Face Serum on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21)
 
 A powerhouse daily serum infused with pure pharmaceutical-grade Vitamin B3, Zinc PCA, and patented Matmarine biotechnology. It normalizes sebum production in PCOS-affected sebaceous glands and actively prevents dark marks from settling after pimples resolve.
@@ -90,7 +90,7 @@ A powerhouse daily serum infused with pure pharmaceutical-grade Vitamin B3, Zinc
 ---
 
 ### Minimalist 2% Salicylic Acid Face Wash
-- **Amazon Price**: ~₹299
+- **Amazon Price**: \~₹299
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Face Wash on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21)
 
 Unlike harsh alkaline acne cleansers that disrupt skin pH, this gentle sulfate-free cleanser uses encapsulated 2% Salicylic Acid along with LHA (Capryloyl Salicylic Acid) to gently clear follicular plugs without leaving skin tight or parched.

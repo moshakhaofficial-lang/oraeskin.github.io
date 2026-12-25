@@ -30,12 +30,12 @@ We compared six popular styling tools on Amazon India and scored each with our [
 
 | Tool | Type & Heat Control | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Havells HS4222 Wide Straightener](/reviews/havells-hs4222-wide-hair-straightener/)** | Wide plates, 5 settings 150–230°C, digital display | Long or Thick Hair | ₹1,749 | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GZMT4WDG?tag=oraeskin-21) |
-| **[Philips Selfie Straightener](/reviews/philips-selfie-hair-straightener/)** | Ceramic plates, 90–210°C | Most People | ₹1,062 | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00TGXJBNE?tag=oraeskin-21) |
-| **[Philips Straightening Brush](/reviews/philips-hair-straightener-brush/)** | Heated brush, max 200°C | Frizz, Natural Look | ₹1,749 | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07Q2ZM5LS?tag=oraeskin-21) |
-| **[Havells HS4101 Straightener](/reviews/havells-hs4101-hair-straightener/)** | Ceramic plates, max 210°C | Occasional Use, Budget | ₹920 | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B071WRNFRY?tag=oraeskin-21) |
-| **[Vega 3-in-1 Hair Styler](/reviews/vega-3-in-1-hair-styler/)** | Straightener + curler + crimper | Trying Different Looks | ₹1,499 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B071J3YJ73?tag=oraeskin-21) |
-| **[Urban Yog Automatic Curler](/reviews/urban-yog-automatic-hair-curler/)** | Rotating curler, 4 settings up to 220°C | Easy Curls for Beginners | ₹2,699 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D9B4XH9S?tag=oraeskin-21) |
+| **[Havells HS4222 Wide Straightener](/reviews/havells-hs4222-wide-hair-straightener/)** | Wide plates, 5 settings 150–230°C, digital display | Long or Thick Hair | \~₹1,700 | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GZMT4WDG?tag=oraeskin-21) |
+| **[Philips Selfie Straightener](/reviews/philips-selfie-hair-straightener/)** | Ceramic plates, 90–210°C | Most People | \~₹1,100 | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00TGXJBNE?tag=oraeskin-21) |
+| **[Philips Straightening Brush](/reviews/philips-hair-straightener-brush/)** | Heated brush, max 200°C | Frizz, Natural Look | \~₹1,700 | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07Q2ZM5LS?tag=oraeskin-21) |
+| **[Havells HS4101 Straightener](/reviews/havells-hs4101-hair-straightener/)** | Ceramic plates, max 210°C | Occasional Use, Budget | \~₹900 | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B071WRNFRY?tag=oraeskin-21) |
+| **[Vega 3-in-1 Hair Styler](/reviews/vega-3-in-1-hair-styler/)** | Straightener + curler + crimper | Trying Different Looks | \~₹1,500 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B071J3YJ73?tag=oraeskin-21) |
+| **[Urban Yog Automatic Curler](/reviews/urban-yog-automatic-hair-curler/)** | Rotating curler, 4 settings up to 220°C | Easy Curls for Beginners | \~₹2,700 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D9B4XH9S?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 26 November 2026 and change often.*
 
@@ -47,7 +47,7 @@ Five temperature settings with a digital display let you pick the lowest heat th
 
 - **Heat control**: 5 settings from 150–230°C, digital display
 - **Plates**: 40 × 100 mm floating plates; plate lock, swivel cord, dual voltage
-- **Price**: ₹1,749
+- **Price**: \~₹1,700
 - **Skip it if**: you have short hair; wide plates are harder to use near the roots.
 
 **Pros:** The best temperature control here, and fast on thick hair. **Cons:** The lowest setting is 150°C.
@@ -62,7 +62,7 @@ One of the most popular straighteners on Amazon India. It has ceramic plates and
 
 - **Heat control**: 90–210°C
 - **Plates**: 19 × 85 mm ceramic; 360° swivel cord
-- **Price**: ₹861
+- **Price**: \~₹850
 - **Skip it if**: you have very thick, long hair; the narrow plates are slower.
 
 **Pros:** Trusted, and can work at low heat. **Cons:** Narrow plates, and the listing notes that straightening lasts hours, not days.
@@ -77,7 +77,7 @@ A heated brush smooths hair with less clamping than a flat iron and gives a soft
 
 - **Heat control**: up to 200°C, with ThermoProtect
 - **Design**: ceramic-coated bristles; triple-bristle design to protect the scalp
-- **Price**: ₹2,699
+- **Price**: \~₹2,700
 - **Skip it if**: you want pin-straight, sleek results.
 
 **Pros:** Quick, natural results. **Cons:** Less sleek than a flat iron.
@@ -91,7 +91,7 @@ A heated brush smooths hair with less clamping than a flat iron and gives a soft
 Ceramic plates, a 45-second heat-up and overheat protection for under ₹1,000.
 
 - **Heat control**: up to 210°C; no adjustable temperature listed
-- **Price**: ₹899
+- **Price**: \~₹900
 - **Skip it if**: you have fine or damaged hair, or straighten often.
 
 **Pros:** Cheap and quick. **Cons:** You can't turn the heat down, which is the main thing to look for.
@@ -105,7 +105,7 @@ Ceramic plates, a 45-second heat-up and overheat protection for under ₹1,000.
 A straightener, curling barrel and crimper in one tool. It is popular with students who want to experiment.
 
 - **Includes**: straightener plates, curling barrel and crimper plates (ceramic-coated)
-- **Price**: ₹1,499
+- **Price**: \~₹1,500
 - **Skip it if**: you style daily or have fine hair.
 
 **Pros:** Three looks for one price. **Cons:** No adjustable temperature is described. The specification table lists a maximum of 55°C, which looks like a listing error. It is rated lower than the single-purpose tools.
@@ -119,7 +119,7 @@ A straightener, curling barrel and crimper in one tool. It is popular with stude
 An automatic rotating curler with left and right buttons, four temperature settings and an anti-scald design. It suits anyone who finds manual curling irons difficult.
 
 - **Heat control**: 4 settings, up to 220°C
-- **Price**: ₹2,699
+- **Price**: \~₹2,700
 - **Skip it if**: your hair is very long and thick; feed in small sections so it doesn't tangle.
 
 **Pros:** Easy for beginners, with fewer burns. **Cons:** The most expensive here.
@@ -131,7 +131,7 @@ An automatic rotating curler with left and right buttons, four temperature setti
 ## How to Straighten or Curl Safely
 
 1. **Start with completely dry hair.** Wet hair plus a hot plate can badly damage it. Dry first with a [hair dryer](/blog/best-hair-dryers-under-2000-india/) on medium heat.
-2. **Use a heat protectant.** [Bblunt Hot Shot](/reviews/bblunt-hot-shot-heat-protection-mist/) (₹382) or [Streax Heat Protectant](/reviews/streax-heat-protectant-spray/) (₹211).
+2. **Use a heat protectant.** [Bblunt Hot Shot](/reviews/bblunt-hot-shot-heat-protection-mist/) (\~₹400) or [Streax Heat Protectant](/reviews/streax-heat-protectant-spray/) (\~₹200).
 3. **Start at the lowest temperature** and only go up if it isn't working.
 4. **Work in small sections** with one or two slow passes. Don't clamp in one place.
 5. **Give hair heat-free days**, and trim split ends regularly.
@@ -147,7 +147,7 @@ Start around 150–170°C for fine or treated hair and 170–190°C for normal h
 A brush gives a softer, natural look and is quicker for frizz. A flat iron gives sleeker, straighter results. If you mainly want to tame frizz, choose the [Philips brush](/reviews/philips-hair-straightener-brush/).
 
 ### Which is the best value?
-The [Philips Selfie](/reviews/philips-selfie-hair-straightener/) at ₹861 is cheapest and adds a lower temperature range. The [Havells HS4101](/reviews/havells-hs4101-hair-straightener/) is next at ₹899. Prices were checked on Amazon.in in December 2026 and change often.
+The [Philips Selfie](/reviews/philips-selfie-hair-straightener/) at \~₹850 is cheapest and adds a lower temperature range. The [Havells HS4101](/reviews/havells-hs4101-hair-straightener/) is next at \~₹900. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Can I straighten my hair every day?
 It's best not to. Daily high heat leads to dryness and breakage. If you must, use the lowest setting, a heat protectant, and give your hair regular breaks.

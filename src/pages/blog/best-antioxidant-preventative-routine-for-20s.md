@@ -24,10 +24,10 @@ These are the products on Amazon India we rate most highly for a simple, budget-
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/)** | DHHB (Uvinul A Plus) + Ethylhexyl Triazone | Sun Protection, Tanning | ₹367 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
-| **[Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/)** | 10% Ethyl Ascorbic Acid + 1% Centella Asiatica Extract | Dark Spots, Dullness | ₹575 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21) |
-| **[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/)** | 10% Pure Niacinamide (Vitamin B3) + 1% Zinc PCA | Enlarged Pores, Midday Greasiness | ₹479 (30ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
-| **[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/)** | 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate) + Dimethyl Isosorbide | Crow's Feet, Dull Tone | ₹629 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21) |
+| **[Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/)** | DHHB (Uvinul A Plus) + Ethylhexyl Triazone | Sun Protection, Tanning | \~₹350 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
+| **[Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/)** | 10% Ethyl Ascorbic Acid + 1% Centella Asiatica Extract | Dark Spots, Dullness | \~₹600 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21) |
+| **[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/)** | 10% Pure Niacinamide (Vitamin B3) + 1% Zinc PCA | Enlarged Pores, Midday Greasiness | \~₹500 (30ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
+| **[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/)** | 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate) + Dimethyl Isosorbide | Crow's Feet, Dull Tone | \~₹650 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -40,7 +40,7 @@ Four modern filters in a light, unscented gel under ₹400.
 - **Key actives**: DHHB (Uvinul A Plus), Ethylhexyl Triazone, Bemotrizinol, Bisoctrizole (MBBT)
 - **Texture & finish**: Lightweight Gel — non-greasy, natural
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹367 for 50g (₹7.3/g)
+- **Price**: \~₹350 for 50g (\~₹7/g)
 - **Skip it if**: your skin is very dry and needs a richer, moisturising sunscreen.
 
 **Pros:** Four modern, photostable UV filters for broad UVA/UVB coverage. **Cons:** Not very moisturising — dry skin will need a moisturiser underneath.
@@ -56,7 +56,7 @@ A gentle vitamin C derivative for even tone.
 - **Key actives**: 10% Ethyl Ascorbic Acid, 1% Centella Asiatica Extract, Polyhydroxy Acid (PHA)
 - **Texture & finish**: Silky Water Fluid — fast-absorbing satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹575 for 30ml (₹19.2/ml)
+- **Price**: \~₹600 for 30ml (\~₹19/ml)
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
 **Pros:** 86% pure Vitamin C content in a thermally stable, non-oxidizing molecule. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
@@ -72,7 +72,7 @@ A gentle vitamin C derivative for even tone.
 - **Key actives**: 10% Pure Niacinamide (Vitamin B3), 1% Zinc PCA, EUGROL G
 - **Texture & finish**: Water Gel Fluid — non-sticky clean
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹479 for 30ml (₹16.0/ml)
+- **Price**: \~₹500 for 30ml (₹16.0/ml)
 - **Skip it if**: your skin experiences temporary flushing from high-strength Vitamin B3 (start with 5% if sensitive).
 
 **Pros:** Helps reduce oiliness without drying the skin. **Cons:** 10% active concentration can cause mild flushing on ultra-dry, irritated skin.
@@ -88,7 +88,7 @@ A low-irritation retinoid to start 2–3 nights a week.
 - **Key actives**: 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate), Dimethyl Isosorbide
 - **Texture & finish**: Silky Emulsion Fluid — featherlight satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹629 for 30ml (₹21.0/ml)
+- **Price**: \~₹650 for 30ml (\~₹21/ml)
 - **Skip it if**: you are pregnant or breastfeeding.
 
 **Pros:** Bypasses the enzymatic conversion cascade, binding directly to cellular receptors. **Cons:** Slightly higher price point than basic entry retinol serums.
@@ -99,7 +99,7 @@ A low-irritation retinoid to start 2–3 nights a week.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out cheapest at about ₹16 per ml (₹479 for 30ml). [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/) is next at about ₹19 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out cheapest at about ₹16 per ml (\~₹500 for 30ml). [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/) is next at about ₹19 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/), [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/), [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) and [Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

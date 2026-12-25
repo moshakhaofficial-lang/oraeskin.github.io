@@ -22,9 +22,9 @@ Millions of Indian professionals work non-standard nocturnal shifts—from IT su
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Plum — 15% Vitamin C Face Serum** | 15% Ethyl Ascorbic Acid + Japanese Mandarin | Waking Up Sallow, Fatigued Complexions & Fading Dark Spots | ~₹440 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21) |
-| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | ~₹900 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
-| **Dot & Key — Rice Water & Ceramide Cream** | Fermented Rice + 5 Ceramides | Shielding Barrier Against 10-Hour Corporate AC Air | ~₹328 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
+| **Plum — 15% Vitamin C Face Serum** | 15% Ethyl Ascorbic Acid + Japanese Mandarin | Waking Up Sallow, Fatigued Complexions & Fading Dark Spots | \~₹440 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21) |
+| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | \~₹900 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
+| **Dot & Key — Rice Water & Ceramide Cream** | Fermented Rice + 5 Ceramides | Shielding Barrier Against 10-Hour Corporate AC Air | \~₹328 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
 
 ---
 
@@ -61,7 +61,7 @@ When you work under fluorescent lights all night in air-conditioned offices:
 ## In-Depth Clinical Product Reviews
 
 ### Plum 15% Vitamin C Face Serum
-- **Amazon Price**: ~₹550
+- **Amazon Price**: \~₹550
 - **Direct Amazon Link**: [Buy Plum 15% Vitamin C Face Serum on Amazon.in](https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21)
 
 Formulated with 15% Ethyl Ascorbic Acid (a highly stable, non-oxidizing Vitamin C derivative) and Japanese Mandarin, this serum directly addresses the sallow, grayish fatigue tone typical of night-shift workers.
@@ -83,7 +83,7 @@ A simple, fragrance-free water serum with a high 5% caffeine level and green tea
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (₹30.0/ml)
+- **Price**: ₹900 for 30ml (\~₹30/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.
@@ -93,7 +93,7 @@ A simple, fragrance-free water serum with a high 5% caffeine level and green tea
 ---
 
 ### Dot & Key Rice Water & Ceramide Hydrating Cream
-- **Amazon Price**: ~₹395
+- **Amazon Price**: \~₹395
 - **Direct Amazon Link**: [Buy Dot & Key Rice Water & Ceramide Hydrating Cream on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21)
 
 Combats the aggressive drying effect of corporate IT office air conditioning. Fermented rice water restores bounce and probiotics, while ceramides keep the moisture barrier resilient through cold office air.

@@ -28,7 +28,7 @@ Fermented rice water paired with skin-identical ceramides has become one of the 
 - **Key Actives**: Fermented Rice Water, 5 Essential Ceramides, Hyaluronic Acid, Probiotics
 - **Texture**: Lightweight, refreshing gel-cream
 - **Best Suited For**: Normal, dry, and combination skin needing barrier repair without grease.
-- **Estimated Amazon Price**: ~₹395 (50g)
+- **Estimated Amazon Price**: \~₹395 (50g)
 
 👉 **[Check Live Price for Dot & Key Rice Water on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21)**
 

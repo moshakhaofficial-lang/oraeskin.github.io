@@ -285,7 +285,7 @@ const related = readdirSync(BLOG).filter((f) => f.endsWith('.md') && f !== `${to
     return { slug: f.replace(/\.md$/, ''), title, score };
 }).filter((r) => r.title && r.score >= 2).sort((a, b) => b.score - a.score).slice(0, 3);
 const relatedMd = related.length ? `\n\n## Related Guides\n\n${related.map((r) => `- [${r.title}](/blog/${r.slug}/)`).join('\n')}` : '';
-const finalMd = front + rounded(article.body).replaceAll('{{PRICE_NOTE}}', note) + relatedMd + '\n';
+const finalMd = front + rounded(article.body).replace(/(?<!\\)~(?=₹)/g, '\\~').replaceAll('{{PRICE_NOTE}}', note) + relatedMd + '\n';
 
 if (DRY) { log('\n===== DRY RUN: would publish =====\n' + finalMd); process.exit(0); }
 

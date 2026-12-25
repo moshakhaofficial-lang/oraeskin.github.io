@@ -24,9 +24,9 @@ Riding a two-wheeler in Indian traffic subjects facial skin to extreme environme
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Re'equil — Ultra Matte Dry Touch Sunscreen Gel** | Silicone Elastomers, Octinoxate & Titanium Dioxide | Daily Motorcycle & Scooter Commuters in Heavy Traffic | ~₹580 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07VP5JFRB?tag=oraeskin-21) |
-| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Vitamins B5, F & New-Gen European UV Filters | Commuters with Sensitive Skin Prone to Windburn | ~₹338 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
-| **The Derma Co — 1% Hyaluronic Sunscreen Aqua Gel** | 1% Hyaluronic Acid & Vitamin E | Short City Rides & Combination Skin | ~₹479 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BVWDJTHF?tag=oraeskin-21) |
+| **Re'equil — Ultra Matte Dry Touch Sunscreen Gel** | Silicone Elastomers, Octinoxate & Titanium Dioxide | Daily Motorcycle & Scooter Commuters in Heavy Traffic | \~₹580 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07VP5JFRB?tag=oraeskin-21) |
+| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Vitamins B5, F & New-Gen European UV Filters | Commuters with Sensitive Skin Prone to Windburn | \~₹338 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
+| **The Derma Co — 1% Hyaluronic Sunscreen Aqua Gel** | 1% Hyaluronic Acid & Vitamin E | Short City Rides & Combination Skin | \~₹479 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BVWDJTHF?tag=oraeskin-21) |
 
 ---
 

@@ -22,9 +22,9 @@ Retinoids are the best-studied ingredients for fine lines, but under-eye skin is
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist Vitamin K + Retinal 0.1% Under Eye Cream](/reviews/minimalist-caffeine-eye-serum/)** | Vitamin K + Retinal 0.1% | Vascular Dark Circles, Puffy Eyes | ₹449 (14g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CHYR58VF?tag=oraeskin-21) |
-| **[Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/)** | Retinal (Liposomal) + Ginseng Root Extract | Fine Lines, Crow's Feet | ₹1,278 (30ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45LL4DD?tag=oraeskin-21) |
-| **[The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/)** | 5% Caffeine + 1% Hyaluronic Acid | Under-Eye Swelling, Eye Fatigue | ₹509 (15ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TTW5RJG?tag=oraeskin-21) |
+| **[Minimalist Vitamin K + Retinal 0.1% Under Eye Cream](/reviews/minimalist-caffeine-eye-serum/)** | Vitamin K + Retinal 0.1% | Vascular Dark Circles, Puffy Eyes | \~₹450 (14g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CHYR58VF?tag=oraeskin-21) |
+| **[Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/)** | Retinal (Liposomal) + Ginseng Root Extract | Fine Lines, Crow's Feet | \~₹1,300 (30ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45LL4DD?tag=oraeskin-21) |
+| **[The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/)** | 5% Caffeine + 1% Hyaluronic Acid | Under-Eye Swelling, Eye Fatigue | \~₹500 (15ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TTW5RJG?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -37,7 +37,7 @@ Retinal 0.1% (faster-acting than retinol) with peptides, vitamin K and caffeine 
 - **Key actives**: Vitamin K, Retinal 0.1%, 3% Caffeine, Palmitoyl Tripeptide-1 & Tetrapeptide-7
 - **Texture & finish**: Lightweight Eye Cream — smooth, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹449 for 14g (₹32.1/g)
+- **Price**: \~₹450 for 14g (\~₹32/g)
 - **Skip it if**: you are pregnant or breastfeeding (retinoids), or your under-eye skin is very sensitive or eczema-prone.
 
 **Pros:** Retinal (retinaldehyde) works faster than retinol on fine lines and texture. **Cons:** Retinoid can sting or flake on sensitive under-eye skin — start every other night.
@@ -53,7 +53,7 @@ Gentle encapsulated retinal cushioned by ceramide, cholesterol and niacinamide.
 - **Key actives**: Retinal (Liposomal), Ginseng Root Extract, Niacinamide, Adenosine
 - **Texture & finish**: Silky Serum-Cream — soft & hydrated, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,278 for 30ml (₹42.6/ml)
+- **Price**: \~₹1,300 for 30ml (\~₹43/ml)
 - **Skip it if**: you are pregnant or breastfeeding (it contains retinal), or you want a fast, strong anti-ageing effect.
 
 **Pros:** Gentle, encapsulated retinal with a supportive base of ceramide NP, cholesterol and hyaluronate. **Cons:** Retinal is low in the ingredient list — results are gradual.
@@ -69,7 +69,7 @@ A milder retinol-peptide blend alongside 5% caffeine.
 - **Key actives**: 5% Caffeine, 1% Hyaluronic Acid, Retinol Peptide Blend
 - **Texture & finish**: Fluid Gel — cooling fresh
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹509 for 15ml (₹33.9/ml)
+- **Price**: \~₹500 for 15ml (\~₹34/ml)
 - **Skip it if**: you prefer using clean ring fingers or have broken skin around the eye.
 
 **Pros:** Metal roller-ball applicator provides immediate chilled depuffing benefits. **Cons:** 15ml volume runs out faster than standard 30ml dropper bottles.
@@ -91,7 +91,7 @@ A milder retinol-peptide blend alongside 5% caffeine.
 Yes, if it is made for the eye area and used carefully. Start 2 nights a week, apply on the orbital bone rather than the eyelid, and stop if you get stinging or flaking. Avoid retinoids if you are pregnant.
 
 ### Which is the best value?
-[The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/) works out cheapest at about ₹34 per ml (₹509 for 15ml). [Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/) is next at about ₹43 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/) works out cheapest at about ₹34 per ml (\~₹500 for 15ml). [Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/) is next at about ₹43 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist Vitamin K + Retinal 0.1% Under Eye Cream](/reviews/minimalist-caffeine-eye-serum/), [Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/) and [The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

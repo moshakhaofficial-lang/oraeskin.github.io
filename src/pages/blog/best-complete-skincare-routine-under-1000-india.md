@@ -24,13 +24,13 @@ The Indian beauty market is filled with celebrity-endorsed brands charging ₹1,
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5, Vitamin E & Pure Water | Step 1: Daily Gentle pH-Balanced Cleansing | ~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
-| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol, Zinc PCA & Copper | Step 2: Oil-Free Barrier Hydration (AM & PM) | ~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
-| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Vitamins B5, F & European UV Filters | Step 3: Daily Morning Sun Protection | ~₹338 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
+| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5, Vitamin E & Pure Water | Step 1: Daily Gentle pH-Balanced Cleansing | \~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
+| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol, Zinc PCA & Copper | Step 2: Oil-Free Barrier Hydration (AM & PM) | \~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Vitamins B5, F & European UV Filters | Step 3: Daily Morning Sun Protection | \~₹338 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
 ---
 
-## 1. Step 1: Simple Kind to Skin Refreshing Facial Wash (~₹249)
+## 1. Step 1: Simple Kind to Skin Refreshing Facial Wash (\~₹249)
 
 Soap-free, with no added perfume or colourants, for under ₹250.
 
@@ -42,7 +42,7 @@ Soap-free, with no added perfume or colourants, for under ₹250.
 
 ---
 
-## 2. Step 2: Minimalist Vitamin B5 10% Moisturizer (~₹349)
+## 2. Step 2: Minimalist Vitamin B5 10% Moisturizer (\~₹349)
 
 10% panthenol helps skin hold on to water, in a light gel with zinc and copper.
 
@@ -54,7 +54,7 @@ Soap-free, with no added perfume or colourants, for under ₹250.
 
 ---
 
-## 3. Step 3: Minimalist SPF 50 Multi-Vitamin Sunscreen (~₹399)
+## 3. Step 3: Minimalist SPF 50 Multi-Vitamin Sunscreen (\~₹399)
 
 Combines photostable European UV filters with barrier-repairing B-vitamins without leaving a white ghost cast on melanin-rich Indian skin.
 
@@ -68,7 +68,7 @@ Combines photostable European UV filters with barrier-repairing B-vitamins witho
 
 ## Tips for a Budget Routine
 
-1. **Total Routine Cost**: ₹249 (Cleanser) + ₹349 (Moisturizer) + ₹399 (Sunscreen) = **₹997 Total**! Free Prime shipping on Amazon India.
+1. **Total Routine Cost**: \~₹250 (Cleanser) + \~₹350 (Moisturizer) + \~₹400 (Sunscreen) = **\~₹1,000 Total**! Free Prime shipping on Amazon India.
 2. **Morning Routine**: Wash with [Simple Refreshing Wash](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) ➔ Apply [Minimalist B5 Gel](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) ➔ Finish with [Minimalist SPF 50](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21).
 3. **Night Routine**: Wash with cleanser ➔ Apply moisturizer generously before bed. Clean, simple, and effective.
 

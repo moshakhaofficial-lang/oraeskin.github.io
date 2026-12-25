@@ -31,10 +31,10 @@ Darker underarms, knees and elbows are very common in Indian skin. Usual causes 
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/)** | Glycolic Acid (7%) + Tasmanian Pepperberry | Dullness, Texture | ₹810 (100ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DMTDN158?tag=oraeskin-21) |
-| **[Minimalist 8% Glycolic Acid Exfoliating Liquid](/reviews/minimalist-glycolic-toner/)** | 8% Pure Glycolic Acid (AHA) + Bamboo Water | Rough Texture, Dull Skin | ₹449 (150ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
-| **[Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/)** | 2% Salicylic Acid (BHA) + Betaine | Back Acne (Bacne), Strawberry Legs (KP) | ₹331 (200ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21) |
-| **[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/)** | 3 Essential Ceramides (1, 3, 6-II) + Hyaluronic Acid | Severe Dryness, Eczema | ₹375 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
+| **[The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/)** | Glycolic Acid (7%) + Tasmanian Pepperberry | Dullness, Texture | \~₹800 (100ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DMTDN158?tag=oraeskin-21) |
+| **[Minimalist 8% Glycolic Acid Exfoliating Liquid](/reviews/minimalist-glycolic-toner/)** | 8% Pure Glycolic Acid (AHA) + Bamboo Water | Rough Texture, Dull Skin | \~₹450 (150ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
+| **[Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/)** | 2% Salicylic Acid (BHA) + Betaine | Back Acne (Bacne), Strawberry Legs (KP) | \~₹350 (200ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21) |
+| **[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/)** | 3 Essential Ceramides (1, 3, 6-II) + Hyaluronic Acid | Severe Dryness, Eczema | \~₹400 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -47,7 +47,7 @@ Darker underarms, knees and elbows are very common in Indian skin. Usual causes 
 - **Key actives**: Glycolic Acid (7%), Tasmanian Pepperberry, Aloe Vera
 - **Texture & finish**: Watery Toner — slight tingle
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹810 for 100ml (₹8.1/ml)
+- **Price**: \~₹800 for 100ml (\~₹8/ml)
 - **Skip it if**: you have sensitive skin, eczema, or freshly shaved or waxed skin.
 
 **Pros:** 7% glycolic acid. **Cons:** Stings on broken or freshly shaved skin.
@@ -63,7 +63,7 @@ A cheaper glycolic toner that works the same way.
 - **Key actives**: 8% Pure Glycolic Acid (AHA), Bamboo Water, Chamomile Extract
 - **Texture & finish**: Water Liquid — smooth glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹449 for 150ml (₹3.0/ml)
+- **Price**: \~₹450 for 150ml (₹3.0/ml)
 - **Skip it if**: you have sensitive, broken, or actively stinging skin.
 
 **Pros:** 8% Glycolic Acid dissolves cemented dead skin cells on surface layer. **Cons:** Potent AHA formulation requires wearing daily sunscreen to prevent photosensitivity.
@@ -79,7 +79,7 @@ A salicylic acid body wash for bumpy, rough skin on the arms and back.
 - **Key actives**: 2% Salicylic Acid (BHA), Betaine, Zinc PCA
 - **Texture & finish**: Silky Foaming Gel — smooth & decongested
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹331 for 200ml (₹1.7/ml)
+- **Price**: \~₹350 for 200ml (₹1.7/ml)
 - **Skip it if**: you have severely compromised eczema plaques on your body.
 
 **Pros:** Clears active back and chest breakouts within 2-3 weeks of regular use. **Cons:** Must be left on the body for 60 seconds before rinsing for optimal BHA penetration.
@@ -95,7 +95,7 @@ A fragrance-free ceramide cream to keep treated skin comfortable.
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Hyaluronic Acid, MVE Delivery Technology
 - **Texture & finish**: Rich Velvety Cream — comforting non-greasy shield
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹375 for 50ml (₹7.5/ml)
+- **Price**: \~₹400 for 50ml (\~₹8/ml)
 - **Skip it if**: you have heavily congested oily skin prone to sebaceous filaments in hot weather.
 
 **Pros:** Contains three ceramides plus cholesterol and fatty acids, the lipids found in healthy skin. **Cons:** Too rich for daytime use on combination skin during hot summer months.
@@ -106,7 +106,7 @@ A fragrance-free ceramide cream to keep treated skin comfortable.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/) works out cheapest at about ₹1.7 per ml (₹331 for 200ml). [Minimalist 8% Glycolic Acid Exfoliating Liquid](/reviews/minimalist-glycolic-toner/) is next at about ₹3 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/) works out cheapest at about ₹1.7 per ml (\~₹350 for 200ml). [Minimalist 8% Glycolic Acid Exfoliating Liquid](/reviews/minimalist-glycolic-toner/) is next at about ₹3 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/), [Minimalist 8% Glycolic Acid Exfoliating Liquid](/reviews/minimalist-glycolic-toner/), [Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/) and [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

@@ -26,10 +26,10 @@ These are the products on Amazon India we rate most highly for each step.
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Plum E-Luminence Simply Supple Cleansing Balm](/reviews/plum-cleansing-balm/)** | Kokum Butter + Sunflower Seed Oil | Makeup Removal, Sunscreen Removal | ₹518 (90g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08423CWXC?tag=oraeskin-21) |
-| **[Garnier Micellar Cleansing Water (Hydrating & Soothing)](/reviews/garnier-micellar-water/)** | Micelles (Mild Surfactants) + Glycerin | Makeup Removal, Lazy Cleansing | ₹307 (400ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B071CDDG3H?tag=oraeskin-21) |
-| **[CeraVe Foaming Facial Cleanser](/reviews/cerave-foaming-cleanser/)** | 3 Essential Ceramides (1, 3, 6-II) + Niacinamide | Oiliness, City Pollution | ₹1,062 (236ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
-| **[Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/)** | Niacinamide (Vitamin B3) + Panthenol (Pro-Vitamin B5) | Dryness, Burning / Stinging | ₹354 (118ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
+| **[Plum E-Luminence Simply Supple Cleansing Balm](/reviews/plum-cleansing-balm/)** | Kokum Butter + Sunflower Seed Oil | Makeup Removal, Sunscreen Removal | \~₹500 (90g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08423CWXC?tag=oraeskin-21) |
+| **[Garnier Micellar Cleansing Water (Hydrating & Soothing)](/reviews/garnier-micellar-water/)** | Micelles (Mild Surfactants) + Glycerin | Makeup Removal, Lazy Cleansing | \~₹300 (400ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B071CDDG3H?tag=oraeskin-21) |
+| **[CeraVe Foaming Facial Cleanser](/reviews/cerave-foaming-cleanser/)** | 3 Essential Ceramides (1, 3, 6-II) + Niacinamide | Oiliness, City Pollution | \~₹1,100 (236ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
+| **[Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/)** | Niacinamide (Vitamin B3) + Panthenol (Pro-Vitamin B5) | Dryness, Burning / Stinging | \~₹350 (118ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -42,7 +42,7 @@ Melts water-resistant sunscreen and rinses clean.
 - **Key actives**: Kokum Butter, Sunflower Seed Oil, Argan Oil, Vitamin E
 - **Texture & finish**: Solid Balm, Melts to Oil — soft, non-drying
 - **Fragrance**: Added Fragrance
-- **Price**: ₹518 for 90g (₹5.8/g)
+- **Price**: \~₹500 for 90g (\~₹6/g)
 - **Skip it if**: you avoid fragrance, or have very acne-prone skin that reacts to rich oils and waxes.
 
 **Pros:** Melts sunscreen and makeup quickly. **Cons:** Contains fragrance.
@@ -58,7 +58,7 @@ A no-rinse option for lighter sunscreens.
 - **Key actives**: Micelles (Mild Surfactants), Glycerin
 - **Texture & finish**: Water — no residue
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹307 for 400ml (₹0.8/ml)
+- **Price**: \~₹300 for 400ml (₹0.8/ml)
 - **Skip it if**: you wear heavy waterproof makeup — use a balm or the waterproof version instead.
 
 **Pros:** Exceptional value — 400ml under ₹300. **Cons:** Struggles with waterproof makeup.
@@ -74,7 +74,7 @@ A gentle, fragrance-free foam.
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Niacinamide, Hyaluronic Acid
 - **Texture & finish**: Clear Foaming Gel — fresh & clean without tightness
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,062 for 236ml (₹4.5/ml)
+- **Price**: \~₹1,100 for 236ml (\~₹5/ml)
 - **Skip it if**: you have extremely dry, parched skin that does not tolerate any foam.
 
 **Pros:** Contains 3 skin-identical ceramides that prevent moisture loss during washing. **Cons:** Larger bottle size has a higher upfront price, though cost-per-ml is excellent.
@@ -90,7 +90,7 @@ A soap-free, hydrating cleanser.
 - **Key actives**: Niacinamide (Vitamin B3), Panthenol (Pro-Vitamin B5), Glycerin
 - **Texture & finish**: Non-Foaming Cream Lotion — ultra soft & calmed
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹354 for 118ml (₹3.0/ml)
+- **Price**: \~₹350 for 118ml (₹3.0/ml)
 - **Skip it if**: you want a squeaky clean foaming feeling to remove heavy grease.
 
 **Pros:** Sulphate-free, low-foaming and non-stripping. **Cons:** Cannot remove heavy waterproof silicone sunscreens on its own.
@@ -105,7 +105,7 @@ A soap-free, hydrating cleanser.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Garnier Micellar Cleansing Water (Hydrating & Soothing)](/reviews/garnier-micellar-water/) works out cheapest at about ₹0.8 per ml (₹307 for 400ml). [Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/) is next at about ₹3 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Garnier Micellar Cleansing Water (Hydrating & Soothing)](/reviews/garnier-micellar-water/) works out cheapest at about ₹0.8 per ml (\~₹300 for 400ml). [Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/) is next at about ₹3 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Garnier Micellar Cleansing Water (Hydrating & Soothing)](/reviews/garnier-micellar-water/), [CeraVe Foaming Facial Cleanser](/reviews/cerave-foaming-cleanser/) and [Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/) are fragrance-free. [Plum E-Luminence Simply Supple Cleansing Balm](/reviews/plum-cleansing-balm/) contains added fragrance or flavour. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

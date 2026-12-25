@@ -22,9 +22,9 @@ Whether you are flying from Delhi to London or Mumbai to San Francisco, long-hau
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Dot & Key — Rice Water & Ceramide Cream** | Fermented Rice Water + 5 Essential Ceramides | Barrier Shielding Against Sub-15% Cabin Humidity | ~₹328 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
-| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | ~₹900 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
-| **Minimalist — SPF 30 Lip Balm with Ceramides** | Ceramides + Petrolatum + UV Filters | Locking Moisture into Fragile Chapped Lips | ~₹253 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21) |
+| **Dot & Key — Rice Water & Ceramide Cream** | Fermented Rice Water + 5 Essential Ceramides | Barrier Shielding Against Sub-15% Cabin Humidity | \~₹328 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
+| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | \~₹900 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
+| **Minimalist — SPF 30 Lip Balm with Ceramides** | Ceramides + Petrolatum + UV Filters | Locking Moisture into Fragile Chapped Lips | \~₹253 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21) |
 
 ---
 
@@ -58,7 +58,7 @@ At cruising altitudes of 35,000 feet, cabin air is drawn from the freezing strat
 ## In-Depth Clinical Product Reviews
 
 ### Dot & Key Rice Water & Ceramide Hydrating Cream
-- **Amazon Price**: ~₹395
+- **Amazon Price**: \~₹395
 - **Direct Amazon Link**: [Buy Dot & Key Rice Water & Ceramide Hydrating Cream on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21)
 
 Combining Japanese fermented rice water with 5 physiological ceramides, this luscious yet non-greasy cream creates an impermeable moisture shield that blocks cabin air from sapping skin water.
@@ -80,7 +80,7 @@ A simple, fragrance-free water serum with a high 5% caffeine level and green tea
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (₹30.0/ml)
+- **Price**: ₹900 for 30ml (\~₹30/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.
@@ -90,7 +90,7 @@ A simple, fragrance-free water serum with a high 5% caffeine level and green tea
 ---
 
 ### Minimalist SPF 30 Lip Balm with Ceramides
-- **Amazon Price**: ~₹299
+- **Amazon Price**: \~₹299
 - **Direct Amazon Link**: [Buy Minimalist SPF 30 Lip Balm with Ceramides on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21)
 
 Lips have zero sebaceous glands and lose moisture rapidly in pressurized aircraft. This restorative balm packs pure Ceramides, Shea Butter, and SPF 30 to heal chapping and prevent altitude UV burning.

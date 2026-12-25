@@ -31,8 +31,8 @@ Use **SPF 50, PA++++ sunscreen every day** on your face, neck, hands and any exp
 
 | Pick | Why | Price | Amazon Link |
 | :--- | :--- | :--- | :--- |
-| **[Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/)** | Face: four modern UV filters, fragrance-free | ₹367 (50g) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
-| **[WishCare Body Sunscreen SPF 50](/reviews/wishcare-body-sunscreen-spf50/)** | Arms, legs, neck: PA++++ with Tinosorb M | ₹384 (200ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21) |
+| **[Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/)** | Face: four modern UV filters, fragrance-free | \~₹350 (50g) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
+| **[WishCare Body Sunscreen SPF 50](/reviews/wishcare-body-sunscreen-spf50/)** | Arms, legs, neck: PA++++ with Tinosorb M | \~₹400 (200ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21) |
 
 More options: [sunscreens under ₹400](/blog/best-budget-sunscreens-under-400-india/), [body sunscreens](/blog/best-body-sunscreens-spf-50-india-anti-tanning/) and [sweat-resistant sunscreens](/blog/best-sweat-resistant-waterproof-sunscreens-india/). Add a cap, sunglasses and full sleeves or gloves for long rides or outdoor work.
 
@@ -41,8 +41,8 @@ Exfoliating acids loosen tanned surface cells so they shed faster. **Avoid hard 
 
 | Pick | Why | Price | Amazon Link |
 | :--- | :--- | :--- | :--- |
-| **[Foxtale Super Glow Detan Face Wash](/reviews/foxtale-super-glow-detan-facewash/)** | Face: gentle, sulphate-free, with vitamin C and papaya enzyme | ₹214 (100ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6444T7P?tag=oraeskin-21) |
-| **[Be Bodywise 5% AHA BHA Body Wash](/reviews/bebodywise-aha-bha-detan-bodywash/)** | Body: lactic, glycolic and salicylic acid, strengths stated | ₹399 (250ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F3DGBX4T?tag=oraeskin-21) |
+| **[Foxtale Super Glow Detan Face Wash](/reviews/foxtale-super-glow-detan-facewash/)** | Face: gentle, sulphate-free, with vitamin C and papaya enzyme | \~₹200 (100ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6444T7P?tag=oraeskin-21) |
+| **[Be Bodywise 5% AHA BHA Body Wash](/reviews/bebodywise-aha-bha-detan-bodywash/)** | Body: lactic, glycolic and salicylic acid, strengths stated | \~₹400 (250ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F3DGBX4T?tag=oraeskin-21) |
 
 More options: [de-tan face washes](/blog/best-de-tan-brightening-face-washes-india/) and [de-tan body washes and scrubs](/blog/best-de-tan-body-washes-scrubs-india/).
 
@@ -51,10 +51,10 @@ Leave-on products stay on your skin for hours, so they do far more than a wash o
 
 | Pick | Why | Price | Amazon Link |
 | :--- | :--- | :--- | :--- |
-| **[Minimalist 2% Alpha Arbutin Serum](/reviews/minimalist-alpha-arbutin/)** | Face: gentle and well tolerated | ₹494 (30ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GGDRRQ8?tag=oraeskin-21) |
-| **[The Derma Co Tran-Zelaic Serum](/reviews/dermaco-tran-zelaic/)** | Face: 10% azelaic + 3% tranexamic acid for stubborn patches | ₹454 (30ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D45NXZDZ?tag=oraeskin-21) |
-| **[Foxtale 10% Vitamin C-Glutathione Serum](/reviews/foxtale-vitc-glutathione-serum/)** | Face: stable vitamin C on a budget | ₹216 (10ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G5384VCG?tag=oraeskin-21) |
-| **[DERMATOUCH Kojic Acid 2% Cream](/reviews/dermatouch-kojic-acid-cream/)** | Face, hands, knuckles: kojic acid, niacinamide, arbutin | ₹118 (15g) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FD3WNYRZ?tag=oraeskin-21) |
+| **[Minimalist 2% Alpha Arbutin Serum](/reviews/minimalist-alpha-arbutin/)** | Face: gentle and well tolerated | \~₹500 (30ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GGDRRQ8?tag=oraeskin-21) |
+| **[The Derma Co Tran-Zelaic Serum](/reviews/dermaco-tran-zelaic/)** | Face: 10% azelaic + 3% tranexamic acid for stubborn patches | \~₹450 (30ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D45NXZDZ?tag=oraeskin-21) |
+| **[Foxtale 10% Vitamin C-Glutathione Serum](/reviews/foxtale-vitc-glutathione-serum/)** | Face: stable vitamin C on a budget | \~₹200 (10ml) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G5384VCG?tag=oraeskin-21) |
+| **[DERMATOUCH Kojic Acid 2% Cream](/reviews/dermatouch-kojic-acid-cream/)** | Face, hands, knuckles: kojic acid, niacinamide, arbutin | \~₹100 (15g) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FD3WNYRZ?tag=oraeskin-21) |
 
 **For arms and legs**, use a brightening body lotion after every bath. See [brightening body lotions for tanned arms](/blog/best-brightening-body-lotions-sun-tanned-arms/).
 

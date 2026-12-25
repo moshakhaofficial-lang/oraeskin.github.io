@@ -24,9 +24,9 @@ In India's hot and humid tropical climate, wearing traditional attire, shorts, o
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex, Biomimetic Lipids & PEA | Raw Chafed Thighs, Walking Friction & Severe Stinging | ~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
-| **Minimalist — 8% Glycolic Acid Exfoliating Liquid** | 8% Pure Glycolic Acid & Bamboo Water | Dark Brown Pigmented Inner Thighs from Chronic Friction | ~₹439 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
-| **Plum BodyLovin — BodyLovin Vanilla Caramello Body Lotion** | Shea Butter & Vitamin B5 | Daily Body Moisture & Post-Shower Elasticity | ~₹328 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CJJN6XNK?tag=oraeskin-21) |
+| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex, Biomimetic Lipids & PEA | Raw Chafed Thighs, Walking Friction & Severe Stinging | \~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
+| **Minimalist — 8% Glycolic Acid Exfoliating Liquid** | 8% Pure Glycolic Acid & Bamboo Water | Dark Brown Pigmented Inner Thighs from Chronic Friction | \~₹439 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
+| **Plum BodyLovin — BodyLovin Vanilla Caramello Body Lotion** | Shea Butter & Vitamin B5 | Daily Body Moisture & Post-Shower Elasticity | \~₹328 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CJJN6XNK?tag=oraeskin-21) |
 
 ---
 

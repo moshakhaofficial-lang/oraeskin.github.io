@@ -22,11 +22,11 @@ A good foaming wash for oily skin removes sweat, sebum and sunscreen in one pass
 
 | Face Wash | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[CeraVe Foaming Facial Cleanser](/reviews/cerave-foaming-cleanser/)** | 3 Essential Ceramides (1, 3, 6-II) + Niacinamide | Oily, Sensitive | ₹1,062 (236ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
-| **[La Roche-Posay Effaclar Purifying Foaming Gel](/reviews/lrp-effaclar-purifying-gel/)** | Zinc PCA + La Roche-Posay Thermal Spring Water | Oily, Combination | ₹1,330 (200ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B002P3L99G?tag=oraeskin-21) |
-| **[Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/)** | Glycerin + Sunflower Seed Oil | Oily, Combination | ₹499 (118ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW732?tag=oraeskin-21) |
-| **[Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/)** | Zinc PCA | Oily, Combination | ₹293 (150ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GFTYW6P1?tag=oraeskin-21) |
-| **[Neutrogena Oil-Free Acne Wash](/reviews/neutrogena-oilfree-acne-wash/)** | 2% Salicylic Acid (BHA) | Oily, Acne-Prone | ₹697 (175ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B006LXDMCS?tag=oraeskin-21) |
+| **[CeraVe Foaming Facial Cleanser](/reviews/cerave-foaming-cleanser/)** | 3 Essential Ceramides (1, 3, 6-II) + Niacinamide | Oily, Sensitive | \~₹1,100 (236ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
+| **[La Roche-Posay Effaclar Purifying Foaming Gel](/reviews/lrp-effaclar-purifying-gel/)** | Zinc PCA + La Roche-Posay Thermal Spring Water | Oily, Combination | \~₹1,300 (200ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B002P3L99G?tag=oraeskin-21) |
+| **[Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/)** | Glycerin + Sunflower Seed Oil | Oily, Combination | \~₹500 (118ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW732?tag=oraeskin-21) |
+| **[Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/)** | Zinc PCA | Oily, Combination | \~₹300 (150ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GFTYW6P1?tag=oraeskin-21) |
+| **[Neutrogena Oil-Free Acne Wash](/reviews/neutrogena-oilfree-acne-wash/)** | 2% Salicylic Acid (BHA) | Oily, Acne-Prone | \~₹700 (175ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B006LXDMCS?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -39,7 +39,7 @@ Fragrance-free, with ceramides and niacinamide to offset the drying effect of fo
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Niacinamide, Hyaluronic Acid
 - **Texture & finish**: Clear Foaming Gel — fresh & clean without tightness
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,062 for 236ml (₹4.5/ml)
+- **Price**: \~₹1,100 for 236ml (\~₹5/ml)
 - **Skip it if**: you have extremely dry, parched skin that does not tolerate any foam.
 
 **Pros:** Contains 3 skin-identical ceramides that prevent moisture loss during washing. **Cons:** Larger bottle size has a higher upfront price, though cost-per-ml is excellent.
@@ -55,7 +55,7 @@ An acid-free zinc gel that controls shine and is the safest partner for strong l
 - **Key actives**: Zinc PCA, La Roche-Posay Thermal Spring Water
 - **Texture & finish**: Clear Foaming Gel — clean & oil-free without squeaky tightness
 - **Fragrance**: Added Fragrance
-- **Price**: ₹1,330 for 200ml (₹6.7/ml)
+- **Price**: \~₹1,300 for 200ml (\~₹7/ml)
 - **Skip it if**: you are on a tight budget, or your skin reacts to added fragrance.
 
 **Pros:** Acid-free, so it layers safely under strong leave-on acne treatments. **Cons:** Around ₹7 per ml — several times the price of Indian alternatives.
@@ -71,7 +71,7 @@ An unscented, soap-free foam with glycerin and plant lipids. A good fit for oily
 - **Key actives**: Glycerin, Sunflower Seed Oil, Shea Butter
 - **Texture & finish**: Soft Foaming Gel — clean & comfortable, not stripped
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹499 for 118ml (₹4.2/ml)
+- **Price**: \~₹500 for 118ml (\~₹4/ml)
 - **Skip it if**: you want an acne-treating active in your cleanser; this one contains no salicylic acid.
 
 **Pros:** Unscented and soap-free, per the listing. **Cons:** No acne-treating active — breakouts need a separate BHA, benzoyl peroxide or retinoid.
@@ -87,7 +87,7 @@ Zinc PCA oil control in a soap- and sulphate-free base for under ₹300.
 - **Key actives**: Zinc PCA
 - **Texture & finish**: Clear Gel — shine-free & soft
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹293 for 150ml (₹2.0/ml)
+- **Price**: \~₹300 for 150ml (₹2.0/ml)
 - **Skip it if**: you expect a single cleanser to clear active acne; there is no exfoliating acid here.
 
 **Pros:** Soap- and sulphate-free, non-comedogenic and paraben-free per the brand. **Cons:** No exfoliating acid, so blackheads need a separate BHA.
@@ -103,7 +103,7 @@ A rich foam with 2% salicylic acid, for resilient skin that wants an acne active
 - **Key actives**: 2% Salicylic Acid (BHA)
 - **Texture & finish**: Translucent Foaming Gel — squeaky-clean & matte
 - **Fragrance**: Added Fragrance
-- **Price**: ₹697 for 175ml (₹4.0/ml)
+- **Price**: \~₹700 for 175ml (₹4.0/ml)
 - **Skip it if**: you have dry, sensitive or fragrance-reactive skin, or you already use a leave-on BHA or retinoid every night.
 
 **Pros:** Full 2% salicylic acid, the maximum commonly used in acne cleansers. **Cons:** Contains added fragrance — a common trigger for sensitive skin.
@@ -118,7 +118,7 @@ A rich foam with 2% salicylic acid, for resilient skin that wants an acne active
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/) works out cheapest at about ₹2.1 per ml (₹310 for 150ml). [Neutrogena Oil-Free Acne Wash](/reviews/neutrogena-oilfree-acne-wash/) is next at about ₹4 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/) works out cheapest at about ₹2.1 per ml (\~₹300 for 150ml). [Neutrogena Oil-Free Acne Wash](/reviews/neutrogena-oilfree-acne-wash/) is next at about ₹4 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [CeraVe Foaming Facial Cleanser](/reviews/cerave-foaming-cleanser/), [Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/) and [Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/) are fragrance-free. [La Roche-Posay Effaclar Purifying Foaming Gel](/reviews/lrp-effaclar-purifying-gel/) and [Neutrogena Oil-Free Acne Wash](/reviews/neutrogena-oilfree-acne-wash/) contain added fragrance or flavour. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

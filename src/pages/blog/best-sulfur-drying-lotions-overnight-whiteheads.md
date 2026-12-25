@@ -31,10 +31,10 @@ The alcohol base can dry the skin around the spot, so keep it on the pimple. The
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/)** | Sulfur + Salicylic Acid | Whiteheads, Surface Pimples | ₹465 (15ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09S6MJRTX?tag=oraeskin-21) |
-| **[Mario Badescu Drying Lotion](/reviews/mario-badescu-drying-lotion/)** | Sulfur + Salicylic Acid (1%) | Whiteheads, Surface Pimples | ₹2,135 (29ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0017SWIU4?tag=oraeskin-21) |
-| **[De La Cruz 10% Sulfur Ointment](/reviews/de-la-cruz-sulfur-ointment/)** | Sulfur (10%) | Whiteheads, Inflamed Acne | ₹778 (6g) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07952C372?tag=oraeskin-21) |
-| **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | ₹132 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
+| **[The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/)** | Sulfur + Salicylic Acid | Whiteheads, Surface Pimples | \~₹450 (15ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09S6MJRTX?tag=oraeskin-21) |
+| **[Mario Badescu Drying Lotion](/reviews/mario-badescu-drying-lotion/)** | Sulfur + Salicylic Acid (1%) | Whiteheads, Surface Pimples | \~₹2,100 (29ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0017SWIU4?tag=oraeskin-21) |
+| **[De La Cruz 10% Sulfur Ointment](/reviews/de-la-cruz-sulfur-ointment/)** | Sulfur (10%) | Whiteheads, Inflamed Acne | \~₹800 (6g) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07952C372?tag=oraeskin-21) |
+| **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | \~₹150 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -47,7 +47,7 @@ Sulfur, calamine and salicylic acid with the full ingredient list, at about a fi
 - **Key actives**: Sulfur, Salicylic Acid, Calamine, Zinc Oxide
 - **Texture & finish**: Two-Layer Liquid (pink sediment) — dries to a pink dot
 - **Fragrance**: No Added Fragrance (contains camphor)
-- **Price**: ₹465 for 15ml (₹31.0/ml)
+- **Price**: \~₹450 for 15ml (\~₹31/ml)
 - **Skip it if**: you have sensitive or dry skin, as it is alcohol-based.
 
 **Pros:** Full ingredient list on the listing. **Cons:** Isopropyl alcohol is the first ingredient, so it is drying.
@@ -63,7 +63,7 @@ The original pink drying lotion.
 - **Key actives**: Sulfur, Salicylic Acid (1%), Calamine, Zinc Oxide
 - **Texture & finish**: Two-Layer Liquid (pink sediment) — dries to a pink dot
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹2,135 for 29ml (₹73.6/ml)
+- **Price**: \~₹2,100 for 29ml (\~₹74/ml)
 - **Skip it if**: you have deep, under-the-skin pimples or very dry skin.
 
 **Pros:** The original sulfur and calamine formula, with salicylic acid. **Cons:** Pricey for an imported 29ml bottle.
@@ -79,10 +79,10 @@ The original pink drying lotion.
 - **Key actives**: Sulfur (10%)
 - **Texture & finish**: Ointment — matte, yellowish
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹778 for 6g (₹129.7/g)
+- **Price**: \~₹800 for 6g (\~₹150/g)
 - **Skip it if**: you dislike the smell of sulfur.
 
-**Pros:** 10% sulfur, no alcohol. **Cons:** Only 6g for ₹778, as it is imported.
+**Pros:** 10% sulfur, no alcohol. **Cons:** Only 6g for \~₹800, as it is imported.
 
 📖 **[Read our full De La Cruz 10% Sulfur Ointment review](/reviews/de-la-cruz-sulfur-ointment/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B07952C372?tag=oraeskin-21)**
 
@@ -95,7 +95,7 @@ A hydrocolloid patch to cover a whitehead during the day.
 - **Key actives**: Hydrocolloid, Salicylic Acid
 - **Texture & finish**: Thin Hydrocolloid Patch — discreet
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹132 for 36 Patches
+- **Price**: \~₹150 for 36 Patches
 - **Skip it if**: you're treating deep cysts with no visible head — patches can't reach them.
 
 **Pros:** Under ₹4 per patch — excellent value. **Cons:** Works on surface whiteheads, not deep or blind pimples.
@@ -106,7 +106,7 @@ A hydrocolloid patch to cover a whitehead during the day.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/) works out cheapest at about ₹31 per ml (₹465 for 15ml). [Mario Badescu Drying Lotion](/reviews/mario-badescu-drying-lotion/) is next at about ₹74 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/) works out cheapest at about ₹31 per ml (\~₹450 for 15ml). [Mario Badescu Drying Lotion](/reviews/mario-badescu-drying-lotion/) is next at about ₹74 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [De La Cruz 10% Sulfur Ointment](/reviews/de-la-cruz-sulfur-ointment/) and [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) are fragrance-free. [The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/) contains added fragrance or flavour. The listing for Mario Badescu Drying Lotion does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

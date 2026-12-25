@@ -17,10 +17,10 @@ topPickPrice: "~₹268"
 Oily skin needs a face wash that removes oil, sweat and sunscreen **without stripping**. A harsh wash leaves skin tight and can make it feel oilier by afternoon. If you also get pimples or blackheads, a wash with an acne active such as salicylic acid or benzoyl peroxide does more than a plain foam.
 
 **Quick answer:**
-- **Oily skin with blackheads or pimples:** [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) (₹268).
-- **Oily skin, first acne wash or tight budget:** [The Derma Co 1% Salicylic Acid](/reviews/dermaco-1-salicylic-facewash/) (₹253).
-- **Oily and sensitive skin:** [CeraVe Foaming Cleanser](/reviews/cerave-foaming-cleanser/) (₹1,062 for 236ml).
-- **Red, inflamed pimples:** [The Derma Co 2.5% Benzoyl Peroxide](/reviews/dermaco-bpo-facewash/) (₹269).
+- **Oily skin with blackheads or pimples:** [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) (\~₹250).
+- **Oily skin, first acne wash or tight budget:** [The Derma Co 1% Salicylic Acid](/reviews/dermaco-1-salicylic-facewash/) (\~₹250).
+- **Oily and sensitive skin:** [CeraVe Foaming Cleanser](/reviews/cerave-foaming-cleanser/) (\~₹1,100 for 236ml).
+- **Red, inflamed pimples:** [The Derma Co 2.5% Benzoyl Peroxide](/reviews/dermaco-bpo-facewash/) (\~₹250).
 
 We compared eight popular face washes by their actives and price per ml, and scored each with our [formulation-based method](/how-we-review/).
 
@@ -30,14 +30,14 @@ We compared eight popular face washes by their actives and price per ml, and sco
 
 | Face Wash | Key Active | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist 2% Salicylic Acid](/reviews/minimalist-salicylic-cleanser/)** | 2% Salicylic Acid, LHA, Zinc PCA | Blackheads, Pimples | ₹268 (100ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **[CeraVe Foaming Cleanser](/reviews/cerave-foaming-cleanser/)** | Ceramides, Niacinamide | Oily & Sensitive Skin | ₹1,062 (236ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
-| **[The Derma Co 1% Salicylic Acid](/reviews/dermaco-1-salicylic-facewash/)** | 1% Salicylic Acid, Witch Hazel | First Acne Wash, Budget | ₹253 (100ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095J52W7P?tag=oraeskin-21) |
-| **[The Derma Co 2.5% Benzoyl Peroxide](/reviews/dermaco-bpo-facewash/)** | 2.5% Benzoyl Peroxide, Ceramides | Red, Inflamed Pimples | ₹269 (100ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DZ7L2RD1?tag=oraeskin-21) |
-| **[La Roche-Posay Effaclar Gel](/reviews/lrp-effaclar-purifying-gel/)** | Zinc PCA, acid-free | Pairing with Acne Treatments | ₹1,330 (200ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B002P3L99G?tag=oraeskin-21) |
-| **[Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/)** | Glycerin, Plant Lipids | Oily Skin That Reacts Easily | ₹499 (118ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW732?tag=oraeskin-21) |
-| **[Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/)** | Zinc PCA, sulphate-free | Shine Control | ₹310 (150ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GFTYW6P1?tag=oraeskin-21) |
-| **[Himalaya Purifying Neem Face Wash](/reviews/himalaya-neem-facewash/)** | Neem, Turmeric | Cheapest per ml | ₹300 (400ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07XS46Q73?tag=oraeskin-21) |
+| **[Minimalist 2% Salicylic Acid](/reviews/minimalist-salicylic-cleanser/)** | 2% Salicylic Acid, LHA, Zinc PCA | Blackheads, Pimples | \~₹250 (100ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **[CeraVe Foaming Cleanser](/reviews/cerave-foaming-cleanser/)** | Ceramides, Niacinamide | Oily & Sensitive Skin | \~₹1,100 (236ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
+| **[The Derma Co 1% Salicylic Acid](/reviews/dermaco-1-salicylic-facewash/)** | 1% Salicylic Acid, Witch Hazel | First Acne Wash, Budget | \~₹250 (100ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095J52W7P?tag=oraeskin-21) |
+| **[The Derma Co 2.5% Benzoyl Peroxide](/reviews/dermaco-bpo-facewash/)** | 2.5% Benzoyl Peroxide, Ceramides | Red, Inflamed Pimples | \~₹250 (100ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DZ7L2RD1?tag=oraeskin-21) |
+| **[La Roche-Posay Effaclar Gel](/reviews/lrp-effaclar-purifying-gel/)** | Zinc PCA, acid-free | Pairing with Acne Treatments | \~₹1,300 (200ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B002P3L99G?tag=oraeskin-21) |
+| **[Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/)** | Glycerin, Plant Lipids | Oily Skin That Reacts Easily | \~₹500 (118ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW732?tag=oraeskin-21) |
+| **[Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/)** | Zinc PCA, sulphate-free | Shine Control | \~₹300 (150ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GFTYW6P1?tag=oraeskin-21) |
+| **[Himalaya Purifying Neem Face Wash](/reviews/himalaya-neem-facewash/)** | Neem, Turmeric | Cheapest per ml | \~₹300 (400ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07XS46Q73?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 27 November 2026 and change often.*
 
@@ -50,7 +50,7 @@ Salicylic acid dissolves in oil, so it gets into pores and loosens blackheads an
 - **Key actives**: 2% Salicylic Acid, Capryloyl Salicylic Acid (LHA), Zinc PCA
 - **Texture & finish**: Light gel — clean, matte
 - **Fragrance**: Fragrance-free
-- **Price**: ₹268 for 100ml (₹2.7/ml)
+- **Price**: \~₹250 for 100ml (₹2.7/ml)
 - **Skip it if**: your skin is dry, flaky or stinging.
 
 **Pros:** The strongest salicylic acid level sold over the counter, at a low price. **Cons:** Twice a day can be drying, so many people use it at night only.
@@ -66,7 +66,7 @@ A gel-to-foam wash that removes oil and sunscreen but leaves ceramides and niaci
 - **Key actives**: 3 Ceramides (1, 3, 6-II), Niacinamide, Hyaluronic Acid
 - **Texture & finish**: Clear foaming gel — fresh, not tight
 - **Fragrance**: Fragrance-free
-- **Price**: ₹1,062 for 236ml (₹4.5/ml)
+- **Price**: \~₹1,100 for 236ml (\~₹5/ml)
 - **Skip it if**: your skin is very dry; a cream cleanser suits you better.
 
 **Pros:** Gentle, barrier-friendly and a popular wash. **Cons:** A high upfront price, and no acne active.
@@ -82,7 +82,7 @@ A milder 1% salicylic acid wash that most oily skin can use twice a day. It is f
 - **Key actives**: 1% Salicylic Acid, Willow Bark, Witch Hazel
 - **Texture & finish**: Clear gel — fresh, lightly matte
 - **Fragrance**: Fragrance-free
-- **Price**: ₹253 for 100ml (₹2.5/ml)
+- **Price**: \~₹250 for 100ml (₹2.5/ml)
 - **Skip it if**: you have heavy blackheads (try 2%) or very reactive skin (witch hazel can sting).
 
 **Pros:** Gentle enough for twice-daily use, and cheap. **Cons:** May be too mild alone for stubborn congestion.
@@ -98,7 +98,7 @@ Benzoyl peroxide kills the bacteria behind red, swollen pimples. 2.5% works abou
 - **Key actives**: 2.5% Benzoyl Peroxide, 5 Ceramides, Aloe Vera
 - **Texture & finish**: Gel — clean, not stripping
 - **Fragrance**: Fragrance-free
-- **Price**: ₹269 for 100ml (₹2.7/ml)
+- **Price**: \~₹250 for 100ml (₹2.7/ml)
 - **Skip it if**: your skin is very dry, or you can't keep it off coloured towels and pillowcases.
 
 **Pros:** Proven against inflamed acne, and works on chest and back too. **Cons:** Bleaches fabric. Leave it on for 1–2 minutes before rinsing so it has time to work.
@@ -114,7 +114,7 @@ An acid-free foaming gel with zinc PCA. Because it doesn't exfoliate, it's safe 
 - **Key actives**: Zinc PCA, thermal spring water
 - **Texture & finish**: Clear foaming gel — clean, oil-free
 - **Fragrance**: Added fragrance
-- **Price**: ₹1,330 for 200ml (₹6.7/ml)
+- **Price**: \~₹1,300 for 200ml (\~₹7/ml)
 - **Skip it if**: you're on a budget or react to fragrance.
 
 **Pros:** Pairs safely with strong treatments. **Cons:** Expensive, and doesn't unclog pores by itself.
@@ -130,7 +130,7 @@ An unscented, soap-free foam with glycerin, sunflower oil and shea butter. Skin 
 - **Key actives**: Glycerin, Sunflower Seed Oil, Shea Butter
 - **Texture & finish**: Soft foaming gel — clean, comfortable
 - **Fragrance**: Fragrance-free
-- **Price**: ₹499 for 118ml (₹4.2/ml)
+- **Price**: \~₹500 for 118ml (\~₹4/ml)
 - **Skip it if**: you want a wash that treats acne.
 
 **Pros:** Gentle and unscented. **Cons:** No acne active, and a small bottle for the price.
@@ -146,7 +146,7 @@ A soap- and sulphate-free gel with zinc PCA to control shine without the strippe
 - **Key actives**: Zinc PCA
 - **Texture & finish**: Clear gel — shine-free, soft
 - **Fragrance**: Fragrance-free
-- **Price**: ₹310 for 150ml (₹2.1/ml)
+- **Price**: \~₹300 for 150ml (₹2.1/ml)
 - **Skip it if**: you need a wash for blackheads or pimples.
 
 **Pros:** Gentle oil control at a low price per ml. **Cons:** Low foam, no exfoliating acid, and the full ingredient list isn't on the listing.

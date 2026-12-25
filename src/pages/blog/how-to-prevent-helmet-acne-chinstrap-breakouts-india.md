@@ -22,9 +22,9 @@ Millions of Indian commuters navigate bustling city traffic daily on motorcycles
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Sebogel — Salicylic Acid & Nicotinamide Gel** | 2% Salicylic Acid + 6% Nicotinamide | Emergency Flattening of Inflamed Chinstrap Pustules | ~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
-| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Encapsulated BHA + LHA + Zinc | Dissolving Commute Soot & Sebum Deep Inside Pores | ~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 + Vitamin E | Gentle Morning Pre-Ride Cleansing Without Stripping | ~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
+| **Sebogel — Salicylic Acid & Nicotinamide Gel** | 2% Salicylic Acid + 6% Nicotinamide | Emergency Flattening of Inflamed Chinstrap Pustules | \~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
+| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Encapsulated BHA + LHA + Zinc | Dissolving Commute Soot & Sebum Deep Inside Pores | \~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 + Vitamin E | Gentle Morning Pre-Ride Cleansing Without Stripping | \~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
 
 ---
 
@@ -55,7 +55,7 @@ Unlike regular acne vulgaris driven purely by hormones and internal sebum, helme
 ## In-Depth Clinical Product Reviews
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
-- **Amazon Price**: ~₹240
+- **Amazon Price**: \~₹240
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 The ultimate pharmacy blemish gel for friction-induced helmet breakouts. Combining 2% keratolytic BHA with 6% anti-inflammatory nicotinamide in an oil-free aloe gel base, Sebogel visibly flattens sore jawline bumps within 24 to 48 hours.
@@ -71,7 +71,7 @@ The ultimate pharmacy blemish gel for friction-induced helmet breakouts. Combini
 ---
 
 ### Minimalist 2% Salicylic Acid Face Wash
-- **Amazon Price**: ~₹299
+- **Amazon Price**: \~₹299
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Face Wash on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21)
 
 Formulated with encapsulated salicylic acid and zinc, this cleanser purges urban vehicle soot, diesel particulate matter, and trapped perspiration from pores without compromising the moisture barrier.
@@ -87,7 +87,7 @@ Formulated with encapsulated salicylic acid and zinc, this cleanser purges urban
 ---
 
 ### Simple Kind to Skin Refreshing Facial Wash
-- **Amazon Price**: ~₹249
+- **Amazon Price**: \~₹249
 - **Direct Amazon Link**: [Buy Simple Kind to Skin Refreshing Facial Wash on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21)
 
 A gentle, 100% soap-free cleanser that respects the delicate skin barrier before you put your helmet on. It removes excess nocturnal sebum without drying the skin or triggering friction sensitization.

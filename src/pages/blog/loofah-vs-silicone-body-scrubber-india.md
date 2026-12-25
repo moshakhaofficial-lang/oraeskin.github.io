@@ -29,8 +29,8 @@ We compared the two most popular options and scored each with our [review method
 
 | Product | Type | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[KROYWEN Silicone Bath Brush Set](/reviews/kroywen-silicone-body-scrubber-set/)** | Silicone back, body, face & scalp brushes | Hygiene, Reaching Your Back | ₹199 (4 brushes) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FPGDNWQH?tag=oraeskin-21) |
-| **[Ross Large Bath Loofah](/reviews/ross-bath-loofah/)** | Mesh loofah | Rich Lather | ₹109 (2 loofahs) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08XX6FXC1?tag=oraeskin-21) |
+| **[KROYWEN Silicone Bath Brush Set](/reviews/kroywen-silicone-body-scrubber-set/)** | Silicone back, body, face & scalp brushes | Hygiene, Reaching Your Back | \~₹200 (4 brushes) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FPGDNWQH?tag=oraeskin-21) |
+| **[Ross Large Bath Loofah](/reviews/ross-bath-loofah/)** | Mesh loofah | Rich Lather | \~₹100 (2 loofahs) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08XX6FXC1?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 26 November 2026 and change often.*
 
@@ -41,7 +41,7 @@ We compared the two most popular options and scored each with our [review method
 A long-handled back brush, a body brush, a face brush and a scalp massager, all in silicone that the listing describes as food-grade, with wall hooks to hang them dry.
 
 - **What's included**: Back brush, body brush, face brush, scalp massager, 3 adhesive hooks
-- **Price**: ₹199
+- **Price**: \~₹200
 - **Skip it if**: you have eczema or very dry skin. Scrub lightly and not every day.
 
 **Pros:** Hygienic, quick-drying, and the long handle reaches your back. **Cons:** Lathers less than a mesh loofah.
@@ -55,7 +55,7 @@ A long-handled back brush, a body brush, a face brush and a scalp massager, all 
 A big, fluffy mesh loofah that makes lots of foam from a little body wash. It is one of one of the most popular loofahs on Amazon India.
 
 - **What's included**: 2 large mesh loofahs (45–50g each)
-- **Price**: ₹109
+- **Price**: \~₹100
 - **Skip it if**: you won't hang it dry and replace it every 3–4 weeks.
 
 **Pros:** Rich lather, and two in a pack. **Cons:** Holds water and bacteria, and needs replacing regularly.
@@ -94,4 +94,4 @@ It is fine for gentle cleansing, but don't scrub hard over active spots. A salic
 Not the body brush. Facial skin is thinner. The KROYWEN set includes a separate soft face brush. For daily face cleansing, see our [skincare tools guide](/blog/best-skincare-tools-worth-buying-india/).
 
 ### Which is the best value?
-The [KROYWEN set](/reviews/kroywen-silicone-body-scrubber-set/) gives four silicone brushes for ₹199, and they last much longer than loofahs. Prices were checked on Amazon.in on 26 November 2026 and change often.
+The [KROYWEN set](/reviews/kroywen-silicone-body-scrubber-set/) gives four silicone brushes for \~₹200, and they last much longer than loofahs. Prices were checked on Amazon.in on 26 November 2026 and change often.

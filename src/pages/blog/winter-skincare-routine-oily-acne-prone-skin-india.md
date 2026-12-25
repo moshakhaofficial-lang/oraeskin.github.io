@@ -28,11 +28,11 @@ Below is a morning and night routine using products we've reviewed. Everything h
 
 | Step | Morning | Night | Our Pick | Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Cleanser (gentle)** | ✓ | | **[Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/)** | ₹499 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW732?tag=oraeskin-21) |
-| **Cleanser (acne)** | | ✓ | **[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** | ₹268 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **Serum** | ✓ | | **[Minimalist 10% Niacinamide](/reviews/minimalist-niacinamide-10/)** | ₹479 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
-| **Moisturiser** | ✓ | ✓ | **[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** | ₹237 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
-| **Sunscreen** | ✓ | | **[Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/)** | ₹367 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
+| **Cleanser (gentle)** | ✓ | | **[Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/)** | \~₹500 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW732?tag=oraeskin-21) |
+| **Cleanser (acne)** | | ✓ | **[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** | \~₹250 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **Serum** | ✓ | | **[Minimalist 10% Niacinamide](/reviews/minimalist-niacinamide-10/)** | \~₹500 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
+| **Moisturiser** | ✓ | ✓ | **[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** | \~₹250 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **Sunscreen** | ✓ | | **[Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/)** | \~₹350 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often.*
 
@@ -44,9 +44,9 @@ Below is a morning and night routine using products we've reviewed. Everything h
 
 Your skin hasn't made much oil overnight, so a strong acne wash in the morning is often too much in winter. Use a mild, soap-free gel, or simply rinse with lukewarm water if your skin feels tight.
 
-**Our pick: [Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/)** (₹499, 118ml). A soft, fragrance-free foam with glycerin and sunflower seed oil, made for oily but sensitive skin. It has no acne active, which is the point in the morning.
+**Our pick: [Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/)** (\~₹500, 118ml). A soft, fragrance-free foam with glycerin and sunflower seed oil, made for oily but sensitive skin. It has no acne active, which is the point in the morning.
 
-**Budget alternative:** [Simple Refreshing Facial Wash](/reviews/simple-refreshing-wash/) (₹481, 250ml), a gentle, fragrance-free gel in a larger bottle.
+**Budget alternative:** [Simple Refreshing Facial Wash](/reviews/simple-refreshing-wash/) (\~₹500, 250ml), a gentle, fragrance-free gel in a larger bottle.
 
 👉 **[Check the Cetaphil Oily Skin Cleanser price on Amazon.in](https://www.amazon.in/dp/B01CCGW732?tag=oraeskin-21)**
 
@@ -54,7 +54,7 @@ Your skin hasn't made much oil overnight, so a strong acne wash in the morning i
 
 Niacinamide helps control oil and supports the skin barrier, which is exactly what oily skin needs in winter.
 
-**Our pick: [Minimalist 10% Niacinamide](/reviews/minimalist-niacinamide-10/)** (₹479, 30ml), with 1% zinc PCA. If 10% makes your skin flush or sting, use it every other day.
+**Our pick: [Minimalist 10% Niacinamide](/reviews/minimalist-niacinamide-10/)** (\~₹500, 30ml), with 1% zinc PCA. If 10% makes your skin flush or sting, use it every other day.
 
 👉 **[Check the Minimalist Niacinamide price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21)**
 
@@ -62,9 +62,9 @@ Niacinamide helps control oil and supports the skin barrier, which is exactly wh
 
 This is the step most oily-skinned people skip, and the one that matters most in winter. A gel moisturiser adds water without the heavy oils that can clog pores.
 
-**Our pick: [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** (₹237, 30g). An oil-free, fragrance-free gel cream with 10% panthenol to soothe and support the barrier. It absorbs fast and sits well under sunscreen. On very dry winter days it may not be enough for your cheeks, so see the dry-patch tip below.
+**Our pick: [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** (\~₹250, 30g). An oil-free, fragrance-free gel cream with 10% panthenol to soothe and support the barrier. It absorbs fast and sits well under sunscreen. On very dry winter days it may not be enough for your cheeks, so see the dry-patch tip below.
 
-**If you like a fresher gel:** [Dot & Key 72HR Hydrating Gel](/reviews/dotkey-72hr-hydrating-gel/) (₹305, 25g) is very light, but it's fragranced and pricey per gram.
+**If you like a fresher gel:** [Dot & Key 72HR Hydrating Gel](/reviews/dotkey-72hr-hydrating-gel/) (\~₹300, 25g) is very light, but it's fragranced and pricey per gram.
 
 👉 **[Check the Minimalist B5 Moisturizer price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)**
 
@@ -72,9 +72,9 @@ This is the step most oily-skinned people skip, and the one that matters most in
 
 Winter sun still carries UVA, which darkens acne marks and pigmentation, and you get it on every commute and near every window.
 
-**Our pick: [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/)** (₹367, 50g). A light, unscented gel with four modern, photostable UV filters and no white cast. It isn't very moisturising, which is why the moisturiser goes on first.
+**Our pick: [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/)** (\~₹350, 50g). A light, unscented gel with four modern, photostable UV filters and no white cast. It isn't very moisturising, which is why the moisturiser goes on first.
 
-**Alternative:** [Minimalist Light Fluid SPF 50](/reviews/minimalist-light-fluid-spf50/) (₹448, 50ml), a thin fluid with modern UVA filters.
+**Alternative:** [Minimalist Light Fluid SPF 50](/reviews/minimalist-light-fluid-spf50/) (\~₹450, 50ml), a thin fluid with modern UVA filters.
 
 👉 **[Check the Deconstruct Gel Sunscreen price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21)**
 
@@ -86,7 +86,7 @@ Winter sun still carries UVA, which darkens acne marks and pigmentation, and you
 
 Night is when you need a proper clean: sunscreen, oil and pollution have built up all day. Salicylic acid (BHA) dissolves oil inside pores, which is why it works on blackheads and breakouts.
 
-**Our pick: [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** (₹268, 100ml). 2% salicylic acid with LHA and zinc PCA, fragrance-free. In winter, once a day at night is plenty; twice can leave combination skin dry and tight.
+**Our pick: [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** (\~₹250, 100ml). 2% salicylic acid with LHA and zinc PCA, fragrance-free. In winter, once a day at night is plenty; twice can leave combination skin dry and tight.
 
 **If it's still too drying:** use it every other night and the gentle morning cleanser on the other nights.
 
@@ -103,11 +103,11 @@ Use the same gel moisturiser as in the morning. If you use a retinoid or an acne
 Oily skin in winter often means an oily nose and forehead with dry, flaky cheeks or a dry area around the mouth. You don't have to choose one moisturiser for your whole face.
 
 - **Gel all over** (Minimalist B5).
-- **Add a ceramide cream only on the dry areas**, at night. **Our pick: [Re'equil Ceramide & Hyaluronic Acid Moisturiser](/reviews/reequil-ceramide-ha-moisturiser/)** (₹285, 100g), with three ceramides, hyaluronic acid and squalane at good value per gram. It has a small amount of fragrance, so patch-test first.
+- **Add a ceramide cream only on the dry areas**, at night. **Our pick: [Re'equil Ceramide & Hyaluronic Acid Moisturiser](/reviews/reequil-ceramide-ha-moisturiser/)** (\~₹300, 100g), with three ceramides, hyaluronic acid and squalane at good value per gram. It has a small amount of fragrance, so patch-test first.
 
 👉 **[Check the Re'equil Ceramide Moisturiser price on Amazon.in](https://www.amazon.in/dp/B082KWT81N?tag=oraeskin-21)**
 
-**Feeling tight but still oily?** That's dehydration (lack of water), not dryness (lack of oil). A hydrating serum such as [Minimalist 2% Hyaluronic Acid](/reviews/minimalist-hyaluronic-acid-2/) (₹539) applied on damp skin, under your moisturiser, helps. Read more in [hydrating vs moisturising](/blog/difference-between-hydrating-and-moisturizing/).
+**Feeling tight but still oily?** That's dehydration (lack of water), not dryness (lack of oil). A hydrating serum such as [Minimalist 2% Hyaluronic Acid](/reviews/minimalist-hyaluronic-acid-2/) (\~₹550) applied on damp skin, under your moisturiser, helps. Read more in [hydrating vs moisturising](/blog/difference-between-hydrating-and-moisturizing/).
 
 ---
 
@@ -124,7 +124,7 @@ Oily skin in winter often means an oily nose and forehead with dry, flaky cheeks
 
 ## Don't Forget Your Lips
 
-Lips have no oil glands, so they chap in winter whatever your skin type. Use an SPF lip balm by day, such as the [Minimalist SPF 30 Lip Balm](/reviews/minimalist-spf30-lipbalm/) (₹268, fragrance-free), and a thicker lip mask at night. See our [lip sleeping mask guide](/blog/best-lip-sleeping-masks-chapped-peeling-lips/).
+Lips have no oil glands, so they chap in winter whatever your skin type. Use an SPF lip balm by day, such as the [Minimalist SPF 30 Lip Balm](/reviews/minimalist-spf30-lipbalm/) (\~₹250, fragrance-free), and a thicker lip mask at night. See our [lip sleeping mask guide](/blog/best-lip-sleeping-masks-chapped-peeling-lips/).
 
 ---
 

@@ -24,9 +24,9 @@ During adolescence, surges in circulating androgen hormones stimulate facial seb
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Salicylic Acid (BHA), LHA & Zinc PCA | Oily T-Zones, Forehead Pimples & Blackheads | ~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol (Pro-Vitamin B5), Zinc & Copper | Acne-Prone Skin That Hates Sticky Creams | ~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
-| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Vitamins B5, F & Photostable UV Filters | Daily Commutes, Sports & Outdoor Assemblies | ~₹338 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
+| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Salicylic Acid (BHA), LHA & Zinc PCA | Oily T-Zones, Forehead Pimples & Blackheads | \~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol (Pro-Vitamin B5), Zinc & Copper | Acne-Prone Skin That Hates Sticky Creams | \~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Vitamins B5, F & Photostable UV Filters | Daily Commutes, Sports & Outdoor Assemblies | \~₹338 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
 ---
 

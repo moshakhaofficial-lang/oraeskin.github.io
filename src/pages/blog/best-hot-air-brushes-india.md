@@ -27,10 +27,10 @@ We compared four popular hot air brushes and scored each with our [review method
 
 | Brush | Power & Settings | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[AGARO Hot Air Brush](/reviews/agaro-hot-air-brush/)** | 3 heat, 2 speed, ionic | Best Value, Volume | ₹1,599 | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09MJ3FL43?tag=oraeskin-21) |
-| **[Caresmith Bloom 3-in-1](/reviews/caresmith-bloom-hot-air-brush/)** | 1200 W, 3 heads, 4 modes | Most Versatile | ₹1,999 | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GJ6DWB4S?tag=oraeskin-21) |
-| **[Urban Yog MakeMeeBold 3-in-1](/reviews/urban-yog-3-in-1-hot-air-brush/)** | 1200 W, 1.5-inch barrel | Most Popular, Long Hair | ₹2,590 | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BZ4WQLZV?tag=oraeskin-21) |
-| **[VEGA Litstyle L3](/reviews/vega-litstyle-l3-hot-air-brush/)** | 500 W, 3 heat, 2 speed | Short Hair, Budget | ₹1,199 | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DKFW7LRC?tag=oraeskin-21) |
+| **[AGARO Hot Air Brush](/reviews/agaro-hot-air-brush/)** | 3 heat, 2 speed, ionic | Best Value, Volume | \~₹1,600 | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09MJ3FL43?tag=oraeskin-21) |
+| **[Caresmith Bloom 3-in-1](/reviews/caresmith-bloom-hot-air-brush/)** | 1200 W, 3 heads, 4 modes | Most Versatile | \~₹2,000 | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GJ6DWB4S?tag=oraeskin-21) |
+| **[Urban Yog MakeMeeBold 3-in-1](/reviews/urban-yog-3-in-1-hot-air-brush/)** | 1200 W, 1.5-inch barrel | Most Popular, Long Hair | \~₹2,600 | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BZ4WQLZV?tag=oraeskin-21) |
+| **[VEGA Litstyle L3](/reviews/vega-litstyle-l3-hot-air-brush/)** | 500 W, 3 heat, 2 speed | Short Hair, Budget | \~₹1,200 | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DKFW7LRC?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 26 November 2026 and change often.*
 
@@ -41,7 +41,7 @@ We compared four popular hot air brushes and scored each with our [review method
 An oval barrel for volume, three heat settings, and a ceramic tourmaline coating with ionic technology to reduce frizz. It is the most popular hot air brush here.
 
 - **Settings**: 3 heat, 2 speed; 360° airflow vent
-- **Price**: ₹1,599
+- **Price**: \~₹1,600
 - **Skip it if**: you want a separate straightening head.
 
 **Pros:** The best mix of price and heat control. **Cons:** One head only, and the wattage isn't stated on the listing.
@@ -55,7 +55,7 @@ An oval barrel for volume, three heat settings, and a ceramic tourmaline coating
 Three interchangeable heads (dryer, volumiser and straightening brush) and four modes in one 1200 W kit.
 
 - **Settings**: 1200 W; 4 modes; 3 heads
-- **Price**: ₹1,999
+- **Price**: \~₹2,000
 - **Skip it if**: you only want one style.
 
 **Pros:** The most looks from one tool. **Cons:** A newer brand with a shorter track record.
@@ -69,7 +69,7 @@ Three interchangeable heads (dryer, volumiser and straightening brush) and four 
 A 1200 W brush with a large 1.5-inch ceramic-coated barrel that dries, smooths and adds volume. It is a bestselling gift pick on Amazon India.
 
 - **Settings**: 1200 W; ceramic-coated 1.5-inch barrel
-- **Price**: ₹2,590
+- **Price**: \~₹2,600
 - **Skip it if**: you have very short hair, which the large barrel won't grip.
 
 **Pros:** Popular, with a big barrel for long hair. **Cons:** The most expensive here, and heavier at about 800 g.
@@ -83,7 +83,7 @@ A 1200 W brush with a large 1.5-inch ceramic-coated barrel that dries, smooths a
 A compact, low-power 500 W brush with three heat settings. It is gentler, lighter and the cheapest here.
 
 - **Settings**: 500 W; 3 heat, 2 speed
-- **Price**: ₹1,199
+- **Price**: \~₹1,200
 - **Skip it if**: you need to dry long, thick, wet hair, which will take a long time.
 
 **Pros:** Cheap, light and gentle. **Cons:** Slow on long hair, with a lower rating.
@@ -101,7 +101,7 @@ A compact, low-power 500 W brush with three heat settings. It is gentler, lighte
 ## How to Use a Hot Air Brush Safely
 
 1. **Towel-dry or rough-dry hair until it is about 70% dry first.** Soaking-wet hair takes longer and means more heat.
-2. **Spray a heat protectant.** [Streax](/reviews/streax-heat-protectant-spray/) (₹211) or [Bblunt Hot Shot](/reviews/bblunt-hot-shot-heat-protection-mist/) (₹382).
+2. **Spray a heat protectant.** [Streax](/reviews/streax-heat-protectant-spray/) (\~₹200) or [Bblunt Hot Shot](/reviews/bblunt-hot-shot-heat-protection-mist/) (\~₹400).
 3. **Work in small sections on medium heat**, rolling the brush away from your scalp.
 4. **Finish on low or cool** to set volume.
 
@@ -116,7 +116,7 @@ For everyday smooth, bouncy hair, a hot air brush is usually gentler because it 
 On damp hair, yes. Most work best when hair is towel-dried or about 70% dry. Starting soaking wet means more time under heat.
 
 ### Which is the best value?
-The [AGARO Hot Air Brush](/reviews/agaro-hot-air-brush/) at ₹1,599 has the best balance of price and features. The [VEGA Litstyle L3](/reviews/vega-litstyle-l3-hot-air-brush/) is cheapest at ₹1,199. Prices were checked on Amazon.in on 26 November 2026 and change often.
+The [AGARO Hot Air Brush](/reviews/agaro-hot-air-brush/) at \~₹1,600 has the best balance of price and features. The [VEGA Litstyle L3](/reviews/vega-litstyle-l3-hot-air-brush/) is cheapest at \~₹1,200. Prices were checked on Amazon.in on 26 November 2026 and change often.
 
 ### Does a hot air brush cause less damage?
 It can, if you use medium heat and a heat protectant, because you combine drying and styling into one session. High heat on soaking-wet hair still causes damage.

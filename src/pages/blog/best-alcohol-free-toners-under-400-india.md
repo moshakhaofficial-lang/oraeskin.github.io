@@ -22,9 +22,9 @@ Toners with drying alcohol can strip and irritate skin. These alcohol-free optio
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Plum 3% Niacinamide & Rice Water Toner](/reviews/plum-niacinamide-rice-toner/)** | 3% Niacinamide + Rice Extract & Sake Ferment | Open Pores, Oiliness | ₹374 (150ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09PV4379W?tag=oraeskin-21) |
-| **[Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/)** | 3% Gluconolactone (PHA) + Multi-Biotics (Pre & Probiotics) | Stinging Skin, Micro-Flakes | ₹358 (150ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08S581RXJ?tag=oraeskin-21) |
-| **[Plum Green Tea Alcohol-Free Toner](/reviews/plum-greentea-toner/)** | Green Tea Extract + 0.5% Glycolic Acid | Open Pores, Greasy T-Zone | ₹378 (200ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00OCJ5M6C?tag=oraeskin-21) |
+| **[Plum 3% Niacinamide & Rice Water Toner](/reviews/plum-niacinamide-rice-toner/)** | 3% Niacinamide + Rice Extract & Sake Ferment | Open Pores, Oiliness | \~₹350 (150ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09PV4379W?tag=oraeskin-21) |
+| **[Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/)** | 3% Gluconolactone (PHA) + Multi-Biotics (Pre & Probiotics) | Stinging Skin, Micro-Flakes | \~₹350 (150ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08S581RXJ?tag=oraeskin-21) |
+| **[Plum Green Tea Alcohol-Free Toner](/reviews/plum-greentea-toner/)** | Green Tea Extract + 0.5% Glycolic Acid | Open Pores, Greasy T-Zone | \~₹400 (200ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00OCJ5M6C?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -37,7 +37,7 @@ Toners with drying alcohol can strip and irritate skin. These alcohol-free optio
 - **Key actives**: 3% Niacinamide, Rice Extract & Sake Ferment, Rose Water, Oat Kernel Extract
 - **Texture & finish**: Watery Toner — fresh, non-sticky
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹374 for 150ml (₹2.5/ml)
+- **Price**: \~₹350 for 150ml (₹2.5/ml)
 - **Skip it if**: you expect exfoliation — this toner has no acids.
 
 **Pros:** 3% niacinamide for oil control and tone. **Cons:** Rose water adds a light natural scent.
@@ -53,7 +53,7 @@ Toners with drying alcohol can strip and irritate skin. These alcohol-free optio
 - **Key actives**: 3% Gluconolactone (PHA), Multi-Biotics (Pre & Probiotics), Polyglutamic Acid
 - **Texture & finish**: Hydrating Essence Water — plump dewy smoothness
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹358 for 150ml (₹2.4/ml)
+- **Price**: \~₹350 for 150ml (₹2.4/ml)
 - **Skip it if**: you require aggressive pore-clearing for deep cystic acne nodules.
 
 **Pros:** PHAs are among the gentlest acids, so stinging is less likely than with glycolic acid. **Cons:** Exfoliates more gradually compared to strong 8% Glycolic acid.
@@ -69,7 +69,7 @@ A green tea toner with glycolic acid for oil and congestion.
 - **Key actives**: Green Tea Extract, 0.5% Glycolic Acid, Glycerin
 - **Texture & finish**: Refreshing Water — clean matte tone
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹378 for 200ml (₹1.9/ml)
+- **Price**: \~₹400 for 200ml (₹1.9/ml)
 - **Skip it if**: you want a fragrance-free formula.
 
 **Pros:** Alcohol-free toner that does not leave skin tight or dry. **Cons:** Contains mild fragrance that very sensitive skin may prefer to avoid.
@@ -80,7 +80,7 @@ A green tea toner with glycolic acid for oil and congestion.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Plum Green Tea Alcohol-Free Toner](/reviews/plum-greentea-toner/) works out cheapest at about ₹1.9 per ml (₹378 for 200ml). [Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) is next at about ₹2.4 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Plum Green Tea Alcohol-Free Toner](/reviews/plum-greentea-toner/) works out cheapest at about ₹1.9 per ml (\~₹400 for 200ml). [Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) is next at about ₹2.4 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) is fragrance-free. The listings for Plum 3% Niacinamide & Rice Water Toner and Plum Green Tea Alcohol-Free Toner do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

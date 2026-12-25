@@ -22,8 +22,8 @@ Lip skin has almost no oil glands, so it dries out fast, especially in AC rooms 
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/)** | Shea Butter + Vitamin C | Chapped Lips, Dry Lips | ₹480 (8g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BPC8KG73?tag=oraeskin-21) |
-| **[Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/)** | Vitamin C (Ascorbyl Palmitate) + Vitamin E | Dry Flaking Lips, Dehydration Fissures | ₹207 (15ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08RX6S5D1?tag=oraeskin-21) |
+| **[Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/)** | Shea Butter + Vitamin C | Chapped Lips, Dry Lips | \~₹500 (8g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BPC8KG73?tag=oraeskin-21) |
+| **[Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/)** | Vitamin C (Ascorbyl Palmitate) + Vitamin E | Dry Flaking Lips, Dehydration Fissures | \~₹200 (15ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08RX6S5D1?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -36,10 +36,10 @@ A thick, cult-favourite mask with shea butter and vitamin C. Expensive per gram,
 - **Key actives**: Shea Butter, Vitamin C, Berry Fruit Complex
 - **Texture & finish**: Thick, Balmy Mask — glossy overnight layer
 - **Fragrance**: Added Fragrance
-- **Price**: ₹480 for 8g (₹60.0/g)
+- **Price**: \~₹500 for 8g (\~₹60/g)
 - **Skip it if**: your lips react to fragrance or flavouring.
 
-**Pros:** Thick texture seals in moisture overnight. **Cons:** Only 8g for ₹510 — expensive per gram.
+**Pros:** Thick texture seals in moisture overnight. **Cons:** Only 8g for \~₹500 — expensive per gram.
 
 📖 **[Read our full Laneige Lip Sleeping Mask review](/reviews/laneige-lip-sleeping-mask/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0BPC8KG73?tag=oraeskin-21)**
 
@@ -52,7 +52,7 @@ A shea butter and vitamin C + E lip mask for under ₹200.
 - **Key actives**: Vitamin C (Ascorbyl Palmitate), Vitamin E, Raw Shea Butter, Castor Oil
 - **Texture & finish**: Thick Velvety Butter — glossy moisture blanket
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹207 for 15ml (₹13.8/ml)
+- **Price**: \~₹200 for 15ml (\~₹14/ml)
 - **Skip it if**: you want a daytime matte balm that sits flat under matte liquid lipstick.
 
 **Pros:** A thick overnight layer that leaves lips softer by morning. **Cons:** Rich buttery consistency is too thick for daytime outdoor use.
@@ -67,7 +67,7 @@ A shea butter and vitamin C + E lip mask for under ₹200.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/) works out cheapest at about ₹60 per g (₹480 for 8g). Prices were checked on Amazon.in in December 2026 and change often.
+[Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/) works out cheapest at about ₹60 per g (\~₹500 for 8g). Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [WishCare Lip Balm SPF 50 (Untinted)](/reviews/wishcare-ceramide-lip-balm-spf50/) is fragrance-free. [Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/) contains added fragrance or flavour. The listing for Dot & Key Vitamin C+E Lip Sleeping Mask does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

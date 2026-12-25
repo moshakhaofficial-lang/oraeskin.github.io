@@ -35,9 +35,9 @@ Cracked heels happen when the thick skin on your heels gets **too dry and hard t
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Be Bodywise 20% Urea Foot Cream Roll-On](/reviews/bebodywise-urea-foot-roll-on/)** | Urea (20%) + Lactic Acid (2%) | Cracked Heels, Calluses | ₹399 (50ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09W5Q9ZPZ?tag=oraeskin-21) |
-| **[Fixderma Foobetik Foot Cream](/reviews/fixderma-foobetik-cream/)** | Lactic Acid + L-Arginine | Cracked Heels, Dry Feet | ₹315 (50g) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BD4H29RJ?tag=oraeskin-21) |
-| **[Cureskin 10% Urea Foot Cream](/reviews/cureskin-urea-foot-cream/)** | Urea (10%) + Lactic Acid | Cracked Heels, Dry Feet | ₹145 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DTB638JZ?tag=oraeskin-21) |
+| **[Be Bodywise 20% Urea Foot Cream Roll-On](/reviews/bebodywise-urea-foot-roll-on/)** | Urea (20%) + Lactic Acid (2%) | Cracked Heels, Calluses | \~₹400 (50ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09W5Q9ZPZ?tag=oraeskin-21) |
+| **[Fixderma Foobetik Foot Cream](/reviews/fixderma-foobetik-cream/)** | Lactic Acid + L-Arginine | Cracked Heels, Dry Feet | \~₹300 (50g) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BD4H29RJ?tag=oraeskin-21) |
+| **[Cureskin 10% Urea Foot Cream](/reviews/cureskin-urea-foot-cream/)** | Urea (10%) + Lactic Acid | Cracked Heels, Dry Feet | \~₹150 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DTB638JZ?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -50,7 +50,7 @@ Cracked heels happen when the thick skin on your heels gets **too dry and hard t
 - **Key actives**: Urea (20%), Lactic Acid (2%), Salicylic Acid, Olive Oil
 - **Texture & finish**: Roll-On Cream — absorbs quickly
 - **Fragrance**: Added Fragrance
-- **Price**: ₹399 for 50ml (₹8.0/ml)
+- **Price**: \~₹400 for 50ml (₹8.0/ml)
 - **Skip it if**: your heel cracks are deep and bleeding; let them heal first.
 
 **Pros:** 20% urea plus lactic acid. **Cons:** Contains perfume and menthol, which can sting open cracks.
@@ -66,7 +66,7 @@ Lactic acid and shea butter.
 - **Key actives**: Lactic Acid, L-Arginine, Shea Butter, Tea Tree Oil
 - **Texture & finish**: Non-Greasy Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹315 for 50g (₹6.3/g)
+- **Price**: \~₹300 for 50g (\~₹6/g)
 - **Skip it if**: you have diabetes and open wounds or ulcers on the feet; see your doctor instead.
 
 **Pros:** Lactic acid and shea butter in a non-greasy cream. **Cons:** The listing names only four ingredients.
@@ -77,15 +77,15 @@ Lactic acid and shea butter.
 
 ## 3. Cureskin 10% Urea Foot Cream — *Best Budget Foot Cream*
 
-10% urea with lactic and salicylic acid for ₹145.
+10% urea with lactic and salicylic acid for \~₹150.
 
 - **Key actives**: Urea (10%), Lactic Acid, Salicylic Acid, Shea Butter
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹145 for 50g (₹2.9/g)
+- **Price**: \~₹150 for 50g (₹2.9/g)
 - **Skip it if**: you have very thick calluses that need a stronger urea cream.
 
-**Pros:** Only ₹145. **Cons:** A newer product with fewer buyer reviews so far.
+**Pros:** Only \~₹150. **Cons:** A newer product with fewer buyer reviews so far.
 
 📖 **[Read our full Cureskin 10% Urea Foot Cream review](/reviews/cureskin-urea-foot-cream/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0DTB638JZ?tag=oraeskin-21)**
 
@@ -93,7 +93,7 @@ Lactic acid and shea butter.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Cureskin 10% Urea Foot Cream](/reviews/cureskin-urea-foot-cream/) works out cheapest at about ₹2.9 per g (₹145 for 50g). [Fixderma Foobetik Foot Cream](/reviews/fixderma-foobetik-cream/) is next at about ₹6.3 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Cureskin 10% Urea Foot Cream](/reviews/cureskin-urea-foot-cream/) works out cheapest at about ₹2.9 per g (\~₹150 for 50g). [Fixderma Foobetik Foot Cream](/reviews/fixderma-foobetik-cream/) is next at about ₹6.3 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 None of these picks is confirmed fragrance-free. [Be Bodywise 20% Urea Foot Cream Roll-On](/reviews/bebodywise-urea-foot-roll-on/) contains added fragrance or flavour. [Fixderma Foobetik Foot Cream](/reviews/fixderma-foobetik-cream/) contains essential oils, which can also irritate. The listing for Cureskin 10% Urea Foot Cream does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

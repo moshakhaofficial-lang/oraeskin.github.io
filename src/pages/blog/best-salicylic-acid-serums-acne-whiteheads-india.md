@@ -22,9 +22,9 @@ A leave-on salicylic acid serum stays on your skin far longer than a face wash, 
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/)** | 2% Salicylic Acid (BHA) | Blackheads, Whiteheads | ₹475 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GG9M863?tag=oraeskin-21) |
-| **[The Ordinary Salicylic Acid 2% Solution](/reviews/theordinary-salicylic-solution-2/)** | 2% Salicylic Acid (BHA) + Squalane Base | Blackheads, Rough Texture | ₹540 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C3PCJ6SD?tag=oraeskin-21) |
-| **[The Derma Co 2% Salicylic Acid Face Serum](/reviews/dermaco-salicylic-serum-2/)** | 2% Salicylic Acid (BHA) + Witch Hazel Extract | Blackheads, Active Pimples | ₹204 (10ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C61Q7DM7?tag=oraeskin-21) |
+| **[Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/)** | 2% Salicylic Acid (BHA) | Blackheads, Whiteheads | \~₹500 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GG9M863?tag=oraeskin-21) |
+| **[The Ordinary Salicylic Acid 2% Solution](/reviews/theordinary-salicylic-solution-2/)** | 2% Salicylic Acid (BHA) + Squalane Base | Blackheads, Rough Texture | \~₹550 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C3PCJ6SD?tag=oraeskin-21) |
+| **[The Derma Co 2% Salicylic Acid Face Serum](/reviews/dermaco-salicylic-serum-2/)** | 2% Salicylic Acid (BHA) + Witch Hazel Extract | Blackheads, Active Pimples | \~₹200 (10ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C61Q7DM7?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -37,7 +37,7 @@ Fragrance-free 2% BHA in a light, water-based serum. The best all-rounder for oi
 - **Key actives**: 2% Salicylic Acid (BHA)
 - **Texture & finish**: Light Serum — clean, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹475 for 30ml (₹15.8/ml)
+- **Price**: \~₹500 for 30ml (\~₹16/ml)
 - **Skip it if**: you have dry or sensitised skin, or already use another strong exfoliant or retinoid every night.
 
 **Pros:** Full 2% salicylic acid in a leave-on serum for blackheads and whiteheads. **Cons:** Can dry or irritate if used daily from the start — begin every other night.
@@ -53,7 +53,7 @@ Fragrance-free 2% BHA in a light, water-based serum. The best all-rounder for oi
 - **Key actives**: 2% Salicylic Acid (BHA), Squalane Base, Hydrating Polyglycerides
 - **Texture & finish**: Light Oil-Serum — soft, slightly silky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹540 for 30ml (₹18.0/ml)
+- **Price**: \~₹550 for 30ml (₹18.0/ml)
 - **Skip it if**: you have very oily skin and dislike any oil-based texture.
 
 **Pros:** Squalane base makes 2% BHA feel less drying. **Cons:** Most expensive of the three per ml.
@@ -69,7 +69,7 @@ A 10ml bottle under ₹200, with hyaluronate and glycerin. A low-risk way to tes
 - **Key actives**: 2% Salicylic Acid (BHA), Witch Hazel Extract, Willow Bark Extract, Sodium Hyaluronate
 - **Texture & finish**: Watery Serum — light & matte
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹204 for 10ml (₹20.4/ml)
+- **Price**: \~₹200 for 10ml (\~₹20/ml)
 - **Skip it if**: your skin stings easily (witch hazel can irritate), or you want a large bottle for full-face daily use.
 
 **Pros:** 2% salicylic acid with a transparent full ingredient list. **Cons:** Only 10ml — about ₹18 per ml, more than Minimalist's 30ml.
@@ -84,7 +84,7 @@ A 10ml bottle under ₹200, with hyaluronate and glycerin. A low-risk way to tes
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) works out cheapest at about ₹16 per ml (₹475 for 30ml). [The Ordinary Salicylic Acid 2% Solution](/reviews/theordinary-salicylic-solution-2/) is next at about ₹18 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) works out cheapest at about ₹16 per ml (\~₹500 for 30ml). [The Ordinary Salicylic Acid 2% Solution](/reviews/theordinary-salicylic-solution-2/) is next at about ₹18 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/), [The Ordinary Salicylic Acid 2% Solution](/reviews/theordinary-salicylic-solution-2/) and [The Derma Co 2% Salicylic Acid Face Serum](/reviews/dermaco-salicylic-serum-2/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

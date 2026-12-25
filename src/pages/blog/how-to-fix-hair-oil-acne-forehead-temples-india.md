@@ -22,9 +22,9 @@ A relaxing weekend oil massage (*champi*) with coconut, castor, almond, or bhrin
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Minimalist — 2% Salicylic Acid Face Wash** | 2% BHA + LHA + Zinc | Dissolving Comedogenic Hair Oil Residue in Pores | ~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 + Vitamin E | Gentle Post-Shampoo Hairline & Forehead Cleansing | ~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
-| **Sebogel — Salicylic Acid & Nicotinamide Blemish Gel** | 2% Salicylic Acid + 6% Nicotinamide | Flattening Red Inflamed Hairline Pustules | ~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
+| **Minimalist — 2% Salicylic Acid Face Wash** | 2% BHA + LHA + Zinc | Dissolving Comedogenic Hair Oil Residue in Pores | \~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 + Vitamin E | Gentle Post-Shampoo Hairline & Forehead Cleansing | \~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
+| **Sebogel — Salicylic Acid & Nicotinamide Blemish Gel** | 2% Salicylic Acid + 6% Nicotinamide | Flattening Red Inflamed Hairline Pustules | \~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
 
 ---
 
@@ -57,7 +57,7 @@ Furthermore, leaving hair oil overnight on a pillowcase creates a continuous fee
 ## In-Depth Clinical Product Reviews
 
 ### Minimalist 2% Salicylic Acid Face Wash
-- **Amazon Price**: ~₹299
+- **Amazon Price**: \~₹299
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Face Wash on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21)
 
 Because salicylic acid is oil-soluble, it breaks through heavy vegetable oil residues that normal surfactant cleansers cannot penetrate. Massaging this into the forehead dissolves hairline oil impactions effortlessly.
@@ -65,7 +65,7 @@ Because salicylic acid is oil-soluble, it breaks through heavy vegetable oil res
 #### Why It Works:
 - **Pro**: Dissolves stubborn coconut and castor oil residue instantly
 - **Pro**: Encapsulated formula minimizes post-wash irritation
-- **Pro**: Very budget-friendly ₹299 price tag
+- **Pro**: Very budget-friendly \~₹300 price tag
 - **Con**: Keep away from sensitive eye contour area
 
 > **Clinical Verdict**: A standout solution that delivers verified results for this skin concern. [Check authentic customer reviews and current discounts on Amazon India](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21).
@@ -73,7 +73,7 @@ Because salicylic acid is oil-soluble, it breaks through heavy vegetable oil res
 ---
 
 ### Simple Kind to Skin Refreshing Facial Wash
-- **Amazon Price**: ~₹249
+- **Amazon Price**: \~₹249
 - **Direct Amazon Link**: [Buy Simple Kind to Skin Refreshing Facial Wash on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21)
 
 A 100% soap-free, gentle cleansing gel that purges surface impurities without stripping natural skin moisture. Excellent for daily morning cleansing on non-oil days.
@@ -89,7 +89,7 @@ A 100% soap-free, gentle cleansing gel that purges surface impurities without st
 ---
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
-- **Amazon Price**: ~₹240
+- **Amazon Price**: \~₹240
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 When hair oil comedones become inflamed into angry red pimples, Sebogel's 2% salicylic and 6% niacinamide complex clears the infection, reduces swelling, and prevents forehead post-acne marks.

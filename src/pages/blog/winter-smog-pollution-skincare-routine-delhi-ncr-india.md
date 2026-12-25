@@ -22,9 +22,9 @@ Every winter, northern India—encompassing Delhi-NCR, Haryana, Punjab, and Utta
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Plum — 15% Vitamin C Face Serum** | 15% Ethyl Ascorbic Acid + Mandarin Extract | Neutralizing Free Radicals & Halting AhR Pigmentation | ~₹440 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21) |
-| **Dot & Key — Rice Water & Ceramide Cream** | Fermented Rice + 5 Physiological Ceramides | Physical & Lipid Shielding Against Fine Smog Particles | ~₹328 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
-| **Dr. Sheth's — Ceramide & Vitamin C Sunscreen** | Ceramides + Hybrid UV/Pollution Shield Filters | Defending Melanin from Combined UV & Smog Stress | ~₹339 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
+| **Plum — 15% Vitamin C Face Serum** | 15% Ethyl Ascorbic Acid + Mandarin Extract | Neutralizing Free Radicals & Halting AhR Pigmentation | \~₹440 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21) |
+| **Dot & Key — Rice Water & Ceramide Cream** | Fermented Rice + 5 Physiological Ceramides | Physical & Lipid Shielding Against Fine Smog Particles | \~₹328 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
+| **Dr. Sheth's — Ceramide & Vitamin C Sunscreen** | Ceramides + Hybrid UV/Pollution Shield Filters | Defending Melanin from Combined UV & Smog Stress | \~₹339 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
 
 ---
 
@@ -57,7 +57,7 @@ Atmospheric smog in North India consists of Polycyclic Aromatic Hydrocarbons (PA
 ## In-Depth Clinical Product Reviews
 
 ### Plum 15% Vitamin C Face Serum
-- **Amazon Price**: ~₹550
+- **Amazon Price**: \~₹550
 - **Direct Amazon Link**: [Buy Plum 15% Vitamin C Face Serum on Amazon.in](https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21)
 
 The premier high-potency antioxidant serum to counteract toxic air. Formulated with 15% Ethyl Ascorbic Acid—a photostable derivative that does not oxidize in high heat—it neutralizes smog-induced free radicals and stops dullness.
@@ -73,7 +73,7 @@ The premier high-potency antioxidant serum to counteract toxic air. Formulated w
 ---
 
 ### Dot & Key Rice Water & Ceramide Hydrating Cream
-- **Amazon Price**: ~₹395
+- **Amazon Price**: \~₹395
 - **Direct Amazon Link**: [Buy Dot & Key Rice Water & Ceramide Hydrating Cream on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21)
 
 Smog strips natural stratum corneum lipids rapidly. This cream combines Japanese fermented rice water with 5 essential ceramides to repair the intercellular mortar, creating a protective shield against particulate penetration.
@@ -89,7 +89,7 @@ Smog strips natural stratum corneum lipids rapidly. This cream combines Japanese
 ---
 
 ### Dr. Sheth's Ceramide & Vitamin C Sunscreen
-- **Amazon Price**: ~₹499
+- **Amazon Price**: \~₹499
 - **Direct Amazon Link**: [Buy Dr. Sheth's Ceramide & Vitamin C Sunscreen on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21)
 
 Sunlight interacting with smog creates ground-level ozone, amplifying dermal oxidative stress. This hybrid sunscreen offers broad-spectrum SPF 50 PA++++ protection fortified with ceramides to pacify pollution redness.

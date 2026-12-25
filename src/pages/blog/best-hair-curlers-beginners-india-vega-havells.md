@@ -24,8 +24,8 @@ Both curlers below are budget-friendly, have a cool tip, and cost about ₹1,500
 
 | Product | Price | Barrel | Maximum heat | Clamp | Cool tip | Heat-up | Cord | Extras | Warranty | Amazon link |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| VEGA I-Curl (VHCH-05) | ~₹900 | Tapered, 0.5 to 1 inch, ceramic coated | 200°C | No (wrap the hair around the barrel) | Yes | "Quick heat-up", LED indicator light | 360° swivel cord | ON/OFF switch; BIS and ISI certified | 2 years | [Check Price on Amazon.in](https://www.amazon.in/dp/B098L53MN7?tag=oraeskin-21) |
-| Havells HC4141 | ~₹1,500 | 25 mm × 120 mm, long barrel | Not stated on the listing | Yes, built-in clamp | Yes (insulated tip) | "Ready to use in 60 seconds" | Not mentioned | Argan oil and keratin infusion, per the listing | 2 years | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GVRJZG82?tag=oraeskin-21) |
+| VEGA I-Curl (VHCH-05) | \~₹900 | Tapered, 0.5 to 1 inch, ceramic coated | 200°C | No (wrap the hair around the barrel) | Yes | "Quick heat-up", LED indicator light | 360° swivel cord | ON/OFF switch; BIS and ISI certified | 2 years | [Check Price on Amazon.in](https://www.amazon.in/dp/B098L53MN7?tag=oraeskin-21) |
+| Havells HC4141 | \~₹1,500 | 25 mm × 120 mm, long barrel | Not stated on the listing | Yes, built-in clamp | Yes (insulated tip) | "Ready to use in 60 seconds" | Not mentioned | Argan oil and keratin infusion, per the listing | 2 years | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GVRJZG82?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often.*
 
@@ -63,7 +63,7 @@ The **clamp makes it easier for beginners**, because the hair stays in place whi
 
 ## What About Automatic Curlers?
 
-An automatic curler pulls the hair in for you, which lowers the burn risk. We've reviewed one: the [Urban Yog MakeMeeBold Automatic Hair Curler](/reviews/urban-yog-automatic-hair-curler/) has four heat settings and an anti-scald design, but costs ~₹2,700 and hair can tangle if you feed in sections that are too big. See [our straightener and curler guide](/blog/best-hair-straighteners-curlers-india/) for more options.
+An automatic curler pulls the hair in for you, which lowers the burn risk. We've reviewed one: the [Urban Yog MakeMeeBold Automatic Hair Curler](/reviews/urban-yog-automatic-hair-curler/) has four heat settings and an anti-scald design, but costs \~₹2,700 and hair can tangle if you feed in sections that are too big. See [our straightener and curler guide](/blog/best-hair-straighteners-curlers-india/) for more options.
 
 ---
 

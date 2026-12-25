@@ -26,9 +26,9 @@ Exfoliating pads are cotton pads pre-soaked in an acid toner. They're convenient
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Anua Heartleaf 77 Clear Pad](/reviews/anua-heartleaf-77-clear-pad/)** | Heartleaf (Houttuynia Cordata) Extract (77%) + PHA (Gluconolactone) | Texture, Dullness | ₹2,000 (70 pads) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08JLMRTZS?tag=oraeskin-21) |
-| **[mCaffeine 2% Salicylic Acid Acne Pads](/reviews/mcaffeine-salicylic-acne-pads/)** | Salicylic Acid (2%) + Zinc PCA | Acne, Blackheads | ₹335 (40 pads) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CS3KJZXF?tag=oraeskin-21) |
-| **[The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/)** | Glycolic Acid (7%) + Tasmanian Pepperberry | Dullness, Texture | ₹810 (100ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DMTDN158?tag=oraeskin-21) |
+| **[Anua Heartleaf 77 Clear Pad](/reviews/anua-heartleaf-77-clear-pad/)** | Heartleaf (Houttuynia Cordata) Extract (77%) + PHA (Gluconolactone) | Texture, Dullness | \~₹2,000 (70 pads) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08JLMRTZS?tag=oraeskin-21) |
+| **[mCaffeine 2% Salicylic Acid Acne Pads](/reviews/mcaffeine-salicylic-acne-pads/)** | Salicylic Acid (2%) + Zinc PCA | Acne, Blackheads | \~₹350 (40 pads) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CS3KJZXF?tag=oraeskin-21) |
+| **[The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/)** | Glycolic Acid (7%) + Tasmanian Pepperberry | Dullness, Texture | \~₹800 (100ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DMTDN158?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -57,7 +57,7 @@ PHA pads with soothing heartleaf extract, at about ₹23 a pad.
 - **Key actives**: Salicylic Acid (2%), Zinc PCA, Matcha (Green Tea)
 - **Texture & finish**: Soaked Cotton Pads — fresh
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹335 for 40 pads
+- **Price**: \~₹350 for 40 pads
 - **Skip it if**: your skin is dry or sensitive.
 
 **Pros:** 2% salicylic acid. **Cons:** A newer product with fewer buyer reviews so far.
@@ -73,7 +73,7 @@ A 7% glycolic toner to use on your own cotton pads for much less per use.
 - **Key actives**: Glycolic Acid (7%), Tasmanian Pepperberry, Aloe Vera
 - **Texture & finish**: Watery Toner — slight tingle
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹810 for 100ml (₹8.1/ml)
+- **Price**: \~₹800 for 100ml (\~₹8/ml)
 - **Skip it if**: you have sensitive skin, eczema, or freshly shaved or waxed skin.
 
 **Pros:** 7% glycolic acid. **Cons:** Stings on broken or freshly shaved skin.
@@ -84,7 +84,7 @@ A 7% glycolic toner to use on your own cotton pads for much less per use.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[mCaffeine 2% Salicylic Acid Acne Pads](/reviews/mcaffeine-salicylic-acne-pads/) works out cheapest at about ₹8.4 per pad (₹335 for 40 pads). [Anua Heartleaf 77 Clear Pad](/reviews/anua-heartleaf-77-clear-pad/) is next at about ₹29 per pad. Prices were checked on Amazon.in in December 2026 and change often.
+[mCaffeine 2% Salicylic Acid Acne Pads](/reviews/mcaffeine-salicylic-acne-pads/) works out cheapest at about ₹8.4 per pad (\~₹350 for 40 pads). [Anua Heartleaf 77 Clear Pad](/reviews/anua-heartleaf-77-clear-pad/) is next at about ₹29 per pad. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Anua Heartleaf 77 Clear Pad](/reviews/anua-heartleaf-77-clear-pad/) and [The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/) are fragrance-free. The listing for mCaffeine 2% Salicylic Acid Acne Pads does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

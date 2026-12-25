@@ -43,7 +43,7 @@ We compared four popular nose strips and scored each with our [review method](/h
 Our top pick of the strips here. The listing mentions charcoal, aloe, tea tree and witch hazel, though these extracts do little on a peel-off strip.
 
 - **Pack**: 9 strips
-- **Price**: ₹189 (about ₹21 per strip)
+- **Price**: \~₹200 (about ₹21 per strip)
 - **Skip it if**: the skin on your nose is sensitive, sunburnt or broken, or you use retinoids.
 
 **Pros:** The highest rating, and easy to use. **Cons:** Costs the most per strip. Results are temporary.
@@ -57,7 +57,7 @@ Our top pick of the strips here. The listing mentions charcoal, aloe, tea tree a
 Twenty strips at about ₹10 each, rated better than the same brand's charcoal version.
 
 - **Pack**: 20 strips
-- **Price**: ₹195 (about ₹10 per strip)
+- **Price**: \~₹200 (about ₹10 per strip)
 - **Skip it if**: you have sensitive skin on your nose.
 
 **Pros:** Cheapest per strip with decent ratings. **Cons:** The vitamin C and witch hazel on a strip do little. Results are temporary.
@@ -71,7 +71,7 @@ Twenty strips at about ₹10 each, rated better than the same brand's charcoal v
 The same price and pack size as pick 2, but with the lowest rating here.
 
 - **Pack**: 20 strips
-- **Price**: ₹195 (about ₹10 per strip)
+- **Price**: \~₹200 (about ₹10 per strip)
 - **Skip it if**: you would rather pay the same for the better-rated Vitamin C version.
 
 **Pros:** Cheap per strip. **Cons:** Mixed results in buyer reviews.
@@ -85,7 +85,7 @@ The same price and pack size as pick 2, but with the lowest rating here.
 A well-known Indian brand. A small pack of six is a cheap way to try strips.
 
 - **Pack**: 6 strips
-- **Price**: ₹102 (about ₹17 per strip)
+- **Price**: \~₹100 (about ₹17 per strip)
 - **Skip it if**: you want the best results; ratings are mixed.
 
 **Pros:** Cheap to try, with many reviews. **Cons:** The full ingredient list isn't on the listing.

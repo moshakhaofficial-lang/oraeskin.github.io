@@ -31,10 +31,10 @@ These are the lip oils we rate most highly.
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[e.l.f. Glow Reviver Lip Oil](/reviews/elf-glow-reviver-lip-oil/)** | Jojoba Oil + Apricot Oil | Dryness, Dull Lips | ₹799 (7.6ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CMJZ8G6Y?tag=oraeskin-21) |
-| **[Laneige Glaze Craze Tinted Lip Serum](/reviews/laneige-glaze-craze-lip-serum/)** | Polypeptides + Ceramides | Dryness, Dull Lips | ₹920 (12g) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DSLX4G4Q?tag=oraeskin-21) |
-| **[Swiss Beauty Dip Tint Lip Oil](/reviews/swiss-beauty-dip-tint-lip-oil/)** | Polyisobutene (gloss base) + Caprylic/Capric Triglyceride | Dull Lips | ₹209 (3ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CXXP862S?tag=oraeskin-21) |
-| **[Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/)** | Shea Butter + Panthenol | Cracked Lips, Chapped Lips | ₹593 (10ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B004FHZKOA?tag=oraeskin-21) |
+| **[e.l.f. Glow Reviver Lip Oil](/reviews/elf-glow-reviver-lip-oil/)** | Jojoba Oil + Apricot Oil | Dryness, Dull Lips | \~₹800 (7.6ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CMJZ8G6Y?tag=oraeskin-21) |
+| **[Laneige Glaze Craze Tinted Lip Serum](/reviews/laneige-glaze-craze-lip-serum/)** | Polypeptides + Ceramides | Dryness, Dull Lips | \~₹900 (12g) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DSLX4G4Q?tag=oraeskin-21) |
+| **[Swiss Beauty Dip Tint Lip Oil](/reviews/swiss-beauty-dip-tint-lip-oil/)** | Polyisobutene (gloss base) + Caprylic/Capric Triglyceride | Dull Lips | \~₹200 (3ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CXXP862S?tag=oraeskin-21) |
+| **[Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/)** | Shea Butter + Panthenol | Cracked Lips, Chapped Lips | \~₹600 (10ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B004FHZKOA?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -47,7 +47,7 @@ Jojoba, apricot and avocado oils, non-sticky.
 - **Key actives**: Jojoba Oil, Apricot Oil, Avocado Oil, Pomegranate Oil
 - **Texture & finish**: Lip Oil — high-shine, non-sticky
 - **Fragrance**: Added Fragrance (mint)
-- **Price**: ₹799 for 7.6ml (₹105.1/ml)
+- **Price**: \~₹800 for 7.6ml (\~₹100/ml)
 - **Skip it if**: you react to mint or fragrance on lips.
 
 **Pros:** Four plant oils with a high-shine, non-sticky finish. **Cons:** Mint scent; the listing does not show the full ingredient list.
@@ -63,10 +63,10 @@ A glossy tinted serum with peptides and ceramides.
 - **Key actives**: Polypeptides, Ceramides
 - **Texture & finish**: Glossy Serum — high-shine, plush
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹920 for 12g (₹76.7/g)
+- **Price**: \~₹900 for 12g (\~₹77/g)
 - **Skip it if**: you want a fragrance-free option or a budget pick.
 
-**Pros:** Peptides and ceramides in a gloss. **Cons:** ₹977, the most expensive here.
+**Pros:** Peptides and ceramides in a gloss. **Cons:** \~₹1,000, the most expensive here.
 
 📖 **[Read our full Laneige Glaze Craze Tinted Lip Serum review](/reviews/laneige-glaze-craze-lip-serum/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0DSLX4G4Q?tag=oraeskin-21)**
 
@@ -74,15 +74,15 @@ A glossy tinted serum with peptides and ceramides.
 
 ## 3. Swiss Beauty Dip Tint Lip Oil — *Best Budget Lip Oil*
 
-A ₹215 colour-changing gloss with its full ingredient list on the listing.
+A \~₹200 colour-changing gloss with its full ingredient list on the listing.
 
 - **Key actives**: Polyisobutene (gloss base), Caprylic/Capric Triglyceride, pH-Reactive Dyes
 - **Texture & finish**: Lip Oil — glossy
 - **Fragrance**: Added Fragrance
-- **Price**: ₹209 for 3ml (₹69.7/ml)
+- **Price**: \~₹200 for 3ml (\~₹70/ml)
 - **Skip it if**: you want plant oils that condition the lips.
 
-**Pros:** Only ₹215. **Cons:** Mostly synthetic gloss base, not nourishing plant oils.
+**Pros:** Only \~₹200. **Cons:** Mostly synthetic gloss base, not nourishing plant oils.
 
 📖 **[Read our full Swiss Beauty Dip Tint Lip Oil review](/reviews/swiss-beauty-dip-tint-lip-oil/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0CXXP862S?tag=oraeskin-21)**
 
@@ -95,7 +95,7 @@ A fragrance-free repair balm for lips that are too dry for oil alone.
 - **Key actives**: Shea Butter, Panthenol, Glycerin, Bisabolol, Castor Oil
 - **Texture & finish**: Soft Balm (tube) — glossy, cushioned
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹593 for 10ml (₹59.3/ml)
+- **Price**: \~₹600 for 10ml (\~₹59/ml)
 - **Skip it if**: you avoid beeswax.
 
 **Pros:** Fragrance-free, made for sensitive lips. **Cons:** No SPF, so pair with an SPF balm in the day.
@@ -106,7 +106,7 @@ A fragrance-free repair balm for lips that are too dry for oil alone.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) works out cheapest at about ₹59 per ml (₹593 for 10ml). [Swiss Beauty Dip Tint Lip Oil](/reviews/swiss-beauty-dip-tint-lip-oil/) is next at about ₹70 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) works out cheapest at about ₹59 per ml (\~₹600 for 10ml). [Swiss Beauty Dip Tint Lip Oil](/reviews/swiss-beauty-dip-tint-lip-oil/) is next at about ₹70 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) is fragrance-free. [e.l.f. Glow Reviver Lip Oil](/reviews/elf-glow-reviver-lip-oil/) and [Swiss Beauty Dip Tint Lip Oil](/reviews/swiss-beauty-dip-tint-lip-oil/) contain added fragrance or flavour. The listing for Laneige Glaze Craze Tinted Lip Serum does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

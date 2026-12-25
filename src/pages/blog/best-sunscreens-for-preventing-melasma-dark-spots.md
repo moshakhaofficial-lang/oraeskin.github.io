@@ -22,10 +22,10 @@ Melasma and dark spots are triggered by UV and visible light, so daily broad-spe
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/)** | DHHB (Uvinul A Plus) + Ethylhexyl Triazone | Sun Protection, Tanning | ₹367 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
-| **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | ₹338 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
-| **[Dr. Sheth's Ceramide & Vitamin C Sunscreen](/reviews/drsheths-ceramide-vitc-spf50/)** | 1% Ceramide Complex + 2% Vitamin C (Ascorbyl Glucoside) | Barrier Damage, Pigmentation | ₹409 (50g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
-| **[Foxtale Glow Sunscreen SPF 50 PA++++](/reviews/foxtale-glow-sunscreen-spf50/)** | New-Gen UV Filters (DHHB, Ethylhexyl Triazone, Tris-Biphenyl Triazine) + Niacinamide | Sun Protection, Dullness | ₹308 (50ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C3CP6B5Y?tag=oraeskin-21) |
+| **[Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/)** | DHHB (Uvinul A Plus) + Ethylhexyl Triazone | Sun Protection, Tanning | \~₹350 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
+| **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | \~₹350 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
+| **[Dr. Sheth's Ceramide & Vitamin C Sunscreen](/reviews/drsheths-ceramide-vitc-spf50/)** | 1% Ceramide Complex + 2% Vitamin C (Ascorbyl Glucoside) | Barrier Damage, Pigmentation | \~₹400 (50g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
+| **[Foxtale Glow Sunscreen SPF 50 PA++++](/reviews/foxtale-glow-sunscreen-spf50/)** | New-Gen UV Filters (DHHB, Ethylhexyl Triazone, Tris-Biphenyl Triazine) + Niacinamide | Sun Protection, Dullness | \~₹300 (50ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C3CP6B5Y?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -38,7 +38,7 @@ Four photostable new-gen filters, including Uvinul A Plus and Tinosorb S, for co
 - **Key actives**: DHHB (Uvinul A Plus), Ethylhexyl Triazone, Bemotrizinol, Bisoctrizole (MBBT)
 - **Texture & finish**: Lightweight Gel — non-greasy, natural
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹367 for 50g (₹7.3/g)
+- **Price**: \~₹350 for 50g (\~₹7/g)
 - **Skip it if**: your skin is very dry and needs a richer, moisturising sunscreen.
 
 **Pros:** Four modern, photostable UV filters for broad UVA/UVB coverage. **Cons:** Not very moisturising — dry skin will need a moisturiser underneath.
@@ -54,7 +54,7 @@ Uvinul A Plus with niacinamide, which supports a more even tone over time.
 - **Key actives**: Uvinul A Plus, Avobenzone, Niacinamide (Vitamin B3), Vitamin B5
 - **Texture & finish**: Lightweight Lotion — natural dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹338 for 50g (₹6.8/g)
+- **Price**: \~₹350 for 50g (\~₹7/g)
 - **Skip it if**: you have very oily skin and want an ultra-matte, powdery finish.
 
 **Pros:** Little or no white cast on most Indian skin tones. **Cons:** Dewy finish can feel slightly heavy on extremely oily skin in humid monsoons.
@@ -70,7 +70,7 @@ A vitamin C derivative and ceramides, fragrance-free for sensitive, pigment-pron
 - **Key actives**: 1% Ceramide Complex, 2% Vitamin C (Ascorbyl Glucoside), Hyaluronic Acid
 - **Texture & finish**: Lotion Cream — natural satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹409 for 50g (₹8.2/g)
+- **Price**: \~₹400 for 50g (\~₹8/g)
 - **Skip it if**: you prefer a powdery, matte dry-touch finish.
 
 **Pros:** Ceramide complex rebuilds the lipid barrier during sun exposure. **Cons:** Slightly higher price point compared to entry-level chemical sunscreens.
@@ -86,7 +86,7 @@ Niacinamide and ethyl ascorbic acid with new-gen filters. It contains added frag
 - **Key actives**: New-Gen UV Filters (DHHB, Ethylhexyl Triazone, Tris-Biphenyl Triazine), Niacinamide, Ethyl Ascorbic Acid (Vitamin C)
 - **Texture & finish**: Lightweight Lotion — dewy glow
 - **Fragrance**: Added Fragrance
-- **Price**: ₹308 for 50ml (₹6.2/ml)
+- **Price**: \~₹300 for 50ml (\~₹6/ml)
 - **Skip it if**: you have very oily skin that dislikes glow, or you avoid fragrance.
 
 **Pros:** New-gen UV filters with a radiant finish and no white cast. **Cons:** Contains added fragrance (labelled allergen-free).
@@ -101,7 +101,7 @@ Niacinamide and ethyl ascorbic acid with new-gen filters. It contains added frag
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) works out cheapest at about ₹7.2 per g (₹358 for 50g). [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) is next at about ₹7.3 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) works out cheapest at about ₹7.2 per g (\~₹350 for 50g). [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) is next at about ₹7.3 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/), [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) and [Dr. Sheth's Ceramide & Vitamin C Sunscreen](/reviews/drsheths-ceramide-vitc-spf50/) are fragrance-free. [Foxtale Glow Sunscreen SPF 50 PA++++](/reviews/foxtale-glow-sunscreen-spf50/) contains added fragrance or flavour. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

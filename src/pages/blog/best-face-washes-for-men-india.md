@@ -28,10 +28,10 @@ We looked at the most popular face washes men buy on Amazon India, read their in
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** | 2% Salicylic Acid, LHA | Acne, Blackheads, Oily Skin | ₹269 (100ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **[Himalaya Purifying Neem Face Wash](/reviews/himalaya-neem-facewash/)** | Neem, Turmeric | Daily Use, Oily Skin, Budget | ₹300 (400ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07XS46Q73?tag=oraeskin-21) |
-| **[Garnier Men TurboBright Face Wash](/reviews/garnier-men-turbobright-facewash/)** | Charcoal, Kaolin, Salicylic | Pollution & Grime | ₹248 (155g) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GR5KTPBY?tag=oraeskin-21) |
-| **[Muuchstac Ocean Face Wash](/reviews/muuchstac-ocean-facewash/)** | Salicylic Acid, Menthol | Cooling Post-Gym Wash | ₹278 (3 x 100ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09TZTHHBC?tag=oraeskin-21) |
+| **[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** | 2% Salicylic Acid, LHA | Acne, Blackheads, Oily Skin | \~₹250 (100ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **[Himalaya Purifying Neem Face Wash](/reviews/himalaya-neem-facewash/)** | Neem, Turmeric | Daily Use, Oily Skin, Budget | \~₹300 (400ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07XS46Q73?tag=oraeskin-21) |
+| **[Garnier Men TurboBright Face Wash](/reviews/garnier-men-turbobright-facewash/)** | Charcoal, Kaolin, Salicylic | Pollution & Grime | \~₹250 (155g) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GR5KTPBY?tag=oraeskin-21) |
+| **[Muuchstac Ocean Face Wash](/reviews/muuchstac-ocean-facewash/)** | Salicylic Acid, Menthol | Cooling Post-Gym Wash | \~₹300 (3 x 100ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09TZTHHBC?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 19 November 2026 and change often.*
 
@@ -44,7 +44,7 @@ It isn't marketed to men, but this is the best face wash here for oily, breakout
 - **Key actives**: Salicylic Acid (2%), LHA, Zinc
 - **Texture & finish**: Gel — clean, not stripping
 - **Fragrance**: Fragrance-free
-- **Price**: ₹269 for 100ml (₹2.7/ml)
+- **Price**: \~₹250 for 100ml (₹2.7/ml)
 - **Skip it if**: your skin is dry or sensitive. Use it once a day to start.
 
 **Pros:** The ingredient with the best evidence for blackheads and acne, at a stated strength. **Cons:** It can feel drying at first, so follow it with a moisturiser.
@@ -76,7 +76,7 @@ Charcoal and kaolin clay soak up oil and grime, and the full ingredient list is 
 - **Key actives**: Charcoal Powder, Kaolin, Salicylic Acid, Ascorbyl Glucoside (Vitamin C)
 - **Texture & finish**: Cream-to-gel foam — matte, squeaky-clean
 - **Fragrance**: Added fragrance
-- **Price**: ₹248 for 155g (₹1.6/g)
+- **Price**: \~₹250 for 155g (₹1.6/g)
 - **Skip it if**: your skin is dry or sensitive.
 
 **Pros:** Removes oil and pollution well. **Cons:** It is soap-based, so it can leave skin tight. It also contains **methylisothiazolinone**, a preservative that commonly causes skin allergy, and fragrance.
@@ -92,7 +92,7 @@ A strongly scented gel with menthol for a cooling feel, sold as a pack of three 
 - **Key actives**: Salicylic Acid (strength not stated), Menthol, Licorice Extract
 - **Texture & finish**: Gel — cooling
 - **Fragrance**: Added fragrance (ocean)
-- **Price**: ₹278 for 3 x 100ml (₹0.9/ml)
+- **Price**: \~₹300 for 3 x 100ml (₹0.9/ml)
 - **Skip it if**: you have sensitive skin or redness. Menthol and fragrance can sting.
 
 **Pros:** Cheap per ml, and the cooling feel is popular after the gym. **Cons:** The salicylic acid strength isn't stated and the full ingredient list isn't on the listing.

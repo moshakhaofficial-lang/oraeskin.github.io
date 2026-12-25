@@ -34,11 +34,11 @@ These are the exfoliating toners we rate most highly.
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist 8% Glycolic Acid Exfoliating Liquid](/reviews/minimalist-glycolic-toner/)** | 8% Pure Glycolic Acid (AHA) + Bamboo Water | Rough Texture, Dull Skin | ₹449 (150ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
-| **[The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/)** | Glycolic Acid (7%) + Tasmanian Pepperberry | Dullness, Texture | ₹810 (100ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DMTDN158?tag=oraeskin-21) |
-| **[Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant](/reviews/paulas-choice-2-bha-liquid/)** | Salicylic Acid (2%) + Green Tea Extract | Blackheads, Enlarged Pores | ₹1,140 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SS6YD?tag=oraeskin-21) |
-| **[Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/)** | 3% Gluconolactone (PHA) + Multi-Biotics (Pre & Probiotics) | Stinging Skin, Micro-Flakes | ₹358 (150ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08S581RXJ?tag=oraeskin-21) |
-| **[NIVEA Derma Skin Clear Toner](/reviews/nivea-derma-skin-clear-toner/)** | Salicylic Acid + Niacinamide | Blackheads, Oiliness | ₹351 (200ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B97B7GLK?tag=oraeskin-21) |
+| **[Minimalist 8% Glycolic Acid Exfoliating Liquid](/reviews/minimalist-glycolic-toner/)** | 8% Pure Glycolic Acid (AHA) + Bamboo Water | Rough Texture, Dull Skin | \~₹450 (150ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
+| **[The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/)** | Glycolic Acid (7%) + Tasmanian Pepperberry | Dullness, Texture | \~₹800 (100ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DMTDN158?tag=oraeskin-21) |
+| **[Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant](/reviews/paulas-choice-2-bha-liquid/)** | Salicylic Acid (2%) + Green Tea Extract | Blackheads, Enlarged Pores | \~₹1,100 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SS6YD?tag=oraeskin-21) |
+| **[Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/)** | 3% Gluconolactone (PHA) + Multi-Biotics (Pre & Probiotics) | Stinging Skin, Micro-Flakes | \~₹350 (150ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08S581RXJ?tag=oraeskin-21) |
+| **[NIVEA Derma Skin Clear Toner](/reviews/nivea-derma-skin-clear-toner/)** | Salicylic Acid + Niacinamide | Blackheads, Oiliness | \~₹350 (200ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B97B7GLK?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -51,7 +51,7 @@ A stronger glycolic acid toner for texture, dullness and body use.
 - **Key actives**: 8% Pure Glycolic Acid (AHA), Bamboo Water, Chamomile Extract
 - **Texture & finish**: Water Liquid — smooth glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹449 for 150ml (₹3.0/ml)
+- **Price**: \~₹450 for 150ml (₹3.0/ml)
 - **Skip it if**: you have sensitive, broken, or actively stinging skin.
 
 **Pros:** 8% Glycolic Acid dissolves cemented dead skin cells on surface layer. **Cons:** Potent AHA formulation requires wearing daily sunscreen to prevent photosensitivity.
@@ -67,7 +67,7 @@ A stronger glycolic acid toner for texture, dullness and body use.
 - **Key actives**: Glycolic Acid (7%), Tasmanian Pepperberry, Aloe Vera
 - **Texture & finish**: Watery Toner — slight tingle
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹810 for 100ml (₹8.1/ml)
+- **Price**: \~₹800 for 100ml (\~₹8/ml)
 - **Skip it if**: you have sensitive skin, eczema, or freshly shaved or waxed skin.
 
 **Pros:** 7% glycolic acid. **Cons:** Stings on broken or freshly shaved skin.
@@ -83,10 +83,10 @@ A short, fragrance-free 2% salicylic acid exfoliant.
 - **Key actives**: Salicylic Acid (2%), Green Tea Extract
 - **Texture & finish**: Thin Liquid — weightless
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,140 for 30ml (₹38.0/ml)
+- **Price**: \~₹1,100 for 30ml (\~₹38/ml)
 - **Skip it if**: your skin is dry, sensitive or already irritated by other exfoliants.
 
-**Pros:** 2% salicylic acid in a short, fragrance-free formula. **Cons:** This listing is the 30ml travel size, so ₹40 per ml.
+**Pros:** 2% salicylic acid in a short, fragrance-free formula. **Cons:** This listing is the 30ml travel size, so \~₹40 per ml.
 
 📖 **[Read our full Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant review](/reviews/paulas-choice-2-bha-liquid/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B07C5SS6YD?tag=oraeskin-21)**
 
@@ -99,7 +99,7 @@ A 3% PHA toner, the gentlest way to exfoliate.
 - **Key actives**: 3% Gluconolactone (PHA), Multi-Biotics (Pre & Probiotics), Polyglutamic Acid
 - **Texture & finish**: Hydrating Essence Water — plump dewy smoothness
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹358 for 150ml (₹2.4/ml)
+- **Price**: \~₹350 for 150ml (₹2.4/ml)
 - **Skip it if**: you require aggressive pore-clearing for deep cystic acne nodules.
 
 **Pros:** PHAs are among the gentlest acids, so stinging is less likely than with glycolic acid. **Cons:** Exfoliates more gradually compared to strong 8% Glycolic acid.
@@ -115,10 +115,10 @@ A mild salicylic acid and niacinamide toner in a large 200ml bottle.
 - **Key actives**: Salicylic Acid, Niacinamide
 - **Texture & finish**: Watery Toner — fresh
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹351 for 200ml (₹1.8/ml)
+- **Price**: \~₹350 for 200ml (₹1.8/ml)
 - **Skip it if**: you need a strong exfoliant for stubborn blackheads.
 
-**Pros:** 200ml for ₹316. **Cons:** The listing does not give the salicylic acid percentage or full ingredients.
+**Pros:** 200ml for \~₹300. **Cons:** The listing does not give the salicylic acid percentage or full ingredients.
 
 📖 **[Read our full NIVEA Derma Skin Clear Toner review](/reviews/nivea-derma-skin-clear-toner/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0B97B7GLK?tag=oraeskin-21)**
 
@@ -126,7 +126,7 @@ A mild salicylic acid and niacinamide toner in a large 200ml bottle.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[NIVEA Derma Skin Clear Toner](/reviews/nivea-derma-skin-clear-toner/) works out cheapest at about ₹1.8 per ml (₹351 for 200ml). [Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) is next at about ₹2.4 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[NIVEA Derma Skin Clear Toner](/reviews/nivea-derma-skin-clear-toner/) works out cheapest at about ₹1.8 per ml (\~₹350 for 200ml). [Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) is next at about ₹2.4 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 8% Glycolic Acid Exfoliating Liquid](/reviews/minimalist-glycolic-toner/), [The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/), [Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant](/reviews/paulas-choice-2-bha-liquid/) and [Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) are fragrance-free. The listing for NIVEA Derma Skin Clear Toner does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

@@ -22,9 +22,9 @@ When a pimple appears before an event, a targeted salicylic acid treatment can c
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/)** | 2% Salicylic Acid + 6% Nicotinamide (Niacinamide) | Under-the-Skin Bumps, Inflamed Acne | ₹200 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
-| **[The Derma Co 2% Salicylic Acid Face Serum](/reviews/dermaco-salicylic-serum-2/)** | 2% Salicylic Acid (BHA) + Witch Hazel Extract | Blackheads, Active Pimples | ₹204 (10ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C61Q7DM7?tag=oraeskin-21) |
-| **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | ₹132 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
+| **[Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/)** | 2% Salicylic Acid + 6% Nicotinamide (Niacinamide) | Under-the-Skin Bumps, Inflamed Acne | \~₹200 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
+| **[The Derma Co 2% Salicylic Acid Face Serum](/reviews/dermaco-salicylic-serum-2/)** | 2% Salicylic Acid (BHA) + Witch Hazel Extract | Blackheads, Active Pimples | \~₹200 (10ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C61Q7DM7?tag=oraeskin-21) |
+| **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | \~₹150 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -37,7 +37,7 @@ When a pimple appears before an event, a targeted salicylic acid treatment can c
 - **Key actives**: 2% Salicylic Acid, 6% Nicotinamide (Niacinamide), Allantoin
 - **Texture & finish**: Targeted Clear Gel — quick-drying film
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹200 for 30g (₹6.7/g)
+- **Price**: ₹200 for 30g (\~₹7/g)
 - **Skip it if**: you plan to slather it across the entire face like a regular moisturizer.
 
 **Pros:** High 6% Nicotinamide concentration quickly subdues inflammatory redness. **Cons:** Can cause localized flaking if applied too aggressively more than twice daily.
@@ -53,7 +53,7 @@ A 10ml 2% salicylic serum that works well dabbed onto individual spots.
 - **Key actives**: 2% Salicylic Acid (BHA), Witch Hazel Extract, Willow Bark Extract, Sodium Hyaluronate
 - **Texture & finish**: Watery Serum — light & matte
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹204 for 10ml (₹20.4/ml)
+- **Price**: \~₹200 for 10ml (\~₹20/ml)
 - **Skip it if**: your skin stings easily (witch hazel can irritate), or you want a large bottle for full-face daily use.
 
 **Pros:** 2% salicylic acid with a transparent full ingredient list. **Cons:** Only 10ml — about ₹18 per ml, more than Minimalist's 30ml.
@@ -69,7 +69,7 @@ Hydrocolloid and salicylic acid patches to flatten spots overnight.
 - **Key actives**: Hydrocolloid, Salicylic Acid
 - **Texture & finish**: Thin Hydrocolloid Patch — discreet
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹132 for 36 Patches
+- **Price**: \~₹150 for 36 Patches
 - **Skip it if**: you're treating deep cysts with no visible head — patches can't reach them.
 
 **Pros:** Under ₹4 per patch — excellent value. **Cons:** Works on surface whiteheads, not deep or blind pimples.
@@ -80,7 +80,7 @@ Hydrocolloid and salicylic acid patches to flatten spots overnight.
 ## Frequently Asked Questions
 
 ### Which is the cheapest pick?
-[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) is the lowest-priced pick at ₹132 for 36 Patches. The pack sizes here differ, so compare the price per use as well as the sticker price. Prices were checked on Amazon.in in December 2026.
+[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) is the lowest-priced pick at \~₹150 for 36 Patches. The pack sizes here differ, so compare the price per use as well as the sticker price. Prices were checked on Amazon.in in December 2026.
 
 ### Are any of these fragrance-free?
 [Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/), [The Derma Co 2% Salicylic Acid Face Serum](/reviews/dermaco-salicylic-serum-2/) and [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

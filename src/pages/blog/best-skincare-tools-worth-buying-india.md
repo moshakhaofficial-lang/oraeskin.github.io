@@ -29,13 +29,13 @@ None of them replace sunscreen, a gentle cleanser and a moisturiser. We looked a
 
 | Tool | What It Does | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Mighty Patch Pimple Patches](/reviews/mighty-patch-pimple-patches/)** | Hydrocolloid patch | Whiteheads, Stopping Picking | ₹249 (72) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0H292624R?tag=oraeskin-21) |
-| **[Evereve Cotton Pads](/reviews/evereve-cotton-pads/)** | 100% cotton pads | Toner, Micellar Water | ₹189 (200) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D676HJR3?tag=oraeskin-21) |
-| **[BoldHealth Cooling Eye Gel Mask](/reviews/boldhealth-cooling-eye-gel-mask/)** | Cold compress | Puffy, Tired Eyes | ₹189 | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B4WTMRSS?tag=oraeskin-21) |
-| **[Livronic Steel Gua Sha](/reviews/livronic-steel-gua-sha/)** | Massage tool | Relaxing Massage, De-Puffing | ₹159 | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B8T59777?tag=oraeskin-21) |
-| **[Glam21 Silicone Face Brush](/reviews/glam21-silicone-face-brush/)** | Manual cleansing brush | Oily Skin, Sunscreen Removal | ₹150 | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BR5RWBYS?tag=oraeskin-21) |
-| **[Aegon Ice Roller](/reviews/aegon-ice-roller/)** | Ice mould | Morning Puffiness | ₹135 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C5MRP8S7?tag=oraeskin-21) |
-| **[AGARO Sonic Cleansing Massager](/reviews/agaro-sonic-facial-cleansing-brush/)** | Electric silicone brush | Powered Cleansing | ₹999 | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DJGKCZ9G?tag=oraeskin-21) |
+| **[Mighty Patch Pimple Patches](/reviews/mighty-patch-pimple-patches/)** | Hydrocolloid patch | Whiteheads, Stopping Picking | \~₹250 (72) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0H292624R?tag=oraeskin-21) |
+| **[Evereve Cotton Pads](/reviews/evereve-cotton-pads/)** | 100% cotton pads | Toner, Micellar Water | \~₹200 (200) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D676HJR3?tag=oraeskin-21) |
+| **[BoldHealth Cooling Eye Gel Mask](/reviews/boldhealth-cooling-eye-gel-mask/)** | Cold compress | Puffy, Tired Eyes | \~₹200 | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B4WTMRSS?tag=oraeskin-21) |
+| **[Livronic Steel Gua Sha](/reviews/livronic-steel-gua-sha/)** | Massage tool | Relaxing Massage, De-Puffing | \~₹150 | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B8T59777?tag=oraeskin-21) |
+| **[Glam21 Silicone Face Brush](/reviews/glam21-silicone-face-brush/)** | Manual cleansing brush | Oily Skin, Sunscreen Removal | \~₹150 | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BR5RWBYS?tag=oraeskin-21) |
+| **[Aegon Ice Roller](/reviews/aegon-ice-roller/)** | Ice mould | Morning Puffiness | \~₹150 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C5MRP8S7?tag=oraeskin-21) |
+| **[AGARO Sonic Cleansing Massager](/reviews/agaro-sonic-facial-cleansing-brush/)** | Electric silicone brush | Powered Cleansing | \~₹1,000 | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DJGKCZ9G?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 26 November 2026 and change often.*
 
@@ -46,7 +46,7 @@ None of them replace sunscreen, a gentle cleanser and a moisturiser. We looked a
 Hydrocolloid patches absorb fluid from pimples that have come to a head and cover them so you can't pick. Picking is a major cause of dark marks on Indian skin. It is one of the most-bought skincare items we have reviewed.
 
 - **What it is**: Ultra-thin hydrocolloid patches, 72 per pack
-- **Price**: ₹249 for 72 (about ₹3.5 each)
+- **Price**: \~₹250 for 72 (about ₹3.5 each)
 - **Skip it if**: your acne is deep, painful and cystic. Patches only help surfaced whiteheads.
 
 **Pros:** Real evidence, cheap per patch, and nearly invisible. **Cons:** The listing title mentions salicylic acid, tea tree and hyaluronic acid, but its bullets and ingredient field describe pure hydrocolloid, so check the pack you receive.
@@ -60,7 +60,7 @@ Hydrocolloid patches absorb fluid from pimples that have come to a head and cove
 Soft, low-lint, double-sided cotton pads for toner, micellar water and makeup removal, at under ₹1 each.
 
 - **What it is**: 200 pads of 100% cotton with sealed edges
-- **Price**: ₹189 for 200 (about ₹0.9 each)
+- **Price**: \~₹200 for 200 (about ₹0.9 each)
 - **Skip it if**: you would rather use reusable cloth pads.
 
 **Pros:** Cheap, soft and low-lint. **Cons:** Single-use. Wipe gently, because rubbing hard with any pad irritates skin.
@@ -74,7 +74,7 @@ Soft, low-lint, double-sided cotton pads for toner, micellar water and makeup re
 A reusable gel mask you chill in the fridge, with a strap so you can lie back for 10 minutes. Cold plus gentle pressure is a simple, proven way to calm puffy eyes for a few hours.
 
 - **What it is**: Reusable gel eye mask with an elastic strap
-- **Price**: ₹189
+- **Price**: \~₹200
 - **Skip it if**: you expect it to lighten brown, pigmented dark circles. It won't.
 
 **Pros:** Hands-free, reusable and cheap. **Cons:** The effect is temporary. Don't put it on bare skin straight from the freezer for long.
@@ -88,7 +88,7 @@ A reusable gel mask you chill in the fridge, with a strap so you can lie back fo
 Stainless steel is more hygienic and harder to break than jade or rose quartz, and it stays cool.
 
 - **What it is**: 304 stainless steel gua sha with contoured edges
-- **Price**: ₹159
+- **Price**: \~₹150
 - **Skip it if**: you have active acne, rosacea or broken skin, or you bruise easily.
 
 **Pros:** Hygienic, durable and relaxing to use. **Cons:** There is little evidence for lasting "lifting" or "sculpting". Always use oil or moisturiser and light pressure.
@@ -116,7 +116,7 @@ Soft silicone bristles help spread cleanser and lift sunscreen. Silicone dries q
 A silicone mould you fill with water and freeze, then glide over your face for a quick de-puff.
 
 - **What it is**: Silicone ice-cube mould with a handle
-- **Price**: ₹129
+- **Price**: \~₹150
 - **Skip it if**: your skin reacts badly to cold, or you have rosacea.
 
 **Pros:** Very cheap and reusable. **Cons:** The effect is temporary. Keep it moving and never hold ice on one spot.
@@ -130,7 +130,7 @@ A silicone mould you fill with water and freeze, then glide over your face for a
 Amazon India's top-selling powered cleansing brush. It has a soft silicone head, five modes including one for the eye area, is waterproof, and recharges.
 
 - **What it is**: Rechargeable sonic silicone cleansing brush
-- **Price**: ₹999
+- **Price**: \~₹1,000
 - **Skip it if**: your skin is sensitive, inflamed or very dry.
 
 **Pros:** Hygienic silicone with adjustable intensity. **Cons:** Using it too often irritates skin. Start on the softest mode, once a day at most.

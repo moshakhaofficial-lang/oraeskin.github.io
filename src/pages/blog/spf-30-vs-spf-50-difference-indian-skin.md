@@ -26,9 +26,9 @@ These are the SPF 50 PA++++ sunscreens on Amazon India we rate most highly.
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/)** | DHHB (Uvinul A Plus) + Ethylhexyl Triazone | Sun Protection, Tanning | ₹367 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
-| **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | ₹338 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
-| **[Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+](/reviews/dotkey-strawberry-dew-tinted-spf50/)** | New-Gen Filters (DHHB, Ethylhexyl Triazone, Bemotrizinol) + Titanium Dioxide | Sun Protection, Uneven Tone | ₹480 (50ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CX1YQ764?tag=oraeskin-21) |
+| **[Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/)** | DHHB (Uvinul A Plus) + Ethylhexyl Triazone | Sun Protection, Tanning | \~₹350 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
+| **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | \~₹350 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
+| **[Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+](/reviews/dotkey-strawberry-dew-tinted-spf50/)** | New-Gen Filters (DHHB, Ethylhexyl Triazone, Bemotrizinol) + Titanium Dioxide | Sun Protection, Uneven Tone | \~₹500 (50ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CX1YQ764?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -41,7 +41,7 @@ Four photostable filters in a light gel under ₹400.
 - **Key actives**: DHHB (Uvinul A Plus), Ethylhexyl Triazone, Bemotrizinol, Bisoctrizole (MBBT)
 - **Texture & finish**: Lightweight Gel — non-greasy, natural
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹367 for 50g (₹7.3/g)
+- **Price**: \~₹350 for 50g (\~₹7/g)
 - **Skip it if**: your skin is very dry and needs a richer, moisturising sunscreen.
 
 **Pros:** Four modern, photostable UV filters for broad UVA/UVB coverage. **Cons:** Not very moisturising — dry skin will need a moisturiser underneath.
@@ -57,7 +57,7 @@ SPF 50 with Uvinul A Plus for strong UVA coverage.
 - **Key actives**: Uvinul A Plus, Avobenzone, Niacinamide (Vitamin B3), Vitamin B5
 - **Texture & finish**: Lightweight Lotion — natural dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹338 for 50g (₹6.8/g)
+- **Price**: \~₹350 for 50g (\~₹7/g)
 - **Skip it if**: you have very oily skin and want an ultra-matte, powdery finish.
 
 **Pros:** Little or no white cast on most Indian skin tones. **Cons:** Dewy finish can feel slightly heavy on extremely oily skin in humid monsoons.
@@ -73,7 +73,7 @@ Adds visible-light protection from tint, which is useful for pigmentation.
 - **Key actives**: New-Gen Filters (DHHB, Ethylhexyl Triazone, Bemotrizinol), Titanium Dioxide, Tint
 - **Texture & finish**: Lightweight Tinted Fluid — dewy, even-toned
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹480 for 50ml (₹9.6/ml)
+- **Price**: \~₹500 for 50ml (\~₹10/ml)
 - **Skip it if**: you have very oily skin that dislikes dewy finishes.
 
 **Pros:** New-gen filters with PA++++. **Cons:** Single beige shade won't suit every tone.
@@ -84,7 +84,7 @@ Adds visible-light protection from tint, which is useful for pigmentation.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) works out cheapest at about ₹7.2 per g (₹358 for 50g). [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) is next at about ₹7.3 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) works out cheapest at about ₹7.2 per g (\~₹350 for 50g). [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) is next at about ₹7.3 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) and [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) are fragrance-free. The listing for Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+ does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

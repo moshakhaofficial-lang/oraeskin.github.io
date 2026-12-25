@@ -24,9 +24,9 @@ Oral Isotretinoin (commonly prescribed under brands like Sotret, Tretiva, or Acc
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bioderma — Atoderm Intensive Baume** | Biomimetic Lipids, PEA & Zinc Gluconate | Accutane Patients with Severe Bleeding Lip Fissures | ~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
-| **Minimalist — SPF 30 Lip Balm with Ceramides** | Ceramide NP, Hyaluronic Acid & Modern UV Filters | Daytime Sun Protection During Oral Retinoid Therapy | ~₹253 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21) |
-| **Dot & Key — Vitamin C+E Lip Sleeping Mask** | Vitamin C, Shea Butter & Antioxidant Berry Complex | Overnight Deep Moisture Glaze for Flaking Lips | ~₹194 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08RX6S5D1?tag=oraeskin-21) |
+| **Bioderma — Atoderm Intensive Baume** | Biomimetic Lipids, PEA & Zinc Gluconate | Accutane Patients with Severe Bleeding Lip Fissures | \~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
+| **Minimalist — SPF 30 Lip Balm with Ceramides** | Ceramide NP, Hyaluronic Acid & Modern UV Filters | Daytime Sun Protection During Oral Retinoid Therapy | \~₹253 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21) |
+| **Dot & Key — Vitamin C+E Lip Sleeping Mask** | Vitamin C, Shea Butter & Antioxidant Berry Complex | Overnight Deep Moisture Glaze for Flaking Lips | \~₹194 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08RX6S5D1?tag=oraeskin-21) |
 
 ---
 

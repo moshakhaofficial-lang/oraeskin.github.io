@@ -22,9 +22,9 @@ Perioral dermatitis is an increasingly common, distressing facial condition char
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Cetaphil — Gentle Skin Hydrating Cleanser** | Micellar Technology + Glycerin + Panthenol | Zero-Irritation Non-Stripping Cleansing for Raw Perioral Skin | ~₹370 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
-| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex + PEA | Calming Neurogenic Burning & Rebuilding Perioral Barrier | ~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
-| **Minimalist — SPF 30 Lip Balm with Ceramides** | Ceramides + Hyaluronic Acid + UV Filters | Shielding Fragile Peeling Lip Borders Without Heavy Occlusion | ~₹253 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21) |
+| **Cetaphil — Gentle Skin Hydrating Cleanser** | Micellar Technology + Glycerin + Panthenol | Zero-Irritation Non-Stripping Cleansing for Raw Perioral Skin | \~₹370 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
+| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex + PEA | Calming Neurogenic Burning & Rebuilding Perioral Barrier | \~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
+| **Minimalist — SPF 30 Lip Balm with Ceramides** | Ceramides + Hyaluronic Acid + UV Filters | Shielding Fragile Peeling Lip Borders Without Heavy Occlusion | \~₹253 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21) |
 
 ---
 
@@ -59,7 +59,7 @@ Perioral dermatitis is a distinct inflammatory facial dermatosis closely related
 ## In-Depth Clinical Product Reviews
 
 ### Cetaphil Gentle Skin Hydrating Cleanser
-- **Amazon Price**: ~₹335
+- **Amazon Price**: \~₹335
 - **Direct Amazon Link**: [Buy Cetaphil Gentle Skin Hydrating Cleanser on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21)
 
 The undisputed gold standard medical cleanser for perioral dermatitis. Its soap-free, surfactant-gentle micellar base removes sweat and grime without stinging broken, burning skin around the mouth.
@@ -75,7 +75,7 @@ The undisputed gold standard medical cleanser for perioral dermatitis. Its soap-
 ---
 
 ### Bioderma Atoderm Intensive Baume
-- **Amazon Price**: ~₹790
+- **Amazon Price**: \~₹790
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 Formulated with Palmitoylethanolamide (PEA), this dermatological balm targets the neuro-sensory burning and stinging characteristic of perioral flares while rebuilding lost intercellular lipids.
@@ -91,7 +91,7 @@ Formulated with Palmitoylethanolamide (PEA), this dermatological balm targets th
 ---
 
 ### Minimalist SPF 30 Lip Balm with Ceramides
-- **Amazon Price**: ~₹299
+- **Amazon Price**: \~₹299
 - **Direct Amazon Link**: [Buy Minimalist SPF 30 Lip Balm with Ceramides on Amazon.in](https://www.amazon.in/dp/B0BJ6XPC77?tag=oraeskin-21)
 
 When perioral dermatitis affects the lip vermilion border, lips peel chronically. This treatment delivers pure Ceramides and SPF 30 to restore barrier integrity without irritating the adjacent skin.

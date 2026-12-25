@@ -22,9 +22,9 @@ In today's social-media-driven skincare culture, it is remarkably easy to overdo
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Cetaphil — Gentle Skin Hydrating Cleanser** | Micellar Cleansing + Niacinamide + Panthenol | Zero-Surfactant Stripping for Raw, Sensitized Skin | ~₹370 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
-| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA + Copper | Repairing Intercellular Lipid Mortar Without Clogging | ~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
-| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Broad Spectrum UVA/UVB + Soothing Actives | Non-Stinging Physical Sun Protection During Fasting | ~₹338 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
+| **Cetaphil — Gentle Skin Hydrating Cleanser** | Micellar Cleansing + Niacinamide + Panthenol | Zero-Surfactant Stripping for Raw, Sensitized Skin | \~₹370 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
+| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA + Copper | Repairing Intercellular Lipid Mortar Without Clogging | \~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Broad Spectrum UVA/UVB + Soothing Actives | Non-Stinging Physical Sun Protection During Fasting | \~₹338 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
 ---
 
@@ -62,7 +62,7 @@ Modern Indian skincare enthusiasts frequently suffer from **Cosmetic Overload Sy
 ## In-Depth Clinical Product Reviews
 
 ### Cetaphil Gentle Skin Hydrating Cleanser
-- **Amazon Price**: ~₹335
+- **Amazon Price**: \~₹335
 - **Direct Amazon Link**: [Buy Cetaphil Gentle Skin Hydrating Cleanser on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21)
 
 The undisputed gold standard cleanser for damaged, reactive skin. Uses non-irritating micellar technology that preserves the natural lipid barrier while removing dirt and excess sebum.
@@ -78,7 +78,7 @@ The undisputed gold standard cleanser for damaged, reactive skin. Uses non-irrit
 ---
 
 ### Minimalist Vitamin B5 10% Moisturizer
-- **Amazon Price**: ~₹349
+- **Amazon Price**: \~₹349
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 Panthenol (pro-vitamin B5) at 10% is a well-studied soothing ingredient that helps skin hold water and supports barrier recovery.
@@ -94,7 +94,7 @@ Panthenol (pro-vitamin B5) at 10% is a well-studied soothing ingredient that hel
 ---
 
 ### Minimalist SPF 50 Multi-Vitamin Sunscreen
-- **Amazon Price**: ~₹399
+- **Amazon Price**: \~₹399
 - **Direct Amazon Link**: [Buy Minimalist SPF 50 Multi-Vitamin Sunscreen on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21)
 
 A compromised barrier is highly vulnerable to UV radiation and thermal flushing. This sunscreen provides gentle, broad-spectrum UVA/UVB defense without irritating sensitized skin.

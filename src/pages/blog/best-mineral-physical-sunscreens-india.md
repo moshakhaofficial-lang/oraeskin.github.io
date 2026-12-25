@@ -22,8 +22,8 @@ Mineral sunscreens use zinc oxide (and sometimes titanium dioxide) instead of ch
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Re'equil Sheer Zinc Tinted Sunscreen SPF 50](/reviews/reequil-sheer-zinc-tinted-spf50/)** | Zinc Oxide (100% mineral) + Tint | Sun Protection, Melasma | ₹532 (50g) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TMFC5BN?tag=oraeskin-21) |
-| **[La Shield Fisico Mineral Sunscreen SPF 50+](/reviews/lashield-fisico-mineral-spf50/)** | Zinc Oxide (100% mineral) + Silicone Matte Base | Sun Protection, Sensitive Skin | ₹600 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G8J6ZD4?tag=oraeskin-21) |
+| **[Re'equil Sheer Zinc Tinted Sunscreen SPF 50](/reviews/reequil-sheer-zinc-tinted-spf50/)** | Zinc Oxide (100% mineral) + Tint | Sun Protection, Melasma | \~₹550 (50g) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TMFC5BN?tag=oraeskin-21) |
+| **[La Shield Fisico Mineral Sunscreen SPF 50+](/reviews/lashield-fisico-mineral-spf50/)** | Zinc Oxide (100% mineral) + Silicone Matte Base | Sun Protection, Sensitive Skin | \~₹600 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G8J6ZD4?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -36,7 +36,7 @@ A zinc oxide sunscreen with a tint that hides the usual mineral white cast.
 - **Key actives**: Zinc Oxide (100% mineral), Tint
 - **Texture & finish**: Tinted Cream — sheer tint, no white cast
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹532 for 50g (₹10.6/g)
+- **Price**: \~₹550 for 50g (\~₹11/g)
 - **Skip it if**: your skin is very deep and the single tint shade looks ashy, or you dislike any tint.
 
 **Pros:** Mineral (zinc oxide) filters, often better tolerated by sensitive skin. **Cons:** One tint shade won't suit every skin tone.
@@ -71,7 +71,7 @@ Zinc oxide as the only UV filter, in a fragrance-free silicone gel with a matte 
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Re'equil Sheer Zinc Tinted Sunscreen SPF 50](/reviews/reequil-sheer-zinc-tinted-spf50/) works out cheapest at about ₹11 per g (₹532 for 50g). [La Shield Fisico Mineral Sunscreen SPF 50+](/reviews/lashield-fisico-mineral-spf50/) is next at about ₹12 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Re'equil Sheer Zinc Tinted Sunscreen SPF 50](/reviews/reequil-sheer-zinc-tinted-spf50/) works out cheapest at about ₹11 per g (\~₹550 for 50g). [La Shield Fisico Mineral Sunscreen SPF 50+](/reviews/lashield-fisico-mineral-spf50/) is next at about ₹12 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Re'equil Sheer Zinc Tinted Sunscreen SPF 50](/reviews/reequil-sheer-zinc-tinted-spf50/), [La Shield Fisico Mineral Sunscreen SPF 50+](/reviews/lashield-fisico-mineral-spf50/) and [Re'equil Ultra Matte Dry Touch Sunscreen Gel](/reviews/reequil-ultra-matte-spf50/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

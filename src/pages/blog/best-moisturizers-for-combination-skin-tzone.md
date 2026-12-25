@@ -22,9 +22,9 @@ Combination skin is oily on the forehead, nose and chin but normal or dry on the
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** | 10% Vitamin B5 (Panthenol) + Zinc Gluconate | Acne Flare-Ups, Greasy T-Zone | ₹237 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
-| **[Dot & Key 72HR Hydrating Gel Moisturizer](/reviews/dotkey-72hr-hydrating-gel/)** | Hyaluronic Acid + Rice Bran Water | Dehydration, Oiliness | ₹305 (25g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B097K2HRQN?tag=oraeskin-21) |
-| **[Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/)** | 5 Ceramides (1, 2, 3, 4, 6-II) + Hyaluronic Acid | Barrier Damage, Dehydration | ₹336 (100g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
+| **[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** | 10% Vitamin B5 (Panthenol) + Zinc Gluconate | Acne Flare-Ups, Greasy T-Zone | \~₹250 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **[Dot & Key 72HR Hydrating Gel Moisturizer](/reviews/dotkey-72hr-hydrating-gel/)** | Hyaluronic Acid + Rice Bran Water | Dehydration, Oiliness | \~₹300 (25g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B097K2HRQN?tag=oraeskin-21) |
+| **[Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/)** | 5 Ceramides (1, 2, 3, 4, 6-II) + Hyaluronic Acid | Barrier Damage, Dehydration | \~₹350 (100g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -37,7 +37,7 @@ An oil-free B5 gel that won't make the T-zone shiny.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹237 for 30g (₹7.9/g)
+- **Price**: \~₹250 for 30g (\~₹8/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -53,7 +53,7 @@ A very light hyaluronic gel. It contains fragrance.
 - **Key actives**: Hyaluronic Acid, Rice Bran Water, Probiotic (Lactobacillus) Ferment, Oat Extract
 - **Texture & finish**: Water-Light Gel — non-sticky, fresh
 - **Fragrance**: Added Fragrance
-- **Price**: ₹305 for 25g (₹12.2/g)
+- **Price**: \~₹300 for 25g (\~₹12/g)
 - **Skip it if**: you have dry skin that needs richer moisture, or you avoid fragrance and dyes.
 
 **Pros:** Very light, non-sticky gel for oily skin. **Cons:** Only 25g — about ₹12 per gram.
@@ -69,7 +69,7 @@ A ceramide cream to layer only on drier areas.
 - **Key actives**: 5 Ceramides (1, 2, 3, 4, 6-II), Hyaluronic Acid, Japanese Rice Water
 - **Texture & finish**: Smooth Cream — soft & hydrated, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹336 for 100g (₹3.4/g)
+- **Price**: \~₹350 for 100g (\~₹3/g)
 - **Skip it if**: your skin is very oily or prone to clogging from coconut oil; try an oil-free gel moisturizer instead.
 
 **Pros:** Five ceramides plus hyaluronic and polyglutamic acid support a damaged barrier. **Cons:** Contains coconut oil, which some acne-prone skin finds clogging.
@@ -80,7 +80,7 @@ A ceramide cream to layer only on drier areas.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/) works out cheapest at about ₹3.4 per g (₹336 for 100g). [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) is next at about ₹7.9 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/) works out cheapest at about ₹3.4 per g (\~₹350 for 100g). [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) is next at about ₹7.9 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) and [Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/) are fragrance-free. [Dot & Key 72HR Hydrating Gel Moisturizer](/reviews/dotkey-72hr-hydrating-gel/) contains added fragrance or flavour. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

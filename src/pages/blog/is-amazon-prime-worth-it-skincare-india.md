@@ -9,7 +9,7 @@ keywords: "is amazon prime worth it india, amazon prime for skincare, amazon pri
 description: "Prime, Prime Lite or the shopping-only plan? An honest look at whether an Amazon Prime membership saves money if you buy sunscreen, cleansers and serums on Amazon India, and when it doesn't."
 ---
 
-Most of the skincare we review is bought on Amazon India, and a lot of it is small, repeat orders: a ₹300 sunscreen here, a ₹270 face wash there. So does an Amazon Prime membership actually save you money, or is it one more subscription you won't use?
+Most of the skincare we review is bought on Amazon India, and a lot of it is small, repeat orders: a ₹300 sunscreen here, a \~₹250 face wash there. So does an Amazon Prime membership actually save you money, or is it one more subscription you won't use?
 
 **Our honest answer:** Prime is worth it if you order from Amazon **at least once or twice a month**, or if you plan to stock up during **Prime Day** and the **Great Indian Festival**. If you buy skincare a few times a year in one big order, you probably don't need it.
 
@@ -31,7 +31,7 @@ Most of the skincare we review is bought on Amazon India, and a lot of it is sma
 
 Amazon India has offered three main membership types. The prices below are as widely reported in late 2026. **Amazon changes them and some offers depend on eligibility, so confirm the live price on [Amazon's Prime page](https://www.amazon.in/tryprime?tag=oraeskin-21) before you pay.**
 
-- **Prime (full):** reported at ₹299/month or ₹1,499/year. Full shopping and delivery benefits, plus Prime Video, Amazon Music and Prime Reading.
+- **Prime (full):** reported at \~₹300/month or \~₹1,500/year. Full shopping and delivery benefits, plus Prime Video, Amazon Music and Prime Reading.
 - **Prime Lite:** reported at about ₹799/year. Delivery benefits with some limits, and Prime Video on fewer devices at lower quality.
 - **Prime Shopping Edition:** reported at about ₹399/year. Delivery and shopping benefits only, with no Prime Video.
 
@@ -62,7 +62,7 @@ Amazon India has offered three main membership types. The prices below are as wi
 
 These are everyday products from our guides that run out often and are usually worth buying in a sale, especially in twos. Always compare the sale price with the normal price on each review page; we print the date we last checked.
 
-- **Sunscreen** (you should finish one every 4–6 weeks with proper use): [Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/), ₹367 for 50g when we last checked. More options in [best sunscreens under ₹400](/blog/best-budget-sunscreens-under-400-india/).
+- **Sunscreen** (you should finish one every 4–6 weeks with proper use): [Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/), \~₹350 for 50g when we last checked. More options in [best sunscreens under ₹400](/blog/best-budget-sunscreens-under-400-india/).
 - **Face wash**: [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) for oily skin, or [Cetaphil Gentle Skin Cleanser](/reviews/cetaphil-gentle-cleanser/) for dry and sensitive skin. See [best cleansers for acne and oily skin](/blog/best-cleansers-acne-oily-skin/).
 - **Moisturiser**: see our [best barrier repair creams](/blog/best-barrier-repair-creams-india/).
 - **Body care for tan**: see [best de-tan body washes and scrubs](/blog/best-de-tan-body-washes-scrubs-india/).

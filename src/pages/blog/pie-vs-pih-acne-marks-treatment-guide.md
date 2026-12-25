@@ -24,9 +24,9 @@ When a pimple heals, it often leaves a stubborn flat mark. However, treating it 
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Minimalist — 10% Niacinamide Face Serum** | 10% Pure Lonza Niacinamide & 1% Zinc PCA | Both PIE (Vascular Redness) & PIH (Melanosome Transfer) | ~₹475 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
-| **Minimalist — 2% Alpha Arbutin Face Serum** | 2% Pure Alpha Arbutin & 1% Hyaluronic Acid | Dark Brown & Black Melanin Marks (PIH) | ~₹481 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GGDRRQ8?tag=oraeskin-21) |
-| **Sebogel — Salicylic Acid & Nicotinamide Blemish Gel** | 6% Nicotinamide & 2% Salicylic Acid | Freshly Popped Red Inflamed Blemishes | ~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
+| **Minimalist — 10% Niacinamide Face Serum** | 10% Pure Lonza Niacinamide & 1% Zinc PCA | Both PIE (Vascular Redness) & PIH (Melanosome Transfer) | \~₹475 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
+| **Minimalist — 2% Alpha Arbutin Face Serum** | 2% Pure Alpha Arbutin & 1% Hyaluronic Acid | Dark Brown & Black Melanin Marks (PIH) | \~₹481 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GGDRRQ8?tag=oraeskin-21) |
+| **Sebogel — Salicylic Acid & Nicotinamide Blemish Gel** | 6% Nicotinamide & 2% Salicylic Acid | Freshly Popped Red Inflamed Blemishes | \~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
 
 ---
 

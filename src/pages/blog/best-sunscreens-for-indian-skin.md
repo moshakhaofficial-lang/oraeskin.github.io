@@ -33,7 +33,7 @@ If you only buy one daily sunscreen this year, make it the **Minimalist SPF 50 M
 - **Direct Amazon Link**: **[Minimalist SPF 50 on Amazon India](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21)**
 - **Key Actives**: Niacinamide (Vitamin B3), Vitamin B5 (Panthenol), Vitamin F, Next-Gen Photostable UV Filters
 - **White Cast**: None. Melts completely clear within 15 seconds.
-- **Estimated Amazon Price**: ~₹399 (50g)
+- **Estimated Amazon Price**: \~₹399 (50g)
 
 ### Why It's Our #1 Choice
 Instead of traditional, chalky Zinc Oxide, Minimalist uses modern, photostable European organic filters (such as Tinosorb M, Uvinul A Plus, and Avobenzone). It doubles as a lightweight barrier moisturizer while defending against hyperpigmentation and tanning.
@@ -50,7 +50,7 @@ Indian summers and monsoon humidity cause most sunscreens to melt into an oily f
 - **Key Actives**: 1% Multi-Molecular Hyaluronic Acid, Vitamin E, Titanium Dioxide
 - **Texture**: Featherweight aqua gel
 - **Finish**: Non-sticky, soft matte
-- **Estimated Amazon Price**: ~₹449 (50g)
+- **Estimated Amazon Price**: \~₹449 (50g)
 
 ### Editor's Verdict
 If you deal with clogged pores, blackheads, or forehead bumps, this gel sunscreen won't trigger congestion. It leaves zero residue and sits completely invisible under makeup.
@@ -66,7 +66,7 @@ Infused with watermelon extract and hyaluronic acid, this sunscreen provides an 
 - **Direct Amazon Link**: **[Dot & Key Watermelon Sunscreen on Amazon India](https://www.amazon.in/dp/B0BQN2YWN5?tag=oraeskin-21)**
 - **Key Actives**: Watermelon Fruit Extract, Hyaluronic Acid, UV Filters
 - **Best Suited For**: Normal to combination skin craving a dewy, non-greasy glow
-- **Estimated Amazon Price**: ~₹425
+- **Estimated Amazon Price**: \~₹425
 
 👉 **[View Dot & Key Watermelon Sunscreen on Amazon.in](https://www.amazon.in/dp/B0BQN2YWN5?tag=oraeskin-21)**
 
@@ -79,7 +79,7 @@ Enriched with watermelon and 2% niacinamide, this hybrid sunscreen gives that co
 - **Direct Amazon Link**: **[Aqualogica Radiance+ Sunscreen on Amazon India](https://www.amazon.in/dp/B0B3MNVPDV?tag=oraeskin-21)**
 - **Key Actives**: 2% Niacinamide, Watermelon, Hyaluronic Acid
 - **Best Suited For**: Dry to normal skin and dull skin looking for radiance
-- **Estimated Amazon Price**: ~₹399
+- **Estimated Amazon Price**: \~₹399
 
 👉 **[Check Price for Aqualogica Radiance+ on Amazon.in](https://www.amazon.in/dp/B0B3MNVPDV?tag=oraeskin-21)**
 

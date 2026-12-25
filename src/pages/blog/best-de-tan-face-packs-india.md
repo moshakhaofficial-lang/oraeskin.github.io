@@ -31,10 +31,10 @@ We compared four popular packs by their ingredients and price per gram, and scor
 
 | Pack | Key Ingredients | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Raaga Professional De-Tan](/reviews/raaga-professional-detan-cream/)** | Kojic Acid, Milk | Salon-Style De-Tan | ₹414 (6 x 12g) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21) |
-| **[Biotique Fruit De-Tan Face Pack](/reviews/biotique-fruit-detan-face-pack/)** | Fuller's Earth, Red Ochre, Fruit Juices | Oily Skin, Cheapest | ₹150 (85g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00791CPWO?tag=oraeskin-21) |
-| **[Foxtale Detan Face Mask](/reviews/foxtale-detan-face-mask/)** | Kaolin, Lactic Acid, Glycerin | Dry or Normal Skin | ₹236 (12g) | 6.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FSY8FLCX?tag=oraeskin-21) |
-| **[O3+ D-TAN Pack](/reviews/o3-plus-dtan-pack/)** | Mint, Eucalyptus Oil | Cooling Salon Feel | ₹730 (50g) | 6.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B076499WTV?tag=oraeskin-21) |
+| **[Raaga Professional De-Tan](/reviews/raaga-professional-detan-cream/)** | Kojic Acid, Milk | Salon-Style De-Tan | \~₹400 (6 x 12g) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21) |
+| **[Biotique Fruit De-Tan Face Pack](/reviews/biotique-fruit-detan-face-pack/)** | Fuller's Earth, Red Ochre, Fruit Juices | Oily Skin, Cheapest | \~₹150 (85g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00791CPWO?tag=oraeskin-21) |
+| **[Foxtale Detan Face Mask](/reviews/foxtale-detan-face-mask/)** | Kaolin, Lactic Acid, Glycerin | Dry or Normal Skin | \~₹250 (12g) | 6.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FSY8FLCX?tag=oraeskin-21) |
+| **[O3+ D-TAN Pack](/reviews/o3-plus-dtan-pack/)** | Mint, Eucalyptus Oil | Cooling Salon Feel | \~₹750 (50g) | 6.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B076499WTV?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 1 December 2026 and change often.*
 
@@ -47,7 +47,7 @@ The salon de-tan many parlours use, in six single-use sachets. It's the only pac
 - **Key ingredients**: Kojic Acid, Milk (only these are named on the listing)
 - **Texture**: Cream pack, left on for 10–15 minutes
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹414 for 6 x 12g sachets (₹5.8/g)
+- **Price**: \~₹400 for 6 x 12g sachets (\~₹6/g)
 - **Skip it if**: your skin is sensitive or broken, or you already use strong acids or retinoids.
 
 **Pros:** Kojic acid, in hygienic sachets that also work on hands and feet. **Cons:** The kojic acid strength and full ingredient list aren't shown, and rinse-off contact time is short.
@@ -79,7 +79,7 @@ Kaolin clay with glycerin, betaine and xylitol, so it cleans without the tight, 
 - **Key ingredients**: Kaolin, Glycerin, Betaine, Lactic Acid (low in the list)
 - **Texture**: Clay mask — soft, not tight
 - **Fragrance**: Added fragrance, plus menthol
-- **Price**: ₹236 for 12g (₹19.7/g)
+- **Price**: \~₹250 for 12g (\~₹20/g)
 - **Skip it if**: you react to fragrance or menthol.
 
 **Pros:** Kind to drier skin, with transparent ingredients. **Cons:** Lactic acid is near the end of the list, so exfoliation is mild. The 12g size is expensive per gram; a 75g size is also listed.
@@ -95,7 +95,7 @@ A well-known parlour brand with a cooling mint and eucalyptus feel.
 - **Key ingredients**: Mint, Eucalyptus Oil (no full ingredient list on the listing)
 - **Texture**: Cream pack — cooling
 - **Fragrance**: Essential oils (mint, eucalyptus)
-- **Price**: ₹730 for 50g (₹14.6/g)
+- **Price**: \~₹750 for 50g (\~₹15/g)
 - **Skip it if**: you have sensitive skin; essential oils can sting.
 
 **Pros:** Popular, with a pleasant cooling feel. **Cons:** No proven de-tan ingredient named and no full ingredient list. It's also the most expensive here per gram, so you mostly pay for the brand.

@@ -22,9 +22,9 @@ India is often referred to as the diabetes capital of the world, with over 100 m
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **CeraVe — Moisturizing Cream with Ceramides** | 3 Essential Ceramides + Hyaluronic Acid + MVE | Continuous 24-Hour Deep Hydration for Diabetic Xerosis | ~₹349 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
-| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex + PEA (Palmitoylethanolamide) | Quenching Neuropathic Diabetic Itching & Healing Cracks | ~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
-| **Cetaphil — Gentle Skin Hydrating Cleanser** | Micellar Base + Glycerin + Niacinamide | Zero-Stripping, Fragrance-Free Cleansing for Thin Skin | ~₹370 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
+| **CeraVe — Moisturizing Cream with Ceramides** | 3 Essential Ceramides + Hyaluronic Acid + MVE | Continuous 24-Hour Deep Hydration for Diabetic Xerosis | \~₹349 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
+| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex + PEA (Palmitoylethanolamide) | Quenching Neuropathic Diabetic Itching & Healing Cracks | \~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
+| **Cetaphil — Gentle Skin Hydrating Cleanser** | Micellar Base + Glycerin + Niacinamide | Zero-Stripping, Fragrance-Free Cleansing for Thin Skin | \~₹370 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
 
 ---
 
@@ -59,7 +59,7 @@ Elevated systemic glucose levels cause profound biochemical changes throughout a
 ## In-Depth Clinical Product Reviews
 
 ### CeraVe Moisturizing Cream with Ceramides
-- **Amazon Price**: ~₹420
+- **Amazon Price**: \~₹420
 - **Direct Amazon Link**: [Buy CeraVe Moisturizing Cream with Ceramides on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21)
 
 The premier emollient cream for diabetic xerosis. Packed with 3 physiological ceramides and hyaluronic acid, its MVE sustained-release technology ensures continuous barrier hydration throughout the day without greasy residue.
@@ -75,7 +75,7 @@ The premier emollient cream for diabetic xerosis. Packed with 3 physiological ce
 ---
 
 ### Bioderma Atoderm Intensive Baume
-- **Amazon Price**: ~₹790
+- **Amazon Price**: \~₹790
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 Diabetic pruritus (itching) can be relentless and neuropathic. Bioderma incorporates Palmitoylethanolamide (PEA), a biological lipid that suppresses neuro-itch receptors, breaking the destructive scratch-tear-infection cycle.
@@ -91,7 +91,7 @@ Diabetic pruritus (itching) can be relentless and neuropathic. Bioderma incorpor
 ---
 
 ### Cetaphil Gentle Skin Hydrating Cleanser
-- **Amazon Price**: ~₹335
+- **Amazon Price**: \~₹335
 - **Direct Amazon Link**: [Buy Cetaphil Gentle Skin Hydrating Cleanser on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21)
 
 Diabetic skin is thin and easily traumatized by friction. This soap-free, non-foaming cleanser purges debris while keeping the skin's acidic pH intact and reinforcing hydration with panthenol and glycerin.

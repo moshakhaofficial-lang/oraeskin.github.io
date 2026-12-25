@@ -31,11 +31,11 @@ We read the ingredients of five popular eye creams and scored each with our [for
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Conscious Chemist Retinol Peptide Eye Cream](/reviews/conscious-chemist-retinol-eye-cream/)** | Retinol, Caffeine, Peptides | Fine Lines, Puffiness | ₹327 (15ml) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CS6QCFH1?tag=oraeskin-21) |
-| **[Mamaearth Bye Bye Dark Circle Eye Cream](/reviews/mamaearth-bye-bye-dark-circle/)** | Peptides, Daisy Extract | Mild Dark Circles, Dryness | ₹347 (20g) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082FL9GB6?tag=oraeskin-21) |
-| **[mCaffeine Coffee Under Eye Cream Gel](/reviews/mcaffeine-coffee-eye-cream/)** | Caffeine, Hyaluronic Acid | Morning Puffiness | ₹262 (15ml) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDLQM45X?tag=oraeskin-21) |
-| **[Himalaya Under Eye Cream](/reviews/himalaya-under-eye-cream/)** | Wheat Germ Oil, Vitamin E | Dry Under-Eyes, Budget | ₹174 (15ml) | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0041J4E9Y?tag=oraeskin-21) |
-| **[Bella Vita EyeLift Under Eye Cream](/reviews/bella-vita-eyelift-cream/)** | Cucumber, Aloe Vera | Cooling Tired Eyes | ₹189 (20ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CS5DQ6N?tag=oraeskin-21) |
+| **[Conscious Chemist Retinol Peptide Eye Cream](/reviews/conscious-chemist-retinol-eye-cream/)** | Retinol, Caffeine, Peptides | Fine Lines, Puffiness | \~₹350 (15ml) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CS6QCFH1?tag=oraeskin-21) |
+| **[Mamaearth Bye Bye Dark Circle Eye Cream](/reviews/mamaearth-bye-bye-dark-circle/)** | Peptides, Daisy Extract | Mild Dark Circles, Dryness | \~₹350 (20g) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B082FL9GB6?tag=oraeskin-21) |
+| **[mCaffeine Coffee Under Eye Cream Gel](/reviews/mcaffeine-coffee-eye-cream/)** | Caffeine, Hyaluronic Acid | Morning Puffiness | \~₹250 (15ml) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDLQM45X?tag=oraeskin-21) |
+| **[Himalaya Under Eye Cream](/reviews/himalaya-under-eye-cream/)** | Wheat Germ Oil, Vitamin E | Dry Under-Eyes, Budget | \~₹150 (15ml) | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0041J4E9Y?tag=oraeskin-21) |
+| **[Bella Vita EyeLift Under Eye Cream](/reviews/bella-vita-eyelift-cream/)** | Cucumber, Aloe Vera | Cooling Tired Eyes | \~₹200 (20ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CS5DQ6N?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 22 November 2026 and change often.*
 
@@ -48,7 +48,7 @@ Retinol, caffeine and two peptides in one unscented gel cream, with a cooling me
 - **Key actives**: Retinol, Caffeine, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7
 - **Texture & finish**: Gel cream with roller — cooling
 - **Fragrance**: Fragrance-free
-- **Price**: ₹327 for 15ml (₹21.8/ml)
+- **Price**: \~₹350 for 15ml (\~₹22/ml)
 - **Skip it if**: you are pregnant or breastfeeding, or your eyelids are very sensitive.
 
 **Pros:** The most useful combination of actives here, and unscented. **Cons:** The retinol strength isn't stated, and it is less established than the big brands. If you are new to retinol, start every other night.
@@ -64,7 +64,7 @@ A comfortable cream with two peptides and plant extracts, with the full ingredie
 - **Key actives**: Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Daisy Flower Extract, Cucumber Extract
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Allergen-free fragrance (as stated on the listing)
-- **Price**: ₹347 for 20g (₹17.4/g)
+- **Price**: \~₹350 for 20g (\~₹17/g)
 - **Skip it if**: your dark circles are deep and hereditary.
 
 **Pros:** Peptides plus a moisturising base, and full transparency. **Cons:** Fragrance isn't ideal near the eyes.
@@ -80,7 +80,7 @@ Caffeine can briefly tighten puffy under-eyes, which makes this the most sensibl
 - **Key actives**: Caffeine, Coffee Extract, Hyaluronic Acid, Vitamin E
 - **Texture & finish**: Cream gel — light
 - **Fragrance**: Added fragrance (coffee)
-- **Price**: ₹262 for 15ml (₹17.5/ml)
+- **Price**: \~₹250 for 15ml (\~₹18/ml)
 - **Skip it if**: your circles are mainly brown pigment rather than puffiness.
 
 **Pros:** Caffeine in a light gel. **Cons:** The caffeine strength isn't stated, and the full ingredient list isn't on the listing.
@@ -96,7 +96,7 @@ A nourishing herbal cream with wheat germ oil and vitamin E for dry under-eye sk
 - **Key actives**: Wheat Germ Oil, Vitamin E, Cipadessa Baccifera, Winter Begonia
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Added fragrance (floral)
-- **Price**: ₹174 for 15ml (₹11.6/ml)
+- **Price**: \~₹150 for 15ml (\~₹12/ml)
 - **Skip it if**: you want proven ingredients for dark circles, or have a wheat allergy.
 
 **Pros:** Very cheap, and fine for dryness. **Cons:** Its herbal actives have little evidence for dark circles, and the full ingredient list isn't on the listing.
@@ -112,7 +112,7 @@ The most popular eye product of the five. It is a cucumber and aloe gel that fee
 - **Key actives**: Cucumber, Aloe Vera, Almond Oil
 - **Texture & finish**: Gel — cooling
 - **Fragrance**: Added fragrance (cucumber)
-- **Price**: ₹189 for 20ml (₹9.4/ml)
+- **Price**: \~₹200 for 20ml (\~₹9/ml)
 - **Skip it if**: you want a real treatment for lines or dark circles.
 
 **Pros:** Cheap and soothing. **Cons:** The listing names retinol as an active, but its description mentions only cucumber, aloe and almond oil, and the full ingredient list isn't printed. It has the lowest rating here.
@@ -125,7 +125,7 @@ The most popular eye product of the five. It is a cucumber and aloe gel that fee
 
 ---
 
-**For quick de-puffing,** cold works faster than any cream. A chilled [BoldHealth Cooling Eye Gel Mask](/reviews/boldhealth-cooling-eye-gel-mask/) (₹189, [check price on Amazon.in](https://www.amazon.in/dp/B0B4WTMRSS?tag=oraeskin-21)) or an [Aegon ice roller](/reviews/aegon-ice-roller/) (₹129) calms morning puffiness for a few hours. Our [facial steamer vs ice roller](/blog/facial-steamer-vs-ice-roller-india/) guide compares more cold tools.
+**For quick de-puffing,** cold works faster than any cream. A chilled [BoldHealth Cooling Eye Gel Mask](/reviews/boldhealth-cooling-eye-gel-mask/) (\~₹200, [check price on Amazon.in](https://www.amazon.in/dp/B0B4WTMRSS?tag=oraeskin-21)) or an [Aegon ice roller](/reviews/aegon-ice-roller/) (\~₹150) calms morning puffiness for a few hours. Our [facial steamer vs ice roller](/blog/facial-steamer-vs-ice-roller-india/) guide compares more cold tools.
 
 ---
 

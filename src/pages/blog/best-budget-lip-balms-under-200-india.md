@@ -22,9 +22,9 @@ You don't need to spend much on lip care. Every pick below is under ₹200 on Am
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Deconstruct Brightening Lip Balm SPF 50](/reviews/deconstruct-brightening-lip-balm-spf50/)** | SPF 50 + Vitamin C | Dark Lips, Uneven Lip Tone | ₹193 (4.5g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BV34LQRP?tag=oraeskin-21) |
-| **[Dot & Key Barrier Repair Hydrating Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/)** | SPF 50 (Uvinul A Plus + Octinoxate) + Shea Butter | Dry Lips, Sun Protection | ₹199 (4.5g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DCBCL72R?tag=oraeskin-21) |
-| **[Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/)** | Vitamin C (Ascorbyl Palmitate) + Vitamin E | Dry Flaking Lips, Dehydration Fissures | ₹207 (15ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08RX6S5D1?tag=oraeskin-21) |
+| **[Deconstruct Brightening Lip Balm SPF 50](/reviews/deconstruct-brightening-lip-balm-spf50/)** | SPF 50 + Vitamin C | Dark Lips, Uneven Lip Tone | \~₹200 (4.5g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BV34LQRP?tag=oraeskin-21) |
+| **[Dot & Key Barrier Repair Hydrating Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/)** | SPF 50 (Uvinul A Plus + Octinoxate) + Shea Butter | Dry Lips, Sun Protection | \~₹200 (4.5g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DCBCL72R?tag=oraeskin-21) |
+| **[Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/)** | Vitamin C (Ascorbyl Palmitate) + Vitamin E | Dry Flaking Lips, Dehydration Fissures | \~₹200 (15ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08RX6S5D1?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -32,12 +32,12 @@ You don't need to spend much on lip care. Every pick below is under ₹200 on Am
 
 ## 1. Deconstruct Brightening Lip Balm SPF 50 — *Best for Dark Lips*
 
-SPF 50 with vitamin C and resorcinol, unflavoured, for ₹193.
+SPF 50 with vitamin C and resorcinol, unflavoured, for \~₹200.
 
 - **Key actives**: SPF 50, Vitamin C, Resorcinol, Murumuru & Cupuaçu Butter
 - **Texture & finish**: Smooth Stick — natural
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹193 for 4.5g (₹42.9/g)
+- **Price**: \~₹200 for 4.5g (\~₹43/g)
 - **Skip it if**: you are pregnant (the brand advises discretion) or your lips are cracked and stinging.
 
 **Pros:** SPF 50 with brightening vitamin C and resorcinol. **Cons:** Brightening is gradual — weeks of daily use.
@@ -48,12 +48,12 @@ SPF 50 with vitamin C and resorcinol, unflavoured, for ₹193.
 
 ## 2. Dot & Key Barrier Repair Hydrating Lip Balm SPF 50 — *Best Moisturising SPF Balm*
 
-SPF 50 with shea butter and avocado oil, for ₹199.
+SPF 50 with shea butter and avocado oil, for \~₹200.
 
 - **Key actives**: SPF 50 (Uvinul A Plus + Octinoxate), Shea Butter, Avocado Oil, Petrolatum
 - **Texture & finish**: Waxy Stick — natural, non-tinted
 - **Fragrance**: Added Fragrance
-- **Price**: ₹199 for 4.5g (₹44.2/g)
+- **Price**: \~₹200 for 4.5g (\~₹44/g)
 - **Skip it if**: you prefer petrolatum-free or flavour-free lip care.
 
 **Pros:** SPF 50 with Uvinul A Plus for UVA. **Cons:** Contains petrolatum and flavouring.
@@ -64,12 +64,12 @@ SPF 50 with shea butter and avocado oil, for ₹199.
 
 ## 3. Dot & Key Vitamin C+E Lip Sleeping Mask — *Best Overnight Mask*
 
-A shea butter lip mask with vitamins C and E, for ₹194.
+A shea butter lip mask with vitamins C and E, for \~₹200.
 
 - **Key actives**: Vitamin C (Ascorbyl Palmitate), Vitamin E, Raw Shea Butter, Castor Oil
 - **Texture & finish**: Thick Velvety Butter — glossy moisture blanket
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹207 for 15ml (₹13.8/ml)
+- **Price**: \~₹200 for 15ml (\~₹14/ml)
 - **Skip it if**: you want a daytime matte balm that sits flat under matte liquid lipstick.
 
 **Pros:** A thick overnight layer that leaves lips softer by morning. **Cons:** Rich buttery consistency is too thick for daytime outdoor use.
@@ -80,7 +80,7 @@ A shea butter lip mask with vitamins C and E, for ₹194.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Deconstruct Brightening Lip Balm SPF 50](/reviews/deconstruct-brightening-lip-balm-spf50/) works out cheapest at about ₹43 per g (₹193 for 4.5g). [Dot & Key Barrier Repair Hydrating Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/) is next at about ₹44 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Deconstruct Brightening Lip Balm SPF 50](/reviews/deconstruct-brightening-lip-balm-spf50/) works out cheapest at about ₹43 per g (\~₹200 for 4.5g). [Dot & Key Barrier Repair Hydrating Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/) is next at about ₹44 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Deconstruct Brightening Lip Balm SPF 50](/reviews/deconstruct-brightening-lip-balm-spf50/) is fragrance-free. [Dot & Key Barrier Repair Hydrating Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/) contains added fragrance or flavour. The listing for Dot & Key Vitamin C+E Lip Sleeping Mask does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

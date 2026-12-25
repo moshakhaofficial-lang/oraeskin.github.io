@@ -32,10 +32,10 @@ For longer-term dark circle care, an eye cream with caffeine, retinoids or niaci
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Mizon Snail Intensive Gold Eye Gel Patch](/reviews/mizon-snail-gold-eye-patch/)** | Snail Mucin + Gold | Puffiness, Dehydration | ₹899 (60 patches) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07KGMWBHM?tag=oraeskin-21) |
-| **[Dot & Key Watermelon Cooling Hydrogel Under Eye Patches](/reviews/dotkey-watermelon-eye-patches/)** | Watermelon Extract + Hyaluronic Acid | Puffiness, Dehydration | ₹695 (60 patches) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C5HPRVP7?tag=oraeskin-21) |
-| **[mCaffeine Coffee Hydrogel Under Eye Patches](/reviews/mcaffeine-coffee-eye-patches/)** | Caffeine (Coffee) + Hyaluronic Acid | Puffiness, Tired Eyes | ₹399 (30 patches) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CR44H3PC?tag=oraeskin-21) |
-| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | ₹900 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
+| **[Mizon Snail Intensive Gold Eye Gel Patch](/reviews/mizon-snail-gold-eye-patch/)** | Snail Mucin + Gold | Puffiness, Dehydration | \~₹900 (60 patches) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07KGMWBHM?tag=oraeskin-21) |
+| **[Dot & Key Watermelon Cooling Hydrogel Under Eye Patches](/reviews/dotkey-watermelon-eye-patches/)** | Watermelon Extract + Hyaluronic Acid | Puffiness, Dehydration | \~₹700 (60 patches) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C5HPRVP7?tag=oraeskin-21) |
+| **[mCaffeine Coffee Hydrogel Under Eye Patches](/reviews/mcaffeine-coffee-eye-patches/)** | Caffeine (Coffee) + Hyaluronic Acid | Puffiness, Tired Eyes | \~₹400 (30 patches) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CR44H3PC?tag=oraeskin-21) |
+| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | \~₹900 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -48,7 +48,7 @@ Snail mucin hydrogel patches, 30 pairs.
 - **Key actives**: Snail Mucin, Gold
 - **Texture & finish**: Hydrogel Patch — hydrated, cool
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹899 for 60 patches
+- **Price**: \~₹900 for 60 patches
 - **Skip it if**: you expect them to remove dark circles.
 
 **Pros:** Cooling snail mucin hydrogel, 30 pairs in a jar. **Cons:** Effects are temporary, mainly hydration and cooling.
@@ -59,12 +59,12 @@ Snail mucin hydrogel patches, 30 pairs.
 
 ## 2. Dot & Key Watermelon Cooling Hydrogel Under Eye Patches — *Best Cooling Eye Patches*
 
-Hyaluronic acid and niacinamide patches, 30 pairs for ₹623.
+Hyaluronic acid and niacinamide patches, 30 pairs for \~₹600.
 
 - **Key actives**: Watermelon Extract, Hyaluronic Acid, Niacinamide
 - **Texture & finish**: Hydrogel Patch — cool, hydrated
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹695 for 60 patches
+- **Price**: \~₹700 for 60 patches
 - **Skip it if**: you want a strong dark-circle treatment.
 
 **Pros:** Hyaluronic acid and niacinamide. **Cons:** A newer product with fewer buyer reviews so far.
@@ -80,7 +80,7 @@ Caffeine hydrogel patches for puffy, tired eyes.
 - **Key actives**: Caffeine (Coffee), Hyaluronic Acid
 - **Texture & finish**: Hydrogel Patch — cool
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹399 for 30 patches
+- **Price**: \~₹400 for 30 patches
 - **Skip it if**: you need many uses; 15 pairs go quickly.
 
 **Pros:** Caffeine for puffiness. **Cons:** Only 15 pairs, about ₹27 a pair.
@@ -96,7 +96,7 @@ A caffeine eye serum for longer-term care between events.
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (₹30.0/ml)
+- **Price**: ₹900 for 30ml (\~₹30/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.
@@ -111,7 +111,7 @@ A caffeine eye serum for longer-term care between events.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Dot & Key Watermelon Cooling Hydrogel Under Eye Patches](/reviews/dotkey-watermelon-eye-patches/) works out cheapest at about ₹12 per patch (₹695 for 60 patches). [mCaffeine Coffee Hydrogel Under Eye Patches](/reviews/mcaffeine-coffee-eye-patches/) is next at about ₹13 per patch. Prices were checked on Amazon.in in December 2026 and change often.
+[Dot & Key Watermelon Cooling Hydrogel Under Eye Patches](/reviews/dotkey-watermelon-eye-patches/) works out cheapest at about ₹12 per patch (\~₹700 for 60 patches). [mCaffeine Coffee Hydrogel Under Eye Patches](/reviews/mcaffeine-coffee-eye-patches/) is next at about ₹13 per patch. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/) is fragrance-free. The listings for Mizon Snail Intensive Gold Eye Gel Patch, Dot & Key Watermelon Cooling Hydrogel Under Eye Patches and mCaffeine Coffee Hydrogel Under Eye Patches do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

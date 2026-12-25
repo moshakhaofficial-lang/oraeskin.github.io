@@ -26,9 +26,9 @@ Even with a gentle acid, stop if your skin burns or stays red. A compromised bar
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/)** | 3% Gluconolactone (PHA) + Multi-Biotics (Pre & Probiotics) | Stinging Skin, Micro-Flakes | ₹358 (150ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08S581RXJ?tag=oraeskin-21) |
-| **[Anua Heartleaf 77 Clear Pad](/reviews/anua-heartleaf-77-clear-pad/)** | Heartleaf (Houttuynia Cordata) Extract (77%) + PHA (Gluconolactone) | Texture, Dullness | ₹2,000 (70 pads) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08JLMRTZS?tag=oraeskin-21) |
-| **[Hyphen 7% Ceramides-NMF Milky Toner Essence](/reviews/hyphen-ceramide-milky-toner/)** | Ceramides (5 types) + NMF (Urea, Sodium PCA, Sodium Lactate) | Dehydration, Barrier Repair | ₹446 (100ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DMPDCBLH?tag=oraeskin-21) |
+| **[Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/)** | 3% Gluconolactone (PHA) + Multi-Biotics (Pre & Probiotics) | Stinging Skin, Micro-Flakes | \~₹350 (150ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08S581RXJ?tag=oraeskin-21) |
+| **[Anua Heartleaf 77 Clear Pad](/reviews/anua-heartleaf-77-clear-pad/)** | Heartleaf (Houttuynia Cordata) Extract (77%) + PHA (Gluconolactone) | Texture, Dullness | \~₹2,000 (70 pads) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08JLMRTZS?tag=oraeskin-21) |
+| **[Hyphen 7% Ceramides-NMF Milky Toner Essence](/reviews/hyphen-ceramide-milky-toner/)** | Ceramides (5 types) + NMF (Urea, Sodium PCA, Sodium Lactate) | Dehydration, Barrier Repair | \~₹450 (100ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DMPDCBLH?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -36,12 +36,12 @@ Even with a gentle acid, stop if your skin burns or stays red. A compromised bar
 
 ## 1. Minimalist PHA 3% Alcohol-Free Face Toner — *Best PHA Toner*
 
-3% gluconolactone with prebiotics and polyglutamic acid, at ₹338 for 150ml.
+3% gluconolactone with prebiotics and polyglutamic acid, at \~₹350 for 150ml.
 
 - **Key actives**: 3% Gluconolactone (PHA), Multi-Biotics (Pre & Probiotics), Polyglutamic Acid
 - **Texture & finish**: Hydrating Essence Water — plump dewy smoothness
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹358 for 150ml (₹2.4/ml)
+- **Price**: \~₹350 for 150ml (₹2.4/ml)
 - **Skip it if**: you require aggressive pore-clearing for deep cystic acne nodules.
 
 **Pros:** PHAs are among the gentlest acids, so stinging is less likely than with glycolic acid. **Cons:** Exfoliates more gradually compared to strong 8% Glycolic acid.
@@ -73,7 +73,7 @@ A ceramide milky toner for the nights you are not exfoliating.
 - **Key actives**: Ceramides (5 types), NMF (Urea, Sodium PCA, Sodium Lactate), Rice Water, Oat Extract
 - **Texture & finish**: Milky Essence — soft, dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹446 for 100ml (₹4.5/ml)
+- **Price**: \~₹450 for 100ml (\~₹5/ml)
 - **Skip it if**: you have very oily skin that dislikes any emollient feel.
 
 **Pros:** Five ceramides plus NMFs. **Cons:** Only 100ml.
@@ -88,7 +88,7 @@ A ceramide milky toner for the nights you are not exfoliating.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) works out cheapest at about ₹2.4 per ml (₹358 for 150ml). [Hyphen 7% Ceramides-NMF Milky Toner Essence](/reviews/hyphen-ceramide-milky-toner/) is next at about ₹4.5 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) works out cheapest at about ₹2.4 per ml (\~₹350 for 150ml). [Hyphen 7% Ceramides-NMF Milky Toner Essence](/reviews/hyphen-ceramide-milky-toner/) is next at about ₹4.5 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/), [Anua Heartleaf 77 Clear Pad](/reviews/anua-heartleaf-77-clear-pad/) and [Hyphen 7% Ceramides-NMF Milky Toner Essence](/reviews/hyphen-ceramide-milky-toner/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

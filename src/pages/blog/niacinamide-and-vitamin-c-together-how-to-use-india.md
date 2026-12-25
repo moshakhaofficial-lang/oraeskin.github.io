@@ -71,15 +71,15 @@ A combined serum is the simplest. You apply one step, and the brand has formulat
 
 | Product | What It Has | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **[The Derma Co 10% Vitamin C + 5% Niacinamide](/reviews/dermaco-vitc-10/)** | Both in one bottle | ₹559 | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096MNYLWS?tag=oraeskin-21) |
-| **[WishCare Super Bright C16](/reviews/wishcare-c16-vitc-serum/)** | 10% vitamin C + 4% niacinamide + other brighteners | ₹570 | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DGGPFD1H?tag=oraeskin-21) |
-| **[Minimalist 10% Vitamin C](/reviews/minimalist-vitc-10/)** | Vitamin C alone, gentle form | ₹575 | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21) |
-| **[Minimalist 10% Niacinamide](/reviews/minimalist-niacinamide-10/)** | Niacinamide alone, with zinc PCA | ₹479 | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
-| **[The Derma Co 10% Niacinamide](/reviews/dermaco-10-niacinamide/)** | Niacinamide with zinc and centella | ₹499 | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TQGMWT1?tag=oraeskin-21) |
+| **[The Derma Co 10% Vitamin C + 5% Niacinamide](/reviews/dermaco-vitc-10/)** | Both in one bottle | \~₹550 | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096MNYLWS?tag=oraeskin-21) |
+| **[WishCare Super Bright C16](/reviews/wishcare-c16-vitc-serum/)** | 10% vitamin C + 4% niacinamide + other brighteners | \~₹550 | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DGGPFD1H?tag=oraeskin-21) |
+| **[Minimalist 10% Vitamin C](/reviews/minimalist-vitc-10/)** | Vitamin C alone, gentle form | \~₹600 | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21) |
+| **[Minimalist 10% Niacinamide](/reviews/minimalist-niacinamide-10/)** | Niacinamide alone, with zinc PCA | \~₹500 | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
+| **[The Derma Co 10% Niacinamide](/reviews/dermaco-10-niacinamide/)** | Niacinamide with zinc and centella | \~₹500 | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TQGMWT1?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often.*
 
-### The one-bottle choice: The Derma Co 10% Vitamin C with 5% Niacinamide (₹559, 30ml)
+### The one-bottle choice: The Derma Co 10% Vitamin C with 5% Niacinamide (\~₹550, 30ml)
 
 It uses **ethyl ascorbic acid**, a stable form of vitamin C, with niacinamide, ferulic acid and hyaluronic acid in a watery serum. It suits dull skin with dark spots and visible pores. The listing doesn't state whether it's fragranced, and brightening needs 8–12 weeks with daily sunscreen.
 
@@ -87,13 +87,13 @@ It uses **ethyl ascorbic acid**, a stable form of vitamin C, with niacinamide, f
 
 ### Two separate serums, gentle vitamin C: Minimalist
 
-The [Minimalist 10% Vitamin C](/reviews/minimalist-vitc-10/) (₹575, 30ml) uses ethyl ascorbic acid with centella to calm the skin. It's fragrance-free and one of the gentler options for beginners and sensitive skin. Pair it with the [Minimalist 10% Niacinamide](/reviews/minimalist-niacinamide-10/) (₹479, 30ml), which is fragrance-free and has zinc PCA for oily skin.
+The [Minimalist 10% Vitamin C](/reviews/minimalist-vitc-10/) (\~₹600, 30ml) uses ethyl ascorbic acid with centella to calm the skin. It's fragrance-free and one of the gentler options for beginners and sensitive skin. Pair it with the [Minimalist 10% Niacinamide](/reviews/minimalist-niacinamide-10/) (\~₹500, 30ml), which is fragrance-free and has zinc PCA for oily skin.
 
 👉 **[Check the Minimalist Vitamin C price on Amazon.in](https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21)**
 
 ### Strong multi-active: WishCare C16
 
-The [WishCare Super Bright C16](/reviews/wishcare-c16-vitc-serum/) (₹570) packs vitamin C, niacinamide, kojic acid, ferulic acid and butylresorcinol into one serum for stubborn dark spots. More actives means more chance of irritation, and the listing doesn't give the full ingredient list. Patch-test it first.
+The [WishCare Super Bright C16](/reviews/wishcare-c16-vitc-serum/) (\~₹550) packs vitamin C, niacinamide, kojic acid, ferulic acid and butylresorcinol into one serum for stubborn dark spots. More actives means more chance of irritation, and the listing doesn't give the full ingredient list. Patch-test it first.
 
 ---
 

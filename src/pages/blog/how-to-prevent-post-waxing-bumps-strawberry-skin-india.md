@@ -22,9 +22,9 @@ Visiting the salon for a body wax (*rica* or normal sugar wax) or shaving your l
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Minimalist — 2% Salicylic Acid Body Wash** | 2% Salicylic Acid + Betaine + LHA | Clearing Open Follicles & Preventing Post-Wax Bumps | ~₹314 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21) |
-| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex + PEA | Soothing Post-Wax Trauma & Sealing Raw Body Skin | ~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
-| **Minimalist — 8% Glycolic Acid Exfoliating Liquid** | 8% Pure Glycolic Acid + Bamboo Water | Dissolving Keratin Plugs & Smoothing Strawberry Skin | ~₹439 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
+| **Minimalist — 2% Salicylic Acid Body Wash** | 2% Salicylic Acid + Betaine + LHA | Clearing Open Follicles & Preventing Post-Wax Bumps | \~₹314 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21) |
+| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex + PEA | Soothing Post-Wax Trauma & Sealing Raw Body Skin | \~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
+| **Minimalist — 8% Glycolic Acid Exfoliating Liquid** | 8% Pure Glycolic Acid + Bamboo Water | Dissolving Keratin Plugs & Smoothing Strawberry Skin | \~₹439 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
 
 ---
 
@@ -54,7 +54,7 @@ Two distinct dermatological conditions cause rough, bumpy body skin:
 ## In-Depth Clinical Product Reviews
 
 ### Minimalist 2% Salicylic Acid Body Wash
-- **Amazon Price**: ~₹399
+- **Amazon Price**: \~₹399
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Body Wash on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21)
 
 A non-drying, sulfate-free body cleanser loaded with 2% Salicylic Acid and LHA. It clears dead skin and cleanses deep into pores across the arms, legs, and back, eliminating the bacteria that cause post-wax bumps.
@@ -70,7 +70,7 @@ A non-drying, sulfate-free body cleanser loaded with 2% Salicylic Acid and LHA. 
 ---
 
 ### Bioderma Atoderm Intensive Baume
-- **Amazon Price**: ~₹790
+- **Amazon Price**: \~₹790
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 Freshly waxed skin is structurally compromised and inflamed. Bioderma's PEA-enriched medical balm immediately quenches the fiery stinging sensation and rebuilds the lipid barrier without clogging open follicles.
@@ -86,7 +86,7 @@ Freshly waxed skin is structurally compromised and inflamed. Bioderma's PEA-enri
 ---
 
 ### Minimalist 8% Glycolic Acid Exfoliating Liquid
-- **Amazon Price**: ~₹499
+- **Amazon Price**: \~₹499
 - **Direct Amazon Link**: [Buy Minimalist 8% Glycolic Acid Exfoliating Liquid on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21)
 
 The ultimate chemical exfoliant for stubborn strawberry legs and keratosis pilaris. Glycolic acid's small molecular size penetrates and dissolves the adhesive bonds between rough keratin plugs, revealing silky-smooth limbs.

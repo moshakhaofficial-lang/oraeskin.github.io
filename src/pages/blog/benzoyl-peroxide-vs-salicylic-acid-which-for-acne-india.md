@@ -43,13 +43,13 @@ If your acne is **painful, deep (cystic), leaving scars, or hasn't improved in 8
 
 | Need | Our Pick | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Red pimples (spot treatment)** | **[Benzac AC 2.5% BPO Gel](/reviews/benzac-ac-2-5-gel/)** | ₹150 | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TBBDRYZ?tag=oraeskin-21) |
-| **Red pimples (wash)** | **[The Derma Co 2.5% BPO Face Wash](/reviews/dermaco-bpo-facewash/)** | ₹269 | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DZ7L2RD1?tag=oraeskin-21) |
-| **Blackheads (wash)** | **[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** | ₹268 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **Mild acne, first routine** | **[The Derma Co 1% Salicylic Face Wash](/reviews/dermaco-1-salicylic-facewash/)** | ₹253 | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095J52W7P?tag=oraeskin-21) |
-| **Whiteheads (leave-on)** | **[Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/)** | ₹475 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GG9M863?tag=oraeskin-21) |
-| **Single spot (both ideas in one)** | **[Sebogel Salicylic Acid & Nicotinamide Gel](/reviews/sebogel-spot-gel/)** | ₹200 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
-| **Back and chest acne** | **[Benzac AC 5% Gel Wash](/reviews/benzac-ac-5-wash/)** | ₹503 | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CD1RSQLT?tag=oraeskin-21) |
+| **Red pimples (spot treatment)** | **[Benzac AC 2.5% BPO Gel](/reviews/benzac-ac-2-5-gel/)** | \~₹150 | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TBBDRYZ?tag=oraeskin-21) |
+| **Red pimples (wash)** | **[The Derma Co 2.5% BPO Face Wash](/reviews/dermaco-bpo-facewash/)** | \~₹250 | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DZ7L2RD1?tag=oraeskin-21) |
+| **Blackheads (wash)** | **[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** | \~₹250 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **Mild acne, first routine** | **[The Derma Co 1% Salicylic Face Wash](/reviews/dermaco-1-salicylic-facewash/)** | \~₹250 | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095J52W7P?tag=oraeskin-21) |
+| **Whiteheads (leave-on)** | **[Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/)** | \~₹500 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GG9M863?tag=oraeskin-21) |
+| **Single spot (both ideas in one)** | **[Sebogel Salicylic Acid & Nicotinamide Gel](/reviews/sebogel-spot-gel/)** | \~₹200 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
+| **Back and chest acne** | **[Benzac AC 5% Gel Wash](/reviews/benzac-ac-5-wash/)** | \~₹500 | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CD1RSQLT?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often.*
 
@@ -63,7 +63,7 @@ If your acne is **painful, deep (cystic), leaving scars, or hasn't improved in 8
 
 **Our pick: [Benzac AC 2.5% Gel](/reviews/benzac-ac-2-5-gel/)** (₹150, 20g). A short, fragrance-free, water-based gel at a very low price. Use it every other night at first and moisturise well. Expect dryness and peeling in the first few weeks.
 
-**If you prefer a wash:** the [Derma Co 2.5% Benzoyl Peroxide Face Wash](/reviews/dermaco-bpo-facewash/) (₹269, 100ml) adds ceramides, and is the easiest way to try BPO on the face, chest or back. Leave it on for one to two minutes before rinsing.
+**If you prefer a wash:** the [Derma Co 2.5% Benzoyl Peroxide Face Wash](/reviews/dermaco-bpo-facewash/) (\~₹250, 100ml) adds ceramides, and is the easiest way to try BPO on the face, chest or back. Leave it on for one to two minutes before rinsing.
 
 **Things to know:**
 - **It bleaches.** Use white towels and pillowcases, and let it dry before you lie down.
@@ -79,8 +79,8 @@ If your acne is **painful, deep (cystic), leaving scars, or hasn't improved in 8
 **Choose it if:** you see black dots on your nose, small flesh-coloured bumps on your forehead or chin, or skin that feels rough and congested.
 
 **Which format:**
-- **Face wash** is the gentlest way in, because it's on your skin for under a minute. The [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) (₹268) is our top-scoring one. If 2% is too strong, the [Derma Co 1% wash](/reviews/dermaco-1-salicylic-facewash/) (₹253) is gentler and fragrance-free.
-- **Serum** stays on the skin, so it works harder on blackheads and whiteheads and can dry more. The [Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) (₹475) is our pick; start every other night.
+- **Face wash** is the gentlest way in, because it's on your skin for under a minute. The [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) (\~₹250) is our top-scoring one. If 2% is too strong, the [Derma Co 1% wash](/reviews/dermaco-1-salicylic-facewash/) (\~₹250) is gentler and fragrance-free.
+- **Serum** stays on the skin, so it works harder on blackheads and whiteheads and can dry more. The [Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) (\~₹500) is our pick; start every other night.
 - **Spot gel** is for a single bump. [Sebogel](/reviews/sebogel-spot-gel/) (₹200) combines 2% salicylic acid with 6% niacinamide.
 
 **Things to know:**

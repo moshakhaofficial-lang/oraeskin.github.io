@@ -27,9 +27,9 @@ Vitamin C serums are one of the most-bought skin care products in India, and thr
 
 | Product | Vitamin C Form & Strength | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Pilgrim 10% Vitamin C Serum](/reviews/pilgrim-10-vitc-serum/)** | 10% Ethyl Ascorbic Acid + 5% Niacinamide | First Vitamin C, Acne Marks | ₹201 (10ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D5DBMKMC?tag=oraeskin-21) |
-| **[Chemist At Play 10% Vitamin C Serum](/reviews/chemist-at-play-10-vitc-serum/)** | 10% Ethyl Ascorbic Acid + 2% Acetyl Glucosamine | Dark Spots | ₹239 (10ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DRVVTBRP?tag=oraeskin-21) |
-| **[Garnier Bright Complete Vitamin C Serum](/reviews/garnier-vitamin-c-serum/)** | Not stated | Lowest Price per ml | ₹309 (30ml) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08FTQXWC7?tag=oraeskin-21) |
+| **[Pilgrim 10% Vitamin C Serum](/reviews/pilgrim-10-vitc-serum/)** | 10% Ethyl Ascorbic Acid + 5% Niacinamide | First Vitamin C, Acne Marks | \~₹200 (10ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D5DBMKMC?tag=oraeskin-21) |
+| **[Chemist At Play 10% Vitamin C Serum](/reviews/chemist-at-play-10-vitc-serum/)** | 10% Ethyl Ascorbic Acid + 2% Acetyl Glucosamine | Dark Spots | \~₹250 (10ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DRVVTBRP?tag=oraeskin-21) |
+| **[Garnier Bright Complete Vitamin C Serum](/reviews/garnier-vitamin-c-serum/)** | Not stated | Lowest Price per ml | \~₹300 (30ml) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08FTQXWC7?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 22 November 2026 and change often.*
 
@@ -42,7 +42,7 @@ It states 10% ethyl ascorbic acid and 5% niacinamide, is fragrance-free, and pri
 - **Key actives**: 3-O-Ethyl Ascorbic Acid (10%), Niacinamide (5%), Centella Asiatica, Kakadu Plum Extract
 - **Texture & finish**: Watery serum — light
 - **Fragrance**: Fragrance-free
-- **Price**: ₹201 for 10ml (₹20.1/ml)
+- **Price**: \~₹200 for 10ml (\~₹20/ml)
 - **Skip it if**: you want a bottle that lasts more than about a month.
 
 **Pros:** Stated strengths, niacinamide for marks and oil, and no fragrance. **Cons:** A 10ml bottle runs out in about four weeks.
@@ -58,7 +58,7 @@ It states 10% ethyl ascorbic acid and 5% niacinamide, is fragrance-free, and pri
 - **Key actives**: 3-O-Ethyl Ascorbic Acid (10%), Acetyl Glucosamine (2%), Sodium Hyaluronate, Rice Ceramide
 - **Texture & finish**: Watery serum — light
 - **Fragrance**: Fragrance-free
-- **Price**: ₹239 for 10ml (₹23.9/ml)
+- **Price**: \~₹250 for 10ml (\~₹24/ml)
 - **Skip it if**: you would rather buy from a bigger brand with more reviews.
 
 **Pros:** Two pigment-targeting ingredients at stated strengths, and fragrance-free. **Cons:** Small bottle.
@@ -74,7 +74,7 @@ One of the most-bought vitamin C serums on Amazon India, in a full 30ml bottle f
 - **Key actives**: Vitamin C (form and strength not stated), Lemon Extract
 - **Texture & finish**: Light serum — non-sticky
 - **Fragrance**: Added fragrance (lemon)
-- **Price**: ₹309 for 30ml (₹10.3/ml)
+- **Price**: \~₹300 for 30ml (\~₹10/ml)
 - **Skip it if**: you want to know how much vitamin C you are getting, or have fragrance-sensitive skin.
 
 **Pros:** About half the price per ml of the others, and very popular. **Cons:** The vitamin C form and percentage aren't stated, the full ingredient list isn't on the listing, and it is fragranced.

@@ -22,9 +22,9 @@ Knuckle hypermelanosis—noticeable darkening of the skin over the interphalange
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Minimalist — 8% Glycolic Acid Liquid** | 8% Pure Glycolic Acid + Bamboo Water | Dissolving Dense Compacted Keratin on Finger Joints | ~₹439 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
-| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex + PEA | Sealing Repaired Skin & Halting Friction-Induced Melanin | ~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
-| **Minimalist — 10% Niacinamide Face Serum** | 10% Niacinamide + Zinc PCA | Inhibiting Melanosome Transfer to Finger Keratinocytes | ~₹475 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
+| **Minimalist — 8% Glycolic Acid Liquid** | 8% Pure Glycolic Acid + Bamboo Water | Dissolving Dense Compacted Keratin on Finger Joints | \~₹439 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
+| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex + PEA | Sealing Repaired Skin & Halting Friction-Induced Melanin | \~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
+| **Minimalist — 10% Niacinamide Face Serum** | 10% Niacinamide + Zinc PCA | Inhibiting Melanosome Transfer to Finger Keratinocytes | \~₹475 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
 
 ---
 
@@ -58,7 +58,7 @@ Hyperpigmentation on knuckles and finger joints is biologically distinct from fa
 ## In-Depth Clinical Product Reviews
 
 ### Minimalist 8% Glycolic Acid Exfoliating Liquid
-- **Amazon Price**: ~₹499
+- **Amazon Price**: \~₹499
 - **Direct Amazon Link**: [Buy Minimalist 8% Glycolic Acid Exfoliating Liquid on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21)
 
 The undisputed gold-standard chemical exfoliant for rough, darkened body joints. Its 8% free-acid concentration breaks apart dense, calloused keratin sheets on knuckles and elbows without physical tearing.
@@ -74,7 +74,7 @@ The undisputed gold-standard chemical exfoliant for rough, darkened body joints.
 ---
 
 ### Bioderma Atoderm Intensive Baume
-- **Amazon Price**: ~₹790
+- **Amazon Price**: \~₹790
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 Friction on dry skin is the primary driver of knuckle darkening. Bioderma restores biomimetic lipids and uses PEA to eliminate micro-inflammation, preventing melanocytes from firing defensive melanin.
@@ -90,7 +90,7 @@ Friction on dry skin is the primary driver of knuckle darkening. Bioderma restor
 ---
 
 ### Minimalist 10% Niacinamide Face Serum
-- **Amazon Price**: ~₹599
+- **Amazon Price**: \~₹599
 - **Direct Amazon Link**: [Buy Minimalist 10% Niacinamide Face Serum on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21)
 
 A high-purity Vitamin B3 serum that suppresses melanosome transport. When layered under a barrier balm on freshly exfoliated knuckles, it prevents new dark pigment from reaching surface skin cells.

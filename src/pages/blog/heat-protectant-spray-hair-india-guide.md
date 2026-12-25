@@ -47,7 +47,7 @@ Most sprays contain **silicones** (such as dimethicone), **film-forming polymers
 
 | | Streax Heat Protectant Spray | Bblunt Hot Shot Heat Protection Mist |
 | :--- | :--- | :--- |
-| **Price** | ₹211 for 100ml | ₹382 for 150ml |
+| **Price** | \~₹200 for 100ml | \~₹400 for 150ml |
 | **Cost per ml** | About ₹2.1 | About ₹2.5 |
 | **Key ingredients** | PEG-12 dimethicone, cetrimonium chloride, hydrolyzed keratin, panthenol, jojoba oil | Dimethiconol and amodimethicone (silicones), VA/Crotonates copolymer, panthenol, grape seed oil |
 | **Drying alcohol?** | None in the listed ingredients | **Contains isopropyl alcohol** |
@@ -59,7 +59,7 @@ Most sprays contain **silicones** (such as dimethicone), **film-forming polymers
 
 ### Streax Heat Protectant Spray: the budget pick
 
-**[Read our full review](/reviews/streax-heat-protectant-spray/)** · ₹211, 100ml
+**[Read our full review](/reviews/streax-heat-protectant-spray/)** · \~₹200, 100ml
 
 A cheap, everyday option. The listed ingredients include a silicone, a hair conditioner (cetrimonium chloride), keratin, panthenol and jojoba oil, with **no drying alcohol listed**. The coating is lighter than some sprays, and it's fragranced. It contains wheat germ oil, so skip it if you have a wheat allergy.
 
@@ -67,7 +67,7 @@ A cheap, everyday option. The listed ingredients include a silicone, a hair cond
 
 ### Bblunt Hot Shot Heat Protection Mist: the stronger coating
 
-**[Read our full review](/reviews/bblunt-hot-shot-heat-protection-mist/)** · ₹382, 150ml
+**[Read our full review](/reviews/bblunt-hot-shot-heat-protection-mist/)** · \~₹400, 150ml
 
 A popular salon-brand mist with two silicones, a film former and panthenol, and a full ingredient list on the listing. It contains **isopropyl alcohol**, which can dry out very dry hair, and it's fragranced.
 

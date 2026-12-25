@@ -22,9 +22,9 @@ Every year, as the Indian monsoon sweeps across the subcontinent, dermatologists
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Salicylic Acid + LHA + Zinc | Dissolving Fungal Biofilms & Unclogging Yeast Follicles | ~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA (Fungal Acne Safe) | 100% Lipid-Free Hydration That Starves Malassezia Yeast | ~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
-| **Sebogel — Salicylic Acid & Nicotinamide Gel** | 2% Salicylic Acid + 6% Nicotinamide | Calming Inflamed Itchy Papules & Stopping Fungal Spread | ~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
+| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Salicylic Acid + LHA + Zinc | Dissolving Fungal Biofilms & Unclogging Yeast Follicles | \~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA (Fungal Acne Safe) | 100% Lipid-Free Hydration That Starves Malassezia Yeast | \~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **Sebogel — Salicylic Acid & Nicotinamide Gel** | 2% Salicylic Acid + 6% Nicotinamide | Calming Inflamed Itchy Papules & Stopping Fungal Spread | \~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
 
 ---
 
@@ -58,7 +58,7 @@ Fungal acne is not acne vulgaris at all—it is an opportunistic infection of th
 ## In-Depth Clinical Product Reviews
 
 ### Minimalist 2% Salicylic Acid Face Wash
-- **Amazon Price**: ~₹299
+- **Amazon Price**: \~₹299
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Face Wash on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21)
 
 Salicylic acid possesses proven keratolytic and anti-fungal properties. It penetrates the sebaceous gland where Malassezia yeast burrows, exfoliating dead keratinocytes and preventing yeast from colonizing the pore.
@@ -74,7 +74,7 @@ Salicylic acid possesses proven keratolytic and anti-fungal properties. It penet
 ---
 
 ### Minimalist Vitamin B5 10% Moisturizer
-- **Amazon Price**: ~₹349
+- **Amazon Price**: \~₹349
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 Finding a 100% fungal acne-safe moisturizer in India is notoriously difficult. This water-gel formula contains zero oils, fatty acids, or esters, providing essential barrier panthenol without feeding the fungal infection.
@@ -90,7 +90,7 @@ Finding a 100% fungal acne-safe moisturizer in India is notoriously difficult. T
 ---
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
-- **Amazon Price**: ~₹240
+- **Amazon Price**: \~₹240
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 A trusted dermatological spot treatment that pacifies angry, itchy fungal eruptions. Nicotinamide at 6% brings down the inflammatory reaction while 2% BHA clears trapped sebum plugs.
@@ -98,7 +98,7 @@ A trusted dermatological spot treatment that pacifies angry, itchy fungal erupti
 #### Why It Works:
 - **Pro**: Stops the intense itch associated with Malassezia folliculitis
 - **Pro**: Dries clear without leaving flaky white spots on the face
-- **Pro**: Exceptional affordability at ~₹240
+- **Pro**: Exceptional affordability at \~₹240
 - **Con**: Use as a thin layer; avoid over-applying on delicate skin around eyes
 
 > **Clinical Verdict**: A standout solution that delivers verified results for this skin concern. [Check authentic customer reviews and current discounts on Amazon India](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21).

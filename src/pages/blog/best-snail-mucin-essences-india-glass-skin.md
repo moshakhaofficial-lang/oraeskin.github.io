@@ -26,9 +26,9 @@ Snail mucin isn't vegan, and some people with acne-prone skin find heavier snail
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/)** | 96% Snail Secretion Filtrate + Sodium Hyaluronate | Dehydration, Barrier Damage | ₹1,378 (100ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00PBX3L7K?tag=oraeskin-21) |
-| **[COSRX Advanced Snail 92 All In One Cream](/reviews/cosrx-snail-92-cream/)** | Snail Secretion Filtrate (92%) + Betaine | Dehydration, Barrier Repair | ₹1,595 (100ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01LEJ5MSK?tag=oraeskin-21) |
-| **[Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/)** | Hyaluronic Acid (multi-weight, 2%) + Polyglutamic Acid (PGA) | Dehydration, Fine Lines | ₹539 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08FB972DT?tag=oraeskin-21) |
+| **[COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/)** | 96% Snail Secretion Filtrate + Sodium Hyaluronate | Dehydration, Barrier Damage | \~₹1,400 (100ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00PBX3L7K?tag=oraeskin-21) |
+| **[COSRX Advanced Snail 92 All In One Cream](/reviews/cosrx-snail-92-cream/)** | Snail Secretion Filtrate (92%) + Betaine | Dehydration, Barrier Repair | \~₹1,600 (100ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01LEJ5MSK?tag=oraeskin-21) |
+| **[Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/)** | Hyaluronic Acid (multi-weight, 2%) + Polyglutamic Acid (PGA) | Dehydration, Fine Lines | \~₹550 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08FB972DT?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -41,7 +41,7 @@ Snail mucin isn't vegan, and some people with acne-prone skin find heavier snail
 - **Key actives**: 96% Snail Secretion Filtrate, Sodium Hyaluronate, Panthenol, Allantoin
 - **Texture & finish**: Light, Stretchy Essence — dewy & plump
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,378 for 100ml (₹13.8/ml)
+- **Price**: \~₹1,400 for 100ml (\~₹14/ml)
 - **Skip it if**: you are vegan or avoid animal-derived ingredients, or you dislike a slightly slippery texture.
 
 **Pros:** Very short, fragrance-free ingredient list. **Cons:** Animal-derived — not suitable for vegans.
@@ -57,7 +57,7 @@ Snail mucin isn't vegan, and some people with acne-prone skin find heavier snail
 - **Key actives**: Snail Secretion Filtrate (92%), Betaine, Sodium Hyaluronate, Allantoin
 - **Texture & finish**: Bouncy Gel-Cream — dewy, slightly tacky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,595 for 100ml (₹15.9/ml)
+- **Price**: \~₹1,600 for 100ml (\~₹16/ml)
 - **Skip it if**: you are vegan, or have very oily skin that dislikes a tacky finish.
 
 **Pros:** 92% snail filtrate with hyaluronic acid and allantoin. **Cons:** Can feel tacky in humid weather.
@@ -73,7 +73,7 @@ A fragrance-free hyaluronic acid serum if you prefer to avoid snail.
 - **Key actives**: Hyaluronic Acid (multi-weight, 2%), Polyglutamic Acid (PGA)
 - **Texture & finish**: Light Watery Serum — dewy, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹539 for 30ml (₹18.0/ml)
+- **Price**: \~₹550 for 30ml (₹18.0/ml)
 - **Skip it if**: you expect it to replace a moisturiser on dry skin.
 
 **Pros:** Fragrance-free and oil-free. **Cons:** Needs a moisturiser on top, or it can feel tight in dry air.
@@ -84,7 +84,7 @@ A fragrance-free hyaluronic acid serum if you prefer to avoid snail.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/) works out cheapest at about ₹14 per ml (₹1,378 for 100ml). [COSRX Advanced Snail 92 All In One Cream](/reviews/cosrx-snail-92-cream/) is next at about ₹16 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/) works out cheapest at about ₹14 per ml (\~₹1,400 for 100ml). [COSRX Advanced Snail 92 All In One Cream](/reviews/cosrx-snail-92-cream/) is next at about ₹16 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/), [COSRX Advanced Snail 92 All In One Cream](/reviews/cosrx-snail-92-cream/) and [Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

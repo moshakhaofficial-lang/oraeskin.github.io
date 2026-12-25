@@ -24,8 +24,8 @@ A good balm melts on dry skin, turns milky when you add water, and rinses off wi
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Plum E-Luminence Simply Supple Cleansing Balm](/reviews/plum-cleansing-balm/)** | Kokum Butter + Sunflower Seed Oil | Makeup Removal, Sunscreen Removal | ₹518 (90g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08423CWXC?tag=oraeskin-21) |
-| **[Dot & Key Strawberry Dew Cleansing Balm](/reviews/dotkey-strawberry-cleansing-balm/)** | Sunflower Seed Oil + Kokum & Shea Butter | Makeup Removal, Sunscreen Removal | ₹429 (70g) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CHJSL1KV?tag=oraeskin-21) |
+| **[Plum E-Luminence Simply Supple Cleansing Balm](/reviews/plum-cleansing-balm/)** | Kokum Butter + Sunflower Seed Oil | Makeup Removal, Sunscreen Removal | \~₹500 (90g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08423CWXC?tag=oraeskin-21) |
+| **[Dot & Key Strawberry Dew Cleansing Balm](/reviews/dotkey-strawberry-cleansing-balm/)** | Sunflower Seed Oil + Kokum & Shea Butter | Makeup Removal, Sunscreen Removal | \~₹450 (70g) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CHJSL1KV?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -38,7 +38,7 @@ Kokum, sunflower and argan oils in a 90g balm that rinses clean. Good value.
 - **Key actives**: Kokum Butter, Sunflower Seed Oil, Argan Oil, Vitamin E
 - **Texture & finish**: Solid Balm, Melts to Oil — soft, non-drying
 - **Fragrance**: Added Fragrance
-- **Price**: ₹518 for 90g (₹5.8/g)
+- **Price**: \~₹500 for 90g (\~₹6/g)
 - **Skip it if**: you avoid fragrance, or have very acne-prone skin that reacts to rich oils and waxes.
 
 **Pros:** Melts sunscreen and makeup quickly. **Cons:** Contains fragrance.
@@ -54,7 +54,7 @@ A similar melt-to-oil balm with kokum and shea butter.
 - **Key actives**: Sunflower Seed Oil, Kokum & Shea Butter, Strawberry Extract
 - **Texture & finish**: Solid Balm, Melts to Oil — soft, dewy
 - **Fragrance**: Added Fragrance
-- **Price**: ₹429 for 70g (₹6.1/g)
+- **Price**: \~₹450 for 70g (\~₹6/g)
 - **Skip it if**: you avoid fragrance and colourants.
 
 **Pros:** Melts and rinses cleanly. **Cons:** Contains fragrance and a red colourant.
@@ -69,7 +69,7 @@ A similar melt-to-oil balm with kokum and shea butter.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Plum E-Luminence Simply Supple Cleansing Balm](/reviews/plum-cleansing-balm/) works out cheapest at about ₹5.8 per g (₹518 for 90g). [Dot & Key Strawberry Dew Cleansing Balm](/reviews/dotkey-strawberry-cleansing-balm/) is next at about ₹6.1 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Plum E-Luminence Simply Supple Cleansing Balm](/reviews/plum-cleansing-balm/) works out cheapest at about ₹5.8 per g (\~₹500 for 90g). [Dot & Key Strawberry Dew Cleansing Balm](/reviews/dotkey-strawberry-cleansing-balm/) is next at about ₹6.1 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [CeraVe Foaming Facial Cleanser](/reviews/cerave-foaming-cleanser/) and [Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/) are fragrance-free. [Plum E-Luminence Simply Supple Cleansing Balm](/reviews/plum-cleansing-balm/) and [Dot & Key Strawberry Dew Cleansing Balm](/reviews/dotkey-strawberry-cleansing-balm/) contain added fragrance or flavour. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

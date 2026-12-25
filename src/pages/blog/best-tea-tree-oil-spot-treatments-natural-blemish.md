@@ -32,10 +32,10 @@ These are the tea tree products we rate most highly.
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[The Body Shop Tea Tree Oil](/reviews/body-shop-tea-tree-oil/)** | Tea Tree Oil | Small Pimples, Blemishes | ₹565 (10ml) | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B001N1SZF2?tag=oraeskin-21) |
-| **[Indus Valley Calming Acne Gel](/reviews/indus-valley-calming-acne-gel/)** | Tea Tree Oil + Seaweed Extract | Small Pimples, Oiliness | ₹224 (30ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CVN1PF8Z?tag=oraeskin-21) |
-| **[Avarelle Clear Cover Patch with Tea Tree](/reviews/avarelle-clear-cover-patch/)** | Hydrocolloid + Tea Tree Oil | Surface Pimples, Picking | ₹689 (40 patches) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B075QNC39Q?tag=oraeskin-21) |
-| **[Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/)** | 2% Salicylic Acid + 6% Nicotinamide (Niacinamide) | Under-the-Skin Bumps, Inflamed Acne | ₹200 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
+| **[The Body Shop Tea Tree Oil](/reviews/body-shop-tea-tree-oil/)** | Tea Tree Oil | Small Pimples, Blemishes | \~₹550 (10ml) | 7.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B001N1SZF2?tag=oraeskin-21) |
+| **[Indus Valley Calming Acne Gel](/reviews/indus-valley-calming-acne-gel/)** | Tea Tree Oil + Seaweed Extract | Small Pimples, Oiliness | \~₹200 (30ml) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CVN1PF8Z?tag=oraeskin-21) |
+| **[Avarelle Clear Cover Patch with Tea Tree](/reviews/avarelle-clear-cover-patch/)** | Hydrocolloid + Tea Tree Oil | Surface Pimples, Picking | \~₹700 (40 patches) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B075QNC39Q?tag=oraeskin-21) |
+| **[Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/)** | 2% Salicylic Acid + 6% Nicotinamide (Niacinamide) | Under-the-Skin Bumps, Inflamed Acne | \~₹200 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -48,7 +48,7 @@ A ready-diluted tea tree oil, made for dabbing on spots.
 - **Key actives**: Tea Tree Oil
 - **Texture & finish**: Thin Liquid — dries quickly
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹565 for 10ml (₹56.5/ml)
+- **Price**: \~₹550 for 10ml (\~₹57/ml)
 - **Skip it if**: you have sensitive skin or a known reaction to essential oils.
 
 **Pros:** Ready to use, no dilution needed. **Cons:** The listing does not show the full ingredient list or tea tree percentage.
@@ -64,7 +64,7 @@ A short botanical gel with tea tree oil.
 - **Key actives**: Tea Tree Oil, Seaweed Extract, Rose Water
 - **Texture & finish**: Light Gel — non-greasy
 - **Fragrance**: No Synthetic Fragrance (contains essential oil)
-- **Price**: ₹224 for 30ml (₹7.5/ml)
+- **Price**: \~₹200 for 30ml (\~₹8/ml)
 - **Skip it if**: you have moderate or severe acne that needs a proven active.
 
 **Pros:** Light, non-greasy gel with tea tree and seaweed extract. **Cons:** The tea tree percentage is not given.
@@ -80,7 +80,7 @@ A hydrocolloid patch with tea tree and calendula.
 - **Key actives**: Hydrocolloid, Tea Tree Oil, Calendula Oil
 - **Texture & finish**: Thin Patch — clear
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹689 for 40 patches
+- **Price**: \~₹700 for 40 patches
 - **Skip it if**: your pimple is deep with no white head; a plain patch will not reach it.
 
 **Pros:** Thin, clear patch with tea tree and calendula. **Cons:** About ₹20 a patch.
@@ -96,7 +96,7 @@ Salicylic acid and niacinamide if tea tree is not doing enough.
 - **Key actives**: 2% Salicylic Acid, 6% Nicotinamide (Niacinamide), Allantoin
 - **Texture & finish**: Targeted Clear Gel — quick-drying film
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹200 for 30g (₹6.7/g)
+- **Price**: ₹200 for 30g (\~₹7/g)
 - **Skip it if**: you plan to slather it across the entire face like a regular moisturizer.
 
 **Pros:** High 6% Nicotinamide concentration quickly subdues inflammatory redness. **Cons:** Can cause localized flaking if applied too aggressively more than twice daily.
@@ -107,7 +107,7 @@ Salicylic acid and niacinamide if tea tree is not doing enough.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Indus Valley Calming Acne Gel](/reviews/indus-valley-calming-acne-gel/) works out cheapest at about ₹7.5 per ml (₹224 for 30ml). [The Body Shop Tea Tree Oil](/reviews/body-shop-tea-tree-oil/) is next at about ₹57 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Indus Valley Calming Acne Gel](/reviews/indus-valley-calming-acne-gel/) works out cheapest at about ₹7.5 per ml (\~₹200 for 30ml). [The Body Shop Tea Tree Oil](/reviews/body-shop-tea-tree-oil/) is next at about ₹57 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/) is fragrance-free. [The Body Shop Tea Tree Oil](/reviews/body-shop-tea-tree-oil/), [Indus Valley Calming Acne Gel](/reviews/indus-valley-calming-acne-gel/) and [Avarelle Clear Cover Patch with Tea Tree](/reviews/avarelle-clear-cover-patch/) contain essential oils, which can also irritate. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

@@ -30,11 +30,11 @@ Kojic acid is one of the most searched pigmentation ingredients in India right n
 
 | Product | Form & Kojic Type | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[DERMATOUCH Kojic Acid 2% Cream](/reviews/dermatouch-kojic-acid-cream/)** | Leave-on cream, kojic dipalmitate 2% | Dark Spots, Acne Marks | ₹99 (15g) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FD3WNYRZ?tag=oraeskin-21) |
-| **[WishCare Super Bright C16 Vitamin C Serum](/reviews/wishcare-c16-vitc-serum/)** | Leave-on serum, kojic acid 1% | Dullness, Uneven Tone | ₹570 (30ml) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DGGPFD1H?tag=oraeskin-21) |
-| **[Be Bodywise 6% AHA BHA Underarm Roll-On](/reviews/bebodywise-underarm-roll-on/)** | Leave-on roll-on, kojic acid | Dark Underarms, Odour | ₹399 (50ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVSNG7NC?tag=oraeskin-21) |
-| **[Kozicare Skin Brightening Soap](/reviews/kozicare-kojic-soap/)** | Wash-off soap, kojic acid 0.5% | Budget Body Soap | ₹174 (3 x 75g) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00JZF78DS?tag=oraeskin-21) |
-| **[Seoulskin Kojic & Rice Water Soap](/reviews/seoulskin-kojic-rice-soap/)** | Wash-off soap, kojic dipalmitate | Rough Body Skin | ₹225 (3 x 100g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G7ZK6GJ8?tag=oraeskin-21) |
+| **[DERMATOUCH Kojic Acid 2% Cream](/reviews/dermatouch-kojic-acid-cream/)** | Leave-on cream, kojic dipalmitate 2% | Dark Spots, Acne Marks | \~₹100 (15g) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FD3WNYRZ?tag=oraeskin-21) |
+| **[WishCare Super Bright C16 Vitamin C Serum](/reviews/wishcare-c16-vitc-serum/)** | Leave-on serum, kojic acid 1% | Dullness, Uneven Tone | \~₹550 (30ml) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DGGPFD1H?tag=oraeskin-21) |
+| **[Be Bodywise 6% AHA BHA Underarm Roll-On](/reviews/bebodywise-underarm-roll-on/)** | Leave-on roll-on, kojic acid | Dark Underarms, Odour | \~₹400 (50ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVSNG7NC?tag=oraeskin-21) |
+| **[Kozicare Skin Brightening Soap](/reviews/kozicare-kojic-soap/)** | Wash-off soap, kojic acid 0.5% | Budget Body Soap | \~₹150 (3 x 75g) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00JZF78DS?tag=oraeskin-21) |
+| **[Seoulskin Kojic & Rice Water Soap](/reviews/seoulskin-kojic-rice-soap/)** | Wash-off soap, kojic dipalmitate | Rough Body Skin | \~₹250 (3 x 100g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G7ZK6GJ8?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often.*
 
@@ -42,12 +42,12 @@ Kojic acid is one of the most searched pigmentation ingredients in India right n
 
 ## 1. DERMATOUCH Kojic Acid 2% Brightening Cream — *Best Budget Kojic Cream*
 
-A leave-on cream with a kojic acid ester, niacinamide and alpha arbutin. At ₹99 it is the cheapest sensible way to see whether kojic acid suits your skin.
+A leave-on cream with a kojic acid ester, niacinamide and alpha arbutin. At \~₹100 it is the cheapest sensible way to see whether kojic acid suits your skin.
 
 - **Key actives**: Kojic Acid Dipalmitate (2%), Niacinamide, Alpha Arbutin, Tyrostat
 - **Texture & finish**: Light cream — non-greasy
 - **Fragrance**: Added fragrance (citrus)
-- **Price**: ₹99 for 15g (₹6.6/g)
+- **Price**: \~₹100 for 15g (\~₹7/g)
 - **Skip it if**: you have very oily, acne-prone skin (it contains almond oil) or avoid fragranced face products.
 
 **Pros:** Stays on the skin, and combines three pigment-targeting ingredients. **Cons:** Uses the dipalmitate ester rather than pure kojic acid.
@@ -62,8 +62,8 @@ This serum lists pure kojic acid at 1% alongside 10% vitamin C and 4% niacinamid
 
 - **Key actives**: Vitamin C (10%), Niacinamide (4%), Kojic Acid (1%), Ferulic Acid (0.5%)
 - **Texture & finish**: Light serum
-- **Price**: ₹570 for 30ml (₹19.0/ml)
-- **Skip it if**: you only want to spot-treat a few marks, as a ₹99 cream is enough for that.
+- **Price**: \~₹550 for 30ml (₹19.0/ml)
+- **Skip it if**: you only want to spot-treat a few marks, as a \~₹100 cream is enough for that.
 
 **Pros:** Pure kojic acid at a stated strength, with well-studied partners. **Cons:** The most expensive option here.
 
@@ -78,7 +78,7 @@ Lactic, mandelic and salicylic acids exfoliate and lower underarm pH, which limi
 - **Key actives**: Lactic Acid (4%), Mandelic Acid (1%), Salicylic Acid (1%), Kojic Acid
 - **Texture & finish**: Liquid roll-on — dries clear
 - **Fragrance**: Added fragrance (Flora)
-- **Price**: ₹399 for 50ml (₹8.0/ml)
+- **Price**: \~₹400 for 50ml (₹8.0/ml)
 - **Skip it if**: you have just shaved or waxed. Wait a day, as the acids will sting.
 
 **Pros:** Treats odour and darkening in one step, with no alcohol or aluminium. **Cons:** It is a deodorant, not an antiperspirant, so it will not reduce sweating. The full ingredient list is not on the listing.
@@ -94,7 +94,7 @@ Kozicare is one of the best-known kojic soaps in India and states the percentage
 - **Key actives**: Kojic Acid (0.5%), Arbutin (0.5%), Vitamin C (0.5%), Glutathione (0.3%)
 - **Texture & finish**: Soap bar
 - **Fragrance**: Added fragrance
-- **Price**: ₹174 for 3 x 75g (about ₹58 a bar)
+- **Price**: \~₹150 for 3 x 75g (about ₹58 a bar)
 - **Skip it if**: you expect it to fade dark spots, or your skin is dry or sensitive.
 
 **Pros:** Cheap, and honest about strengths. **Cons:** Low strength plus short contact time means any effect on pigment is likely to be small. It has the lowest rating in this guide.
@@ -110,7 +110,7 @@ This soap prints its complete ingredient list, which includes salicylic acid, ni
 - **Key actives**: Kojic Acid Dipalmitate, Fermented Rice Water, Salicylic Acid, Niacinamide, Glutathione
 - **Texture & finish**: Soap bar with scrub particles
 - **Fragrance**: Added fragrance (musk)
-- **Price**: ₹225 for 3 x 100g (about ₹75 a bar)
+- **Price**: \~₹250 for 3 x 100g (about ₹75 a bar)
 - **Skip it if**: you want to use it on your face. Walnut scrub particles and soap are too harsh there.
 
 **Pros:** Full ingredient transparency; the scrub helps with rough elbows and knees. **Cons:** Wash-off contact time limits the actives, and it has few ratings.
@@ -153,7 +153,7 @@ Expect 8–12 weeks of regular use with daily sunscreen. Fresh acne marks tend t
 No. It can help even out patches that are darker than your natural tone. It does not change your natural skin colour, and products that promise this are overselling.
 
 ### Which is the best value?
-The [DERMATOUCH cream](/reviews/dermatouch-kojic-acid-cream/) costs ₹118 and is enough to spot-treat marks for several weeks. The [Seoulskin](/reviews/seoulskin-kojic-rice-soap/) and [Kozicare](/reviews/kozicare-kojic-soap/) soaps are cheapest per gram (about ₹0.75–0.77), but they are the least likely to fade pigment. Prices were checked on Amazon.in in December 2026 and change often.
+The [DERMATOUCH cream](/reviews/dermatouch-kojic-acid-cream/) costs \~₹100 and is enough to spot-treat marks for several weeks. The [Seoulskin](/reviews/seoulskin-kojic-rice-soap/) and [Kozicare](/reviews/kozicare-kojic-soap/) soaps are cheapest per gram (about ₹0.75–0.77), but they are the least likely to fade pigment. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Is kojic acid safe for underarms?
 Yes for most people, on unbroken skin. Avoid applying it within a day of shaving or waxing, and stop if the area stings or turns red.

@@ -22,9 +22,9 @@ Hydrocolloid patches absorb fluid from ripe whiteheads, flatten them overnight a
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | ₹132 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
-| **[Deconstruct Pimple Patches (Salicylic Acid)](/reviews/deconstruct-pimple-patch/)** | Hydrocolloid (Carboxymethyl Cellulose) + Salicylic Acid | Whiteheads, Active Pimples | ₹275 (36 Patches) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GDZJN3MK?tag=oraeskin-21) |
-| **[The Derma Co Micro-Tip Salicylic Acid Pimple Patches](/reviews/dermaco-acne-patch/)** | Hydrocolloid + Micro-Tip Actives (Willow Bark, Glycolic Acid) | Active Pimples, Whiteheads | ₹479 (24 Patches) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09GGCWKR7?tag=oraeskin-21) |
+| **[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/)** | Hydrocolloid + Salicylic Acid | Whiteheads, Pus-Filled Pimples | \~₹150 (36 Patches) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D2ZVYLSS?tag=oraeskin-21) |
+| **[Deconstruct Pimple Patches (Salicylic Acid)](/reviews/deconstruct-pimple-patch/)** | Hydrocolloid (Carboxymethyl Cellulose) + Salicylic Acid | Whiteheads, Active Pimples | \~₹300 (36 Patches) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GDZJN3MK?tag=oraeskin-21) |
+| **[The Derma Co Micro-Tip Salicylic Acid Pimple Patches](/reviews/dermaco-acne-patch/)** | Hydrocolloid + Micro-Tip Actives (Willow Bark, Glycolic Acid) | Active Pimples, Whiteheads | \~₹500 (24 Patches) | 7.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09GGCWKR7?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -37,7 +37,7 @@ Hydrocolloid with salicylic acid at under ₹4 per patch.
 - **Key actives**: Hydrocolloid, Salicylic Acid
 - **Texture & finish**: Thin Hydrocolloid Patch — discreet
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹132 for 36 Patches
+- **Price**: \~₹150 for 36 Patches
 - **Skip it if**: you're treating deep cysts with no visible head — patches can't reach them.
 
 **Pros:** Under ₹4 per patch — excellent value. **Cons:** Works on surface whiteheads, not deep or blind pimples.
@@ -53,7 +53,7 @@ Three sizes and strong adhesion for overnight wear.
 - **Key actives**: Hydrocolloid (Carboxymethyl Cellulose), Salicylic Acid
 - **Texture & finish**: Hydrocolloid Patch (3 Sizes) — discreet
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹275 for 36 Patches
+- **Price**: \~₹300 for 36 Patches
 - **Skip it if**: you have cystic acne — the brand itself says these aren't formulated for cysts.
 
 **Pros:** Three sizes cover tiny to larger spots. **Cons:** The title says 1% niacinamide, but the listed ingredients don't include niacinamide.
@@ -69,7 +69,7 @@ Micro-tips that deliver actives into early spots. It costs more per patch.
 - **Key actives**: Hydrocolloid, Micro-Tip Actives (Willow Bark, Glycolic Acid), Niacinamide
 - **Texture & finish**: Clear Hydrocolloid Patch with Micro-Tips — clear matte, blends in
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹479 for 24 Patches
+- **Price**: \~₹500 for 24 Patches
 - **Skip it if**: you react to the preservatives methylisothiazolinone or DMDM hydantoin, or you're treating deep cysts that need a dermatologist.
 
 **Pros:** Hydrocolloid absorbs oil and pus and stops you picking. **Cons:** Around ₹20 per patch — plain hydrocolloid patches cost a fraction of that.
@@ -84,7 +84,7 @@ Micro-tips that deliver actives into early spots. It costs more per patch.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) works out cheapest at about ₹3.7 per patch (₹132 for 36 Patches). [Deconstruct Pimple Patches (Salicylic Acid)](/reviews/deconstruct-pimple-patch/) is next at about ₹7.6 per patch. Prices were checked on Amazon.in in December 2026 and change often.
+[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) works out cheapest at about ₹3.7 per patch (\~₹150 for 36 Patches). [Deconstruct Pimple Patches (Salicylic Acid)](/reviews/deconstruct-pimple-patch/) is next at about ₹7.6 per patch. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/), [Deconstruct Pimple Patches (Salicylic Acid)](/reviews/deconstruct-pimple-patch/) and [The Derma Co Micro-Tip Salicylic Acid Pimple Patches](/reviews/dermaco-acne-patch/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

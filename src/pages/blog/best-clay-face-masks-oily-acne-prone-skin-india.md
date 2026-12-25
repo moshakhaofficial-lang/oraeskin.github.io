@@ -36,9 +36,9 @@ A clay mask feels satisfying: it tightens, it dries, and when you rinse it off y
 
 | Product | Price | Key actives | Best for | Exfoliates? | Amazon link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| The Derma Co 2% Salicylic Acid Clay Mask | ~₹450 for 50 g | 2% salicylic acid, activated charcoal, kaolin clay | Oily, acne and blemish-prone skin | Yes (salicylic acid, a BHA) | [Check Price on Amazon.in](https://www.amazon.in/dp/B08VGBD2NM?tag=oraeskin-21) |
-| Mamaearth Charcoal Purifying Face Pack | ~₹400 | Activated charcoal, glycolic acid | Normal to oily skin | Yes (glycolic acid, an AHA) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F179RQ6C?tag=oraeskin-21) |
-| Dot & Key Vitamin C Pink Clay Mask | ~₹450 for 85 g (per the listing title) | Pink clay, vitamin C from kakadu plum and acerola cherry, hyaluronic acid | Dull skin; all skin types per the listing | No exfoliating acid listed | [Check Price on Amazon.in](https://www.amazon.in/dp/B07XQGPRYL?tag=oraeskin-21) |
+| The Derma Co 2% Salicylic Acid Clay Mask | \~₹450 for 50 g | 2% salicylic acid, activated charcoal, kaolin clay | Oily, acne and blemish-prone skin | Yes (salicylic acid, a BHA) | [Check Price on Amazon.in](https://www.amazon.in/dp/B08VGBD2NM?tag=oraeskin-21) |
+| Mamaearth Charcoal Purifying Face Pack | \~₹400 | Activated charcoal, glycolic acid | Normal to oily skin | Yes (glycolic acid, an AHA) | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F179RQ6C?tag=oraeskin-21) |
+| Dot & Key Vitamin C Pink Clay Mask | \~₹450 for 85 g (per the listing title) | Pink clay, vitamin C from kakadu plum and acerola cherry, hyaluronic acid | Dull skin; all skin types per the listing | No exfoliating acid listed | [Check Price on Amazon.in](https://www.amazon.in/dp/B07XQGPRYL?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often.*
 

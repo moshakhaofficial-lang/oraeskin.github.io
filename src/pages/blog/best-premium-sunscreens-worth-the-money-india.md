@@ -1,12 +1,12 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Are Premium Sunscreens Worth It? La Roche-Posay, Heliocare, Cetaphil & UV Doux vs a ₹448 Pick"
+title: "Are Premium Sunscreens Worth It? La Roche-Posay, Heliocare, Cetaphil & UV Doux vs a ~₹450 Pick"
 image: "/images/products/laroche-posay-uvmune-400.jpg"
 date: "2026-11-22"
 updated: "2026-12-01"
 category: "Sun Protection"
 keywords: "la roche posay uvmune 400 india, heliocare 360 gel oil free review, cetaphil sun spf 50 gel, uv doux sunscreen gel, best premium sunscreen india, dermatologist recommended sunscreen india"
-description: "Four dermatologist-favourite premium sunscreens on Amazon India compared with a ₹448 alternative: filters, finish, price per ml and who should pay more."
+description: "Four dermatologist-favourite premium sunscreens on Amazon India compared with a ~₹450 alternative: filters, finish, price per ml and who should pay more."
 topPickTitle: "La Roche-Posay Anthelios UVMune 400 Oil Control Gel Cream"
 topPickBrand: "La Roche-Posay"
 topPickAsin: "B01N9GJVM3"
@@ -22,7 +22,7 @@ Dermatologists in India often recommend imported or "derm-brand" sunscreens such
 - **Very oily or acne-prone skin** that hasn't got on with cheaper textures.
 - **Sensitive skin** that needs a fragrance-free formula with a proven filter system.
 
-We compared four premium sunscreens on Amazon India with a ₹448 alternative and scored each with our [formulation-based method](/how-we-review/).
+We compared four premium sunscreens on Amazon India with a \~₹450 alternative and scored each with our [formulation-based method](/how-we-review/).
 
 ---
 
@@ -30,11 +30,11 @@ We compared four premium sunscreens on Amazon India with a ₹448 alternative an
 
 | Product | Key Filters | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[La Roche-Posay Anthelios UVMune 400](/reviews/laroche-posay-uvmune-400/)** | Mexoryl 400 + broad-spectrum filters | Oily Skin with Pigmentation | ₹1,330 (50ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01N9GJVM3?tag=oraeskin-21) |
-| **[Minimalist Light Fluid SPF 50](/reviews/minimalist-light-fluid-spf50/)** | Tinosorb M, Uvinul A Plus | Best Value, Oily Skin | ₹448 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CX1YY234?tag=oraeskin-21) |
-| **[Heliocare 360 Gel Oil-Free](/reviews/heliocare-360-gel-oil-free/)** | Tinosorb S, Fernblock, antioxidants | Melasma, Visible Light | ₹2,040 (50ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00V6BPAUC?tag=oraeskin-21) |
-| **[Cetaphil Sun SPF 50+ Light Gel](/reviews/cetaphil-sun-spf50-gel/)** | Tinosorb S & M, Uvinul A Plus | Sensitive Skin, Outdoors | ₹899 (50ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G7L7SQP?tag=oraeskin-21) |
-| **[UV Doux Silicone Sunscreen Gel](/reviews/uv-doux-sunscreen-gel/)** | Zinc Oxide, Tinosorb S | Silky Finish Under Makeup | ₹807 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01FS8F19S?tag=oraeskin-21) |
+| **[La Roche-Posay Anthelios UVMune 400](/reviews/laroche-posay-uvmune-400/)** | Mexoryl 400 + broad-spectrum filters | Oily Skin with Pigmentation | \~₹1,300 (50ml) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01N9GJVM3?tag=oraeskin-21) |
+| **[Minimalist Light Fluid SPF 50](/reviews/minimalist-light-fluid-spf50/)** | Tinosorb M, Uvinul A Plus | Best Value, Oily Skin | \~₹450 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CX1YY234?tag=oraeskin-21) |
+| **[Heliocare 360 Gel Oil-Free](/reviews/heliocare-360-gel-oil-free/)** | Tinosorb S, Fernblock, antioxidants | Melasma, Visible Light | \~₹2,000 (50ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00V6BPAUC?tag=oraeskin-21) |
+| **[Cetaphil Sun SPF 50+ Light Gel](/reviews/cetaphil-sun-spf50-gel/)** | Tinosorb S & M, Uvinul A Plus | Sensitive Skin, Outdoors | \~₹900 (50ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G7L7SQP?tag=oraeskin-21) |
+| **[UV Doux Silicone Sunscreen Gel](/reviews/uv-doux-sunscreen-gel/)** | Zinc Oxide, Tinosorb S | Silky Finish Under Makeup | \~₹800 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01FS8F19S?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 22 November 2026 and change often.*
 
@@ -47,7 +47,7 @@ Mexoryl 400 is a newer filter that protects against the longest UVA rays, which 
 - **Key filters**: Mexoryl 400 plus broad-spectrum UVA/UVB filters
 - **Texture & finish**: Gel cream — matte
 - **Fragrance**: Not disclosed; the listing doesn't print the full ingredient list
-- **Price**: ₹1,330 for 50ml (₹26.6/ml)
+- **Price**: \~₹1,300 for 50ml (\~₹27/ml)
 - **Skip it if**: the price would make you apply less than you should.
 
 **Pros:** Long-UVA protection, and a matte finish for oily skin. **Cons:** About four times the price of a good Indian sunscreen, and the full ingredient list isn't on Amazon.
@@ -63,7 +63,7 @@ Modern filters (Tinosorb M and Uvinul A Plus), SPF 56 confirmed in an independen
 - **Key filters**: Tinosorb M, Uvinul A Plus, Octinoxate
 - **Texture & finish**: Light fluid — non-greasy
 - **Fragrance**: Fragrance-free
-- **Price**: ₹448 for 50ml (₹9.0/ml)
+- **Price**: \~₹450 for 50ml (₹9.0/ml)
 - **Skip it if**: you want a strongly matte finish.
 
 **Pros:** Premium-level filters at a fraction of the price, and unscented. **Cons:** The listing names only the UV filters, and it is newer than older bestsellers.
@@ -79,7 +79,7 @@ The most complete formula here. It combines several modern UV filters with Fernb
 - **Key filters & actives**: Tinosorb S, Uvinul A Plus, Neo Heliopan AP, Uvinul T 150, Titanium Dioxide, Fernblock, Ferulic Acid, 3-O-Ethyl Ascorbic Acid
 - **Texture & finish**: Light gel — dry-touch matte
 - **Fragrance**: Citrus scent listed
-- **Price**: ₹2,040 for 50ml (₹40.8/ml)
+- **Price**: \~₹2,000 for 50ml (\~₹41/ml)
 - **Skip it if**: you can't afford to use a full quarter-teaspoon daily.
 
 **Pros:** Strongest all-round formula for pigmentation-prone skin. **Cons:** The most expensive here, and the listing gives a citrus scent.
@@ -95,7 +95,7 @@ Five well-regarded UV filters in a fragrance-free gel that resists water and swe
 - **Key filters**: Tinosorb S, Tinosorb M, Uvinul A Plus, Uvinul T 150, Octinoxate
 - **Texture & finish**: Light gel — non-sticky
 - **Fragrance**: Fragrance-free
-- **Price**: ₹899 for 50ml (₹18.0/ml)
+- **Price**: \~₹900 for 50ml (₹18.0/ml)
 - **Skip it if**: you want to see the full ingredient list before buying.
 
 **Pros:** Fragrance-free, sweat-resistant, with a strong filter mix. **Cons:** The listing prints only the UV filters and shows no PA rating.
@@ -111,7 +111,7 @@ A silicone gel mixing zinc oxide and titanium dioxide with modern chemical filte
 - **Key filters**: Zinc Oxide, Titanium Dioxide, Bemotrizinol (Tinosorb S), Diethylhexyl Butamido Triazone, Octinoxate
 - **Texture & finish**: Silicone gel — silky, primer-like
 - **Fragrance**: Unscented
-- **Price**: ₹807 for 50g (₹16.1/g)
+- **Price**: \~₹800 for 50g (\~₹16/g)
 - **Skip it if**: you want a PA++++ rating; this one is PA+++.
 
 **Pros:** Unscented, works well under makeup, and rarely clogs pores. **Cons:** A lower UVA rating than the others here.

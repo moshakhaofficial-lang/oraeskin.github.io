@@ -26,9 +26,9 @@ Pure rose water usually has no preservative, so keep it cool and use it within a
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[UrbanBotanics Steam Distilled Rose Water Spray](/reviews/urbanbotanics-rose-water/)** | Steam-Distilled Rose Water | Refreshing, Hydration | ₹279 (200ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07MW7CX3T?tag=oraeskin-21) |
-| **[Forest Essentials Facial Tonic Mist Pure Rosewater](/reviews/forest-essentials-rosewater-mist/)** | Steam-Distilled Rose Water | Refreshing, Hydration | ₹595 (50ml) | 7.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09ZVGH8MG?tag=oraeskin-21) |
-| **[Dabur Gulabari Premium Rose Water](/reviews/dabur-gulabari-rose-water/)** | Rose Oil + Fragrance (Rooh Gulab) | Refreshing, Dullness | ₹99 (400ml) | 7.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B085QMJ3TS?tag=oraeskin-21) |
+| **[UrbanBotanics Steam Distilled Rose Water Spray](/reviews/urbanbotanics-rose-water/)** | Steam-Distilled Rose Water | Refreshing, Hydration | \~₹300 (200ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07MW7CX3T?tag=oraeskin-21) |
+| **[Forest Essentials Facial Tonic Mist Pure Rosewater](/reviews/forest-essentials-rosewater-mist/)** | Steam-Distilled Rose Water | Refreshing, Hydration | \~₹600 (50ml) | 7.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09ZVGH8MG?tag=oraeskin-21) |
+| **[Dabur Gulabari Premium Rose Water](/reviews/dabur-gulabari-rose-water/)** | Rose Oil + Fragrance (Rooh Gulab) | Refreshing, Dullness | \~₹100 (400ml) | 7.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B085QMJ3TS?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -41,7 +41,7 @@ Lists only steam-distilled rose water, in a spray bottle.
 - **Key actives**: Steam-Distilled Rose Water
 - **Texture & finish**: Fine Mist — fresh
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹279 for 200ml (₹1.4/ml)
+- **Price**: \~₹300 for 200ml (₹1.4/ml)
 - **Skip it if**: you expect it to treat acne or pigmentation.
 
 **Pros:** Single-ingredient formula. **Cons:** Rose water has limited evidence beyond soothing and hydration.
@@ -57,10 +57,10 @@ A fine Ayurvedic mist, at about ₹12 per ml.
 - **Key actives**: Steam-Distilled Rose Water
 - **Texture & finish**: Fine Mist — dewy
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹595 for 50ml (₹11.9/ml)
+- **Price**: \~₹600 for 50ml (\~₹12/ml)
 - **Skip it if**: you are budget-conscious; cheaper pure rose waters do the same job.
 
-**Pros:** Pure steam-distilled rose water in a fine mist. **Cons:** ₹595 for 50ml, about ₹12 per ml.
+**Pros:** Pure steam-distilled rose water in a fine mist. **Cons:** \~₹600 for 50ml, about ₹12 per ml.
 
 📖 **[Read our full Forest Essentials Facial Tonic Mist Pure Rosewater review](/reviews/forest-essentials-rosewater-mist/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B09ZVGH8MG?tag=oraeskin-21)**
 
@@ -68,15 +68,15 @@ A fine Ayurvedic mist, at about ₹12 per ml.
 
 ## 3. Dabur Gulabari Premium Rose Water — *Cheapest Option (Fragranced)*
 
-₹99 for 400ml, but it is water with rose oil and added fragrance, so best kept for face packs.
+\~₹100 for 400ml, but it is water with rose oil and added fragrance, so best kept for face packs.
 
 - **Key actives**: Rose Oil, Fragrance (Rooh Gulab)
 - **Texture & finish**: Watery — fresh
 - **Fragrance**: Added Fragrance
-- **Price**: ₹99 for 400ml (₹0.2/ml)
+- **Price**: \~₹100 for 400ml (₹0.2/ml)
 - **Skip it if**: you want pure steam-distilled rose water, or have sensitive skin.
 
-**Pros:** ₹99 for 400ml. **Cons:** Contains added fragrance.
+**Pros:** \~₹100 for 400ml. **Cons:** Contains added fragrance.
 
 📖 **[Read our full Dabur Gulabari Premium Rose Water review](/reviews/dabur-gulabari-rose-water/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B085QMJ3TS?tag=oraeskin-21)**
 
@@ -84,7 +84,7 @@ A fine Ayurvedic mist, at about ₹12 per ml.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Dabur Gulabari Premium Rose Water](/reviews/dabur-gulabari-rose-water/) works out cheapest at about ₹0.2 per ml (₹99 for 400ml). [UrbanBotanics Steam Distilled Rose Water Spray](/reviews/urbanbotanics-rose-water/) is next at about ₹1.4 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Dabur Gulabari Premium Rose Water](/reviews/dabur-gulabari-rose-water/) works out cheapest at about ₹0.2 per ml (\~₹100 for 400ml). [UrbanBotanics Steam Distilled Rose Water Spray](/reviews/urbanbotanics-rose-water/) is next at about ₹1.4 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 None of these picks is confirmed fragrance-free. [Dabur Gulabari Premium Rose Water](/reviews/dabur-gulabari-rose-water/) contains added fragrance or flavour. The listings for UrbanBotanics Steam Distilled Rose Water Spray and Forest Essentials Facial Tonic Mist Pure Rosewater do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

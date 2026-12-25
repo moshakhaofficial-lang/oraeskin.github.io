@@ -22,9 +22,9 @@ During perimenopause and menopause, shifting estrogen levels profoundly alter th
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Minimalist — Granactive Retinoid 2% (0.2% HPR)** | Hydroxypinacolone Retinoate + Squalane | Rebuilding Dermal Collagen Without Retinoid Peeling | ~₹628 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21) |
-| **CeraVe — Moisturizing Cream with Ceramides** | 3 Essential Ceramides + Hyaluronic Acid + MVE | Restoring Deep Lipid Deficits & Calming Menopausal Dryness | ~₹349 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
-| **Dr. Sheth's — Ceramide & Vitamin C Sunscreen** | Ceramides + Hyaluronic Acid + UV Filters | Guarding Thinning Mature Skin Against Photo-Aging | ~₹339 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
+| **Minimalist — Granactive Retinoid 2% (0.2% HPR)** | Hydroxypinacolone Retinoate + Squalane | Rebuilding Dermal Collagen Without Retinoid Peeling | \~₹628 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21) |
+| **CeraVe — Moisturizing Cream with Ceramides** | 3 Essential Ceramides + Hyaluronic Acid + MVE | Restoring Deep Lipid Deficits & Calming Menopausal Dryness | \~₹349 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
+| **Dr. Sheth's — Ceramide & Vitamin C Sunscreen** | Ceramides + Hyaluronic Acid + UV Filters | Guarding Thinning Mature Skin Against Photo-Aging | \~₹339 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
 
 ---
 
@@ -57,7 +57,7 @@ Estrogen plays a vital role in stimulating dermal fibroblasts, maintaining glyco
 ## In-Depth Clinical Product Reviews
 
 ### Minimalist Granactive Retinoid 2% (0.2% HPR)
-- **Amazon Price**: ~₹699
+- **Amazon Price**: \~₹699
 - **Direct Amazon Link**: [Buy Minimalist Granactive Retinoid 2% (0.2% HPR) on Amazon.in](https://www.amazon.in/dp/B08F8W91F8?tag=oraeskin-21)
 
 The ultimate anti-aging solution for fragile, mature Indian skin. Hydroxypinacolone Retinoate directly binds retinoic receptors without requiring metabolic conversion, stimulating pro-collagen production while suspended in soothing plant squalane.
@@ -73,7 +73,7 @@ The ultimate anti-aging solution for fragile, mature Indian skin. Hydroxypinacol
 ---
 
 ### CeraVe Moisturizing Cream with Ceramides
-- **Amazon Price**: ~₹420
+- **Amazon Price**: \~₹420
 - **Direct Amazon Link**: [Buy CeraVe Moisturizing Cream with Ceramides on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21)
 
 Gold standard emollient cream that replenishes the exact 3 physiological ceramides (1, 3, 6-II) that drop drastically after menopause. Rich, restorative, and completely non-comedogenic.
@@ -89,7 +89,7 @@ Gold standard emollient cream that replenishes the exact 3 physiological ceramid
 ---
 
 ### Dr. Sheth's Ceramide & Vitamin C Sunscreen
-- **Amazon Price**: ~₹499
+- **Amazon Price**: \~₹499
 - **Direct Amazon Link**: [Buy Dr. Sheth's Ceramide & Vitamin C Sunscreen on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21)
 
 Mature Indian skin is prone to solar elastosis and persistent melasma. This sunscreen provides high broad-spectrum UV protection alongside ceramides to soothe age-induced inflammation.

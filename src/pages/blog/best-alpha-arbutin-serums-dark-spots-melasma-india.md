@@ -26,10 +26,10 @@ Alpha arbutin slows **tyrosinase**, the enzyme skin uses to make melanin. That m
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/)** | 2% Alpha Arbutin + 1% Hyaluronic Acid | Melasma, Post-Acne Brown Marks (PIH) | ₹481 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GGDRRQ8?tag=oraeskin-21) |
-| **[The Ordinary Alpha Arbutin 2% + HA](/reviews/the-ordinary-alpha-arbutin-2/)** | Alpha Arbutin (2%) + Hyaluronic Acid | Dark Spots, Hyperpigmentation | ₹948 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B06XCZFCFZ?tag=oraeskin-21) |
-| **[Beauty of Joseon Glow Deep Serum Rice + Arbutin](/reviews/boj-glow-deep-serum/)** | Rice Bran Water + Alpha Arbutin (2%) | Dullness, Dark Spots | ₹1,147 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09DLFCB69?tag=oraeskin-21) |
-| **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | ₹338 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
+| **[Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/)** | 2% Alpha Arbutin + 1% Hyaluronic Acid | Melasma, Post-Acne Brown Marks (PIH) | \~₹500 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08GGDRRQ8?tag=oraeskin-21) |
+| **[The Ordinary Alpha Arbutin 2% + HA](/reviews/the-ordinary-alpha-arbutin-2/)** | Alpha Arbutin (2%) + Hyaluronic Acid | Dark Spots, Hyperpigmentation | \~₹950 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B06XCZFCFZ?tag=oraeskin-21) |
+| **[Beauty of Joseon Glow Deep Serum Rice + Arbutin](/reviews/boj-glow-deep-serum/)** | Rice Bran Water + Alpha Arbutin (2%) | Dullness, Dark Spots | \~₹1,100 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09DLFCB69?tag=oraeskin-21) |
+| **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | \~₹350 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -42,7 +42,7 @@ Alpha arbutin slows **tyrosinase**, the enzyme skin uses to make melanin. That m
 - **Key actives**: 2% Alpha Arbutin, 1% Hyaluronic Acid, Hydroxyphenoxy Propionic Acid (HPA)
 - **Texture & finish**: Featherlight Serum — bare-skin hydrated
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹481 for 30ml (₹16.0/ml)
+- **Price**: \~₹500 for 30ml (₹16.0/ml)
 - **Skip it if**: you are looking for active exfoliation or pore unclogging (use Salicylic Acid instead).
 
 **Pros:** One of the safest, most effective dark spot ingredients for melanin-rich skin. **Cons:** Requires strict daily sunscreen use to prevent UV from reversing fading progress.
@@ -58,7 +58,7 @@ A focused 2% arbutin with hyaluronic acid, gentle and fragrance-free.
 - **Key actives**: Alpha Arbutin (2%), Hyaluronic Acid
 - **Texture & finish**: Light Gel Serum — slightly tacky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹948 for 30ml (₹31.6/ml)
+- **Price**: \~₹950 for 30ml (\~₹32/ml)
 - **Skip it if**: you want quick results; arbutin needs 8–12 weeks.
 
 **Pros:** 2% alpha arbutin, the most-used strength. **Cons:** Results are gradual (2–3 months).
@@ -74,10 +74,10 @@ Arbutin plus niacinamide in a hydrating rice-water base.
 - **Key actives**: Rice Bran Water, Alpha Arbutin (2%), Niacinamide
 - **Texture & finish**: Light Essence-Serum — dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,147 for 30ml (₹38.2/ml)
+- **Price**: \~₹1,100 for 30ml (\~₹38/ml)
 - **Skip it if**: you want the strongest single-active spot treatment.
 
-**Pros:** Arbutin and niacinamide together. **Cons:** ₹1,080 for 30ml.
+**Pros:** Arbutin and niacinamide together. **Cons:** \~₹1,100 for 30ml.
 
 📖 **[Read our full Beauty of Joseon Glow Deep Serum Rice + Arbutin review](/reviews/boj-glow-deep-serum/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B09DLFCB69?tag=oraeskin-21)**
 
@@ -90,7 +90,7 @@ Arbutin will not work without daily sun protection.
 - **Key actives**: Uvinul A Plus, Avobenzone, Niacinamide (Vitamin B3), Vitamin B5
 - **Texture & finish**: Lightweight Lotion — natural dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹338 for 50g (₹6.8/g)
+- **Price**: \~₹350 for 50g (\~₹7/g)
 - **Skip it if**: you have very oily skin and want an ultra-matte, powdery finish.
 
 **Pros:** Little or no white cast on most Indian skin tones. **Cons:** Dewy finish can feel slightly heavy on extremely oily skin in humid monsoons.
@@ -105,7 +105,7 @@ Arbutin will not work without daily sun protection.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/) works out cheapest at about ₹16 per ml (₹494 for 30ml). [The Ordinary Alpha Arbutin 2% + HA](/reviews/the-ordinary-alpha-arbutin-2/) is next at about ₹32 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/) works out cheapest at about ₹16 per ml (\~₹500 for 30ml). [The Ordinary Alpha Arbutin 2% + HA](/reviews/the-ordinary-alpha-arbutin-2/) is next at about ₹32 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/), [The Ordinary Alpha Arbutin 2% + HA](/reviews/the-ordinary-alpha-arbutin-2/), [Beauty of Joseon Glow Deep Serum Rice + Arbutin](/reviews/boj-glow-deep-serum/) and [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

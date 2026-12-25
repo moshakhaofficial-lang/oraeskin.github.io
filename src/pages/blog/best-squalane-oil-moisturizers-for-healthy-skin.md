@@ -33,10 +33,10 @@ These are the squalane products we rate most highly.
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist Squalane 100% (Plant Derived)](/reviews/minimalist-squalane-oil/)** | Squalane (olive-derived) | Dryness, Barrier Repair | ₹648 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08KSL2QNF?tag=oraeskin-21) |
-| **[The Ordinary Squalane Cleanser](/reviews/the-ordinary-squalane-cleanser/)** | Squalane | Makeup Removal, Dryness | ₹945 (50ml) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07PSKR85S?tag=oraeskin-21) |
-| **[Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/)** | 0.3% Pure Retinol + Plant-Derived Squalane | Fine Lines, Loss of Firmness | ₹545 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B091JG3GJ5?tag=oraeskin-21) |
-| **[The Ordinary Squalane + Amino Acids Lip Balm](/reviews/the-ordinary-squalane-lip-balm/)** | Squalane + Amino Acids | Dry Lips, Dry Cuticles | ₹855 (15ml) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D8CXZKF3?tag=oraeskin-21) |
+| **[Minimalist Squalane 100% (Plant Derived)](/reviews/minimalist-squalane-oil/)** | Squalane (olive-derived) | Dryness, Barrier Repair | \~₹650 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08KSL2QNF?tag=oraeskin-21) |
+| **[The Ordinary Squalane Cleanser](/reviews/the-ordinary-squalane-cleanser/)** | Squalane | Makeup Removal, Dryness | \~₹950 (50ml) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07PSKR85S?tag=oraeskin-21) |
+| **[Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/)** | 0.3% Pure Retinol + Plant-Derived Squalane | Fine Lines, Loss of Firmness | \~₹550 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B091JG3GJ5?tag=oraeskin-21) |
+| **[The Ordinary Squalane + Amino Acids Lip Balm](/reviews/the-ordinary-squalane-lip-balm/)** | Squalane + Amino Acids | Dry Lips, Dry Cuticles | \~₹850 (15ml) | 8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D8CXZKF3?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -49,10 +49,10 @@ Fragrance-free, olive-derived squalane.
 - **Key actives**: Squalane (olive-derived)
 - **Texture & finish**: Weightless Oil — non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹648 for 30ml (₹21.6/ml)
+- **Price**: \~₹650 for 30ml (\~₹22/ml)
 - **Skip it if**: you have fungal acne and want to be cautious with any oil.
 
-**Pros:** Light and non-greasy. **Cons:** ₹664 for 30ml.
+**Pros:** Light and non-greasy. **Cons:** \~₹650 for 30ml.
 
 📖 **[Read our full Minimalist Squalane 100% (Plant Derived) review](/reviews/minimalist-squalane-oil/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B08KSL2QNF?tag=oraeskin-21)**
 
@@ -65,7 +65,7 @@ A soap-free squalane balm that removes makeup and sunscreen gently.
 - **Key actives**: Squalane
 - **Texture & finish**: Balm-to-Oil — soft, non-stripping
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹945 for 50ml (₹18.9/ml)
+- **Price**: \~₹950 for 50ml (\~₹19/ml)
 - **Skip it if**: you want a foaming wash; this is a soft balm.
 
 **Pros:** Soap-free, gentle on dry skin. **Cons:** ₹1,050 for 50ml.
@@ -81,7 +81,7 @@ A soap-free squalane balm that removes makeup and sunscreen gently.
 - **Key actives**: 0.3% Pure Retinol, Plant-Derived Squalane, 1% Coenzyme Q10
 - **Texture & finish**: Waterless Squalane Oil — silky nourished glow
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹545 for 30ml (₹18.2/ml)
+- **Price**: \~₹550 for 30ml (\~₹18/ml)
 - **Skip it if**: you are currently pregnant or nursing (retinoids are strictly contraindicated).
 
 **Pros:** Waterless squalane base provides continuous lipid hydration to prevent peeling. **Cons:** Requires gradual introduction (1-2 nights a week) and nightly buffering with moisturizer.
@@ -97,7 +97,7 @@ Squalane and amino acids for lips, elbows and cuticles.
 - **Key actives**: Squalane, Amino Acids
 - **Texture & finish**: Balm — glossy
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹855 for 15ml (₹57.0/ml)
+- **Price**: \~₹850 for 15ml (\~₹57/ml)
 - **Skip it if**: you want SPF in your lip balm.
 
 **Pros:** Multi-use: lips, elbows, cuticles. **Cons:** ₹950, pricey for a balm.
@@ -108,7 +108,7 @@ Squalane and amino acids for lips, elbows and cuticles.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) works out cheapest at about ₹18 per ml (₹545 for 30ml). [The Ordinary Squalane Cleanser](/reviews/the-ordinary-squalane-cleanser/) is next at about ₹19 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) works out cheapest at about ₹18 per ml (\~₹550 for 30ml). [The Ordinary Squalane Cleanser](/reviews/the-ordinary-squalane-cleanser/) is next at about ₹19 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist Squalane 100% (Plant Derived)](/reviews/minimalist-squalane-oil/) and [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) are fragrance-free. The listings for The Ordinary Squalane Cleanser and The Ordinary Squalane + Amino Acids Lip Balm do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

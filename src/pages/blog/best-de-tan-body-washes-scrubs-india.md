@@ -33,11 +33,11 @@ We compared these by their ingredients and price per ml, and scored each with ou
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Be Bodywise 5% AHA BHA Body Wash](/reviews/bebodywise-aha-bha-detan-bodywash/)** | 3% Lactic, 1% Glycolic, 1% Salicylic | Tan + Bumps + Body Acne | ₹399 (250ml) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F3DGBX4T?tag=oraeskin-21) |
-| **[Chemist at Play Exfoliating Body Wash](/reviews/chemist-at-play-exfoliating-bodywash/)** | Lactic Acid, 1% Salicylic, Ceramides | Dry or Sensitive Skin | ₹331 (236ml) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09VPM5RP4?tag=oraeskin-21) |
-| **[Foxtale Hula Hoop 8% De-Tan Body Wash](/reviews/foxtale-hula-hoop-detan-bodywash/)** | Glycolic, Lactic, Niacinamide, Azelaic Derivative | Uneven, Patchy Tan | ₹319 (250ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GK6RLLC9?tag=oraeskin-21) |
-| **[mCaffeine Glycolic Detan Body Wash](/reviews/mcaffeine-glycolic-detan-bodywash/)** | 1% Glycolic, 2% Niacinamide, Kojic Acid | Daily Use, Best Value | ₹314 (300ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21) |
-| **[Be Bodywise 10% Lactic Body Scrub](/reviews/bebodywise-lactic-body-scrub/)** | Lactic Acid, Jojoba Beads | Weekly Scrub, Elbows & Knees | ₹321 (200g) | 7.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BVZJPNFL?tag=oraeskin-21) |
+| **[Be Bodywise 5% AHA BHA Body Wash](/reviews/bebodywise-aha-bha-detan-bodywash/)** | 3% Lactic, 1% Glycolic, 1% Salicylic | Tan + Bumps + Body Acne | \~₹400 (250ml) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F3DGBX4T?tag=oraeskin-21) |
+| **[Chemist at Play Exfoliating Body Wash](/reviews/chemist-at-play-exfoliating-bodywash/)** | Lactic Acid, 1% Salicylic, Ceramides | Dry or Sensitive Skin | \~₹350 (236ml) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09VPM5RP4?tag=oraeskin-21) |
+| **[Foxtale Hula Hoop 8% De-Tan Body Wash](/reviews/foxtale-hula-hoop-detan-bodywash/)** | Glycolic, Lactic, Niacinamide, Azelaic Derivative | Uneven, Patchy Tan | \~₹300 (250ml) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GK6RLLC9?tag=oraeskin-21) |
+| **[mCaffeine Glycolic Detan Body Wash](/reviews/mcaffeine-glycolic-detan-bodywash/)** | 1% Glycolic, 2% Niacinamide, Kojic Acid | Daily Use, Best Value | \~₹300 (300ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21) |
+| **[Be Bodywise 10% Lactic Body Scrub](/reviews/bebodywise-lactic-body-scrub/)** | Lactic Acid, Jojoba Beads | Weekly Scrub, Elbows & Knees | \~₹300 (200g) | 7.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BVZJPNFL?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 1 December 2026 and change often.*
 
@@ -50,7 +50,7 @@ Lactic, glycolic and salicylic acid in a sulphate-free base, with each strength 
 - **Key actives**: 3% Lactic Acid, 1% Glycolic Acid, 1% Salicylic Acid, fine perlite beads
 - **Texture**: Gel with fine beads
 - **Fragrance**: Contains perfume
-- **Price**: ₹399 for 250ml (₹1.6/ml)
+- **Price**: \~₹400 for 250ml (₹1.6/ml)
 - **Skip it if**: your skin is very dry or eczema-prone, or freshly shaved or waxed.
 
 **Pros:** The strongest, most transparent formula here, and sulphate-free. **Cons:** Contains perfume, and the beads mean you shouldn't rub hard.
@@ -66,7 +66,7 @@ Lactic acid and 1% salicylic acid in a mild, sulphate-free base with ceramides a
 - **Key actives**: Lactic Acid, 1% Salicylic Acid, Rice & Konjac Phytoceramides, Sodium Hyaluronate
 - **Texture**: Creamy gel — soft, not stripped
 - **Fragrance**: Strong vanilla-caramel fragrance
-- **Price**: ₹331 for 236ml (₹1.4/ml)
+- **Price**: \~₹350 for 236ml (₹1.4/ml)
 - **Skip it if**: you react to fragrance.
 
 **Pros:** Gentle, with barrier-friendly extras. **Cons:** Milder on heavy tan, and the scent is strong.
@@ -82,7 +82,7 @@ Glycolic and lactic acid to exfoliate, plus niacinamide and an azelaic acid deri
 - **Key actives**: Glycolic Acid, Lactic Acid, Niacinamide, Potassium Azeloyl Diglycinate, Calendula
 - **Texture**: Gel — clean rinse
 - **Fragrance**: Added fragrance and colours
-- **Price**: ₹319 for 250ml (₹1.3/ml)
+- **Price**: \~₹300 for 250ml (₹1.3/ml)
 - **Skip it if**: your skin is dry or sensitive; the base contains a sulphate surfactant.
 
 **Pros:** The most pigment-focused formula. **Cons:** Sulphate base, and only the 8% total is stated, not each acid.
@@ -98,7 +98,7 @@ Mild glycolic acid with 2% niacinamide and kojic acid in a large 300ml bottle, a
 - **Key actives**: 1% Glycolic Acid, 2% Niacinamide, Kojic Acid, Glutathione, Caffeine
 - **Texture**: Gel — fresh
 - **Fragrance**: Guava fragrance (the spec table says fragrance-free, but fragrance is on the ingredient list)
-- **Price**: ₹314 for 300ml (₹1.05/ml)
+- **Price**: \~₹300 for 300ml (₹1.05/ml)
 - **Skip it if**: you need a fragrance-free wash.
 
 **Pros:** Cheapest per ml, with useful extras. **Cons:** Only 1% glycolic acid, and glutathione does little in a rinse-off wash.
@@ -114,7 +114,7 @@ If you like a scrub, choose one with **round beads**, not crushed shells. This o
 - **Key actives**: Lactic Acid (10% as claimed), Jojoba Beads, Centella Water, Aloe Vera
 - **Texture**: Cream scrub
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹321 for 200g (₹1.6/g)
+- **Price**: \~₹300 for 200g (₹1.6/g)
 - **Skip it if**: you have body acne, eczema, or freshly shaved or waxed skin.
 
 **Pros:** Round beads, plus lactic acid. **Cons:** Only key ingredients are listed, and any scrub can darken skin if you rub hard.

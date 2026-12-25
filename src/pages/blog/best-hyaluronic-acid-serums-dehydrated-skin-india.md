@@ -26,10 +26,10 @@ Hyaluronic acid (HA) is a **humectant**: it holds water in the top layers of ski
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/)** | Hyaluronic Acid (multi-weight, 2%) + Polyglutamic Acid (PGA) | Dehydration, Fine Lines | ₹539 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08FB972DT?tag=oraeskin-21) |
-| **[The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)](/reviews/the-ordinary-hyaluronic-acid-b5/)** | Hyaluronic Acid (multi-depth) + Panthenol (Vitamin B5) | Dehydration, Barrier Repair | ₹900 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MYEZPC8?tag=oraeskin-21) |
-| **[COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/)** | 96% Snail Secretion Filtrate + Sodium Hyaluronate | Dehydration, Barrier Damage | ₹1,378 (100ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00PBX3L7K?tag=oraeskin-21) |
-| **[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** | 10% Vitamin B5 (Panthenol) + Zinc Gluconate | Acne Flare-Ups, Greasy T-Zone | ₹237 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **[Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/)** | Hyaluronic Acid (multi-weight, 2%) + Polyglutamic Acid (PGA) | Dehydration, Fine Lines | \~₹550 (30ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08FB972DT?tag=oraeskin-21) |
+| **[The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)](/reviews/the-ordinary-hyaluronic-acid-b5/)** | Hyaluronic Acid (multi-depth) + Panthenol (Vitamin B5) | Dehydration, Barrier Repair | \~₹900 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MYEZPC8?tag=oraeskin-21) |
+| **[COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/)** | 96% Snail Secretion Filtrate + Sodium Hyaluronate | Dehydration, Barrier Damage | \~₹1,400 (100ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00PBX3L7K?tag=oraeskin-21) |
+| **[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/)** | 10% Vitamin B5 (Panthenol) + Zinc Gluconate | Acne Flare-Ups, Greasy T-Zone | \~₹250 (30g) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -42,7 +42,7 @@ Multi-weight hyaluronic acid with polyglutamic acid, fragrance-free and under �
 - **Key actives**: Hyaluronic Acid (multi-weight, 2%), Polyglutamic Acid (PGA)
 - **Texture & finish**: Light Watery Serum — dewy, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹539 for 30ml (₹18.0/ml)
+- **Price**: \~₹550 for 30ml (₹18.0/ml)
 - **Skip it if**: you expect it to replace a moisturiser on dry skin.
 
 **Pros:** Fragrance-free and oil-free. **Cons:** Needs a moisturiser on top, or it can feel tight in dry air.
@@ -58,7 +58,7 @@ Adds vitamin B5 and ceramides.
 - **Key actives**: Hyaluronic Acid (multi-depth), Panthenol (Vitamin B5), Ceramides
 - **Texture & finish**: Slightly Gel-like Serum — plump, slightly tacky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (₹30.0/ml)
+- **Price**: ₹900 for 30ml (\~₹30/ml)
 - **Skip it if**: you dislike a slightly tacky feel before moisturiser.
 
 **Pros:** Adds panthenol and ceramides to multi-depth hyaluronic acid. **Cons:** Nearly twice the Minimalist price.
@@ -74,7 +74,7 @@ A soothing snail essence if you want hydration plus barrier support.
 - **Key actives**: 96% Snail Secretion Filtrate, Sodium Hyaluronate, Panthenol, Allantoin
 - **Texture & finish**: Light, Stretchy Essence — dewy & plump
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹1,378 for 100ml (₹13.8/ml)
+- **Price**: \~₹1,400 for 100ml (\~₹14/ml)
 - **Skip it if**: you are vegan or avoid animal-derived ingredients, or you dislike a slightly slippery texture.
 
 **Pros:** Very short, fragrance-free ingredient list. **Cons:** Animal-derived — not suitable for vegans.
@@ -90,7 +90,7 @@ A light, oil-free gel to lock in the serum, even on oily skin.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹237 for 30g (₹7.9/g)
+- **Price**: \~₹250 for 30g (\~₹8/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -101,7 +101,7 @@ A light, oil-free gel to lock in the serum, even on oily skin.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/) works out cheapest at about ₹14 per ml (₹1,378 for 100ml). [Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/) is next at about ₹18 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/) works out cheapest at about ₹14 per ml (\~₹1,400 for 100ml). [Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/) is next at about ₹18 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 2% Hyaluronic Acid + PGA Serum](/reviews/minimalist-hyaluronic-acid-2/), [The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)](/reviews/the-ordinary-hyaluronic-acid-b5/), [COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/) and [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

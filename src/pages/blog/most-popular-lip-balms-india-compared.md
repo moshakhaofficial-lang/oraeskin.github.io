@@ -30,10 +30,10 @@ We compared four bestsellers and scored each with our [formulation-based method]
 
 | Product | Key Ingredients | SPF | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Vaseline Lip Therapy Rosy Lips](/reviews/vaseline-lip-therapy-rosy/)** | Petroleum Jelly, Vitamin E | None | Cracked Lips, Night | ₹164 (7g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01IAELKZ6?tag=oraeskin-21) |
-| **[NIVEA Original Care Lip Balm](/reviews/nivea-original-care-lip-balm/)** | Sunflower Oil, Beeswax, Shea | None | Everyday Indoors | ₹131 (4.8g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B007E9JC7W?tag=oraeskin-21) |
-| **[Lakmé Lip Love Care Stick](/reviews/lakme-lip-love-care-stick/)** | Shea, Cocoa Butter, 10% Vitamin E | SPF 15 | Daytime on a Budget | ₹74 (4.5g) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07HB28NFV?tag=oraeskin-21) |
-| **[Laneige Lip Glowy Balm](/reviews/laneige-lip-glowy-balm/)** | Shea, Murumuru Butter | None | Glossy Finish | ₹638 (10g) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07DY2QRF6?tag=oraeskin-21) |
+| **[Vaseline Lip Therapy Rosy Lips](/reviews/vaseline-lip-therapy-rosy/)** | Petroleum Jelly, Vitamin E | None | Cracked Lips, Night | \~₹150 (7g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01IAELKZ6?tag=oraeskin-21) |
+| **[NIVEA Original Care Lip Balm](/reviews/nivea-original-care-lip-balm/)** | Sunflower Oil, Beeswax, Shea | None | Everyday Indoors | \~₹150 (4.8g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B007E9JC7W?tag=oraeskin-21) |
+| **[Lakmé Lip Love Care Stick](/reviews/lakme-lip-love-care-stick/)** | Shea, Cocoa Butter, 10% Vitamin E | SPF 15 | Daytime on a Budget | \~₹70 (4.5g) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07HB28NFV?tag=oraeskin-21) |
+| **[Laneige Lip Glowy Balm](/reviews/laneige-lip-glowy-balm/)** | Shea, Murumuru Butter | None | Glossy Finish | \~₹650 (10g) | 8.0/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07DY2QRF6?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 22 November 2026 and change often.*
 
@@ -46,7 +46,7 @@ Petroleum jelly is one of the most effective ingredients for sealing moisture in
 - **Key ingredients**: Petroleum Jelly, Vitamin E
 - **Texture & finish**: Balm in a tin — sheer pink, dewy
 - **Fragrance**: Added fragrance (rosy floral)
-- **Price**: ₹164 for 7g (₹23.4/g)
+- **Price**: \~₹150 for 7g (\~₹23/g)
 - **Skip it if**: you want daytime sun protection; it has no SPF.
 
 **Pros:** Seals in moisture very well, with a pretty tint. **Cons:** No SPF, fragranced, and the full ingredient list isn't on the listing.
@@ -62,7 +62,7 @@ A short, petroleum-free formula of sunflower oil, beeswax and shea butter, with 
 - **Key ingredients**: Sunflower Oil, Beeswax, Shea Butter, Vitamin E
 - **Texture & finish**: Stick — light shine
 - **Fragrance**: Added flavour (with linalool and citral)
-- **Price**: ₹131 for 4.8g (₹27.3/g)
+- **Price**: \~₹150 for 4.8g (\~₹27/g)
 - **Skip it if**: you are outdoors a lot; it has no SPF.
 
 **Pros:** A simple formula, and cheap. **Cons:** No SPF, and the flavour contains fragrance allergens.
@@ -78,7 +78,7 @@ Shea butter, cocoa butter and oils with SPF 15, for about ₹109.
 - **Key ingredients**: 10% Vitamin E Complex, Shea Butter, Cocoa Butter, Almond Oil, Jojoba Oil
 - **Texture & finish**: Stick — light cherry tint
 - **SPF**: 15
-- **Price**: ₹74 for 4.5g (₹16.4/g)
+- **Price**: \~₹70 for 4.5g (\~₹16/g)
 - **Skip it if**: you spend long hours outdoors; SPF 30 or more is better.
 
 **Pros:** The only balm here with SPF, and the cheapest. **Cons:** SPF 15 is low for Indian sun, and the full ingredient list isn't on the listing.
@@ -94,7 +94,7 @@ A glossy, sheer-tinted balm with shea and murumuru butters, from the brand of th
 - **Key ingredients**: Shea Butter, Murumuru Seed Butter
 - **Texture & finish**: Glossy balm — sheer tint
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹638 for 10g (₹63.8/g)
+- **Price**: \~₹650 for 10g (\~₹64/g)
 - **Skip it if**: you want value or sun protection.
 
 **Pros:** A lovely glossy finish, and highly rated. **Cons:** The most expensive per gram, with no SPF and no full ingredient list on the listing.

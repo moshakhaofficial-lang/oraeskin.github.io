@@ -45,12 +45,12 @@ These are products from our reviews that suit salon use: popular, consistent and
 
 | Product | Salon Use | Price (Dec 2026) | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **[Raaga Professional De-Tan](/reviews/raaga-professional-detan-cream/)** | De-tan service, hands and feet | ₹414 (6 x 12g sachets) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21) |
-| **[O3+ D-TAN Pack](/reviews/o3-plus-dtan-pack/)** | Cooling de-tan service | ₹730 (50g) | 6.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B076499WTV?tag=oraeskin-21) |
-| **[Biotique Fruit De-Tan Pack](/reviews/biotique-fruit-detan-face-pack/)** | Budget clay pack for oily skin | ₹150 (85g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00791CPWO?tag=oraeskin-21) |
-| **[Cetaphil Gentle Skin Cleanser](/reviews/cetaphil-gentle-cleanser/)** | Gentle cleanse before a facial | ₹354 (118ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
-| **[CeraVe Moisturizing Cream](/reviews/cerave-moisturizing-cream/)** | Barrier care after treatments | ₹375 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
-| **[Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/)** | Sunscreen after facials and de-tan | ₹367 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
+| **[Raaga Professional De-Tan](/reviews/raaga-professional-detan-cream/)** | De-tan service, hands and feet | \~₹400 (6 x 12g sachets) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01BLHM0BC?tag=oraeskin-21) |
+| **[O3+ D-TAN Pack](/reviews/o3-plus-dtan-pack/)** | Cooling de-tan service | \~₹750 (50g) | 6.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B076499WTV?tag=oraeskin-21) |
+| **[Biotique Fruit De-Tan Pack](/reviews/biotique-fruit-detan-face-pack/)** | Budget clay pack for oily skin | \~₹150 (85g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00791CPWO?tag=oraeskin-21) |
+| **[Cetaphil Gentle Skin Cleanser](/reviews/cetaphil-gentle-cleanser/)** | Gentle cleanse before a facial | \~₹350 (118ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
+| **[CeraVe Moisturizing Cream](/reviews/cerave-moisturizing-cream/)** | Barrier care after treatments | \~₹400 (50ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
+| **[Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/)** | Sunscreen after facials and de-tan | \~₹350 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
 
 **A note on de-tan packs:** they brighten the look of skin for a few days but can't remove a deep tan in one sitting. Clients who want lasting results need daily sunscreen and a leave-on product at home. Our [de-tan face pack comparison](/blog/best-de-tan-face-packs-india/) and [tan removal guide](/blog/how-to-remove-tan-face-body-india/) explain this, and you're welcome to share them with clients.
 

@@ -22,9 +22,9 @@ Swimming is one of the best full-body cardiovascular workouts, especially during
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex + PEA (Palmitoylethanolamide) | Instant Post-Swim Itch Relief & Deep Lipid Reconstruction | ~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
-| **Cetaphil — Gentle Skin Hydrating Cleanser** | Micellar Technology + Panthenol + Niacinamide | Washing Away Residual Chloramines Without Stripping | ~₹370 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
-| **Dr. Sheth's — Ceramide & Vitamin C Sunscreen** | Ceramides + Broad Spectrum Hybrid UV Filters | Water-Resistant Barrier Shield for Outdoor Swimming | ~₹339 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
+| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex + PEA (Palmitoylethanolamide) | Instant Post-Swim Itch Relief & Deep Lipid Reconstruction | \~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
+| **Cetaphil — Gentle Skin Hydrating Cleanser** | Micellar Technology + Panthenol + Niacinamide | Washing Away Residual Chloramines Without Stripping | \~₹370 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
+| **Dr. Sheth's — Ceramide & Vitamin C Sunscreen** | Ceramides + Broad Spectrum Hybrid UV Filters | Water-Resistant Barrier Shield for Outdoor Swimming | \~₹339 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
 
 ---
 
@@ -59,7 +59,7 @@ Swimming pool water affects your epidermal physiology through multiple destructi
 ## In-Depth Clinical Product Reviews
 
 ### Bioderma Atoderm Intensive Baume
-- **Amazon Price**: ~₹790
+- **Amazon Price**: \~₹790
 - **Direct Amazon Link**: [Buy Bioderma Atoderm Intensive Baume on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21)
 
 The gold-standard medical emollient for chlorine rash and chemically compromised skin barriers. Packed with Palmitoylethanolamide (PEA) to halt severe itching alongside Lipigenium lipids to replace washed-away ceramides.
@@ -75,7 +75,7 @@ The gold-standard medical emollient for chlorine rash and chemically compromised
 ---
 
 ### Cetaphil Gentle Skin Hydrating Cleanser
-- **Amazon Price**: ~₹335
+- **Amazon Price**: \~₹335
 - **Direct Amazon Link**: [Buy Cetaphil Gentle Skin Hydrating Cleanser on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21)
 
 Standard soaps make chlorine damage worse by further raising skin pH. Cetaphil uses a soap-free, non-foaming micellar formula that gently removes residual pool chemicals while depositing glycerin and panthenol.
@@ -91,7 +91,7 @@ Standard soaps make chlorine damage worse by further raising skin pH. Cetaphil u
 ---
 
 ### Dr. Sheth's Ceramide & Vitamin C Sunscreen
-- **Amazon Price**: ~₹499
+- **Amazon Price**: \~₹499
 - **Direct Amazon Link**: [Buy Dr. Sheth's Ceramide & Vitamin C Sunscreen on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21)
 
 Essential for outdoor pools where water reflections amplify UV radiation. Formulated with 1% Ceramide Complex, it shields delicate swimmer's skin from solar erythema while reinforcing surface moisture.

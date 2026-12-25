@@ -23,17 +23,17 @@ So here's our reference list: the everyday Amazon.in prices of 11 skincare stapl
 
 | Product | Size | Regular Price | Per 10ml/g | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/)** | 50g | ₹367 | ₹73 | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
-| **[Minimalist SPF 50 Sunscreen](/reviews/minimalist-spf50/)** | 50g | ₹358 | ₹72 | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
-| **[Aqualogica Radiance+ Dewy Sunscreen](/reviews/aqualogica-radiance-spf50/)** | 50g | ₹371 | ₹74 | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B3MNVPDV?tag=oraeskin-21) |
-| **[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** | 100ml | ₹268 | ₹27 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **[Cetaphil Gentle Skin Cleanser](/reviews/cetaphil-gentle-cleanser/)** | 118ml | ₹354 | ₹30 | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
-| **[Minimalist 10% Niacinamide Serum](/reviews/minimalist-niacinamide-10/)** | 30ml | ₹479 | ₹160 | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
-| **[Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/)** | 100g | ₹336 | ₹34 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
-| **[CeraVe Moisturizing Cream](/reviews/cerave-moisturizing-cream/)** | 50ml | ₹375 | ₹75 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
-| **[Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/)** | 200ml | ₹331 | ₹17 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21) |
-| **[Vaseline Gluta-Hya Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/)** | 330ml | ₹349 | ₹11 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21) |
-| **[Dot & Key Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/)** | 4.5g | ₹199 | — | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DCBCL72R?tag=oraeskin-21) |
+| **[Deconstruct Gel Sunscreen SPF 50](/reviews/deconstruct-gel-sunscreen-spf50/)** | 50g | \~₹350 | \~₹70 | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
+| **[Minimalist SPF 50 Sunscreen](/reviews/minimalist-spf50/)** | 50g | \~₹350 | \~₹70 | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
+| **[Aqualogica Radiance+ Dewy Sunscreen](/reviews/aqualogica-radiance-spf50/)** | 50g | \~₹350 | \~₹70 | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B3MNVPDV?tag=oraeskin-21) |
+| **[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** | 100ml | \~₹250 | \~₹30 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **[Cetaphil Gentle Skin Cleanser](/reviews/cetaphil-gentle-cleanser/)** | 118ml | \~₹350 | \~₹30 | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
+| **[Minimalist 10% Niacinamide Serum](/reviews/minimalist-niacinamide-10/)** | 30ml | \~₹500 | \~₹150 | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
+| **[Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/)** | 100g | \~₹350 | \~₹30 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BDVG99J5?tag=oraeskin-21) |
+| **[CeraVe Moisturizing Cream](/reviews/cerave-moisturizing-cream/)** | 50ml | \~₹400 | \~₹80 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07CH8F17Q?tag=oraeskin-21) |
+| **[Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/)** | 200ml | \~₹350 | ₹17 | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21) |
+| **[Vaseline Gluta-Hya Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/)** | 330ml | \~₹350 | ₹11 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21) |
+| **[Dot & Key Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/)** | 4.5g | \~₹200 | — | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DCBCL72R?tag=oraeskin-21) |
 
 *Regular prices were checked on Amazon.in in December 2026. Amazon prices change daily; each review page shows the month we last checked.*
 

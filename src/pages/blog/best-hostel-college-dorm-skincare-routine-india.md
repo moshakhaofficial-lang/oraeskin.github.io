@@ -22,9 +22,9 @@ Transitioning to college life in a hostel or paying guest (PG) accommodation acr
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 + Vitamin E | Counteracting Hard Water Mineral Scum Without Stripping | ~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
-| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA | Oil-Free, Sweat-Proof Barrier Repair for Hot Dorms | ~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
-| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Broad Spectrum UVA/UVB + Niacinamide + Vitamin B5 | Campus Sun Protection & Tanning Prevention | ~₹338 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
+| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 + Vitamin E | Counteracting Hard Water Mineral Scum Without Stripping | \~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
+| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA | Oil-Free, Sweat-Proof Barrier Repair for Hot Dorms | \~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Broad Spectrum UVA/UVB + Niacinamide + Vitamin B5 | Campus Sun Protection & Tanning Prevention | \~₹338 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
 ---
 
@@ -38,7 +38,7 @@ College hostel environments create a unique storm of dermatological stressors fo
 
 ---
 
-## The Minimalist 3-Step Campus Skincare Protocol (Total Cost: ~₹997)
+## The Minimalist 3-Step Campus Skincare Protocol (Total Cost: \~₹997)
 
 ### Step 1: Cleanse Away Hard Water Film (AM & PM)
 - Wash your face using [Simple Kind to Skin Refreshing Facial Wash](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21).
@@ -58,7 +58,7 @@ College hostel environments create a unique storm of dermatological stressors fo
 ## In-Depth Clinical Product Reviews
 
 ### Simple Kind to Skin Refreshing Facial Wash
-- **Amazon Price**: ~₹249
+- **Amazon Price**: \~₹249
 - **Direct Amazon Link**: [Buy Simple Kind to Skin Refreshing Facial Wash on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21)
 
 The ultimate budget hostel cleanser. Soap-free, fragrance-free, and enriched with Pro-Vitamin B5, it washes clean without reacting with high-calcium borewell water.
@@ -74,7 +74,7 @@ The ultimate budget hostel cleanser. Soap-free, fragrance-free, and enriched wit
 ---
 
 ### Minimalist Vitamin B5 10% Moisturizer
-- **Amazon Price**: ~₹349
+- **Amazon Price**: \~₹349
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 Formulated specifically for oily, acne-prone skin in warm climates. Zinc PCA suppresses oily shine while high-dose 10% Panthenol repairs damage caused by erratic sleep and hostel mess food.
@@ -90,7 +90,7 @@ Formulated specifically for oily, acne-prone skin in warm climates. Zinc PCA sup
 ---
 
 ### Minimalist SPF 50 Multi-Vitamin Sunscreen
-- **Amazon Price**: ~₹399
+- **Amazon Price**: \~₹399
 - **Direct Amazon Link**: [Buy Minimalist SPF 50 Multi-Vitamin Sunscreen on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21)
 
 Offers photostable broad-spectrum protection with modern UV filters (Uvinul A Plus, Tinosorb S) boosted with Niacinamide and Vitamins B5 and F. Completely white-cast free on all Indian skin tones.
@@ -118,7 +118,7 @@ Keep your three core products inside a waterproof zip pouch in your locker or cl
 
 ### Q: Can I use this 3-step routine if I already have active acne?
 
-Yes! This gentle foundation prevents further barrier damage. If you have inflamed red pimples, you can add a budget spot gel like Sebogel (₹240) strictly onto the active spots at night.
+Yes! This gentle foundation prevents further barrier damage. If you have inflamed red pimples, you can add a budget spot gel like Sebogel (\~₹250) strictly onto the active spots at night.
 
 
 ---

@@ -32,10 +32,10 @@ Glutathione is now on the label of hundreds of creams, soaps, serums and body lo
 
 | Product | What Actually Does the Work | Glutathione Strength | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Foxtale 10% Vitamin C-Glutathione Serum](/reviews/foxtale-vitc-glutathione-serum/)** | 10% Ethyl Ascorbic Acid (Vitamin C) | Not stated | ₹216 (10ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G5384VCG?tag=oraeskin-21) |
-| **[Kozicare DE-Tan Cream](/reviews/kozicare-detan-cream/)** | 2% Kojic Acid, 2% Niacinamide, 0.5% Alpha Arbutin | 0.5% | ₹139 (15g) | 7.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B017HH9PMM?tag=oraeskin-21) |
-| **[Vaseline Gluta-Hya Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/)** | Niacinamide, Hyaluronic Acid | Not stated | ₹349 (330ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21) |
-| **[mCaffeine Glycolic Detan Body Wash](/reviews/mcaffeine-glycolic-detan-bodywash/)** | 1% Glycolic Acid, 2% Niacinamide, Kojic Acid | Not stated | ₹314 (300ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21) |
+| **[Foxtale 10% Vitamin C-Glutathione Serum](/reviews/foxtale-vitc-glutathione-serum/)** | 10% Ethyl Ascorbic Acid (Vitamin C) | Not stated | \~₹200 (10ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G5384VCG?tag=oraeskin-21) |
+| **[Kozicare DE-Tan Cream](/reviews/kozicare-detan-cream/)** | 2% Kojic Acid, 2% Niacinamide, 0.5% Alpha Arbutin | 0.5% | \~₹150 (15g) | 7.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B017HH9PMM?tag=oraeskin-21) |
+| **[Vaseline Gluta-Hya Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/)** | Niacinamide, Hyaluronic Acid | Not stated | \~₹350 (330ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21) |
+| **[mCaffeine Glycolic Detan Body Wash](/reviews/mcaffeine-glycolic-detan-bodywash/)** | 1% Glycolic Acid, 2% Niacinamide, Kojic Acid | Not stated | \~₹300 (300ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 1 December 2026 and change often.*
 
@@ -48,7 +48,7 @@ The real active is **10% 3-O-ethyl ascorbic acid**, a stable form of vitamin C t
 - **Key actives**: 10% Ethyl Ascorbic Acid, Glutathione, Squalane, Undecylenoyl Phenylalanine
 - **Texture**: Light serum — non-sticky
 - **Fragrance**: The spec table says fragrance-free, but the ingredient list includes allergen-free fragrance
-- **Price**: ₹216 for 10ml (₹21.6/ml)
+- **Price**: \~₹200 for 10ml (\~₹22/ml)
 - **Skip it if**: you need a strictly fragrance-free serum.
 
 **Pros:** A stable, beginner-friendly vitamin C at a low price, with the full ingredient list printed. **Cons:** The glutathione strength isn't stated, and the bottle is small.
@@ -64,7 +64,7 @@ Four brightening ingredients with their strengths printed: **2% kojic acid, 2% n
 - **Key actives**: Kojic Acid, Niacinamide, Alpha Arbutin, Glutathione, Mulberry and Liquorice Extracts
 - **Texture**: Cream
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹139 for 15g (₹9.3/g)
+- **Price**: \~₹150 for 15g (\~₹9/g)
 - **Skip it if**: you have sensitive skin; kojic acid can irritate.
 
 **Pros:** Strong on paper, and cheap. **Cons:** Some buyers report irritation, and only key ingredients are listed. Patch-test first and use it at night.
@@ -80,7 +80,7 @@ A light, fast-absorbing body lotion with niacinamide, hyaluronic acid and glutat
 - **Key actives**: Niacinamide, Glutathione, Hyaluronic Acid
 - **Texture**: Light serum-lotion — non-sticky
 - **Fragrance**: Not stated on this listing; the 200ml listing describes a floral scent
-- **Price**: ₹349 for 330ml (₹1.1/ml)
+- **Price**: \~₹350 for 330ml (₹1.1/ml)
 - **Skip it if**: you want a lotion with the full ingredient list printed, or need sun protection (it has no SPF).
 
 **Pros:** Feels nice, absorbs fast, and is the most popular product here. **Cons:** "Brighter skin from the first use" is mostly the dewy, hydrated look, not fading of a tan.
@@ -94,7 +94,7 @@ A light, fast-absorbing body lotion with niacinamide, hyaluronic acid and glutat
 A rinse-off body wash with glycolic acid, niacinamide and kojic acid. The glutathione here is mostly label appeal, since it rinses straight off, but the acids do help fade body tan with daily use.
 
 - **Key actives**: 1% Glycolic Acid, 2% Niacinamide, Kojic Acid, L-Glutathione
-- **Price**: ₹314 for 300ml
+- **Price**: \~₹300 for 300ml
 
 📖 **[Read our full mCaffeine Detan Body Wash review](/reviews/mcaffeine-glycolic-detan-bodywash/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0FH2Q8PT3?tag=oraeskin-21)**
 
@@ -102,7 +102,7 @@ A rinse-off body wash with glycolic acid, niacinamide and kojic acid. The glutat
 
 ## What We Left Out
 
-- **APLB Glutathione Niacinamide Cream (55ml, ₹655):** its full ingredient list shows glutathione at 1,000 ppm (0.1%), with 2% niacinamide and centella doing most of the work. It was also nearly out of stock when we checked.
+- **APLB Glutathione Niacinamide Cream (55ml, \~₹650):** its full ingredient list shows glutathione at 1,000 ppm (0.1%), with 2% niacinamide and centella doing most of the work. It was also nearly out of stock when we checked.
 - **Unbranded "skin whitening" glutathione creams** from little-known sellers with no full ingredient list. We can't tell what's in them.
 - **Glutathione soaps:** a soap rinses off in seconds, so any glutathione has almost no time on your skin.
 
@@ -135,4 +135,4 @@ Creams and lotions with glutathione are generally well tolerated. Patch-test pro
 Not by itself. Tan fades as your skin renews, over 4–8 weeks. Sunscreen, exfoliating acids and brightening ingredients like niacinamide and vitamin C speed that up.
 
 ### Which is the best value?
-[Kozicare DE-Tan Cream](/reviews/kozicare-detan-cream/) at ₹139 for four printed actives. For the body, [Vaseline Gluta-Hya](/reviews/vaseline-gluta-hya-dewy-lotion/) costs about ₹1.1 per ml. Prices were checked on Amazon.in on 1 December 2026 and change often.
+[Kozicare DE-Tan Cream](/reviews/kozicare-detan-cream/) at \~₹150 for four printed actives. For the body, [Vaseline Gluta-Hya](/reviews/vaseline-gluta-hya-dewy-lotion/) costs about ₹1.1 per ml. Prices were checked on Amazon.in on 1 December 2026 and change often.

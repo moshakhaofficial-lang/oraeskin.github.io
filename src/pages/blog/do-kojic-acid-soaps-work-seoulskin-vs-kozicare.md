@@ -29,8 +29,8 @@ Kojic acid soaps are some of the most-searched skincare products in India, and t
 
 | Soap | Brightening Ingredients | Strengths Stated? | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Kozicare Skin Brightening Soap](/reviews/kozicare-kojic-soap/)** | Kojic Acid, Arbutin, Vitamin C, Glutathione | Yes (0.3–0.5% each) | ₹174 (3 x 75g) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00JZF78DS?tag=oraeskin-21) |
-| **[Seoulskin Kojic & Rice Water Soap](/reviews/seoulskin-kojic-rice-soap/)** | Kojic Acid Dipalmitate, Rice Water, Salicylic Acid, Niacinamide, Glutathione | No | ₹225 (3 x 100g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G7ZK6GJ8?tag=oraeskin-21) |
+| **[Kozicare Skin Brightening Soap](/reviews/kozicare-kojic-soap/)** | Kojic Acid, Arbutin, Vitamin C, Glutathione | Yes (0.3–0.5% each) | \~₹150 (3 x 75g) | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00JZF78DS?tag=oraeskin-21) |
+| **[Seoulskin Kojic & Rice Water Soap](/reviews/seoulskin-kojic-rice-soap/)** | Kojic Acid Dipalmitate, Rice Water, Salicylic Acid, Niacinamide, Glutathione | No | \~₹250 (3 x 100g) | 7.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0G7ZK6GJ8?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often.*
 
@@ -91,7 +91,7 @@ Soap bars also tend to be **alkaline**, which can dry skin out. On Indian skin, 
 
 ### What works better
 
-- **A leave-on kojic cream:** [DERMATOUCH Kojic Acid 2% Cream](/reviews/dermatouch-kojic-acid-cream/) (₹118, 15g) or [Kozicare DE-Tan Cream](/reviews/kozicare-detan-cream/) (₹139, 15g, 2% kojic acid with niacinamide and arbutin). Patch-test first.
+- **A leave-on kojic cream:** [DERMATOUCH Kojic Acid 2% Cream](/reviews/dermatouch-kojic-acid-cream/) (\~₹100, 15g) or [Kozicare DE-Tan Cream](/reviews/kozicare-detan-cream/) (\~₹150, 15g, 2% kojic acid with niacinamide and arbutin). Patch-test first.
 - **An exfoliating body wash with real acids** for body tan: [Be Bodywise 5% AHA BHA De-Tan Body Wash](/reviews/bebodywise-aha-bha-detan-bodywash/) or [Minimalist 2% Salicylic Acid Body Wash](/reviews/minimalist-salicylic-bodywash/).
 - **Daily sunscreen** on exposed skin. Without it, any brightening product is fighting a losing battle.
 

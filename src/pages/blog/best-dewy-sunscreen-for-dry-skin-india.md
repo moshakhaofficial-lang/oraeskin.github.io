@@ -22,10 +22,10 @@ Dry skin does best with sunscreens that add hydration and leave a soft, luminous
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Aqualogica Radiance+ Dewy Sunscreen SPF 50+](/reviews/aqualogica-radiance-spf50/)** | Watermelon Extract + Niacinamide | Dullness, Dry Patches | ₹371 (50g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B3MNVPDV?tag=oraeskin-21) |
-| **[Foxtale Glow Sunscreen SPF 50 PA++++](/reviews/foxtale-glow-sunscreen-spf50/)** | New-Gen UV Filters (DHHB, Ethylhexyl Triazone, Tris-Biphenyl Triazine) + Niacinamide | Sun Protection, Dullness | ₹308 (50ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C3CP6B5Y?tag=oraeskin-21) |
-| **[Dot & Key Watermelon Hyaluronic Cooling Sunscreen](/reviews/dotkey-watermelon-spf50/)** | Watermelon Extract + Hyaluronic Acid | Dullness, Heat Flush | ₹387 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BQN2YWN5?tag=oraeskin-21) |
-| **[Dr. Sheth's Ceramide & Vitamin C Sunscreen](/reviews/drsheths-ceramide-vitc-spf50/)** | 1% Ceramide Complex + 2% Vitamin C (Ascorbyl Glucoside) | Barrier Damage, Pigmentation | ₹409 (50g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
+| **[Aqualogica Radiance+ Dewy Sunscreen SPF 50+](/reviews/aqualogica-radiance-spf50/)** | Watermelon Extract + Niacinamide | Dullness, Dry Patches | \~₹350 (50g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B3MNVPDV?tag=oraeskin-21) |
+| **[Foxtale Glow Sunscreen SPF 50 PA++++](/reviews/foxtale-glow-sunscreen-spf50/)** | New-Gen UV Filters (DHHB, Ethylhexyl Triazone, Tris-Biphenyl Triazine) + Niacinamide | Sun Protection, Dullness | \~₹300 (50ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C3CP6B5Y?tag=oraeskin-21) |
+| **[Dot & Key Watermelon Hyaluronic Cooling Sunscreen](/reviews/dotkey-watermelon-spf50/)** | Watermelon Extract + Hyaluronic Acid | Dullness, Heat Flush | \~₹400 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BQN2YWN5?tag=oraeskin-21) |
+| **[Dr. Sheth's Ceramide & Vitamin C Sunscreen](/reviews/drsheths-ceramide-vitc-spf50/)** | 1% Ceramide Complex + 2% Vitamin C (Ascorbyl Glucoside) | Barrier Damage, Pigmentation | \~₹400 (50g) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DVB9CGDS?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -38,7 +38,7 @@ A hydrating emulsion with watermelon, niacinamide and hyaluronic acid.
 - **Key actives**: Watermelon Extract, Niacinamide, Hyaluronic Acid
 - **Texture & finish**: Hydrating Emulsion — radiant luminous
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹371 for 50g (₹7.4/g)
+- **Price**: \~₹350 for 50g (\~₹7/g)
 - **Skip it if**: you have very active acne or extremely congested pores.
 
 **Pros:** Delivers a luminous glass-skin glow without glitter or greasy oils. **Cons:** Can look overly shiny on oily skin types after 3-4 hours in heat.
@@ -54,7 +54,7 @@ Modern filters with a radiant finish for under ₹350. It contains added fragran
 - **Key actives**: New-Gen UV Filters (DHHB, Ethylhexyl Triazone, Tris-Biphenyl Triazine), Niacinamide, Ethyl Ascorbic Acid (Vitamin C)
 - **Texture & finish**: Lightweight Lotion — dewy glow
 - **Fragrance**: Added Fragrance
-- **Price**: ₹308 for 50ml (₹6.2/ml)
+- **Price**: \~₹300 for 50ml (\~₹6/ml)
 - **Skip it if**: you have very oily skin that dislikes glow, or you avoid fragrance.
 
 **Pros:** New-gen UV filters with a radiant finish and no white cast. **Cons:** Contains added fragrance (labelled allergen-free).
@@ -70,7 +70,7 @@ A dewy gel-cream that feels refreshing in hot weather.
 - **Key actives**: Watermelon Extract, Hyaluronic Acid, Beetroot Extract
 - **Texture & finish**: Fluid Gel Cream — dewy luminous
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: ₹387 for 50g (₹7.7/g)
+- **Price**: \~₹400 for 50g (\~₹8/g)
 - **Skip it if**: you are hyper-reactive to subtle fruit scents or prefer a strictly flat matte finish.
 
 **Pros:** Instant cooling sensation upon application on warm summer days. **Cons:** PA+++ rating provides slightly less UVA protection than PA++++ competitors.
@@ -86,7 +86,7 @@ Ceramides and hyaluronic acid in a fragrance-free lotion with a satin finish.
 - **Key actives**: 1% Ceramide Complex, 2% Vitamin C (Ascorbyl Glucoside), Hyaluronic Acid
 - **Texture & finish**: Lotion Cream — natural satin
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹409 for 50g (₹8.2/g)
+- **Price**: \~₹400 for 50g (\~₹8/g)
 - **Skip it if**: you prefer a powdery, matte dry-touch finish.
 
 **Pros:** Ceramide complex rebuilds the lipid barrier during sun exposure. **Cons:** Slightly higher price point compared to entry-level chemical sunscreens.
@@ -101,7 +101,7 @@ Ceramides and hyaluronic acid in a fragrance-free lotion with a satin finish.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Aqualogica Radiance+ Dewy Sunscreen SPF 50+](/reviews/aqualogica-radiance-spf50/) works out cheapest at about ₹7.4 per g (₹371 for 50g). [Dot & Key Watermelon Hyaluronic Cooling Sunscreen](/reviews/dotkey-watermelon-spf50/) is next at about ₹7.7 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Aqualogica Radiance+ Dewy Sunscreen SPF 50+](/reviews/aqualogica-radiance-spf50/) works out cheapest at about ₹7.4 per g (\~₹350 for 50g). [Dot & Key Watermelon Hyaluronic Cooling Sunscreen](/reviews/dotkey-watermelon-spf50/) is next at about ₹7.7 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Dr. Sheth's Ceramide & Vitamin C Sunscreen](/reviews/drsheths-ceramide-vitc-spf50/) is fragrance-free. [Foxtale Glow Sunscreen SPF 50 PA++++](/reviews/foxtale-glow-sunscreen-spf50/) contains added fragrance or flavour. The listings for Aqualogica Radiance+ Dewy Sunscreen SPF 50+ and Dot & Key Watermelon Hyaluronic Cooling Sunscreen do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

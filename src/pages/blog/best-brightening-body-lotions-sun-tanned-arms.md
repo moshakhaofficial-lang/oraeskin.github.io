@@ -30,10 +30,10 @@ A tan on your arms is your skin's response to sun exposure. **It fades on its ow
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[WishCare Multi-Vitamin Brightening Body Lotion](/reviews/wishcare-multivitamin-body-lotion/)** | Ethyl Ascorbic Acid (5% Vitamin C) + Niacinamide (5%) | Tan, Uneven Tone | ₹384 (200ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8XSTP8?tag=oraeskin-21) |
-| **[Vaseline Gluta-Hya Dewy Radiance Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/)** | Glutathione + Niacinamide | Dullness, Uneven Tone | ₹389 (330ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21) |
-| **[Vaseline Daily Brightening Body Lotion](/reviews/vaseline-daily-brightening-lotion/)** | Niacinamide (Vitamin B3) + UV Filters (no SPF rating) | Dullness, Dryness | ₹282 (400ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09ZL9QY3B?tag=oraeskin-21) |
-| **[WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/)** | SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M) + Niacinamide | Tanning, Sun Damage | ₹381 (200ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21) |
+| **[WishCare Multi-Vitamin Brightening Body Lotion](/reviews/wishcare-multivitamin-body-lotion/)** | Ethyl Ascorbic Acid (5% Vitamin C) + Niacinamide (5%) | Tan, Uneven Tone | \~₹400 (200ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8XSTP8?tag=oraeskin-21) |
+| **[Vaseline Gluta-Hya Dewy Radiance Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/)** | Glutathione + Niacinamide | Dullness, Uneven Tone | \~₹400 (330ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21) |
+| **[Vaseline Daily Brightening Body Lotion](/reviews/vaseline-daily-brightening-lotion/)** | Niacinamide (Vitamin B3) + UV Filters (no SPF rating) | Dullness, Dryness | \~₹300 (400ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09ZL9QY3B?tag=oraeskin-21) |
+| **[WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/)** | SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M) + Niacinamide | Tanning, Sun Damage | \~₹400 (200ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -46,7 +46,7 @@ A tan on your arms is your skin's response to sun exposure. **It fades on its ow
 - **Key actives**: Ethyl Ascorbic Acid (5% Vitamin C), Niacinamide (5%), Panthenol, Vitamin E
 - **Texture & finish**: Lotion — light
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹384 for 200ml (₹1.9/ml)
+- **Price**: \~₹400 for 200ml (₹1.9/ml)
 - **Skip it if**: you expect it to work without sun protection.
 
 **Pros:** 5% vitamin C plus 5% niacinamide. **Cons:** A newer product with fewer buyer reviews so far.
@@ -62,7 +62,7 @@ A light, dewy serum-lotion with niacinamide.
 - **Key actives**: Glutathione, Niacinamide, Hyaluronic Acid
 - **Texture & finish**: Serum-Lotion — dewy
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹389 for 330ml (₹1.2/ml)
+- **Price**: \~₹400 for 330ml (₹1.2/ml)
 - **Skip it if**: you want proven tan-fading; topical glutathione has limited evidence.
 
 **Pros:** Light, dewy texture with niacinamide and hyaluronic acid. **Cons:** Topical glutathione has little evidence for lightening skin.
@@ -73,15 +73,15 @@ A light, dewy serum-lotion with niacinamide.
 
 ## 3. Vaseline Daily Brightening Body Lotion — *Best Budget Option*
 
-A 400ml niacinamide lotion for ₹219. It has no SPF rating, so it is not a sunscreen.
+A 400ml niacinamide lotion for \~₹200. It has no SPF rating, so it is not a sunscreen.
 
 - **Key actives**: Niacinamide (Vitamin B3), UV Filters (no SPF rating)
 - **Texture & finish**: Lotion — non-sticky
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹282 for 400ml (₹0.7/ml)
+- **Price**: \~₹300 for 400ml (₹0.7/ml)
 - **Skip it if**: you think it replaces sunscreen; it has no SPF rating.
 
-**Pros:** 400ml for ₹219. **Cons:** The listing mentions UV filters but gives no SPF, so it is not a sunscreen.
+**Pros:** 400ml for \~₹200. **Cons:** The listing mentions UV filters but gives no SPF, so it is not a sunscreen.
 
 📖 **[Read our full Vaseline Daily Brightening Body Lotion review](/reviews/vaseline-daily-brightening-lotion/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B09ZL9QY3B?tag=oraeskin-21)**
 
@@ -94,7 +94,7 @@ SPF 50 PA++++ for exposed arms, which does most of the anti-tan work.
 - **Key actives**: SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M), Niacinamide, Squalane
 - **Texture & finish**: Lotion — no white cast
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹381 for 200ml (₹1.9/ml)
+- **Price**: \~₹400 for 200ml (₹1.9/ml)
 - **Skip it if**: you need water resistance for swimming.
 
 **Pros:** SPF 50 PA++++ with a modern UVA filter. **Cons:** Not labelled water-resistant.
@@ -114,7 +114,7 @@ SPF 50 PA++++ for exposed arms, which does most of the anti-tan work.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Vaseline Daily Brightening Body Lotion](/reviews/vaseline-daily-brightening-lotion/) works out cheapest at about ₹0.7 per ml (₹282 for 400ml). [Vaseline Gluta-Hya Dewy Radiance Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/) is next at about ₹1.1 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Vaseline Daily Brightening Body Lotion](/reviews/vaseline-daily-brightening-lotion/) works out cheapest at about ₹0.7 per ml (\~₹300 for 400ml). [Vaseline Gluta-Hya Dewy Radiance Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/) is next at about ₹1.1 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [WishCare Multi-Vitamin Brightening Body Lotion](/reviews/wishcare-multivitamin-body-lotion/) and [WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/) are fragrance-free. The listings for Vaseline Gluta-Hya Dewy Radiance Body Lotion and Vaseline Daily Brightening Body Lotion do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

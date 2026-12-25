@@ -22,9 +22,9 @@ In India's fast-paced corporate hubs, competitive exam coaching centers, and hig
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Minimalist — 10% Niacinamide Face Serum** | 10% Niacinamide + Zinc PCA + Matmarine | Regulating Cortisol-Driven Sebum & Calming Neuro-Redness | ~₹475 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
-| **Sebogel — Salicylic Acid & Nicotinamide Gel** | 2% Salicylic Acid + 6% Nicotinamide | Emergency Flattening of Deep Tender Stress Nodules | ~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
-| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA + Magnesium | Restoring Cortisol-Depleted Skin Barrier Without Heavy Oils | ~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **Minimalist — 10% Niacinamide Face Serum** | 10% Niacinamide + Zinc PCA + Matmarine | Regulating Cortisol-Driven Sebum & Calming Neuro-Redness | \~₹475 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21) |
+| **Sebogel — Salicylic Acid & Nicotinamide Gel** | 2% Salicylic Acid + 6% Nicotinamide | Emergency Flattening of Deep Tender Stress Nodules | \~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
+| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA + Magnesium | Restoring Cortisol-Depleted Skin Barrier Without Heavy Oils | \~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
 
 ---
 
@@ -57,7 +57,7 @@ The skin and the nervous system share an embryonic origin (both develop from the
 ## In-Depth Clinical Product Reviews
 
 ### Minimalist 10% Niacinamide Face Serum
-- **Amazon Price**: ~₹599
+- **Amazon Price**: \~₹599
 - **Direct Amazon Link**: [Buy Minimalist 10% Niacinamide Face Serum on Amazon.in](https://www.amazon.in/dp/B08F9MF314?tag=oraeskin-21)
 
 The ultimate multi-tasking daily serum for adult stress acne. Formulated with high-purity Vitamin B3, Zinc PCA, and biotechnology marine extracts, it directly targets cortisol-stimulated sebum while calming inflammatory redness.
@@ -73,7 +73,7 @@ The ultimate multi-tasking daily serum for adult stress acne. Formulated with hi
 ---
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
-- **Amazon Price**: ~₹240
+- **Amazon Price**: \~₹240
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 Adult stress bumps are typically deep, sore, and non-draining. Sebogel penetrates into the deep pore lining with 2% BHA while 6% nicotinamide brings down painful throbbing inflammation overnight.
@@ -89,7 +89,7 @@ Adult stress bumps are typically deep, sore, and non-draining. Sebogel penetrate
 ---
 
 ### Minimalist Vitamin B5 10% Moisturizer
-- **Amazon Price**: ~₹349
+- **Amazon Price**: \~₹349
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 Cortisol severely impairs skin barrier recovery. This oil-free moisturizer delivers a high 10% concentration of Panthenol to stimulate fibroblast repair and re-hydrate stressed skin without clogging pores.

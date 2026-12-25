@@ -45,7 +45,7 @@ A sheet mask is a thin cloth soaked in a serum-like liquid (an essence). When it
 
 ## A Cheap One to Try: Foxtale Brightening Sheet Mask
 
-The Foxtale Brightening Sheet Mask (26 g) is a single-use mask that the listing describes as having **niacinamide and berry extracts**. At **~₹80** it's one of the cheapest ways to try the habit.
+The Foxtale Brightening Sheet Mask (26 g) is a single-use mask that the listing describes as having **niacinamide and berry extracts**. At **\~₹80** it's one of the cheapest ways to try the habit.
 
 What the listing says:
 - Apply to a **cleansed face for 15 minutes**.
@@ -69,11 +69,11 @@ If your main worry is **puffy or tired eyes**, a full-face sheet mask isn't the 
 
 | Product | Price | Notes |
 | :--- | :--- | :--- |
-| [mCaffeine Coffee Hydrogel Under Eye Patches](/reviews/mcaffeine-coffee-eye-patches/) | ~₹400 for 30 patches | Caffeine and hyaluronic acid; about ₹30 a pair |
-| [Dot & Key Watermelon Cooling Hydrogel Under Eye Patches](/reviews/dotkey-watermelon-eye-patches/) | ~₹700 for 60 patches | Hyaluronic acid and niacinamide; about ₹20 a pair |
-| [Mizon Snail Intensive Gold Eye Gel Patch](/reviews/mizon-snail-gold-eye-patch/) | ~₹900 for 60 patches | Snail mucin; about ₹30 a pair |
+| [mCaffeine Coffee Hydrogel Under Eye Patches](/reviews/mcaffeine-coffee-eye-patches/) | \~₹400 for 30 patches | Caffeine and hyaluronic acid; about ₹30 a pair |
+| [Dot & Key Watermelon Cooling Hydrogel Under Eye Patches](/reviews/dotkey-watermelon-eye-patches/) | \~₹700 for 60 patches | Hyaluronic acid and niacinamide; about ₹20 a pair |
+| [Mizon Snail Intensive Gold Eye Gel Patch](/reviews/mizon-snail-gold-eye-patch/) | \~₹900 for 60 patches | Snail mucin; about ₹30 a pair |
 
-**Effects are temporary** for all of them: mostly hydration and cooling. If you'd like something reusable, the [BoldHealth Cooling Eye Gel Mask](/reviews/boldhealth-cooling-eye-gel-mask/) at ~₹200 gives cold and gentle pressure that can reduce puffiness for a few hours. Our guide to [under-eye patches and masks for event prep](/blog/under-eye-patches-masks-emergency-event-prep/) has more.
+**Effects are temporary** for all of them: mostly hydration and cooling. If you'd like something reusable, the [BoldHealth Cooling Eye Gel Mask](/reviews/boldhealth-cooling-eye-gel-mask/) at \~₹200 gives cold and gentle pressure that can reduce puffiness for a few hours. Our guide to [under-eye patches and masks for event prep](/blog/under-eye-patches-masks-emergency-event-prep/) has more.
 
 ---
 

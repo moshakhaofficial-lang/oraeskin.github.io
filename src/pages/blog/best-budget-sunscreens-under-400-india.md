@@ -19,10 +19,10 @@ Daily sunscreen is the most effective anti-tanning and anti-ageing step, and a g
 **A cheap sunscreen you use generously beats an expensive one you skimp on.** Most people apply less than half the amount needed, so a low price per gram makes it easier to use enough.
 
 **Quick answer:**
-- **Best overall:** [Deconstruct Gel Sunscreen](/reviews/deconstruct-gel-sunscreen-spf50/), with four modern UV filters, fragrance-free, ₹367.
-- **Most popular:** [Minimalist SPF 50](/reviews/minimalist-spf50/), ₹358.
-- **Cheapest per gram:** [Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/), 100ml for ₹294.
-- **Under ₹300:** [Foxtale Glow](/reviews/foxtale-glow-sunscreen-spf50/), ₹308.
+- **Best overall:** [Deconstruct Gel Sunscreen](/reviews/deconstruct-gel-sunscreen-spf50/), with four modern UV filters, fragrance-free, \~₹350.
+- **Most popular:** [Minimalist SPF 50](/reviews/minimalist-spf50/), \~₹350.
+- **Cheapest per gram:** [Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/), 100ml for \~₹300.
+- **Under ₹300:** [Foxtale Glow](/reviews/foxtale-glow-sunscreen-spf50/), \~₹300.
 
 We scored each with our [formulation-based method](/how-we-review/).
 
@@ -32,13 +32,13 @@ We scored each with our [formulation-based method](/how-we-review/).
 
 | Sunscreen | UV Protection | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Deconstruct Gel Sunscreen](/reviews/deconstruct-gel-sunscreen-spf50/)** | SPF 50 PA++++, 4 new-gen filters | Oily Skin, Best Overall | ₹367 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
-| **[Minimalist SPF 50](/reviews/minimalist-spf50/)** | SPF 50 PA++++, Uvinul A Plus | Normal & Combination Skin | ₹358 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
-| **[Foxtale Glow Sunscreen](/reviews/foxtale-glow-sunscreen-spf50/)** | SPF 50 PA++++, new-gen filters | Dewy Glow, Under ₹300 | ₹308 (50ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C3CP6B5Y?tag=oraeskin-21) |
-| **[Dot & Key Watermelon Cooling](/reviews/dotkey-watermelon-spf50/)** | SPF 50+ PA++++ | Cooling Feel in Summer | ₹387 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BQN2YWN5?tag=oraeskin-21) |
-| **[Aqualogica Radiance+ Dewy](/reviews/aqualogica-radiance-spf50/)** | SPF 50+ PA++++ | Dry Skin | ₹371 (50g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B3MNVPDV?tag=oraeskin-21) |
-| **[Fixderma Invisible Sunscreen Stick](/reviews/fixderma-sunscreen-stick/)** | SPF 50 PA+++ | Reapplying Over Makeup | ₹359 (15g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21) |
-| **[Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/)** | SPF 50 PA+++, tinted | Cheapest per Gram, No White Cast | ₹294 (100ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B085T374WK?tag=oraeskin-21) |
+| **[Deconstruct Gel Sunscreen](/reviews/deconstruct-gel-sunscreen-spf50/)** | SPF 50 PA++++, 4 new-gen filters | Oily Skin, Best Overall | \~₹350 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
+| **[Minimalist SPF 50](/reviews/minimalist-spf50/)** | SPF 50 PA++++, Uvinul A Plus | Normal & Combination Skin | \~₹350 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
+| **[Foxtale Glow Sunscreen](/reviews/foxtale-glow-sunscreen-spf50/)** | SPF 50 PA++++, new-gen filters | Dewy Glow, Under ₹300 | \~₹300 (50ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C3CP6B5Y?tag=oraeskin-21) |
+| **[Dot & Key Watermelon Cooling](/reviews/dotkey-watermelon-spf50/)** | SPF 50+ PA++++ | Cooling Feel in Summer | \~₹400 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BQN2YWN5?tag=oraeskin-21) |
+| **[Aqualogica Radiance+ Dewy](/reviews/aqualogica-radiance-spf50/)** | SPF 50+ PA++++ | Dry Skin | \~₹350 (50g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B3MNVPDV?tag=oraeskin-21) |
+| **[Fixderma Invisible Sunscreen Stick](/reviews/fixderma-sunscreen-stick/)** | SPF 50 PA+++ | Reapplying Over Makeup | \~₹350 (15g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21) |
+| **[Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/)** | SPF 50 PA+++, tinted | Cheapest per Gram, No White Cast | \~₹300 (100ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B085T374WK?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 27 November 2026 and change often.*
 
@@ -51,7 +51,7 @@ Four modern, photostable UV filters in an unscented, non-greasy gel. It has the 
 - **UV filters**: DHHB (Uvinul A Plus), Ethylhexyl Triazone, Bemotrizinol, Bisoctrizole
 - **Texture & finish**: Light gel — non-greasy, natural
 - **Fragrance**: Fragrance-free
-- **Price**: ₹367 for 50g (₹7.3/g)
+- **Price**: \~₹350 for 50g (\~₹7/g)
 - **Skip it if**: your skin is very dry; you'll need a moisturiser underneath.
 
 **Pros:** Broad, stable UVA and UVB protection with no fragrance. **Cons:** Not moisturising.
@@ -67,7 +67,7 @@ A light, fragrance-free lotion with Uvinul A Plus and niacinamide. It is a depen
 - **UV filters & extras**: Uvinul A Plus, Avobenzone, Niacinamide, Vitamin B5
 - **Texture & finish**: Light lotion — natural, slightly dewy
 - **Fragrance**: Fragrance-free
-- **Price**: ₹358 for 50g (₹7.2/g)
+- **Price**: \~₹350 for 50g (\~₹7/g)
 - **Skip it if**: you want an ultra-matte finish on very oily skin.
 
 **Pros:** Little or no white cast on most Indian skin tones. **Cons:** Can feel slightly heavy on very oily skin in the monsoon.
@@ -83,7 +83,7 @@ New-gen filters with niacinamide and vitamin C for a radiant finish, under ₹30
 - **UV filters & extras**: DHHB, Ethylhexyl Triazone, Tris-Biphenyl Triazine, Niacinamide, Vitamin C
 - **Texture & finish**: Light lotion — dewy glow
 - **Fragrance**: Added fragrance (labelled allergen-free)
-- **Price**: ₹308 for 50ml (₹6.2/ml)
+- **Price**: \~₹300 for 50ml (\~₹6/ml)
 - **Skip it if**: you have very oily skin that dislikes glow, or you avoid fragrance.
 
 **Pros:** Modern filters, no white cast, low price. **Cons:** Contains fragrance.
@@ -99,7 +99,7 @@ A gel-cream with watermelon and hyaluronic acid that feels cooling on hot days.
 - **UV protection**: SPF 50+ PA++++
 - **Texture & finish**: Fluid gel-cream — dewy
 - **Fragrance**: The listing's spec table says unscented
-- **Price**: ₹387 for 50g (₹7.7/g)
+- **Price**: \~₹400 for 50g (\~₹8/g)
 - **Skip it if**: you want a flat, matte finish.
 
 **Pros:** Instant cooling feel and the highest rating here. **Cons:** Dewy finish can look shiny on oily skin by afternoon.
@@ -115,7 +115,7 @@ A hydrating gel with watermelon, niacinamide and hyaluronic acid for a luminous 
 - **UV protection**: SPF 50+ PA++++
 - **Texture & finish**: Hydrating gel — radiant
 - **Fragrance**: Subtle fragrance
-- **Price**: ₹371 for 50g (₹7.4/g)
+- **Price**: \~₹350 for 50g (\~₹7/g)
 - **Skip it if**: you have very oily or acne-prone skin.
 
 **Pros:** Hydrating, with a glow and no greasiness. **Cons:** Can look shiny on oily skin after a few hours.
@@ -131,7 +131,7 @@ A clear stick you can swipe over makeup during the day. The listing says it is w
 - **UV filters**: Uvinul A Plus, Octocrylene (SPF 50 PA+++)
 - **Texture & finish**: Clear stick — natural, no white cast
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹359 for 15g
+- **Price**: \~₹350 for 15g
 - **Skip it if**: you want it as your only morning layer; sticks are hard to apply thickly enough.
 
 **Pros:** Easy top-ups on the go. **Cons:** The listing names only some ingredients, and it needs several passes.
@@ -147,7 +147,7 @@ A large 100ml tube for about ₹3 per ml, with a light tint that hides white cas
 - **UV filters & extras**: Octinoxate, Zinc Oxide, Titanium Dioxide, Niacinamide, tint
 - **Texture & finish**: Light tinted lotion — even, natural
 - **Fragrance**: The ingredient list we reviewed includes perfume, though the listing's spec table says unscented
-- **Price**: ₹294 for 100ml (₹2.9/ml)
+- **Price**: \~₹300 for 100ml (₹2.9/ml)
 - **Skip it if**: you have sensitive skin, or want the strongest UVA protection (it's PA+++).
 
 **Pros:** Half the price per ml of most picks, with no white cast. **Cons:** Older filter mix, and likely contains fragrance.
@@ -156,7 +156,7 @@ A large 100ml tube for about ₹3 per ml, with a light tint that hides white cas
 
 ---
 
-**Just over budget:** [Dr. Sheth's Ceramide & Vitamin C Sunscreen](/reviews/drsheths-ceramide-vitc-spf50/) is fragrance-free with ceramides for sensitive skin, but it now costs ₹409 on Amazon India.
+**Just over budget:** [Dr. Sheth's Ceramide & Vitamin C Sunscreen](/reviews/drsheths-ceramide-vitc-spf50/) is fragrance-free with ceramides for sensitive skin, but it now costs \~₹400 on Amazon India.
 
 ---
 
@@ -193,10 +193,10 @@ A large 100ml tube for about ₹3 per ml, with a light tint that hides white cas
 ## Frequently Asked Questions
 
 ### What is the best sunscreen under ₹400 in India?
-[Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) at ₹367 has the most advanced UV filters at this price and no fragrance. [Minimalist SPF 50](/reviews/minimalist-spf50/) at ₹358 is the most popular alternative.
+[Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) at \~₹350 has the most advanced UV filters at this price and no fragrance. [Minimalist SPF 50](/reviews/minimalist-spf50/) at \~₹350 is the most popular alternative.
 
 ### What is the best cheap sunscreen for the face?
-For the lowest price per use, [Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/) gives you 100ml for about ₹294. For the best formula under ₹300, choose [Foxtale Glow](/reviews/foxtale-glow-sunscreen-spf50/) at ₹308.
+For the lowest price per use, [Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/) gives you 100ml for about ₹294. For the best formula under ₹300, choose [Foxtale Glow](/reviews/foxtale-glow-sunscreen-spf50/) at \~₹300.
 
 ### Are cheap sunscreens as good as expensive ones?
 Often, yes. Protection depends on the UV filters, the SPF and PA rating, and how much you apply, not the price. Several picks here use the same modern filters found in sunscreens costing ₹1,000 or more.
