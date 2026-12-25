@@ -125,7 +125,7 @@ if (!tokRes.ok || !tok.access_token) stop(`Amazon token failed (HTTP ${tokRes.st
 
 async function amazon(path, body) {
     for (let i = 0; i < 4; i++) {
-        const r = await fetch(`https://creatorsapi.amazon/catalog/v1/${path}`, { method: 'POST', headers: { Authorization: `Bearer ${tok.access_token}`, 'Content-Type': 'application/json', 'x-marketplace': 'www.amazon.in' }, body: JSON.stringify(body) });
+        const r = await fetch(`https://creatorsapi.amazon/catalog/v1/${path}`, { signal: AbortSignal.timeout(60000), method: 'POST', headers: { Authorization: `Bearer ${tok.access_token}`, 'Content-Type': 'application/json', 'x-marketplace': 'www.amazon.in' }, body: JSON.stringify(body) });
         if (r.status === 429) { await sleep(3000 * 2 ** i); continue; }
         return { status: r.status, data: await r.json().catch(() => ({})) };
     }
@@ -167,10 +167,18 @@ async function gemini(system, user) {
     let last = '';
     for (let round = 0; round < 5; round++) {
         for (const model of order) {
-            const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-                method: 'POST', headers: { 'x-goog-api-key': gkey, 'Content-Type': 'application/json' },
-                body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { maxOutputTokens: 8192 } }),
-            });
+            let r;
+            try {
+                r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+                    method: 'POST', headers: { 'x-goog-api-key': gkey, 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { maxOutputTokens: 8192 } }),
+                    signal: AbortSignal.timeout(120000), // a hung request must not hang or crash the whole run
+                });
+            } catch (e) {
+                last = `${model}: no answer (${e.name === 'TimeoutError' ? 'timed out after 120s' : e.message})`;
+                log(`Gemini problem -> ${last}`);
+                continue;
+            }
             const j = await r.json().catch(() => ({}));
             if (r.ok) {
                 const text = (j.candidates?.[0]?.content?.parts ?? []).map((p) => p.text || '').join('').trim();
