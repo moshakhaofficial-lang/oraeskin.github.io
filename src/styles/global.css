@@ -991,3 +991,9 @@ footer {
 
 /* Amazon-hosted product images (hotlinked): keep their original proportions, as the Associates licence requires */
 img[src^="https://m.media-amazon.com/"] { object-fit: contain !important; background: #fff; }
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}

@@ -113,7 +113,7 @@
     }
 
     .nav-links a:hover {
-        color: #c87a54;
+        color: var(--accent);
     }
 
     .nav-highlight {
@@ -170,6 +170,7 @@
             transform: translateY(-150%);
             opacity: 0;
             pointer-events: none;
+            visibility: hidden;
             transition: all 0.3s ease;
         }
 
@@ -177,6 +178,7 @@
             transform: translateY(0);
             opacity: 1;
             pointer-events: auto;
+            visibility: visible;
         }
     }
 </style>

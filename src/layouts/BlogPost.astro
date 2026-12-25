@@ -206,7 +206,7 @@ const displayDate = rawDate && !isNaN(new Date(rawDate).getTime())
     .category-pill {
         display: inline-block;
         background: #f5ede4;
-        color: #c87a54;
+        color: var(--accent);
         font-size: 0.8rem;
         font-weight: 700;
         text-transform: uppercase;
@@ -433,6 +433,8 @@ const displayDate = rawDate && !isNaN(new Date(rawDate).getTime())
         border-collapse: collapse;
         margin: 28px 0;
         font-size: 0.95rem;
+        display: block;
+        overflow-x: auto;
     }
 
     /* Wide comparison tables scroll inside themselves instead of widening the page */
@@ -466,7 +468,7 @@ const displayDate = rawDate && !isNaN(new Date(rawDate).getTime())
     }
 
     .article-content :global(a) {
-        color: #c87a54;
+        color: var(--accent);
         font-weight: 600;
         text-decoration: underline;
     }
@@ -529,7 +531,7 @@ const displayDate = rawDate && !isNaN(new Date(rawDate).getTime())
     }
 
     .btn-back:hover {
-        color: #c87a54;
+        color: var(--accent);
     }
 
     .btn-top-picks {

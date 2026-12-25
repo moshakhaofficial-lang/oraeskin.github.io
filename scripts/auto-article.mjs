@@ -12,6 +12,7 @@
 // Usage: node scripts/auto-article.mjs            (normal)      node scripts/auto-article.mjs --selftest
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { approxPrice } from '../src/data/products.ts';
 
 const QUEUE = 'src/data/article-queue.json';
 const BLOG = 'src/pages/blog';
@@ -200,7 +201,7 @@ ABSOLUTE RULES:
 - For each product use ONLY the facts given in the PRODUCT FACTS block. Do not add ingredients, sizes, specs, certifications, results or prices that are not there. If a fact is not given, do not mention it.
 - Attribute product claims to the listing ("the listing says", "per the listing"). Treat brand marketing as the brand's claim, not as proven.
 - Never say or imply OraeSkin tested, tried or used any product. Never mention ratings, stars, reviews, reviewers, bestsellers or popularity.
-- Use only the exact prices given (price and M.R.P.), written like ₹399. Do not compute other money amounts.
+- Use only the exact prices given, written like ₹399. Never mention M.R.P. or discounts. Do not compute other money amounts.
 - Do not make medical claims. For acne or skin conditions say a dermatologist should be seen for persistent problems.
 - Plain, honest, practical tone. Say who each product suits and who should skip it. Mention real limits (for example: a listing does not mention a feature).
 - General how-to advice (how to use, mistakes to avoid, FAQ answers about technique) is allowed if conservative and widely accepted, but present it as general advice ("as a general rule"). NEVER attribute general advice to the listings, and never write that "the listings state/specify/say" something unless the PRODUCT FACTS for the product(s) you name actually say it.
@@ -214,7 +215,7 @@ TOPPICK: <number of the product that best suits most readers>
 <markdown article body, no title line, no frontmatter>
 BODY STRUCTURE (in this order, using ## headings):
 1. An opening of 2 short paragraphs with the honest short answer (no heading).
-2. "## Quick Comparison": a markdown table with one column per product and rows for price, key features from the listing, best for. Put a row "Amazon link" with [Check price on Amazon.in](URL) using the exact URL given. Right after the table put a line containing only {{PRICE_NOTE}}
+2. "## Quick Comparison": a markdown table with one ROW per product and these columns: Product, Price, Key features (under 12 words), Best for, Amazon link. The Amazon link cell is [Check price on Amazon.in](URL) using the exact URL given. Right after the table put a line containing only {{PRICE_NOTE}}
 3. One "## " section per product with 2 short paragraphs (what the listing says; who it suits and who should skip it) ending with: 👉 **[Check the <short name> price on Amazon.in](URL)** using the exact URL given.
 4. "## Which Should You Buy?" as a bullet list.
 5. "## How to Choose and Use" with practical guidance (numbered steps).
@@ -222,7 +223,7 @@ BODY STRUCTURE (in this order, using ## headings):
 7. "## Frequently Asked Questions" with 5 questions as "### " headings and short answers.
 Links: only the exact Amazon URLs provided, plus no other links. Length 1000 to 1600 words.`;
 
-const factsBlock = facts.map((f, i) => `PRODUCT ${i + 1}\nName on Amazon: ${f.title}\nBrand: ${f.brand}\nPrice: ${f.price}${f.mrp ? `  (M.R.P. ${f.mrp})` : ''}\nStock: ${f.stock}\nURL: ${f.url}\nListing features:\n${f.features.map((x) => `- ${x}`).join('\n')}`).join('\n\n');
+const factsBlock = facts.map((f, i) => `PRODUCT ${i + 1}\nName on Amazon: ${f.title}\nBrand: ${f.brand}\nPrice: ${f.price}\nStock: ${f.stock}\nURL: ${f.url}\nListing features:\n${f.features.map((x) => `- ${x}`).join('\n')}`).join('\n\n');
 
 let article = null, feedback = '';
 for (let attempt = 1; attempt <= 3 && !article; attempt++) {
@@ -257,6 +258,8 @@ const pick = facts[article.pick];
 let topPickName = pick.title.split(/\s[–—-]\s|[|,(]/)[0].trim().slice(0, 90);
 if (BANNED.some(([re]) => re.test(topPickName)) || /\bno\.?\s?1\b/i.test(topPickName)) topPickName = `${pick.brand} top pick`;
 const q = (s) => JSON.stringify(s);
+// Published guides show the same rounded "~" prices as the rest of the site; the checks above ran on the exact ones.
+const rounded = (text) => String(text).replace(/~?₹\s?([\d,]+(?:\.\d+)?)/g, (_, n) => approxPrice(Number(n.replace(/,/g, ''))));
 const front = `---
 layout: ../../layouts/BlogPost.astro
 title: ${q(topic.title)}
@@ -264,11 +267,11 @@ image: "/images/products/guide-${topic.slug}.jpg"
 date: ${q(dateISO)}
 category: "Buying Guides"
 keywords: ${q(article.keywords)}
-description: ${q(article.description)}
+description: ${q(rounded(article.description))}
 topPickTitle: ${q(topPickName)}
 topPickBrand: ${q(pick.brand)}
 topPickAsin: ${q(pick.asin)}
-topPickPrice: ${q('~' + pick.price.replace(/\.00$/, ''))}
+topPickPrice: ${q(rounded(pick.price))}
 ---
 
 `;
@@ -282,7 +285,7 @@ const related = readdirSync(BLOG).filter((f) => f.endsWith('.md') && f !== `${to
     return { slug: f.replace(/\.md$/, ''), title, score };
 }).filter((r) => r.title && r.score >= 2).sort((a, b) => b.score - a.score).slice(0, 3);
 const relatedMd = related.length ? `\n\n## Related Guides\n\n${related.map((r) => `- [${r.title}](/blog/${r.slug}/)`).join('\n')}` : '';
-const finalMd = front + article.body.replaceAll('{{PRICE_NOTE}}', note) + relatedMd + '\n';
+const finalMd = front + rounded(article.body).replaceAll('{{PRICE_NOTE}}', note) + relatedMd + '\n';
 
 if (DRY) { log('\n===== DRY RUN: would publish =====\n' + finalMd); process.exit(0); }
 

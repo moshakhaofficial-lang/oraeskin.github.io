@@ -1,4 +1,5 @@
 ---
+import MobileStickyBar from '../../components/MobileStickyBar.astro';
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
@@ -265,7 +266,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
                     <div class="affiliate-action-box">
                         {product.inStock ? (
                             <>
-                                <a 
+                                <a id="review-buy-anchor" 
                                     href={affiliateUrl} 
                                     target="_blank" 
                                     rel="nofollow sponsored noopener" 
@@ -589,7 +590,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
                 <!-- Section 5: Alternatives -->
                 {alternatives.length > 0 && (
                     <section class="review-section">
-                        <h2>5. If You Don't Like This One: Verified Alternatives</h2>
+                        <h2>5. If You Don't Like This One: Alternatives</h2>
                         <p>Not every product suits every skin type. If {product.brand} {product.name} isn't the right match, consider these alternatives:</p>
 
                         <div class="alternatives-grid">
@@ -645,34 +646,20 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
                     </div>
                 </section>
 
-                <!-- Sticky Bottom Affiliate Bar -->
-                <div class="sticky-review-bar">
-                    <div class="container sticky-content">
-                        <div class="sticky-meta">
-                            <span class="sticky-brand">{product.brand}</span>
-                            <span class="sticky-title">{product.name}</span>
-                        </div>
-                        <div class="sticky-score">
-                            <span>Score: <strong>{product.oraeSkinScore.toFixed(1)}/10</strong></span>
-                            <span class="sticky-price">{approxPrice(product.price)}</span>
-                        </div>
-                        {product.inStock && (
-                            <a 
-                                href={affiliateUrl} 
-                                target="_blank" 
-                                rel="nofollow sponsored noopener" 
-                                class="sticky-btn"
-                                data-placement="review_sticky"
-                                data-product={product.id}
-                            >
-                                Check Price on Amazon →
-                            </a>
-                        )}
-                    </div>
-                </div>
             </div>
         </article>
     </main>
+    {product.inStock && (
+        <MobileStickyBar
+            title={product.name}
+            brand={product.brand}
+            asinOrUrl={product.amazonUrl || product.affiliateUrl || product.asin}
+            priceEst={approxPrice(product.price)}
+            image={product.image}
+            label={`OraeSkin score ${product.oraeSkinScore.toFixed(1)}/10`}
+            after="review-buy-anchor"
+        />
+    )}
     <Footer />
 </Layout>
 
@@ -684,7 +671,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
 
     .review-breadcrumbs {
         font-size: 0.86rem;
-        color: #888;
+        color: #6b6b6b;
         margin-bottom: 24px;
         display: flex;
         align-items: center;
@@ -693,13 +680,13 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
     }
 
     .review-breadcrumbs a {
-        color: #888;
+        color: #6b6b6b;
         text-decoration: none;
         text-transform: capitalize;
     }
 
     .review-breadcrumbs a:hover {
-        color: #c87a54;
+        color: var(--accent);
     }
 
     .review-breadcrumbs .sep {
@@ -721,7 +708,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
         font-size: 0.78rem;
         font-weight: 700;
         text-transform: uppercase;
-        color: #c87a54;
+        color: var(--accent);
         letter-spacing: 1.2px;
         margin-bottom: 6px;
     }
@@ -844,7 +831,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
 
     .affiliate-disclosure-note {
         font-size: 0.74rem;
-        color: #888;
+        color: #6b6b6b;
         margin-top: 6px;
         line-height: 1.35;
     }
@@ -888,7 +875,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
     }
 
     .amazon-rating-col .score-badge-title {
-        color: #c87a54;
+        color: var(--accent);
     }
 
     .big-score {
@@ -914,7 +901,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
 
     .score-denom {
         font-size: 0.88rem;
-        color: #888;
+        color: #6b6b6b;
     }
 
     .score-rating-stars {
@@ -950,7 +937,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
 
     .methodology-link {
         font-size: 0.76rem;
-        color: #c87a54;
+        color: var(--accent);
         text-decoration: underline;
         font-weight: 600;
     }
@@ -1001,7 +988,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
         font-size: 0.72rem;
         text-transform: uppercase;
         font-weight: 700;
-        color: #c87a54;
+        color: var(--accent);
         letter-spacing: 0.6px;
         margin-bottom: 3px;
     }
@@ -1097,7 +1084,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
         font-size: 0.68rem;
         text-transform: uppercase;
         font-weight: 700;
-        color: #c87a54;
+        color: var(--accent);
         letter-spacing: 0.6px;
     }
 
@@ -1131,7 +1118,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
     .matrix-title {
         display: block;
         font-size: 0.74rem;
-        color: #888;
+        color: #6b6b6b;
         margin-bottom: 2px;
         text-transform: uppercase;
     }
@@ -1256,7 +1243,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
         display: block;
         font-size: 0.72rem;
         font-weight: 700;
-        color: #c87a54;
+        color: var(--accent);
         text-transform: uppercase;
     }
 
@@ -1287,7 +1274,7 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
     }
 
     .alt-review-link {
-        color: #c87a54;
+        color: var(--accent);
         text-decoration: underline;
         font-weight: 600;
     }
@@ -1355,85 +1342,6 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
         line-height: 1.55;
     }
 
-    /* Sticky Bottom Bar */
-    .sticky-review-bar {
-        position: fixed;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        background: rgba(44, 44, 44, 0.96);
-        backdrop-filter: blur(8px);
-        color: #fff;
-        padding: 12px 0;
-        z-index: 100;
-        border-top: 1px solid rgba(255,255,255,0.1);
-        box-shadow: 0 -4px 16px rgba(0,0,0,0.15);
-    }
-
-    .sticky-content {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-    }
-
-    .sticky-meta {
-        display: flex;
-        flex-direction: column;
-    }
-
-    .sticky-brand {
-        font-size: 0.75rem;
-        color: #d1bba4;
-        text-transform: uppercase;
-        letter-spacing: 0.8px;
-    }
-
-    .sticky-title {
-        font-weight: 700;
-        font-size: 0.95rem;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-    }
-
-    .sticky-score {
-        display: flex;
-        gap: 14px;
-        align-items: center;
-        font-size: 0.88rem;
-    }
-
-    .sticky-score strong {
-        color: #f7a87b;
-    }
-
-    .sticky-price {
-        background: rgba(255,255,255,0.15);
-        padding: 3px 10px;
-        border-radius: 12px;
-        font-weight: 700;
-    }
-
-    .sticky-btn {
-        background: var(--buy);
-        color: var(--buy-ink) !important;
-        border: 1px solid #8a4424;
-        font-weight: 700;
-        font-size: 0.9rem;
-        padding: 10px 20px;
-        border-radius: 10px;
-        text-decoration: none;
-        white-space: nowrap;
-        transition: all 0.2s ease;
-    }
-
-    .sticky-btn:hover {
-        background: var(--buy-hover);
-        transform: translateY(-1px);
-    }
-
     @media (max-width: 768px) {
         .review-hero-grid {
             grid-template-columns: 1fr;
@@ -1464,23 +1372,6 @@ const seoDescription = `Good or bad? Our verdict: ${score}/10. ${verdictLead} ${
 
         .pros-cons-matrix {
             grid-template-columns: 1fr;
-        }
-
-        .sticky-meta {
-            display: none;
-        }
-
-        .sticky-content {
-            gap: 10px;
-        }
-
-        .sticky-score {
-            gap: 8px;
-        }
-
-        .sticky-btn {
-            padding: 10px 14px;
-            font-size: 0.85rem;
         }
     }
 </style>

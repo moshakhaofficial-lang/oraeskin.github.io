@@ -41,7 +41,7 @@ const links = [
     },
     {
         title: "🧴 All Skincare Reviews",
-        subtitle: "Formulation-based ratings & verified Amazon links",
+        subtitle: "Formulation-based ratings & Amazon links",
         href: "/reviews/"
     },
     {
@@ -54,7 +54,7 @@ const links = [
 
 <Layout 
     title="OraeSkin | Official Instagram Links & Skincare Guides"
-    description="Official Instagram link hub for @oraeskincosmetics. Find simple routines, ingredient-led reviews and verified Amazon India links."
+    description="Official Instagram link hub for @oraeskincosmetics. Find simple routines, ingredient-led reviews and Amazon India links."
     noindex={true}
 >
     <main class="links-page">
@@ -63,11 +63,6 @@ const links = [
             <header class="profile-header">
                 <div class="avatar-wrap">
                     <img src="/images/favicon-logo.png" alt="OraeSkin Logo" class="profile-avatar" width="96" height="96" />
-                    <span class="verified-badge" title="Verified Skincare Editorial">
-                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
-                        </svg>
-                    </span>
                 </div>
                 <h1>OraeSkin</h1>
                 <a href="https://www.instagram.com/oraeskincosmetics/" target="_blank" rel="noopener noreferrer" class="instagram-handle">
@@ -80,7 +75,7 @@ const links = [
                     Science-backed skincare for Indian skin & tropical climate 🇮🇳
                 </p>
                 <p class="profile-subtext">
-                    Dermat-aligned routines • Unbiased ingredient reviews • Verified Amazon India deals
+                    Simple routines • Ingredient-led reviews • Amazon India links
                 </p>
             </header>
 
@@ -199,21 +194,6 @@ const links = [
         box-shadow: 0 8px 24px rgba(212, 165, 116, 0.25);
         border: 3px solid #ffffff;
         padding: 4px;
-    }
-
-    .verified-badge {
-        position: absolute;
-        bottom: 4px;
-        right: 4px;
-        background: #3b82f6;
-        color: #ffffff;
-        border-radius: 50%;
-        width: 22px;
-        height: 22px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        border: 2px solid #ffffff;
     }
 
     .profile-header h1 {
@@ -478,7 +458,9 @@ const links = [
     .links-footer {
         text-align: center;
         font-size: 0.72rem;
-        color: #948270;
+        color: #6b5a4b;
+        background: transparent;
+        padding-bottom: 0;
         line-height: 1.5;
         border-top: 1px solid #e7d8c6;
         padding-top: 1.25rem;

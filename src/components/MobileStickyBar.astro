@@ -16,6 +16,8 @@ interface Props {
 const { title, brand, asinOrUrl, rating, priceEst, image, label = 'Top pick in this guide', after = 'top-pick-box' } = Astro.props;
 
 const affiliateUrl = getAmazonAffiliateUrl(asinOrUrl);
+// Many product names already start with the brand
+const name = brand && title.toLowerCase().startsWith(brand.toLowerCase()) ? title.slice(brand.length).trim() : title;
 ---
 
 <div id="sticky-action-bar" class="sticky-action-bar" data-after={after} aria-hidden="true">
@@ -23,7 +25,7 @@ const affiliateUrl = getAmazonAffiliateUrl(asinOrUrl);
         {image && <img class="sticky-thumb" src={image} alt="" width="44" height="44" loading="lazy" decoding="async" />}
         <div class="sticky-info">
             <span class="sticky-tag">{label}</span>
-            <div class="sticky-product-title">{brand && <strong>{brand} </strong>}{title}</div>
+            <div class="sticky-product-title">{brand && <strong>{brand} </strong>}{name}</div>
             <div class="sticky-meta">
                 {priceEst && <span class="sticky-price">{priceEst}</span>}
             </div>

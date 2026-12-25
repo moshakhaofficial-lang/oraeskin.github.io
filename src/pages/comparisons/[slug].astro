@@ -226,8 +226,8 @@ const breadcrumbSchema = {
                             </tr>
                             <tr>
                                 <td><strong>Fragrance Status</strong></td>
-                                <td>{productA.fragrance ? 'Contains Fragrance' : 'Fragrance-Free ✓'}</td>
-                                <td>{productB.fragrance ? 'Contains Fragrance' : 'Fragrance-Free ✓'}</td>
+                                <td>{productA.fragrance}{productA.fragrance === 'Fragrance-Free' && ' ✓'}</td>
+                                <td>{productB.fragrance}{productB.fragrance === 'Fragrance-Free' && ' ✓'}</td>
                             </tr>
                             <tr>
                                 <td><strong>Drying Alcohols</strong></td>
@@ -313,7 +313,7 @@ const breadcrumbSchema = {
 
     .comp-breadcrumbs {
         font-size: 0.86rem;
-        color: #888;
+        color: #6b6b6b;
         margin-bottom: 24px;
         display: flex;
         align-items: center;
@@ -322,12 +322,12 @@ const breadcrumbSchema = {
     }
 
     .comp-breadcrumbs a {
-        color: #888;
+        color: #6b6b6b;
         text-decoration: none;
     }
 
     .comp-breadcrumbs a:hover {
-        color: #c87a54;
+        color: var(--accent);
     }
 
     .comp-breadcrumbs .sep {
@@ -349,7 +349,7 @@ const breadcrumbSchema = {
         font-size: 0.8rem;
         font-weight: 700;
         text-transform: uppercase;
-        color: #c87a54;
+        color: var(--accent);
         letter-spacing: 1.2px;
         margin-bottom: 6px;
     }
@@ -411,7 +411,7 @@ const breadcrumbSchema = {
         letter-spacing: 0.8px;
         font-weight: 700;
         background: #fdfaf6;
-        color: #c87a54;
+        color: var(--accent);
         border: 1px solid #ebd9cb;
         padding: 2px 10px;
         border-radius: 10px;
@@ -437,7 +437,7 @@ const breadcrumbSchema = {
         font-size: 0.78rem;
         font-weight: 700;
         text-transform: uppercase;
-        color: #c87a54;
+        color: var(--accent);
         letter-spacing: 0.8px;
     }
 
@@ -542,7 +542,7 @@ const breadcrumbSchema = {
     }
 
     .btn-review-link:hover {
-        color: #c87a54;
+        color: var(--accent);
     }
 
     .vs-divider-badge {
@@ -562,7 +562,7 @@ const breadcrumbSchema = {
     .micro-disclosure-strip {
         text-align: center;
         font-size: 0.76rem;
-        color: #888;
+        color: #6b6b6b;
         margin-bottom: 20px;
     }
 
@@ -616,7 +616,7 @@ const breadcrumbSchema = {
 
     .table-score-highlight {
         font-weight: 800;
-        color: #c87a54;
+        color: var(--accent);
         font-size: 1.02rem;
     }
 
@@ -634,7 +634,7 @@ const breadcrumbSchema = {
         font-weight: 700;
         font-size: 0.8rem;
         text-transform: uppercase;
-        color: #c87a54;
+        color: var(--accent);
         letter-spacing: 0.6px;
         margin-bottom: 4px;
     }
@@ -744,13 +744,13 @@ const breadcrumbSchema = {
 
     .nav-card span {
         font-size: 0.74rem;
-        color: #888;
+        color: #6b6b6b;
         text-transform: uppercase;
         margin-bottom: 2px;
     }
 
     .nav-card strong {
-        color: #c87a54;
+        color: var(--accent);
         font-size: 0.9rem;
     }
 

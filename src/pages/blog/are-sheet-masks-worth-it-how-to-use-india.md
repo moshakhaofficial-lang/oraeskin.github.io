@@ -9,7 +9,7 @@ description: "What a sheet mask really does, how long to leave it on, how often 
 topPickTitle: "Foxtale Brightening Sheet Mask with Niacinamide and Berries"
 topPickBrand: "Foxtale"
 topPickAsin: "B0CP7ZGCZQ"
-topPickPrice: "~₹79"
+topPickPrice: "~₹80"
 ---
 
 Sheet masks are the most-pinned item in skincare, and one of the cheapest to try. A single mask can cost under ₹100. But do they do anything lasting?
@@ -45,7 +45,7 @@ A sheet mask is a thin cloth soaked in a serum-like liquid (an essence). When it
 
 ## A Cheap One to Try: Foxtale Brightening Sheet Mask
 
-The Foxtale Brightening Sheet Mask (26 g) is a single-use mask that the listing describes as having **niacinamide and berry extracts**. At **₹79** (M.R.P. ₹99) it's one of the cheapest ways to try the habit.
+The Foxtale Brightening Sheet Mask (26 g) is a single-use mask that the listing describes as having **niacinamide and berry extracts**. At **~₹80** it's one of the cheapest ways to try the habit.
 
 What the listing says:
 - Apply to a **cleansed face for 15 minutes**.
@@ -69,11 +69,11 @@ If your main worry is **puffy or tired eyes**, a full-face sheet mask isn't the 
 
 | Product | Price | Notes |
 | :--- | :--- | :--- |
-| [mCaffeine Coffee Hydrogel Under Eye Patches](/reviews/mcaffeine-coffee-eye-patches/) | ₹399 for 30 patches | Caffeine and hyaluronic acid; about ₹27 a pair |
-| [Dot & Key Watermelon Cooling Hydrogel Under Eye Patches](/reviews/dotkey-watermelon-eye-patches/) | ₹695 for 60 patches | Hyaluronic acid and niacinamide; about ₹21 a pair |
-| [Mizon Snail Intensive Gold Eye Gel Patch](/reviews/mizon-snail-gold-eye-patch/) | ₹899 for 60 patches | Snail mucin; about ₹30 a pair |
+| [mCaffeine Coffee Hydrogel Under Eye Patches](/reviews/mcaffeine-coffee-eye-patches/) | ~₹400 for 30 patches | Caffeine and hyaluronic acid; about ₹30 a pair |
+| [Dot & Key Watermelon Cooling Hydrogel Under Eye Patches](/reviews/dotkey-watermelon-eye-patches/) | ~₹700 for 60 patches | Hyaluronic acid and niacinamide; about ₹20 a pair |
+| [Mizon Snail Intensive Gold Eye Gel Patch](/reviews/mizon-snail-gold-eye-patch/) | ~₹900 for 60 patches | Snail mucin; about ₹30 a pair |
 
-**Effects are temporary** for all of them: mostly hydration and cooling. If you'd like something reusable, the [BoldHealth Cooling Eye Gel Mask](/reviews/boldhealth-cooling-eye-gel-mask/) at ₹189 gives cold and gentle pressure that can reduce puffiness for a few hours. Our guide to [under-eye patches and masks for event prep](/blog/under-eye-patches-masks-emergency-event-prep/) has more.
+**Effects are temporary** for all of them: mostly hydration and cooling. If you'd like something reusable, the [BoldHealth Cooling Eye Gel Mask](/reviews/boldhealth-cooling-eye-gel-mask/) at ~₹200 gives cold and gentle pressure that can reduce puffiness for a few hours. Our guide to [under-eye patches and masks for event prep](/blog/under-eye-patches-masks-emergency-event-prep/) has more.
 
 ---
 
