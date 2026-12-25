@@ -365,12 +365,47 @@ const comparisonProducts = categoryProducts.map(p => ({
         margin-bottom: 0.75rem;
     }
 
+    /* Phones: get to the products quickly. The long intro stays in the HTML, just not on screen. */
     @media (max-width: 640px) {
+        .category-hero {
+            padding: 1.25rem 1rem 1rem;
+        }
+        .hero-icon-badge,
+        .hero-description,
+        .actives-bar,
+        .hero-meta-bar,
+        .section-tag,
+        .section-sub {
+            display: none;
+        }
         .hero-title {
-            font-size: 2rem;
+            font-size: 1.75rem;
+            margin-bottom: 0.35rem;
+        }
+        .hero-tagline {
+            font-size: 0.95rem;
+            margin: 0;
+        }
+        .nav-section-container {
+            margin: 0 auto;
+        }
+        .nav-section-container :global(.category-nav-wrapper) {
+            margin: 0.25rem 0;
+        }
+        .nav-section-container :global(.affiliate-disclaimer-box) {
+            margin: 0.25rem 0 0;
+        }
+        .comparison-section,
+        .products-section {
+            margin: 1.5rem auto;
+            padding-top: 0;
+            padding-bottom: 0;
+        }
+        .section-heading-group {
+            margin-bottom: 0.75rem;
         }
         .section-heading {
-            font-size: 1.6rem;
+            font-size: 1.3rem;
         }
         .guide-box {
             padding: 1.5rem;

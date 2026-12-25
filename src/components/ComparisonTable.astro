@@ -50,7 +50,7 @@ const { title = "Quick Comparison: Best Skincare Picks on Amazon India", product
                                     </div>
                                 </div>
                             </td>
-                            <td class="best-for-cell">{item.bestFor}</td>
+                            <td class:list={["best-for-cell", { "same-as-badge": item.bestFor === item.badge }]}>{item.bestFor}</td>
                             <td class="rating-cell">
                                 {item.score?.toFixed(1)}/10
                             </td>
@@ -203,5 +203,60 @@ const { title = "Quick Comparison: Best Skincare Picks on Amazon India", product
 
     .table-btn:hover {
         background: var(--buy-hover);
+    }
+
+    /* Phones: one card per product, with price and buy button in view (no sideways scrolling) */
+    @media (max-width: 640px) {
+        .comparison-wrapper {
+            background: none;
+            border: 0;
+            box-shadow: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .comparison-title,
+        .comparison-table thead {
+            display: none;
+        }
+
+        .comparison-table,
+        .comparison-table tbody {
+            display: block;
+        }
+
+        .comparison-table tr {
+            display: grid;
+            grid-template-columns: auto 1fr auto;
+            grid-template-areas:
+                "product product product"
+                "best best best"
+                "score price action";
+            align-items: center;
+            gap: 8px 12px;
+            background: #fff;
+            border: 1px solid #ede5da;
+            border-radius: 14px;
+            padding: 14px;
+            margin-bottom: 12px;
+        }
+
+        .comparison-table td {
+            padding: 0;
+            border: 0;
+            min-width: 0;
+        }
+
+        .product-cell { grid-area: product; }
+        .best-for-cell { grid-area: best; font-size: 0.85rem; }
+        .best-for-cell.same-as-badge { display: none; }
+        .rating-cell { grid-area: score; }
+        .price-cell { grid-area: price; }
+        .action-cell { grid-area: action; }
+
+        .table-btn {
+            padding: 12px 18px;
+            font-size: 0.85rem;
+        }
     }
 </style>
