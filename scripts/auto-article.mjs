@@ -252,6 +252,10 @@ const dateISO = ist.toISOString().slice(0, 10);
 const dateHuman = `${ist.getUTCDate()} ${['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][ist.getUTCMonth()]} ${ist.getUTCFullYear()}`;
 const note = `*Prices were checked on Amazon.in on ${dateHuman} and change often. The price shown on Amazon.in when you buy is the price that applies.*`;
 const pick = facts[article.pick];
+// The header name comes from the Amazon title, which can carry marketing claims ("India's No.1 ..."). Keep only the product
+// name and fall back to a plain label if any banned wording survives.
+let topPickName = pick.title.split(/\s[–—-]\s|[|,(]/)[0].trim().slice(0, 90);
+if (BANNED.some(([re]) => re.test(topPickName)) || /\bno\.?\s?1\b/i.test(topPickName)) topPickName = `${pick.brand} top pick`;
 const q = (s) => JSON.stringify(s);
 const front = `---
 layout: ../../layouts/BlogPost.astro
@@ -261,7 +265,7 @@ date: ${q(dateISO)}
 category: "Buying Guides"
 keywords: ${q(article.keywords)}
 description: ${q(article.description)}
-topPickTitle: ${q(pick.title.split(/[|,(]/)[0].trim().slice(0, 90))}
+topPickTitle: ${q(topPickName)}
 topPickBrand: ${q(pick.brand)}
 topPickAsin: ${q(pick.asin)}
 topPickPrice: ${q('~' + pick.price.replace(/\.00$/, ''))}
