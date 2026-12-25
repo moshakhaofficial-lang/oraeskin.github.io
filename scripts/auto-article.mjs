@@ -33,7 +33,7 @@ const BANNED = [
     [/\b(clinically (proven|tested)|dermatologist[- ]recommended|doctor[- ]approved|guaranteed|miracle|cures?|permanent(ly)?)\b/i, 'unsupported medical/absolute claim'],
     [/\b(price drop|price alert|lowest price|all[- ]time low|limited[- ]time|hurry|deal ends|flash sale|coupon)\b/i, 'price tracking / urgency wording'],
     [/<\/?[a-z][^>]*>/i, 'raw HTML'],
-    [/\b(all (three|four|five|these|of these|of them)|every (one|product|model)|explicitly|each of the (products|listings))\b/i, 'over-broad claim across products (say which products, not "all")'],
+    [/\b(all (three|four|five|these|of these|of them)|every (one|product|model)|each of the (products|listings))\b/i, 'over-broad claim across products (say which products, not "all")'],
 ];
 const normMoney = (s) => String(s).replace(/[₹,\s]/g, '').replace(/\.0+$/, '').replace(/(\.\d)0$/, '$1');
 
@@ -110,6 +110,10 @@ if (!TOKEN_URL[version]) stop(`unknown AMAZON_API_VERSION ${version}`);
 const queue = JSON.parse(readFileSync(QUEUE, 'utf8'));
 const existingSlugs = new Set(readdirSync(BLOG).map((f) => f.replace(/\.md$/, '')));
 const wanted = process.env.TOPIC;
+if (!wanted && !DRY) {
+    const last = queue.topics.filter((t) => t.status === 'published' && t.date).map((t) => t.date).sort().pop();
+    if (last && (Date.now() - Date.parse(last)) / 86400000 < 1.9) stop(`an article was already published on ${last}; waiting at least 2 days between guides`);
+}
 const topic = queue.topics.find((t) => (wanted ? t.slug === wanted : t.status === 'pending' && !existingSlugs.has(t.slug)));
 if (!topic) stop(wanted ? `topic ${wanted} not found` : 'no pending topics left in the queue');
 if (existingSlugs.has(topic.slug) && !DRY) stop(`${topic.slug} already exists`);
@@ -143,6 +147,7 @@ for (const it of data.searchResult?.items ?? []) {
     const price = listing?.price?.money?.displayAmount;
     const features = it.itemInfo?.features?.displayValues ?? [];
     if (!title || !brand || !price || !features.length || listing?.availability?.type?.startsWith('OUT') || /unavailable/i.test(listing?.availability?.message || '')) continue;
+    if (/^(generic|unbranded|unknown|na|n\/a)$/i.test(brand.trim())) continue;
     if (NOISE.test(title) || (seenBrand[brand] = (seenBrand[brand] || 0) + 1) > 2) continue;
     facts.push({
         asin: it.asin, title, brand, price, mrp: listing?.price?.savingBasis?.money?.displayAmount ?? null,
@@ -160,7 +165,7 @@ let workingModel = null;
 async function gemini(system, user) {
     const order = workingModel ? [workingModel] : MODELS;
     let last = '';
-    for (let round = 0; round < 3; round++) {
+    for (let round = 0; round < 5; round++) {
         for (const model of order) {
             const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
                 method: 'POST', headers: { 'x-goog-api-key': gkey, 'Content-Type': 'application/json' },
@@ -177,7 +182,7 @@ async function gemini(system, user) {
             log(`Gemini problem -> ${last}`);
             if (r.status === 400 || r.status === 401 || r.status === 403) continue; // bad request or key: try the next model
         }
-        await sleep(8000 * 2 ** round);
+        await sleep(10000 * 2 ** round);
     }
     stop(`Gemini failed on every model. Last: ${last}`);
 }

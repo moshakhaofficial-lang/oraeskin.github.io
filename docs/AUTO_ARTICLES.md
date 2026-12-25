@@ -1,6 +1,6 @@
 # Automatic articles (no Claude needed)
 
-**What it does:** Monday, Wednesday and Friday (10:30 IST) the "Auto Articles" workflow publishes one buying guide.
+**What it does:** every 2 to 3 days (the job runs daily at 10:30 IST and waits 2 days between guides) the "Auto Articles" workflow publishes one buying guide.
 1. It takes the next `pending` topic from `src/data/article-queue.json`.
 2. It searches Amazon.in through the Creators API and keeps 3 to 4 **in-stock** products that have a price and a feature list.
 3. Google Gemini writes the guide using **only those facts**.
