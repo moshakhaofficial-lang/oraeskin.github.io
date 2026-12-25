@@ -20,7 +20,9 @@ const categories = [
     { id: 'lip-care', name: 'Lip Care' },
     { id: 'body-care', name: 'Body Care' },
     { id: 'spot-treatments', name: 'Spot Treatments' },
-    { id: 'anti-aging', name: 'Anti-Aging' }
+    { id: 'anti-aging', name: 'Anti-Aging' },
+    { id: 'hair-tools', name: 'Hair Tools' },
+    { id: 'tools', name: 'Skin Tools' }
 ];
 ---
 
@@ -44,6 +46,8 @@ const categories = [
                     <a href="/how-we-review/" class="banner-link">Read Methodology →</a>
                 </div>
 
+                <input type="search" class="list-search" id="reviewSearch" placeholder="Search by product, brand or ingredient" aria-label="Search reviews" />
+
                 <!-- Category Filters -->
                 <div class="category-filter-pills" id="categoryFilter">
                     {categories.map((cat, idx) => (
@@ -58,11 +62,12 @@ const categories = [
             </header>
 
             <AffiliateDisclaimer compact />
+            <p class="list-status" id="reviewStatus" aria-live="polite"></p>
 
             <!-- Product Grid -->
             <div class="products-catalog-grid" id="productsGrid">
                 {sortedProducts.map((p) => (
-                    <article class="review-catalog-card" data-category={p.category}>
+                    <article class="review-catalog-card" data-category={p.category} data-search={`${p.brand} ${p.name} ${p.keyActives.join(' ')} ${p.bestFor}`.toLowerCase()}>
                         <div class="card-thumb">
                             <img src={p.image} alt={`${p.brand} ${p.name}`} loading="lazy" width="160" height="160" />
                             <div class="score-badge">
@@ -120,9 +125,11 @@ const categories = [
                 ))}
             </div>
 
+            <button type="button" class="list-more" id="reviewMore" hidden>Show more products</button>
+
             <!-- Empty State -->
             <div id="noProductsFound" class="empty-state" style="display: none;">
-                <p>No products found in this category yet. Check back soon as our editorial database expands!</p>
+                <p>No products match. Try a different word or choose "All Products".</p>
             </div>
         </div>
     </main>
@@ -130,31 +137,30 @@ const categories = [
 </Layout>
 
 <script>
-    const filterButtons = document.querySelectorAll('.filter-pill');
-    const cards = document.querySelectorAll('.review-catalog-card');
-    const emptyState = document.getElementById('noProductsFound');
+    import { pagedList } from '../../scripts/paged-list';
 
+    const filterButtons = document.querySelectorAll('.filter-pill');
+    const search = document.getElementById('reviewSearch') as HTMLInputElement;
+    let category = 'all';
+
+    const refresh = pagedList({
+        cards: [...document.querySelectorAll<HTMLElement>('.review-catalog-card')],
+        matches: (card) =>
+            (category === 'all' || card.dataset.category === category) &&
+            card.dataset.search!.includes(search.value.trim().toLowerCase()),
+        button: document.getElementById('reviewMore') as HTMLButtonElement,
+        status: document.getElementById('reviewStatus')!,
+        empty: document.getElementById('noProductsFound')!,
+        noun: 'products'
+    });
+
+    search.addEventListener('input', refresh);
     filterButtons.forEach(btn => {
         btn.addEventListener('click', () => {
             filterButtons.forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
-
-            const category = btn.getAttribute('data-category');
-            let visibleCount = 0;
-
-            cards.forEach(card => {
-                const cardCategory = card.getAttribute('data-category');
-                if (category === 'all' || cardCategory === category) {
-                    (card as HTMLElement).style.display = 'flex';
-                    visibleCount++;
-                } else {
-                    (card as HTMLElement).style.display = 'none';
-                }
-            });
-
-            if (emptyState) {
-                emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
-            }
+            category = btn.getAttribute('data-category')!;
+            refresh();
         });
     });
 </script>

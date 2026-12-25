@@ -3,7 +3,6 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import AffiliateDisclaimer from '../../components/AffiliateDisclaimer.astro';
-import CategoryNav from '../../components/CategoryNav.astro';
 
 // Dynamically load all markdown articles
 const rawPosts = import.meta.glob('./*.md', { eager: true });
@@ -21,6 +20,21 @@ const articles = Object.entries(rawPosts).map(([filePath, post]: [string, any]) 
 }).sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 
 const totalArticles = articles.length;
+
+// The guides use about 40 different category names; group them into a few topics for filtering.
+// First match wins, so the order matters.
+const TOPICS: [string, string, RegExp][] = [
+    ['hair', 'Hair & Tools', /hair|tool/],
+    ['sun', 'Sun Care', /sun|spf(?!.*lip)/],
+    ['eyes-lips', 'Eyes & Lips', /eye|lip/],
+    ['body', 'Body Care', /body|tan /],
+    ['acne', 'Acne & Marks', /acne|pigment|spot/],
+    ['cleanse', 'Cleansers & Toners', /cleans|facewash|toner|exfoli|peel|mask/],
+    ['moisture', 'Moisturisers', /moistur|barrier|hydration|sensitive/],
+    ['actives', 'Serums & Anti-Ageing', /serum|retin|anti-ag|active/],
+];
+const topicOf = (category: string) => TOPICS.find(([, , re]) => re.test(`${category.toLowerCase()} `))?.[0] ?? 'routines';
+const topicPills = [['all', 'All Guides'], ...TOPICS.map(([id, name]) => [id, name]), ['routines', 'Routines & Shopping']];
 
 function formatDisplayDate(d: string) {
     if (!d) return 'September 2026';
@@ -43,13 +57,15 @@ function formatDisplayDate(d: string) {
                 <span class="eyebrow">Editorial ({totalArticles} Published Guides)</span>
                 <h1>Skincare Reviews & Buying Guides</h1>
                 <p class="subtitle">
-                    Independent ingredient-led buying guides and reviews, with verified Amazon India links, written for Indian skin and climate.
+                    Independent ingredient-led buying guides and reviews, with Amazon India links, written for Indian skin and climate.
                 </p>
                 <AffiliateDisclaimer compact={true} />
 
-                <!-- Category Nav -->
-                <div style="margin-top: 2rem;">
-                    <CategoryNav activeSlug="all" />
+                <!-- Topic filters -->
+                <div class="topic-pills">
+                    {topicPills.map(([id, name], i) => (
+                        <button type="button" class:list={['topic-pill', { active: i === 0 }]} data-topic={id}>{name}</button>
+                    ))}
                 </div>
 
                 <!-- Live Search Box -->
@@ -88,6 +104,7 @@ function formatDisplayDate(d: string) {
                         class="article-card" 
                         data-title={post.title.toLowerCase()} 
                         data-category={post.category.toLowerCase()}
+                        data-topic={topicOf(post.category)}
                         data-desc={post.description.toLowerCase()}
                     >
                         <a href={post.url} class="card-img-link">
@@ -110,6 +127,8 @@ function formatDisplayDate(d: string) {
                 ))}
             </div>
 
+            <button type="button" class="list-more" id="guide-more" hidden>Show more guides</button>
+
             <!-- Empty Search State -->
             <div id="no-results-box" class="no-results-box" style="display: none;">
                 <p>No guides found matching your search term. Try searching for "sunscreen", "cleanser", "retinol", or "pigmentation".</p>
@@ -119,55 +138,45 @@ function formatDisplayDate(d: string) {
 	<Footer />
 </Layout>
 
-<script is:inline>
-(function() {
-    const searchInput = document.getElementById('article-search-input');
-    const badge = document.getElementById('search-count-badge');
-    const cards = document.querySelectorAll('.article-card');
-    const noResults = document.getElementById('no-results-box');
+<script>
+    import { pagedList } from '../../scripts/paged-list';
 
-    if (!searchInput) return;
+    const searchInput = document.getElementById('article-search-input') as HTMLInputElement;
+    const pills = document.querySelectorAll<HTMLElement>('.topic-pill');
+    let topic = 'all';
 
-    searchInput.addEventListener('input', function(e) {
-        const query = e.target.value.trim().toLowerCase();
-        let visibleCount = 0;
-
-        cards.forEach(card => {
-            const title = card.getAttribute('data-title') || '';
-            const cat = card.getAttribute('data-category') || '';
-            const desc = card.getAttribute('data-desc') || '';
-
-            if (!query || title.includes(query) || cat.includes(query) || desc.includes(query)) {
-                card.style.display = 'flex';
-                visibleCount++;
-            } else {
-                card.style.display = 'none';
-            }
-        });
-
-        if (badge) {
-            badge.textContent = `Showing ${visibleCount} of ${cards.length} articles`;
-        }
-
-        if (noResults) {
-            noResults.style.display = visibleCount === 0 ? 'block' : 'none';
-        }
+    const refresh = pagedList({
+        cards: [...document.querySelectorAll<HTMLElement>('.article-card')],
+        matches: (card) => {
+            const q = searchInput.value.trim().toLowerCase();
+            const { title = '', category = '', desc = '' } = card.dataset;
+            return (topic === 'all' || card.dataset.topic === topic) &&
+                (title.includes(q) || category.includes(q) || desc.includes(q));
+        },
+        button: document.getElementById('guide-more') as HTMLButtonElement,
+        status: document.getElementById('search-count-badge')!,
+        empty: document.getElementById('no-results-box')!,
+        noun: 'guides'
     });
 
-    // Auto-filter if a hash tag (e.g. #acne, #sun, #oily) is present in URL
+    searchInput.addEventListener('input', refresh);
+    pills.forEach((pill) => pill.addEventListener('click', () => {
+        pills.forEach((p) => p.classList.remove('active'));
+        pill.classList.add('active');
+        topic = pill.dataset.topic!;
+        refresh();
+    }));
+
+    // Links such as /blog/#acne or #sun pre-fill the search
     function applyHashFilter() {
-        if (window.location.hash) {
-            const rawHash = window.location.hash.replace(/^#/, '').trim().toLowerCase();
-            if (rawHash) {
-                searchInput.value = rawHash;
-                searchInput.dispatchEvent(new Event('input'));
-            }
-        }
+        const term = window.location.hash.replace(/^#/, '').trim().toLowerCase();
+        if (!term) return;
+        searchInput.value = term;
+        refresh();
     }
 
     applyHashFilter();
     window.addEventListener('hashchange', applyHashFilter);
-})();
 </script>
 
 <style>
