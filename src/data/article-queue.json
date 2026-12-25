@@ -24,7 +24,8 @@
       "searchIndex": "Beauty",
       "cardCategory": "hair-tools",
       "cardSub": "hair straightener",
-      "status": "pending"
+      "status": "pending",
+      "failures": 1
     },
     {
       "slug": "best-hair-dryers-with-diffuser-curly-hair-india",
