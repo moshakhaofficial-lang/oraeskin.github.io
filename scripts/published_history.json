@@ -48,6 +48,7 @@
     "kozicare-detan-cream",
     "laneige-lip-sleeping-mask",
     "lashield-fisico-mineral-spf50",
+    "mamaearth-bye-bye-dark-circle",
     "mcaffeine-coffee-eye-cream",
     "mcaffeine-glycolic-detan-bodywash",
     "mcaffeine-salicylic-acne-pads",
@@ -178,6 +179,7 @@
     "rice-water-vitamin-e-benefits",
     "skin-cycling-routine-guide-indian-skin",
     "skin-fasting-guide-when-to-reset-overwhelmed-skin-india",
+    "skincare-gift-ideas-under-1000-india",
     "spf-30-vs-spf-50-difference-indian-skin",
     "transformative-power-facewash",
     "ultimate-anti-aging-skincare-routine-guide-india",
@@ -197,26 +199,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "earth-rhythm-vitc-sunstick",
-      "type": "product",
-      "title": "Glow Surge Vitamin C & E Sunstick SPF 50",
-      "date": "2026-11-10T12:49:55.301114+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-vitamin-c-for-beginners-sensitive-skin",
-      "type": "blog",
-      "title": "Best Vitamin C Serums for Beginners & Sensitive Skin in India",
-      "date": "2026-11-10T12:49:56.459931+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "aquaoat-moisturizing-cream",
       "type": "product",
@@ -1202,6 +1184,26 @@
       "date": "2026-12-24T11:47:19.412215+00:00",
       "channels": [
         "instagram"
+      ]
+    },
+    {
+      "id": "mamaearth-bye-bye-dark-circle",
+      "type": "product",
+      "title": "Bye Bye Dark Circle Eye Cream",
+      "date": "2026-12-25T11:41:31.723249+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "skincare-gift-ideas-under-1000-india",
+      "type": "blog",
+      "title": "Skincare and Hair Tool Gift Ideas Under \u20b91,000 in India",
+      "date": "2026-12-25T11:41:33.343003+00:00",
+      "channels": [
+        "twitter"
       ]
     }
   ]
