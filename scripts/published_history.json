@@ -42,6 +42,7 @@
     "fixderma-foobetik-cream",
     "fixderma-sunscreen-stick",
     "forest-essentials-rose-lip-balm",
+    "foxtale-vitc-glutathione-serum",
     "garnier-micellar-water",
     "garnier-vitamin-c-serum",
     "glam21-silicone-face-brush",
@@ -163,6 +164,7 @@
     "do-kojic-acid-soaps-work-seoulskin-vs-kozicare",
     "do-nose-strips-work-best-nose-strips-india",
     "how-to-fix-hair-oil-acne-forehead-temples-india",
+    "how-to-fix-hard-water-hairline-acne-scalp-buildup-india",
     "how-to-heal-skin-barrier-after-salon-bleach-facial-burns",
     "how-to-lighten-dark-knuckles-finger-hyperpigmentation-india",
     "how-to-lighten-pigmented-dark-lips-skincare-guide",
@@ -199,26 +201,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "aquaoat-moisturizing-cream",
-      "type": "product",
-      "title": "Aqua Oat Moisturizing Cream",
-      "date": "2026-11-11T11:59:01.381899+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "how-to-prevent-post-waxing-bumps-strawberry-skin-india",
-      "type": "blog",
-      "title": "How to Prevent Post-Waxing Bumps & Strawberry Skin on Body in Indian Weather",
-      "date": "2026-11-11T11:59:02.494210+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "benzac-ac-2-5-gel",
       "type": "product",
@@ -1202,6 +1184,25 @@
       "type": "blog",
       "title": "Skincare and Hair Tool Gift Ideas Under \u20b91,000 in India",
       "date": "2026-12-25T11:41:33.343003+00:00",
+      "channels": [
+        "twitter"
+      ]
+    },
+    {
+      "id": "foxtale-vitc-glutathione-serum",
+      "type": "product",
+      "title": "10% Vitamin C-Glutathione Brightening Face Serum",
+      "date": "2026-12-26T11:09:59.028941+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "how-to-fix-hard-water-hairline-acne-scalp-buildup-india",
+      "type": "blog",
+      "title": "How to Fix Hard Water Hairline Acne & Scalp Margin Build-Up in Indian Cities",
+      "date": "2026-12-26T11:10:00.340793+00:00",
       "channels": [
         "twitter"
       ]
