@@ -47,6 +47,7 @@
     "garnier-vitamin-c-serum",
     "glam21-silicone-face-brush",
     "kozicare-detan-cream",
+    "laneige-lip-glowy-balm",
     "laneige-lip-sleeping-mask",
     "lashield-fisico-mineral-spf50",
     "mamaearth-bye-bye-dark-circle",
@@ -101,6 +102,7 @@
     "best-alcohol-free-toners-under-400-india",
     "best-anti-pollution-antioxidant-serums-delhi-mumbai",
     "best-bakuchiol-natural-retinol-alternatives-india",
+    "best-beard-care-routine-itchy-beard-dandruff-india",
     "best-beginner-retinol-serums-indian-skin",
     "best-benzoyl-peroxide-washes-cystic-acne-india",
     "best-bha-toners-for-strawberry-pores-blackheads",
@@ -191,6 +193,7 @@
   "published_reels": [
     "aegon-ice-roller",
     "bebodywise-aha-bha-detan-bodywash",
+    "bioderma-sensibio-h2o",
     "boj-revive-eye-serum",
     "cetaphil-moisturising-lotion",
     "drsheths-ceramide-vitc-spf50",
@@ -201,36 +204,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "benzac-ac-2-5-gel",
-      "type": "product",
-      "title": "AC 2.5% Benzoyl Peroxide Gel",
-      "date": "2026-11-12T12:59:51.882941+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-diabetic-skincare-routine-severe-dryness-itching-india",
-      "type": "blog",
-      "title": "Best Diabetic Skincare Routine: Managing Severe Dryness, Itching & Barrier Loss in India",
-      "date": "2026-11-12T12:59:52.622837+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "deconstruct-brightening-lip-balm-spf50",
-      "type": "product",
-      "title": "Brightening Lip Balm SPF 50",
-      "date": "2026-11-13T12:25:37.568857+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "winter-smog-pollution-skincare-routine-delhi-ncr-india",
       "type": "blog",
@@ -1205,6 +1178,35 @@
       "date": "2026-12-26T11:10:00.340793+00:00",
       "channels": [
         "twitter"
+      ]
+    },
+    {
+      "id": "laneige-lip-glowy-balm",
+      "type": "product",
+      "title": "Lip Glowy Balm",
+      "date": "2026-12-27T11:18:46.499438+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-beard-care-routine-itchy-beard-dandruff-india",
+      "type": "blog",
+      "title": "Best Beard Care Routine for Itchy Beard Dandruff ('Beardruff') & Folliculitis in India",
+      "date": "2026-12-27T11:18:47.296436+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "bioderma-sensibio-h2o",
+      "type": "reel",
+      "title": "Sensibio H2O Micellar Water",
+      "date": "2026-12-27T11:18:56.038129+00:00",
+      "channels": [
+        "instagram"
       ]
     }
   ]
