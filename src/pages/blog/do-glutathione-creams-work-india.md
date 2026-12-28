@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Do Glutathione Creams & Serums Work? Popular Gluta Products in India (2026)"
+title: "Do Glutathione Creams & Serums Work? Popular Gluta Products in India"
 image: "/images/products/foxtale-vitc-glutathione-serum.jpg"
 date: "2026-12-01"
 updated: "2026-12-01"

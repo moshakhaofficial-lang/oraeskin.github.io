@@ -106,6 +106,10 @@ Offers photostable broad-spectrum protection with modern UV filters (Uvinul A Pl
 
 ---
 
+**Sunscreen next:** see the [best sunscreens under ₹400](/blog/best-budget-sunscreens-under-400-india/) or, for sweaty days, [waterproof and sweat-resistant sunscreens](/blog/best-sweat-resistant-waterproof-sunscreens-india/).
+
+---
+
 ## Frequently Asked Questions
 
 ### Q: How do I deal with very hard water in my hostel bathroom?

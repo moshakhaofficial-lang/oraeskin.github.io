@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Is Amazon Prime Worth It for Skincare Shoppers in India? (2026)"
+title: "Is Amazon Prime Worth It for Skincare Shoppers in India?"
 image: "/images/Oraeskin_FBCover.png"
 date: "2026-12-05"
 updated: "2026-12-05"

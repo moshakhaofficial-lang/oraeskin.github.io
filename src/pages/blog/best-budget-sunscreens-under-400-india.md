@@ -1,20 +1,20 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Affordable Sunscreens Under ₹400 in India (2026): 7 Cheap SPF 50 Picks"
+title: "Best Sunscreen Under ₹400 in India: 7 Affordable SPF 50 Picks"
 image: "/images/products/deconstruct-gel-sunscreen-spf50.jpg"
 date: "2026-10-29"
-updated: "2026-12-01"
+updated: "2026-12-28"
 category: "Sunscreens & SPF"
 rating: 4.8
 keywords: "best sunscreen under 400 india, affordable sunscreens under ₹400 in india, cheap sunscreen for face, best cheap sunscreen for face, best low price sunscreen, budget sunscreen amazon india, affordable spf 50, sunscreen under 300"
-description: "Seven SPF 50 sunscreens under ₹400 on Amazon India compared by UV filters, finish, fragrance and price per gram, with picks for oily, dry and sensitive skin."
+description: "The best sunscreen under ₹400 for oily, dry and sensitive skin: seven SPF 50 picks on Amazon India compared by UV filters, finish, fragrance and price per gram."
 topPickTitle: "Deconstruct Gel Sunscreen SPF 50 PA++++"
 topPickBrand: "Deconstruct"
 topPickAsin: "B0B45RB1RV"
 topPickPrice: "~₹367"
 ---
 
-Daily sunscreen is the most effective anti-tanning and anti-ageing step, and a good one doesn't need to cost much. Every pick below is **SPF 50 and under ₹400** on Amazon India, checked on 27 November 2026.
+Daily sunscreen is the most effective anti-tanning and anti-ageing step, and a good one doesn't need to cost much. Every pick below is **SPF 50 and under ₹400** on Amazon India, checked in December 2026.
 
 **A cheap sunscreen you use generously beats an expensive one you skimp on.** Most people apply less than half the amount needed, so a low price per gram makes it easier to use enough.
 
@@ -22,7 +22,7 @@ Daily sunscreen is the most effective anti-tanning and anti-ageing step, and a g
 - **Best overall:** [Deconstruct Gel Sunscreen](/reviews/deconstruct-gel-sunscreen-spf50/), with four modern UV filters, fragrance-free, \~₹350.
 - **Most popular:** [Minimalist SPF 50](/reviews/minimalist-spf50/), \~₹350.
 - **Cheapest per gram:** [Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/), 100ml for \~₹300.
-- **Under ₹300:** [Foxtale Glow](/reviews/foxtale-glow-sunscreen-spf50/), \~₹300.
+- **Dewy glow at around ₹300:** [Foxtale Glow](/reviews/foxtale-glow-sunscreen-spf50/), \~₹300.
 
 We scored each with our [formulation-based method](/how-we-review/).
 
@@ -34,13 +34,13 @@ We scored each with our [formulation-based method](/how-we-review/).
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Deconstruct Gel Sunscreen](/reviews/deconstruct-gel-sunscreen-spf50/)** | SPF 50 PA++++, 4 new-gen filters | Oily Skin, Best Overall | \~₹350 (50g) | 8.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45RB1RV?tag=oraeskin-21) |
 | **[Minimalist SPF 50](/reviews/minimalist-spf50/)** | SPF 50 PA++++, Uvinul A Plus | Normal & Combination Skin | \~₹350 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
-| **[Foxtale Glow Sunscreen](/reviews/foxtale-glow-sunscreen-spf50/)** | SPF 50 PA++++, new-gen filters | Dewy Glow, Under ₹300 | \~₹300 (50ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C3CP6B5Y?tag=oraeskin-21) |
+| **[Foxtale Glow Sunscreen](/reviews/foxtale-glow-sunscreen-spf50/)** | SPF 50 PA++++, new-gen filters | Dewy Glow | \~₹300 (50ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C3CP6B5Y?tag=oraeskin-21) |
 | **[Dot & Key Watermelon Cooling](/reviews/dotkey-watermelon-spf50/)** | SPF 50+ PA++++ | Cooling Feel in Summer | \~₹400 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BQN2YWN5?tag=oraeskin-21) |
 | **[Aqualogica Radiance+ Dewy](/reviews/aqualogica-radiance-spf50/)** | SPF 50+ PA++++ | Dry Skin | \~₹350 (50g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B3MNVPDV?tag=oraeskin-21) |
 | **[Fixderma Invisible Sunscreen Stick](/reviews/fixderma-sunscreen-stick/)** | SPF 50 PA+++ | Reapplying Over Makeup | \~₹350 (15g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21) |
 | **[Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/)** | SPF 50 PA+++, tinted | Cheapest per Gram, No White Cast | \~₹300 (100ml) | 8.1/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B085T374WK?tag=oraeskin-21) |
 
-*Prices were checked on Amazon.in on 27 November 2026 and change often.*
+*Prices were checked on Amazon.in in December 2026 and change often.*
 
 ---
 
@@ -76,9 +76,9 @@ A light, fragrance-free lotion with Uvinul A Plus and niacinamide. It is a depen
 
 ---
 
-## 3. Foxtale Glow Sunscreen SPF 50 PA++++ — *Best Under ₹300*
+## 3. Foxtale Glow Sunscreen SPF 50 PA++++ — *Best Dewy Glow Around ₹300*
 
-New-gen filters with niacinamide and vitamin C for a radiant finish, under ₹300.
+New-gen filters with niacinamide and vitamin C for a radiant finish, at around ₹300.
 
 - **UV filters & extras**: DHHB, Ethylhexyl Triazone, Tris-Biphenyl Triazine, Niacinamide, Vitamin C
 - **Texture & finish**: Light lotion — dewy glow
@@ -102,7 +102,7 @@ A gel-cream with watermelon and hyaluronic acid that feels cooling on hot days.
 - **Price**: \~₹400 for 50g (\~₹8/g)
 - **Skip it if**: you want a flat, matte finish.
 
-**Pros:** Instant cooling feel and the highest rating here. **Cons:** Dewy finish can look shiny on oily skin by afternoon.
+**Pros:** Instant cooling feel. **Cons:** Dewy finish can look shiny on oily skin by afternoon.
 
 📖 **[Read our full Dot & Key Watermelon Sunscreen review](/reviews/dotkey-watermelon-spf50/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0BQN2YWN5?tag=oraeskin-21)**
 
@@ -195,8 +195,14 @@ A large 100ml tube for about ₹3 per ml, with a light tint that hides white cas
 ### What is the best sunscreen under ₹400 in India?
 [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) at \~₹350 has the most advanced UV filters at this price and no fragrance. [Minimalist SPF 50](/reviews/minimalist-spf50/) at \~₹350 is the most popular alternative.
 
+### Which sunscreen under ₹400 is best for oily skin?
+[Deconstruct Gel Sunscreen](/reviews/deconstruct-gel-sunscreen-spf50/). It is a light, fragrance-free gel. If your skin is very oily and you want a matte finish, compare our [matte sunscreens for oily skin](/blog/best-matte-sunscreens-oily-skin-india/), some of which cost more.
+
+### Which sunscreen under ₹400 is best for dry skin?
+[Aqualogica Radiance+](/reviews/aqualogica-radiance-spf50/) has a hydrating, dewy finish. It contains a subtle fragrance, so choose Minimalist if fragrance bothers your skin.
+
 ### What is the best cheap sunscreen for the face?
-For the lowest price per use, [Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/) gives you 100ml for about ₹294. For the best formula under ₹300, choose [Foxtale Glow](/reviews/foxtale-glow-sunscreen-spf50/) at \~₹300.
+For the lowest price per use, [Lakmé Sun Expert Tinted](/reviews/lakme-tinted-sunscreen-spf50/) gives you 100ml for about ₹300. For the best formula at around ₹300, choose [Foxtale Glow](/reviews/foxtale-glow-sunscreen-spf50/) at \~₹300.
 
 ### Are cheap sunscreens as good as expensive ones?
 Often, yes. Protection depends on the UV filters, the SPF and PA rating, and how much you apply, not the price. Several picks here use the same modern filters found in sunscreens costing ₹1,000 or more.

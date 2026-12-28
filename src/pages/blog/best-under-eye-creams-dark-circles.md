@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Under-Eye Creams for Dark Circles & Puffiness in India (2026)"
+title: "Best Under-Eye Creams for Dark Circles & Puffiness in India"
 image: "/images/products/minimalist-vitk-retinal-eye-cream.jpg"
 date: "2026-10-29"
 updated: "2026-12-01"

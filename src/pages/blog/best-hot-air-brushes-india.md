@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Hot Air Brushes in India (2026): Dry and Style in One Step"
+title: "Best Hot Air Brushes in India: Dry and Style in One Step"
 image: "/images/products/urban-yog-3-in-1-hot-air-brush.jpg"
 date: "2026-11-26"
 updated: "2026-12-01"

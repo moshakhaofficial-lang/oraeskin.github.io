@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "How to Remove Tan from Face & Body: What Actually Works (2026)"
+title: "How to Remove Tan from Face & Body: What Actually Works"
 image: "/images/products/deconstruct-gel-sunscreen-spf50.jpg"
 date: "2026-12-01"
 updated: "2026-12-01"

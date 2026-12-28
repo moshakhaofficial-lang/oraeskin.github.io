@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best De-Tan Face Packs in India (2026): Raaga, O3+, Biotique & Foxtale"
+title: "Best De-Tan Face Packs in India: Raaga, O3+, Biotique & Foxtale"
 image: "/images/products/raaga-professional-detan-cream.jpg"
 date: "2026-12-01"
 updated: "2026-12-01"

@@ -15,6 +15,9 @@ const firstAsin = (n: any): string | undefined => {
 };
 const hasTable = (n: any): boolean => n.tagName === 'table' || (n.children || []).some(hasTable);
 
+// Ignores accents (Lakmé/Lakmē) and curly apostrophes (Re’equil)
+const plain = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/’/g, "'").toLowerCase();
+
 function card(p: (typeof PRODUCTS)[number], withProsCons: boolean) {
     const unit = p.size.match(/^([\d.]+)\s*(ml|g)\b/i);
     const price = `${p.priceEst} · ${p.size}` + (unit ? ` · ${approxUnitPrice(p.price / Number(unit[1]))}/${unit[2]}` : '');
@@ -49,7 +52,7 @@ export default function rehypeProductCards() {
             const asin = section.map(firstAsin).find(Boolean);
             const p = PRODUCTS.find(x => x.asin === asin && x.inStock);
             // Only headings that name the product, not "How to choose" sections that happen to link one
-            if (!p || !textOf(nodes[i]).toLowerCase().includes(p.brand.toLowerCase().replace(/^the /, ''))) continue;
+            if (!p || !plain(textOf(nodes[i])).includes(plain(p.brand).replace(/^the /, ''))) continue;
             const hasPros = /\bpros\b/i.test(section.map(textOf).join(' '));
             nodes.splice(i + 1, 0, card(p, !hasPros));
         }

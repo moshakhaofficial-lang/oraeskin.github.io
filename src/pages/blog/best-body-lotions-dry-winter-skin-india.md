@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Body Lotions for Dry Winter Skin in India (2026)"
+title: "Best Body Lotions for Dry Winter Skin in India"
 image: "/images/products/nivea-cocoa-nourish-lotion.jpg"
 date: "2026-11-15"
 updated: "2026-12-01"

@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Hair Straighteners & Curlers in India (2026): Philips, Havells, Vega & Urban Yog"
+title: "Best Hair Straighteners & Curlers in India: Philips, Havells, Vega & Urban Yog"
 image: "/images/products/havells-hs4222-wide-hair-straightener.jpg"
 date: "2026-11-26"
 updated: "2026-12-01"

@@ -1,9 +1,9 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Sweat-Resistant & Waterproof Sunscreens in India (2026)"
+title: "Best Waterproof & Sweat-Resistant Sunscreens in India: 7 Picks"
 image: "/images/products/dotkey-lime-rush-sports-spf50.jpg"
 date: "2026-10-29"
-updated: "2026-12-01"
+updated: "2026-12-28"
 category: "Sunscreens & SPF"
 rating: 4.7
 keywords: "best waterproof sunscreen india, sweat resistant sunscreen, best water resistant sunscreen, water and sweat resistant sunscreen, sunscreen for swimming india, sunscreen for gym and sports, reequil ultra matte review, dot and key lime rush review"
@@ -16,7 +16,7 @@ topPickPrice: "~₹470"
 
 **No sunscreen is truly "waterproof" or "sweatproof".** A sunscreen labelled **water-resistant** has been tested to keep its SPF for a set time in water, usually **40 or 80 minutes**; some brands claim longer. After that, or as soon as you towel off, you need to reapply.
 
-Every pick below states water or sweat resistance on its Amazon India listing, checked on 27 November 2026.
+Every pick below states water or sweat resistance on its Amazon India listing, checked on 27 November 2026. Prices were checked in December 2026.
 
 **Quick answer:**
 - **Swimming and sports:** [Dot & Key Lime Rush Swim + Sports](/reviews/dotkey-lime-rush-sports-spf50/), labelled 180 minutes, \~₹450.
@@ -25,6 +25,18 @@ Every pick below states water or sweat resistance on its Amazon India listing, c
 - **Budget:** [Dr. Sheth's Ceramide & Vitamin C](/reviews/drsheths-ceramide-vitc-spf50/), \~₹400.
 
 We scored each with our [formulation-based method](/how-we-review/).
+
+---
+
+## Waterproof, Water-Resistant or Sweat-Resistant?
+
+| Label | What it means for you |
+| :--- | :--- |
+| **Water-resistant (40 or 80 minutes)** | SPF was tested to last that long in water. Reapply after that time. |
+| **Sweat-resistant** | Made to stay on better while you sweat. It still wears off, especially when you wipe your face. |
+| **"Waterproof" or "sweatproof"** | No sunscreen stays on indefinitely. Treat it as water-resistant and reapply. |
+
+The picks below are listed by use, so the order does not follow the score.
 
 ---
 
@@ -51,7 +63,7 @@ For an office day indoors, a regular sunscreen is fine. See our [best sunscreens
 | **[La Shield Fisico Mineral SPF 50+](/reviews/lashield-fisico-mineral-spf50/)** | Water-resistant (brand claims up to 8 hours) | Mineral-Only, Reactive Skin | \~₹600 (50g) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07G8J6ZD4?tag=oraeskin-21) |
 | **[Fixderma Invisible Sunscreen Stick](/reviews/fixderma-sunscreen-stick/)** | Water-resistant | Reapplying on the Go | \~₹350 (15g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FQBCD9SV?tag=oraeskin-21) |
 
-*Prices were checked on Amazon.in on 27 November 2026 and change often.*
+*Prices were checked on Amazon.in in December 2026 and change often.*
 
 ---
 
@@ -94,7 +106,7 @@ Five well-regarded UV filters, including Tinosorb S and M, in a fragrance-free, 
 - **UV filters**: Tinosorb S, Tinosorb M, Uvinul A Plus, Uvinul T 150, Octinoxate
 - **Texture & finish**: Light gel — non-sticky
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹900 for 50ml (₹18.0/ml)
+- **Price**: \~₹900 for 50ml (\~₹18/ml)
 - **Skip it if**: you want the full ingredient list before buying; the listing prints only the UV filters.
 
 **Pros:** Strong modern filters, fragrance-free. **Cons:** The most expensive here, and no PA rating is shown on the listing.
@@ -142,10 +154,10 @@ Zinc oxide is the only UV filter, in a silky, fragrance-free silicone base that 
 - **UV filter**: Zinc Oxide (SPF 50+ PA++++)
 - **Texture & finish**: Silicone gel — matte
 - **Fragrance**: Fragrance-free
-- **Price**: ₹600 for 50g (₹12.0/g)
+- **Price**: \~₹600 for 50g (\~₹12/g)
 - **Skip it if**: you have deep skin and dislike any white cast.
 
-**Pros:** Gentle, short ingredient list. **Cons:** The listing claims water resistance "up to eight hours", far beyond the standard 40- and 80-minute tests, so reapply as you would any sunscreen. It can leave a mild white cast and has the lowest rating here.
+**Pros:** Gentle, short ingredient list. **Cons:** The listing claims water resistance "up to eight hours", far beyond the standard 40- and 80-minute tests, so reapply as you would any sunscreen. It can leave a mild white cast.
 
 📖 **[Read our full La Shield Fisico review](/reviews/lashield-fisico-mineral-spf50/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B07G8J6ZD4?tag=oraeskin-21)**
 

@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Face Wash for Oily & Acne-Prone Skin in India (2026): 8 Picks"
+title: "Best Face Wash for Oily & Acne-Prone Skin in India: 8 Picks"
 image: "/images/products/cerave-foaming-cleanser.jpg"
 date: "2026-10-29"
 updated: "2026-12-01"

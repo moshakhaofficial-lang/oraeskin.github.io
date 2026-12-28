@@ -103,6 +103,10 @@ A light SPF 50 PA++++ lotion for exposed arms and neck.
 📖 **[Read our full WishCare Sunscreen Body Lotion SPF 50 PA++++ review](/reviews/wishcare-body-sunscreen-spf50/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21)**
 
 ---
+**Sunscreen next:** see the [best sunscreens under ₹400](/blog/best-budget-sunscreens-under-400-india/) or, for sweaty days, [waterproof and sweat-resistant sunscreens](/blog/best-sweat-resistant-waterproof-sunscreens-india/).
+
+---
+
 ## Frequently Asked Questions
 
 ### Which is the best value?

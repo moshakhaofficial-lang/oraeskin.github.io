@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Do Kojic Acid Soaps Work? Seoulskin vs Kozicare, Good or Bad (2026)"
+title: "Do Kojic Acid Soaps Work? Seoulskin vs Kozicare, Good or Bad"
 image: "/images/products/seoulskin-kojic-rice-soap.jpg"
 date: "2026-12-05"
 updated: "2026-12-05"

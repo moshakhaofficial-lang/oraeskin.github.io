@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Hair Dryers Under ₹2,000 in India (2026): Philips vs Havells vs AGARO"
+title: "Best Hair Dryers Under ₹2,000 in India: Philips vs Havells vs AGARO"
 image: "/images/products/havells-hd3151-hair-dryer.jpg"
 date: "2026-11-26"
 updated: "2026-12-01"

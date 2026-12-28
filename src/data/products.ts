@@ -16106,7 +16106,7 @@ export const PRODUCTS: SkincareProduct[] = [
     },
     {
         "id": "kozicare-kojic-soap",
-        "seoTitle": "Kozicare Kojic Soap Review: Good or Bad? Honest Verdict (2026)",
+        "seoTitle": "Kozicare Kojic Soap Review: Good or Bad? Honest Verdict",
         "name": "Skin Brightening Soap",
         "title": "Kozicare Skin Brightening Soap with Kojic Acid, Arbutin & Glutathione (Pack of 3 x 75g)",
         "brand": "Kozicare",
@@ -16207,7 +16207,7 @@ export const PRODUCTS: SkincareProduct[] = [
     },
     {
         "id": "seoulskin-kojic-rice-soap",
-        "seoTitle": "Seoulskin Kojic & Rice Soap Review: Good or Bad? (2026)",
+        "seoTitle": "Seoulskin Kojic & Rice Soap Review: Good or Bad?",
         "name": "Kojic & Rice Water Brightening Soap",
         "title": "Seoulskin Kojic & Rice Water Brightening Soap (Pack of 3 x 100g)",
         "brand": "Seoulskin",

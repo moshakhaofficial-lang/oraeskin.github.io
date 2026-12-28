@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best De-Tan Body Washes & Scrubs in India (2026) for Tanned Arms & Legs"
+title: "Best De-Tan Body Washes & Scrubs in India for Tanned Arms & Legs"
 image: "/images/products/bebodywise-aha-bha-detan-bodywash.jpg"
 date: "2026-12-01"
 updated: "2026-12-01"
@@ -141,6 +141,10 @@ Beardo's De-Tan Body Wash for men is popular too, but its listing names only cof
 6. **Use body sunscreen on exposed arms, neck and feet.** See our [body sunscreens guide](/blog/best-body-sunscreens-spf-50-india-anti-tanning/). Acids make skin more sun-sensitive.
 
 Expect a visible difference in **3–6 weeks**, not after one wash. For the full plan, read [how to remove tan from face and body](/blog/how-to-remove-tan-face-body-india/).
+
+---
+
+**Sunscreen next:** see the [best sunscreens under ₹400](/blog/best-budget-sunscreens-under-400-india/) or, for sweaty days, [waterproof and sweat-resistant sunscreens](/blog/best-sweat-resistant-waterproof-sunscreens-india/).
 
 ---
 

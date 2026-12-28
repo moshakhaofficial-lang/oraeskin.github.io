@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Face Washes for Men in India (2026): For Oily Skin, Acne & Daily Grime"
+title: "Best Face Washes for Men in India: For Oily Skin, Acne & Daily Grime"
 image: "/images/products/himalaya-neem-facewash.jpg"
 date: "2026-11-19"
 updated: "2026-12-01"

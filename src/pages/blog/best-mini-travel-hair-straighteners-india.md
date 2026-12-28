@@ -101,5 +101,5 @@ If you experience persistent scalp irritation, hair thinning, or severe breakage
 
 ## Related Guides
 
-- [Best Hair Straighteners & Curlers in India (2026): Philips, Havells, Vega & Urban Yog](/blog/best-hair-straighteners-curlers-india/)
+- [Best Hair Straighteners & Curlers in India: Philips, Havells, Vega & Urban Yog](/blog/best-hair-straighteners-curlers-india/)
 - [Straightener vs Hot Air Brush vs Hair Dryer: Which Hair Tool Should You Buy?](/blog/straightener-vs-hot-air-brush-vs-hair-dryer-which-to-buy-india/)

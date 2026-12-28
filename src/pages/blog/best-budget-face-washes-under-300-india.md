@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Affordable Face Washes & Cleansers Around ₹300 in India (2026)"
+title: "Best Affordable Face Washes & Cleansers Around ₹300 in India"
 image: "/images/products/dermaco-1-salicylic-facewash.jpg"
 date: "2026-10-29"
 updated: "2026-11-01"

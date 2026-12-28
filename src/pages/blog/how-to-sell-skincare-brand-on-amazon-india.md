@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "How to Sell Your Skincare Brand on Amazon India (2026 Guide)"
+title: "How to Sell Your Skincare Brand on Amazon India (Guide)"
 image: "/images/Oraeskin_FBCover.png"
 date: "2026-12-05"
 updated: "2026-12-05"

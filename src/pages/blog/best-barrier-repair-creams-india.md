@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Barrier Repair Creams in India (2026): 7 Ceramide Moisturizers"
+title: "Best Barrier Repair Creams in India: 7 Ceramide Moisturizers"
 image: "/images/products/cerave-moisturizing-cream.jpg"
 date: "2026-03-01"
 updated: "2026-12-01"

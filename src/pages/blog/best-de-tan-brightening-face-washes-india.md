@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best De-Tan & Brightening Face Washes in India (2026): Which Ones Actually Help"
+title: "Best De-Tan & Brightening Face Washes in India: Which Ones Actually Help"
 image: "/images/products/foxtale-super-glow-detan-facewash.jpg"
 date: "2026-11-19"
 updated: "2026-12-01"
@@ -153,6 +153,10 @@ This wash is climbing the bestseller list quickly. It includes lactic acid, a mi
 ---
 
 **More tan help:** compare [de-tan face packs](/blog/best-de-tan-face-packs-india/), or read the full plan on [how to remove tan from face and body](/blog/how-to-remove-tan-face-body-india/).
+
+---
+
+**Sunscreen next:** see the [best sunscreens under ₹400](/blog/best-budget-sunscreens-under-400-india/) or, for sweaty days, [waterproof and sweat-resistant sunscreens](/blog/best-sweat-resistant-waterproof-sunscreens-india/).
 
 ---
 
