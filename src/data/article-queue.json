@@ -41,7 +41,14 @@
       "searchIndex": "Beauty",
       "cardCategory": "hair-tools",
       "cardSub": "hair dryer",
-      "status": "pending"
+      "status": "published",
+      "date": "2026-12-28",
+      "asins": [
+        "B0FHKJ3NGX",
+        "B0CW9J2RCL",
+        "B094XSDC41",
+        "B0GHRTSKPV"
+      ]
     },
     {
       "slug": "best-curling-wands-waves-india",
