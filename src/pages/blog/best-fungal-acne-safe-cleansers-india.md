@@ -24,19 +24,19 @@ Malassezia folliculitis (commonly known as fungal acne) is an opportunistic yeas
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Simple — Kind to Skin Refreshing Facial Wash** | Panthenol, Vitamin E & Cocamidopropyl Betaine | Malassezia Folliculitis, Itchy Forehead Bumps & Oily Skin | \~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
-| **CeraVe — Foaming Facial Cleanser** | Ceramides 1, 3, 6-II, Niacinamide & Hyaluronic Acid | Compromised Barriers Suffering from Fungal Acne | \~₹1,054 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
+| **Simple — Kind to Skin Refreshing Facial Wash** | Panthenol, Vitamin E & Cocamidopropyl Betaine | Malassezia Folliculitis, Itchy Forehead Bumps & Oily Skin | \~₹500 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
+| **CeraVe — Foaming Facial Cleanser** | Ceramides 1, 3, 6-II, Niacinamide & Hyaluronic Acid | Compromised Barriers Suffering from Fungal Acne | \~₹1,100 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
 | **Sebogel — Salicylic Acid & Nicotinamide Blemish Gel** | 2% Salicylic Acid & 6% Nicotinamide | Persistent Follicular Bumps Along Hairline & Cheeks | \~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
 
 ---
 
 ## 1. Simple Kind to Skin Refreshing Facial Wash — *Editor's #1 Fungal Acne Safe Cleanser*
 
-Soap-free, with no added perfume or colourants, for under ₹250.
+Soap-free, with no added perfume or colourants.
 
 - **100% Malassezia-Safe Ingredient Deck**: Free from lipid esters, fatty acids, polysorbates, and plant oils that feed fungal growth.
 - **Non-Stripping Surfactants**: Cleanses away excess sebum while respecting the acid mantle to inhibit yeast colonization.
-- **Affordable Pharmacy Pick**: Widely available on Amazon India under ₹250.
+- **Affordable Pharmacy Pick**: Widely available on Amazon India.
 
 📖 **[Read our full Simple Kind to Skin Refreshing Facial Wash review](/reviews/simple-refreshing-wash/)** · 👉 **[Check Live Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21)**
 

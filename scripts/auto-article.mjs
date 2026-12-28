@@ -151,7 +151,7 @@ for (const it of data.searchResult?.items ?? []) {
     if (/^(generic|unbranded|unknown|na|n\/a)$/i.test(brand.trim())) continue;
     if (NOISE.test(title) || (seenBrand[brand] = (seenBrand[brand] || 0) + 1) > 2) continue;
     facts.push({
-        asin: it.asin, title, brand, price, mrp: listing?.price?.savingBasis?.money?.displayAmount ?? null,
+        asin: it.asin, title, brand: brand.split(":")[0].trim(), price, mrp: listing?.price?.savingBasis?.money?.displayAmount ?? null,
         stock: listing?.availability?.message || 'In stock', features: features.slice(0, 8).map((f) => f.slice(0, 600)),
         url: `https://www.amazon.in/dp/${it.asin}?tag=${TAG}`,
     });

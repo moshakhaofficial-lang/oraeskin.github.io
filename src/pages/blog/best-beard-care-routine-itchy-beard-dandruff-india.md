@@ -11,7 +11,7 @@ description: "Embarrassed by white beard flakes on your shirt collar and painful
 topPickTitle: "Minimalist 2% Salicylic Acid Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B096PJMGPL"
-topPickPrice: "~₹269"
+topPickPrice: "~₹250"
 ---
 
 Growing a thick, sharp beard is a hallmark of modern Indian men's grooming. However, under India's humid, sweaty conditions, the skin beneath dense facial hair often becomes a breeding ground for yeast overgrowth, dead skin buildup, and inflamed ingrown hairs. If you suffer from itchy white flakes ('beardruff') or red, painful bumps under your beard, here is the clinical grooming guide you need.
@@ -22,8 +22,8 @@ Growing a thick, sharp beard is a hallmark of modern Indian men's grooming. Howe
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Salicylic Acid + LHA + Zinc | Clearing Follicular Scale & Dissolving Flake Plugs | \~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA + Magnesium | Weightless Oil-Free Hydration Beneath Dense Beards | \~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Salicylic Acid + LHA + Zinc | Clearing Follicular Scale & Dissolving Flake Plugs | \~₹250 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA + Magnesium | Weightless Oil-Free Hydration Beneath Dense Beards | \~₹250 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
 | **Sebogel — Salicylic Acid & Nicotinamide Gel** | 2% BHA + 6% Nicotinamide | Targeting Red Folliculitis Pustules & Ingrown Hairs | \~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
 
 ---
@@ -58,7 +58,7 @@ The skin beneath your beard is anatomically distinct: it contains a high density
 ## In-Depth Clinical Product Reviews
 
 ### Minimalist 2% Salicylic Acid Face Wash
-- **Amazon Price**: \~₹299
+- **Amazon Price**: \~₹250
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Face Wash on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21)
 
 Salicylic acid is lipid-soluble, meaning it penetrates deep into the sebum-rich hair follicles of the beard, dissolving the sticky keratin and oleic acid crusts that cause beardruff flakes.
@@ -74,7 +74,7 @@ Salicylic acid is lipid-soluble, meaning it penetrates deep into the sebum-rich 
 ---
 
 ### Minimalist Vitamin B5 10% Moisturizer
-- **Amazon Price**: \~₹349
+- **Amazon Price**: \~₹250
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 The biggest mistake bearded men make is neglecting moisturizer because creams get stuck in facial hair. This oil-free, gel-based moisturizer contains 10% Panthenol and Zinc PCA, absorbing instantly without any greasy beard residue.
@@ -90,7 +90,7 @@ The biggest mistake bearded men make is neglecting moisturizer because creams ge
 ---
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
-- **Amazon Price**: \~₹240
+- **Amazon Price**: \~₹200
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 A staple pharmacy spot treatment that knocks out razor bumps, pseudofolliculitis, and inflamed pustules under the beard. The 6% Nicotinamide pacifies redness while 2% BHA clears trapped ingrown hair loops.

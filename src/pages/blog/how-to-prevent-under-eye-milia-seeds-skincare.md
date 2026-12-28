@@ -11,7 +11,7 @@ description: "Why heavy mineral oils and petroleum jellies cause tiny white kera
 topPickTitle: "The Ordinary Caffeine Solution 5% + EGCG"
 topPickBrand: "The Ordinary"
 topPickAsin: "B01MUZVE1C"
-topPickPrice: "~₹900"
+topPickPrice: "~₹800"
 ---
 
 **Milia** are tiny, hard white cysts of trapped keratin, common under the eyes. They aren't pimples and don't pop. Squeezing them damages delicate skin. Heavy, occlusive eye creams can contribute, as can sun damage and skipping gentle exfoliation.
@@ -26,7 +26,7 @@ These are the lightweight eye products on Amazon India we rate most highly for m
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | \~₹900 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
+| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | \~₹800 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
 | **[Minimalist Vitamin K + Retinal 0.1% Under Eye Cream](/reviews/minimalist-caffeine-eye-serum/)** | Vitamin K + Retinal 0.1% | Vascular Dark Circles, Puffy Eyes | \~₹450 (14g) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CHYR58VF?tag=oraeskin-21) |
 | **[The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/)** | 5% Caffeine + 1% Hyaluronic Acid | Under-Eye Swelling, Eye Fatigue | \~₹500 (15ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TTW5RJG?tag=oraeskin-21) |
 
@@ -41,7 +41,7 @@ A water-based, fragrance-free serum with no heavy oils.
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (\~₹30/ml)
+- **Price**: ₹900 for 30ml (\~₹8000/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.

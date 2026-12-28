@@ -191,7 +191,7 @@ A light caffeine gel for morning puffiness at the lowest price here.
 ## More Under-Eye Guides
 
 - **By ingredient:** [retinol eye creams for fine lines](/blog/best-retinol-eye-creams-fine-lines-crow-feet/), [caffeine eye creams for morning puffiness](/blog/best-caffeine-eye-creams-morning-puffiness-india/), [peptide eye creams](/blog/best-peptides-eye-creams-dark-circle-rejuvenation/) and [vitamin C eye creams](/blog/best-vitamin-c-under-eye-creams-brightening/).
-- **By budget:** [eye creams under ₹500](/blog/best-budget-eye-creams-under-500-india/).
+- **By budget:** [eye creams under ₹1,000](/blog/best-budget-eye-creams-under-500-india/).
 - **Popular brands tested:** [Mamaearth, Bella Vita, Himalaya and mCaffeine: do they work?](/blog/most-popular-under-eye-creams-india-do-they-work/)
 
 ---

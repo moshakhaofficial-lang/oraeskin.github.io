@@ -58,7 +58,7 @@ An oil-based babchi serum. The listing does not give the exact bakuchiol content
 - **Key actives**: Bakuchi (Babchi) Oil, Ayurvedic Herb Blend
 - **Texture & finish**: Oil Serum — slightly oily
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹700 for 30ml (\~₹23/ml)
+- **Price**: ₹700 for 30ml (\~₹7003/ml)
 - **Skip it if**: you have acne-prone or sensitive skin, or want a fully disclosed formula.
 
 **Pros:** Much cheaper than other bakuchiol serums. **Cons:** The listing gives "10 Ayurvedic herbs" instead of a full ingredient list.

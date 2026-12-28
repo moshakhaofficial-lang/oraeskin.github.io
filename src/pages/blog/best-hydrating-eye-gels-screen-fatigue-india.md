@@ -11,7 +11,7 @@ description: "Lightweight hyaluronic acid and cucumber gels that rehydrate tired
 topPickTitle: "The Ordinary Caffeine Solution 5% + EGCG"
 topPickBrand: "The Ordinary"
 topPickAsin: "B01MUZVE1C"
-topPickPrice: "~₹900"
+topPickPrice: "~₹800"
 ---
 
 Long screen hours, AC rooms and late nights leave the under-eyes looking puffy and dehydrated. Light, fast-absorbing serums work best here. These are the picks on Amazon India we rate most highly for tired, dehydrated under-eyes.
@@ -22,7 +22,7 @@ Long screen hours, AC rooms and late nights leave the under-eyes looking puffy a
 
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | \~₹900 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
+| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | \~₹800 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
 | **[The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/)** | 5% Caffeine + 1% Hyaluronic Acid | Under-Eye Swelling, Eye Fatigue | \~₹500 (15ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08TTW5RJG?tag=oraeskin-21) |
 | **[Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/)** | Retinal (Liposomal) + Ginseng Root Extract | Fine Lines, Crow's Feet | \~₹1,300 (30ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0B45LL4DD?tag=oraeskin-21) |
 
@@ -37,7 +37,7 @@ A light, fragrance-free caffeine serum with hyaluronic acid. It sinks in quickly
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (\~₹30/ml)
+- **Price**: ₹900 for 30ml (\~₹8000/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.

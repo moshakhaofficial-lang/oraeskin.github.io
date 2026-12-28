@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import rehypeProductCards from './src/plugins/product-cards.ts';
 
 const isAmazon = (/** @type {any} */ node) =>
     node.type === 'element' && node.tagName === 'a' && node.properties && node.properties.href &&
@@ -97,7 +98,7 @@ export default defineConfig({
     site: 'https://www.oraeskin.in',
     trailingSlash: 'always',
     markdown: {
-        rehypePlugins: [rehypeAmazonAffiliateLinks],
+        rehypePlugins: [rehypeProductCards, rehypeAmazonAffiliateLinks],
     },
     build: {
         assets: 'assets',

@@ -11,7 +11,7 @@ description: "Living in Bengaluru, Chennai, or Hyderabad and breaking out along 
 topPickTitle: "Minimalist 2% Salicylic Acid Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B096PJMGPL"
-topPickPrice: "~₹269"
+topPickPrice: "~₹250"
 ---
 
 Rapid urbanization across major Indian tech hubs like Bengaluru, Chennai, Hyderabad, and Pune has forced apartment complexes and residential societies to rely heavily on deep borewell groundwater. This water is notoriously 'hard', with Total Dissolved Solids (TDS) frequently exceeding 800 to 1,500 ppm. While many residents notice dry hair and hair fall, few realize that hard water mineral salts accumulate heavily along the anterior hairline, temples, and nape of the neck—triggering stubborn hairline comedones and itchy follicular bumps. Here is how to conquer hard water hairline acne.
@@ -22,8 +22,8 @@ Rapid urbanization across major Indian tech hubs like Bengaluru, Chennai, Hydera
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Salicylic Acid + LHA + Zinc | Dissolving Hard Water Mineral Salts & Hairline Plugs | \~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 + Purified Water Base | Zero-Residue Hairline Cleansing That Won't Form Scum | \~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
+| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Salicylic Acid + LHA + Zinc | Dissolving Hard Water Mineral Salts & Hairline Plugs | \~₹250 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 + Purified Water Base | Zero-Residue Hairline Cleansing That Won't Form Scum | \~₹500 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
 | **Sebogel — Salicylic Acid & Nicotinamide Gel** | 2% BHA + 6% Nicotinamide | Flattening Red Inflamed Hairline Pores Overnight | \~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
 
 ---
@@ -57,7 +57,7 @@ The transition zone between the scalp and facial skin is an anatomical vulnerabi
 ## In-Depth Clinical Product Reviews
 
 ### Minimalist 2% Salicylic Acid Face Wash
-- **Amazon Price**: \~₹299
+- **Amazon Price**: \~₹250
 - **Direct Amazon Link**: [Buy Minimalist 2% Salicylic Acid Face Wash on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21)
 
 Salicylic acid acts as an effective chelating and exfoliating agent. Its oil-soluble lipophilic nature breaks through both hard water calcium soap deposits and trapped scalp sebum.
@@ -73,7 +73,7 @@ Salicylic acid acts as an effective chelating and exfoliating agent. Its oil-sol
 ---
 
 ### Simple Kind to Skin Refreshing Facial Wash
-- **Amazon Price**: \~₹249
+- **Amazon Price**: \~₹500
 - **Direct Amazon Link**: [Buy Simple Kind to Skin Refreshing Facial Wash on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21)
 
 Formulated with triple-purified water and 100% soap-free syndet technology, this cleanser does not interact with calcium ions to form soap scum, making it ideal for morning face washing in hard-water cities.
@@ -89,7 +89,7 @@ Formulated with triple-purified water and 100% soap-free syndet technology, this
 ---
 
 ### Sebogel Salicylic Acid & Nicotinamide Blemish Gel
-- **Amazon Price**: \~₹240
+- **Amazon Price**: \~₹200
 - **Direct Amazon Link**: [Buy Sebogel Salicylic Acid & Nicotinamide Blemish Gel on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21)
 
 The premier targeted treatment for painful hairline pimples and razor bumps around the temples. Its 6% Nicotinamide and 2% BHA complex stops follicular infection without migrating into hair.

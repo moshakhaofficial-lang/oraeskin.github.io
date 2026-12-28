@@ -92,7 +92,7 @@ An Ayurvedic kokum butter and rose balm. It contains honey, and the full ingredi
 - **Key actives**: Kokum Butter, Rose Petal Concentrate, Honey
 - **Texture & finish**: Balm (tin) — soft sheen
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹850 for 4g (\~₹200/g)
+- **Price**: ₹850 for 4g (\~₹8500/g)
 - **Skip it if**: you are vegan (it contains honey) or on a budget.
 
 **Pros:** Petroleum-free. **Cons:** ₹850 for 4g, over ₹200 per gram.

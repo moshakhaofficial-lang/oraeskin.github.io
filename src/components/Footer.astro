@@ -1,11 +1,10 @@
 ---
 import { SITE_CONFIG } from '../config/site';
-import PrimeBanner from './PrimeBanner.astro';
+const guideCount = Object.keys(import.meta.glob('../pages/blog/*.md')).length;
 ---
 
 <footer class="site-footer">
     <div class="container">
-        <PrimeBanner />
         <!-- Top Newsletter / Trust Strip -->
         <div class="footer-trust-strip">
             <div class="trust-item">
@@ -51,7 +50,7 @@ import PrimeBanner from './PrimeBanner.astro';
                     <li><a href="/categories/">Product Categories</a></li>
                     <li><a href="/reviews/">All Product Reviews</a></li>
                     <li><a href="/comparisons/">Head-to-Head Comparisons</a></li>
-                    <li><a href="/blog/">All 100+ Buying Guides</a></li>
+                    <li><a href="/blog/">All {guideCount} Buying Guides</a></li>
                     <li><a href="/#routine-finder">Routine Finder</a></li>
                 </ul>
             </div>
@@ -79,14 +78,6 @@ import PrimeBanner from './PrimeBanner.astro';
                 </ul>
             </div>
 
-            <div class="footer-links-col">
-                <h4>Amazon Services</h4>
-                <ul>
-                    {SITE_CONFIG.amazon.bounties.map((b) => (
-                        <li><a href={b.url} target="_blank" rel="nofollow sponsored noopener" data-placement="footer_services" data-product={b.id}>{b.label}</a></li>
-                    ))}
-                </ul>
-            </div>
         </div>
 
         <!-- Mandatory Amazon Associates Disclaimer Banner -->
@@ -143,7 +134,7 @@ import PrimeBanner from './PrimeBanner.astro';
 
     .footer-main-grid {
         display: grid;
-        grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
         gap: 40px;
         margin-bottom: 40px;
     }

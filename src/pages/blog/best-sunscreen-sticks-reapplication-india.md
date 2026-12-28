@@ -62,7 +62,7 @@ SPF 50 PA++++ with an oil-controlling matte finish.
 - **Key actives**: SPF 50 PA++++, Silica (oil control), Mugwort Extract, Green Tea Extract
 - **Texture & finish**: Matte Stick — matte
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹1,350 for 18g (\~₹75/g)
+- **Price**: ₹1,350 for 18g (\~₹1,4005/g)
 - **Skip it if**: you have dry skin, or want a budget option.
 
 **Pros:** PA++++ UVA rating. **Cons:** ₹1,200 for 18g, as it is imported.

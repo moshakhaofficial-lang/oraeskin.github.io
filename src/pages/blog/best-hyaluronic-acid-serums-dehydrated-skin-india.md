@@ -58,7 +58,7 @@ Adds vitamin B5 and ceramides.
 - **Key actives**: Hyaluronic Acid (multi-depth), Panthenol (Vitamin B5), Ceramides
 - **Texture & finish**: Slightly Gel-like Serum — plump, slightly tacky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (\~₹30/ml)
+- **Price**: ₹900 for 30ml (\~₹9000/ml)
 - **Skip it if**: you dislike a slightly tacky feel before moisturiser.
 
 **Pros:** Adds panthenol and ceramides to multi-depth hyaluronic acid. **Cons:** Nearly twice the Minimalist price.

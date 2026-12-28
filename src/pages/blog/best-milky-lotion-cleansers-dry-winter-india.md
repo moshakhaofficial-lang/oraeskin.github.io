@@ -24,9 +24,9 @@ Winters in Northern and Central India (Delhi NCR, Punjab, Haryana, Uttar Pradesh
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Cetaphil — Gentle Skin Hydrating Cleanser** | Glycerin, Panthenol (Vitamin B5) & Niacinamide | Dry, Tight, Stinging & Eczema-Prone Winter Skin | \~₹370 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
-| **CeraVe — Foaming Facial Cleanser** | 3 Essential Ceramides, Hyaluronic Acid & Niacinamide | Combination Skin That Gets Dry Cheeks in Winter | \~₹1,054 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
-| **Simple — Kind to Skin Refreshing Facial Wash** | Triple Purified Water, Vitamin E & Pro-Vitamin B5 | Normal to Oily Skin in Mild Winter Weather | \~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
+| **Cetaphil — Gentle Skin Hydrating Cleanser** | Glycerin, Panthenol (Vitamin B5) & Niacinamide | Dry, Tight, Stinging & Eczema-Prone Winter Skin | \~₹350 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01CCGW4OE?tag=oraeskin-21) |
+| **CeraVe — Foaming Facial Cleanser** | 3 Essential Ceramides, Hyaluronic Acid & Niacinamide | Combination Skin That Gets Dry Cheeks in Winter | \~₹1,100 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07C5SKVL7?tag=oraeskin-21) |
+| **Simple — Kind to Skin Refreshing Facial Wash** | Triple Purified Water, Vitamin E & Pro-Vitamin B5 | Normal to Oily Skin in Mild Winter Weather | \~₹500 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
 
 ---
 
@@ -56,7 +56,7 @@ Clean formulation philosophy at its peak: removes excess sebum while simultaneou
 
 ## 3. Simple Kind to Skin Refreshing Facial Wash — *Best Budget 100% Soap-Free Gel*
 
-Soap-free, with no added perfume or colourants, for under ₹250.
+Soap-free, with no added perfume or colourants.
 
 - **Gentle Morning Wakeup**: Cleanses cleanly without the tight 'squeaky clean' feeling of harsh winter soaps.
 - **Zero Perfumes or Dyes**: Won't sting winter chapped cheeks or sensitive nasal folds.

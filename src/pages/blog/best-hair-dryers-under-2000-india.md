@@ -32,7 +32,7 @@ We compared six bestsellers and scored each with our [review method](/how-we-rev
 
 | Dryer | Power & Settings | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Havells HD3151](/reviews/havells-hd3151-hair-dryer/)** | Hot, warm, cool + cool shot | Most People | \~₹1,100 | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01N33BLDT?tag=oraeskin-21) |
+| **[Havells HD3151](/reviews/havells-hd3151-hair-dryer/)** | Hot, warm, cool + cool shot | Most People | \~₹1,000 | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01N33BLDT?tag=oraeskin-21) |
 | **[Philips ThermoProtect 1000W](/reviews/philips-thermoprotect-hair-dryer-1000w/)** | 1000 W, 2 heat settings | Everyday, Short Hair | \~₹1,000 | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00KCD8NFY?tag=oraeskin-21) |
 | **[Philips Foldable 1200W](/reviews/philips-foldable-hair-dryer-1200w/)** | 1200 W, hot, warm, cool | Travel | \~₹1,000 | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00TO7JUFG?tag=oraeskin-21) |
 | **[Philips Compact 1000W](/reviews/philips-compact-hair-dryer-1000w/)** | 1000 W, hot & warm | Tight Budget | \~₹650 | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B074KKM2MP?tag=oraeskin-21) |

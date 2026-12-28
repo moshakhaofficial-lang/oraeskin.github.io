@@ -11,7 +11,7 @@ description: "Prevent workout breakouts, unclog sweat-trapped sebum, and sanitiz
 topPickTitle: "Minimalist 2% Salicylic Acid Face Wash"
 topPickBrand: "Minimalist"
 topPickAsin: "B096PJMGPL"
-topPickPrice: "~₹269"
+topPickPrice: "~₹250"
 ---
 
 Prevent workout breakouts, unclog sweat-trapped sebum, and sanitize gym bacteria. The top post-workout facial and body cleansers on Amazon India.
@@ -24,9 +24,9 @@ During high-intensity workouts, sweat glides across gym equipment, towels, and s
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Salicylic Acid (BHA), LHA & Zinc PCA | Gym Enthusiasts, Crossfitters & Hot Yoga Practitioners | \~₹269 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
-| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5, Vitamin E & Pure Water | Cardio Runners with Red, Sensitive Skin | \~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
-| **Minimalist — 2% Salicylic Acid Body Wash** | 2% Salicylic Acid, Betaine & Menthol | Post-Workout Body Acne Across Shoulders & Back | \~₹314 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21) |
+| **Minimalist — 2% Salicylic Acid Face Wash** | 2% Salicylic Acid (BHA), LHA & Zinc PCA | Gym Enthusiasts, Crossfitters & Hot Yoga Practitioners | \~₹250 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
+| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5, Vitamin E & Pure Water | Cardio Runners with Red, Sensitive Skin | \~₹500 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
+| **Minimalist — 2% Salicylic Acid Body Wash** | 2% Salicylic Acid, Betaine & Menthol | Post-Workout Body Acne Across Shoulders & Back | \~₹350 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BSN7LHC4?tag=oraeskin-21) |
 
 ---
 
@@ -44,7 +44,7 @@ Formulated at an optimal pH (3.5 - 4.0) ensuring the BHA penetrates deep into oi
 
 ## 2. Simple Kind to Skin Refreshing Facial Wash — *Best for Sensitive Flushed Skin*
 
-Soap-free, with no added perfume or colourants, for under ₹250.
+Soap-free, with no added perfume or colourants.
 
 - **Cools Vasodilated Complexions**: Cleanses away salty sweat without irritating intensely flushed capillaries.
 - **Zero Harsh Perfumes**: Free from stinging fragrances that burn active, heated sweat pores.

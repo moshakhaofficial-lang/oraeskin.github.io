@@ -28,7 +28,7 @@ As with every pigment treatment, give it **8–12 weeks** and use SPF 50 daily. 
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Minimalist 3% Tranexamic Acid Serum](/reviews/minimalist-tranexamic-3/)** | Tranexamic Acid (3%) + Kojic Acid | Hyperpigmentation, Melasma | \~₹600 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08XC5LQ7B?tag=oraeskin-21) |
 | **[Foxtale 3% Tranexamic Acid Serum](/reviews/foxtale-tranexamic-3/)** | Tranexamic Acid (3%) + Niacinamide | Hyperpigmentation, Dark Spots | \~₹450 (30ml) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C1NQRPXW?tag=oraeskin-21) |
-| **[The Derma Co Tran-Zelaic Pigmentation Corrector Serum](/reviews/dermaco-tran-zelaic/)** | Azelaic Acid (10%) + Tranexamic Acid (3%) | Hyperpigmentation, Acne Marks | \~₹400 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D45NXZDZ?tag=oraeskin-21) |
+| **[The Derma Co Tran-Zelaic Pigmentation Corrector Serum](/reviews/dermaco-tran-zelaic/)** | Azelaic Acid (10%) + Tranexamic Acid (3%) | Hyperpigmentation, Acne Marks | \~₹450 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D45NXZDZ?tag=oraeskin-21) |
 | **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | \~₹350 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
@@ -74,7 +74,7 @@ Combines 3% TXA with 10% azelaic acid for skin that still breaks out.
 - **Key actives**: Azelaic Acid (10%), Tranexamic Acid (3%), Niacinamide, Alpha Arbutin
 - **Texture & finish**: Light Serum — matte to satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹400 for 30ml (\~₹13/ml)
+- **Price**: \~₹450 for 30ml (\~₹15/ml)
 - **Skip it if**: your skin is very sensitive; this many actives together can sting at first.
 
 **Pros:** Five pigment-fading actives. **Cons:** Some users report stinging.

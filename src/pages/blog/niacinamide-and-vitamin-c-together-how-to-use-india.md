@@ -9,7 +9,7 @@ description: "Yes, niacinamide and vitamin C can be used together. Why the myth 
 topPickTitle: "The Derma Co 10% Vitamin C Serum with 5% Niacinamide"
 topPickBrand: "The Derma Co"
 topPickAsin: "B096MNYLWS"
-topPickPrice: "~₹559"
+topPickPrice: "~₹550"
 ---
 
 You may have read that niacinamide and vitamin C "cancel each other out" or that mixing them makes your face red. It's one of the most repeated skincare rules, and for most people it's not true.
@@ -32,7 +32,7 @@ That isn't what happens when you pat two serums onto your face at room temperatu
 
 | | Niacinamide (Vitamin B3) | Vitamin C |
 | :--- | :--- | :--- |
-| **Main benefit** | Controls oil, supports the skin barrier, fades red marks | Brightens and fades dark spots, antioxidant protection |
+| **Main benefit** | May help reduce oiliness, support the skin barrier and fade red marks | Helps brighten and fade dark spots, antioxidant protection |
 | **Good for** | Oily skin, visible pores, post-acne redness | Dull skin, sun spots, uneven tone |
 | **Typical strength** | 5–10% | 10–15% (ethyl ascorbic acid) |
 | **Best time** | Morning or night | **Morning**, before sunscreen |

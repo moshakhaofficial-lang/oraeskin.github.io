@@ -11,7 +11,7 @@ description: "Stop painful summer thigh chafing ('chub rub') and fade persistent
 topPickTitle: "Bioderma Atoderm Intensive Baume"
 topPickBrand: "Bioderma"
 topPickAsin: "B07SGC46XW"
-topPickPrice: "~₹535"
+topPickPrice: "~₹550"
 ---
 
 Stop painful summer thigh chafing ('chub rub') and fade persistent friction hyperpigmentation. Tested clinical barrier creams and gentle AHA exfoliants.
@@ -24,9 +24,9 @@ In India's hot and humid tropical climate, wearing traditional attire, shorts, o
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex, Biomimetic Lipids & PEA | Raw Chafed Thighs, Walking Friction & Severe Stinging | \~₹535 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
-| **Minimalist — 8% Glycolic Acid Exfoliating Liquid** | 8% Pure Glycolic Acid & Bamboo Water | Dark Brown Pigmented Inner Thighs from Chronic Friction | \~₹439 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
-| **Plum BodyLovin — BodyLovin Vanilla Caramello Body Lotion** | Shea Butter & Vitamin B5 | Daily Body Moisture & Post-Shower Elasticity | \~₹328 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CJJN6XNK?tag=oraeskin-21) |
+| **Bioderma — Atoderm Intensive Baume** | Lipigenium Complex, Biomimetic Lipids & PEA | Raw Chafed Thighs, Walking Friction & Severe Stinging | \~₹550 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07SGC46XW?tag=oraeskin-21) |
+| **Minimalist — 8% Glycolic Acid Exfoliating Liquid** | 8% Pure Glycolic Acid & Bamboo Water | Dark Brown Pigmented Inner Thighs from Chronic Friction | \~₹450 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BNBXWVY3?tag=oraeskin-21) |
+| **Plum BodyLovin — BodyLovin Vanilla Caramello Body Lotion** | Shea Butter & Vitamin B5 | Daily Body Moisture & Post-Shower Elasticity | \~₹350 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CJJN6XNK?tag=oraeskin-21) |
 
 ---
 

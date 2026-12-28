@@ -38,7 +38,7 @@ Facial steamers and ice rollers are both bestsellers on Amazon India, and they d
 | **[ANTIL'S Ice Roller](/reviews/antils-ice-roller/)** | Ice mould | Sturdy Handle | \~₹150 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F2J3736Y?tag=oraeskin-21) |
 | **[SkinSide Ice Roller with Scrubber](/reviews/skinside-ice-roller/)** | Ice mould + scrubber | Two Tools in One | \~₹150 | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D846M27M?tag=oraeskin-21) |
 | **[Dr Trust 3-in-1 Facial Steamer](/reviews/dr-trust-facial-steamer/)** | Electric facial steamer | Occasional At-Home Facial | \~₹2,000 | 7.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07RM4GKYR?tag=oraeskin-21) |
-| **[Wonder Steam Inhaler](/reviews/wonder-steam-inhaler/)** | Steam vaporizer | Colds, Occasional Steam | \~₹400 | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B074D1XD4V?tag=oraeskin-21) |
+| **[Wonder Steam Inhaler](/reviews/wonder-steam-inhaler/)** | Steam vaporizer | Colds, Occasional Steam | \~₹350 | 7.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B074D1XD4V?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in on 26 November 2026 and change often.*
 

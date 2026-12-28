@@ -24,15 +24,15 @@ Facial seborrheic dermatitis is a chronic inflammatory dermatosis caused by an a
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 & Gentle Surfactants | Flaking Nose Creases, Red Eyebrows & Reactive Skin | \~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
-| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol, Zinc PCA & Copper | Dehydrated Skin Needing Yeast-Safe Moisture | \~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 & Gentle Surfactants | Flaking Nose Creases, Red Eyebrows & Reactive Skin | \~₹500 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
+| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol, Zinc PCA & Copper | Dehydrated Skin Needing Yeast-Safe Moisture | \~₹250 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
 | **Sebogel — Salicylic Acid & Nicotinamide Blemish Gel** | 2% Salicylic Acid & 6% Nicotinamide | Persistent Crusty Yellow Flakes on Nose & Eyebrows | \~₹200 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00U7CRJ00?tag=oraeskin-21) |
 
 ---
 
 ## 1. Simple Kind to Skin Refreshing Facial Wash — *Editor's #1 Seborrheic Cleanser*
 
-Soap-free, with no added perfume or colourants, for under ₹250.
+Soap-free, with no added perfume or colourants.
 
 - **100% Malassezia-Safe Cleanser**: Formulated without plant oils, lipid esters, or fatty acids that fuel yeast growth.
 - **Gently Dissolves Greasy Scales**: Cleanses away flaky epidermal crusts without stinging inflamed nasal folds.

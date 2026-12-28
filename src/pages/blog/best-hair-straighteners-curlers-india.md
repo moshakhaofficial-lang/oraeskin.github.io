@@ -31,8 +31,8 @@ We compared six popular styling tools on Amazon India and scored each with our [
 | Tool | Type & Heat Control | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Havells HS4222 Wide Straightener](/reviews/havells-hs4222-wide-hair-straightener/)** | Wide plates, 5 settings 150–230°C, digital display | Long or Thick Hair | \~₹1,700 | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GZMT4WDG?tag=oraeskin-21) |
-| **[Philips Selfie Straightener](/reviews/philips-selfie-hair-straightener/)** | Ceramic plates, 90–210°C | Most People | \~₹1,100 | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00TGXJBNE?tag=oraeskin-21) |
-| **[Philips Straightening Brush](/reviews/philips-hair-straightener-brush/)** | Heated brush, max 200°C | Frizz, Natural Look | \~₹1,700 | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07Q2ZM5LS?tag=oraeskin-21) |
+| **[Philips Selfie Straightener](/reviews/philips-selfie-hair-straightener/)** | Ceramic plates, 90–210°C | Most People | \~₹850 | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B00TGXJBNE?tag=oraeskin-21) |
+| **[Philips Straightening Brush](/reviews/philips-hair-straightener-brush/)** | Heated brush, max 200°C | Frizz, Natural Look | \~₹2,700 | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07Q2ZM5LS?tag=oraeskin-21) |
 | **[Havells HS4101 Straightener](/reviews/havells-hs4101-hair-straightener/)** | Ceramic plates, max 210°C | Occasional Use, Budget | \~₹900 | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B071WRNFRY?tag=oraeskin-21) |
 | **[Vega 3-in-1 Hair Styler](/reviews/vega-3-in-1-hair-styler/)** | Straightener + curler + crimper | Trying Different Looks | \~₹1,500 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B071J3YJ73?tag=oraeskin-21) |
 | **[Urban Yog Automatic Curler](/reviews/urban-yog-automatic-hair-curler/)** | Rotating curler, 4 settings up to 220°C | Easy Curls for Beginners | \~₹2,700 | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D9B4XH9S?tag=oraeskin-21) |

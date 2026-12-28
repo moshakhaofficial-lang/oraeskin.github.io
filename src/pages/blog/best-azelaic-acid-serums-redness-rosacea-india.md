@@ -27,7 +27,7 @@ Azelaic acid is unusual because it works on three problems at once: it is **anti
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum](/reviews/anua-azelaic-10-serum/)** | Azelaic Acid (10%, brand claim) + Hyaluronic Acid | Redness, Acne | \~₹1,800 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DG1DQ2S7?tag=oraeskin-21) |
-| **[The Derma Co Tran-Zelaic Pigmentation Corrector Serum](/reviews/dermaco-tran-zelaic/)** | Azelaic Acid (10%) + Tranexamic Acid (3%) | Hyperpigmentation, Acne Marks | \~₹400 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D45NXZDZ?tag=oraeskin-21) |
+| **[The Derma Co Tran-Zelaic Pigmentation Corrector Serum](/reviews/dermaco-tran-zelaic/)** | Azelaic Acid (10%) + Tranexamic Acid (3%) | Hyperpigmentation, Acne Marks | \~₹450 (30ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0D45NXZDZ?tag=oraeskin-21) |
 | **[SKIN1004 Madagascar Centella Soothing Cream](/reviews/skin1004-centella-soothing-cream/)** | Centella Asiatica Extract (72%) + 4 Ceramides | Redness, Barrier Repair | \~₹1,100 (75ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09B221Q7K?tag=oraeskin-21) |
 | **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | \~₹350 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
@@ -53,12 +53,12 @@ A smooth azelaic serum with centella and hyaluronic acid.
 
 ## 2. The Derma Co Tran-Zelaic Pigmentation Corrector Serum — *Best Value for Acne Marks*
 
-10% azelaic acid plus tranexamic acid, niacinamide and arbutin for under ₹400.
+10% azelaic acid plus tranexamic acid, niacinamide and arbutin for about ₹450.
 
 - **Key actives**: Azelaic Acid (10%), Tranexamic Acid (3%), Niacinamide, Alpha Arbutin
 - **Texture & finish**: Light Serum — matte to satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹400 for 30ml (\~₹13/ml)
+- **Price**: \~₹450 for 30ml (\~₹15/ml)
 - **Skip it if**: your skin is very sensitive; this many actives together can sting at first.
 
 **Pros:** Five pigment-fading actives. **Cons:** Some users report stinging.

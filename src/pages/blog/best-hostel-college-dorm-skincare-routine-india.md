@@ -7,7 +7,7 @@ updated: "2026-12-01"
 category: "Budget Skincare"
 rating: 4.8
 keywords: "hostel skincare routine india, college dorm acne hard water, simple refreshing wash hostel, minimalist b5 moisturizer college students, budget skincare under 1000 india"
-description: "Moving to a college hostel or PG and breaking out from hard borewell water and oily mess food? Here is a minimal, affordable 3-step skincare survival guide under ₹1,000."
+description: "Moving to a college hostel or PG and breaking out from hard borewell water and oily mess food? Here is a minimal, affordable 3-step skincare survival guide for about ₹1,100."
 topPickTitle: "Simple Kind to Skin Refreshing Facial Wash"
 topPickBrand: "Simple"
 topPickAsin: "B0FJMB2NZM"
@@ -22,9 +22,9 @@ Transitioning to college life in a hostel or paying guest (PG) accommodation acr
 
 | Product | Key Active Complex | Best Suited For | Est. Price | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 + Vitamin E | Counteracting Hard Water Mineral Scum Without Stripping | \~₹384 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
-| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA | Oil-Free, Sweat-Proof Barrier Repair for Hot Dorms | \~₹224 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
-| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Broad Spectrum UVA/UVB + Niacinamide + Vitamin B5 | Campus Sun Protection & Tanning Prevention | \~₹338 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
+| **Simple — Kind to Skin Refreshing Facial Wash** | Pro-Vitamin B5 + Vitamin E | Counteracting Hard Water Mineral Scum Without Stripping | \~₹500 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21) |
+| **Minimalist — Vitamin B5 10% Moisturizer** | 10% Panthenol + Zinc PCA | Oil-Free, Sweat-Proof Barrier Repair for Hot Dorms | \~₹250 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21) |
+| **Minimalist — SPF 50 Multi-Vitamin Sunscreen** | Broad Spectrum UVA/UVB + Niacinamide + Vitamin B5 | Campus Sun Protection & Tanning Prevention | \~₹350 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
 ---
 
@@ -38,7 +38,7 @@ College hostel environments create a unique storm of dermatological stressors fo
 
 ---
 
-## The Minimalist 3-Step Campus Skincare Protocol (Total Cost: \~₹997)
+## The Minimalist 3-Step Campus Skincare Protocol (Total Cost: About ₹1,100)
 
 ### Step 1: Cleanse Away Hard Water Film (AM & PM)
 - Wash your face using [Simple Kind to Skin Refreshing Facial Wash](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21).
@@ -58,7 +58,7 @@ College hostel environments create a unique storm of dermatological stressors fo
 ## In-Depth Clinical Product Reviews
 
 ### Simple Kind to Skin Refreshing Facial Wash
-- **Amazon Price**: \~₹249
+- **Amazon Price**: \~₹500
 - **Direct Amazon Link**: [Buy Simple Kind to Skin Refreshing Facial Wash on Amazon.in](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21)
 
 The ultimate budget hostel cleanser. Soap-free, fragrance-free, and enriched with Pro-Vitamin B5, it washes clean without reacting with high-calcium borewell water.
@@ -66,7 +66,7 @@ The ultimate budget hostel cleanser. Soap-free, fragrance-free, and enriched wit
 #### Why It Works:
 - **Pro**: Prevents hard water soap scum from clogging facial pores
 - **Pro**: Super gentle gel texture suitable for all skin types
-- **Pro**: Affordable under ₹250 for 150ml tube
+- **Pro**: Large 250ml tube
 - **Con**: Does not contain acne-targeting active acids
 
 > **Clinical Verdict**: A standout solution that delivers verified results for this skin concern. [Check authentic customer reviews and current discounts on Amazon India](https://www.amazon.in/dp/B0FJMB2NZM?tag=oraeskin-21).
@@ -74,7 +74,7 @@ The ultimate budget hostel cleanser. Soap-free, fragrance-free, and enriched wit
 ---
 
 ### Minimalist Vitamin B5 10% Moisturizer
-- **Amazon Price**: \~₹349
+- **Amazon Price**: \~₹250
 - **Direct Amazon Link**: [Buy Minimalist Vitamin B5 10% Moisturizer on Amazon.in](https://www.amazon.in/dp/B0F6Y86BSD?tag=oraeskin-21)
 
 Formulated specifically for oily, acne-prone skin in warm climates. Zinc PCA suppresses oily shine while high-dose 10% Panthenol repairs damage caused by erratic sleep and hostel mess food.
@@ -90,10 +90,10 @@ Formulated specifically for oily, acne-prone skin in warm climates. Zinc PCA sup
 ---
 
 ### Minimalist SPF 50 Multi-Vitamin Sunscreen
-- **Amazon Price**: \~₹399
+- **Amazon Price**: \~₹350
 - **Direct Amazon Link**: [Buy Minimalist SPF 50 Multi-Vitamin Sunscreen on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21)
 
-Offers photostable broad-spectrum protection with modern UV filters (Uvinul A Plus, Tinosorb S) boosted with Niacinamide and Vitamins B5 and F. Completely white-cast free on all Indian skin tones.
+Offers photostable broad-spectrum protection with modern UV filters (Uvinul A Plus, Tinosorb S) boosted with Niacinamide and Vitamins B5 and F. Leaves little or no white cast on most skin tones.
 
 #### Why It Works:
 - **Pro**: Little or no white cast on most skin tones

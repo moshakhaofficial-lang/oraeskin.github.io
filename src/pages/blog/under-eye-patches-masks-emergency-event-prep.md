@@ -35,7 +35,7 @@ For longer-term dark circle care, an eye cream with caffeine, retinoids or niaci
 | **[Mizon Snail Intensive Gold Eye Gel Patch](/reviews/mizon-snail-gold-eye-patch/)** | Snail Mucin + Gold | Puffiness, Dehydration | \~₹900 (60 patches) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B07KGMWBHM?tag=oraeskin-21) |
 | **[Dot & Key Watermelon Cooling Hydrogel Under Eye Patches](/reviews/dotkey-watermelon-eye-patches/)** | Watermelon Extract + Hyaluronic Acid | Puffiness, Dehydration | \~₹700 (60 patches) | 7.8/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0C5HPRVP7?tag=oraeskin-21) |
 | **[mCaffeine Coffee Hydrogel Under Eye Patches](/reviews/mcaffeine-coffee-eye-patches/)** | Caffeine (Coffee) + Hyaluronic Acid | Puffiness, Tired Eyes | \~₹400 (30 patches) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0CR44H3PC?tag=oraeskin-21) |
-| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | \~₹900 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
+| **[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/)** | 5% Caffeine + EGCG (Green Tea) | Puffy Eyes, Late Night Fatigue | \~₹800 (30ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B01MUZVE1C?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -96,7 +96,7 @@ A caffeine eye serum for longer-term care between events.
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (\~₹30/ml)
+- **Price**: ₹900 for 30ml (\~₹8000/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.

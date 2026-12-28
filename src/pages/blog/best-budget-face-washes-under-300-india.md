@@ -1,20 +1,20 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Affordable Face Washes & Cleansers Under ₹300 in India (2026)"
+title: "Best Affordable Face Washes & Cleansers Around ₹300 in India (2026)"
 image: "/images/products/dermaco-1-salicylic-facewash.jpg"
 date: "2026-10-29"
 updated: "2026-11-01"
 category: "Facial Cleansers"
 rating: 4.8
 keywords: "best face wash under 300, cheap facewash amazon india, simple refreshing wash review"
-description: "Three affordable face washes and cleansers under ₹300 on Amazon India for oily and acne-prone skin, compared by formula and price per ml."
+description: "Three affordable face washes and cleansers around ₹300 or less on Amazon India for oily and acne-prone skin, compared by formula and price per ml."
 topPickTitle: "The Derma Co 1% Salicylic Acid Gel Face Wash"
 topPickBrand: "The Derma Co"
 topPickAsin: "B095J52W7P"
 topPickPrice: "~₹217"
 ---
 
-You don't need to spend more than ₹300 on a good face wash. These are the picks under ₹300 on Amazon India we rate most highly, based on their formulas, price per ml and verified ratings.
+You don't need to spend much more than ₹300 on a good face wash. These are the picks at around ₹300 or less on Amazon India we rate most highly, based on their formulas, price per ml and verified ratings.
 
 ---
 
@@ -22,7 +22,7 @@ You don't need to spend more than ₹300 on a good face wash. These are the pick
 
 | Face Wash | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[The Derma Co 1% Salicylic Acid Gel Face Wash](/reviews/dermaco-1-salicylic-facewash/)** | 1% Salicylic Acid (BHA) + Willow Bark Extract | Oily, Combination | \~₹200 (100ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095J52W7P?tag=oraeskin-21) |
+| **[The Derma Co 1% Salicylic Acid Gel Face Wash](/reviews/dermaco-1-salicylic-facewash/)** | 1% Salicylic Acid (BHA) + Willow Bark Extract | Oily, Combination | \~₹250 (100ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095J52W7P?tag=oraeskin-21) |
 | **[Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/)** | Zinc PCA | Oily, Combination | \~₹300 (150ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GFTYW6P1?tag=oraeskin-21) |
 | **[Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/)** | 2% Salicylic Acid (BHA) + Capryloyl Salicylic Acid (LHA) | Oily, Combination | \~₹250 (100ml) | 8.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096PJMGPL?tag=oraeskin-21) |
 
@@ -30,14 +30,14 @@ You don't need to spend more than ₹300 on a good face wash. These are the pick
 
 ---
 
-## 1. The Derma Co 1% Salicylic Acid Gel Face Wash — *Best Overall Under ₹300*
+## 1. The Derma Co 1% Salicylic Acid Gel Face Wash — *Best Overall Around ₹300*
 
 A fragrance-free 1% salicylic acid wash at about ₹2 per ml. Gentle enough for daily use on oily and acne-prone skin.
 
 - **Key actives**: 1% Salicylic Acid (BHA), Willow Bark Extract, Witch Hazel Extract
 - **Texture & finish**: Lightweight Clear Gel — fresh & lightly matte
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹200 for 100ml (₹2.2/ml)
+- **Price**: \~₹250 for 100ml (~₹2.5/ml)
 - **Skip it if**: you have very dry or eczema-prone skin, or you need a stronger 2% BHA for stubborn blackheads.
 
 **Pros:** Fragrance-free with a short, transparent ingredient list. **Cons:** Witch hazel extract can sting very reactive skin.

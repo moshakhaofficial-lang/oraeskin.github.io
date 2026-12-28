@@ -31,7 +31,7 @@ A tan on your arms is your skin's response to sun exposure. **It fades on its ow
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[WishCare Multi-Vitamin Brightening Body Lotion](/reviews/wishcare-multivitamin-body-lotion/)** | Ethyl Ascorbic Acid (5% Vitamin C) + Niacinamide (5%) | Tan, Uneven Tone | \~₹400 (200ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8XSTP8?tag=oraeskin-21) |
-| **[Vaseline Gluta-Hya Dewy Radiance Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/)** | Glutathione + Niacinamide | Dullness, Uneven Tone | \~₹400 (330ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21) |
+| **[Vaseline Gluta-Hya Dewy Radiance Body Lotion](/reviews/vaseline-gluta-hya-dewy-lotion/)** | Glutathione + Niacinamide | Dullness, Uneven Tone | \~₹350 (330ml) | 7.9/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0GSZ8DDJX?tag=oraeskin-21) |
 | **[Vaseline Daily Brightening Body Lotion](/reviews/vaseline-daily-brightening-lotion/)** | Niacinamide (Vitamin B3) + UV Filters (no SPF rating) | Dullness, Dryness | \~₹300 (400ml) | 7.7/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09ZL9QY3B?tag=oraeskin-21) |
 | **[WishCare Sunscreen Body Lotion SPF 50 PA++++](/reviews/wishcare-body-sunscreen-spf50/)** | SPF 50 PA++++ (Octocrylene, Octisalate, Tinosorb M) + Niacinamide | Tanning, Sun Damage | \~₹400 (200ml) | 8.5/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0BG8W7PJ7?tag=oraeskin-21) |
 
@@ -62,7 +62,7 @@ A light, dewy serum-lotion with niacinamide.
 - **Key actives**: Glutathione, Niacinamide, Hyaluronic Acid
 - **Texture & finish**: Serum-Lotion — dewy
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹400 for 330ml (₹1.2/ml)
+- **Price**: \~₹350 for 330ml (~₹1.1/ml)
 - **Skip it if**: you want proven tan-fading; topical glutathione has limited evidence.
 
 **Pros:** Light, dewy texture with niacinamide and hyaluronic acid. **Cons:** Topical glutathione has little evidence for lightening skin.

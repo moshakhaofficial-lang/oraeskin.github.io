@@ -22,7 +22,13 @@ const mentionedAsins = [...new Set([...rawContent.matchAll(/amazon\.in\/dp\/([A-
 const bodyText = rawContent.replace(/^---[\s\S]*?\n---\n/, '').replace(/\]\([^)]*\)/g, ']').replace(/[#*|>_`\-[\]]/g, ' ');
 const readMinutes = Math.max(2, Math.round(bodyText.split(/\s+/).filter(Boolean).length / 200));
 const topicText = [frontmatter.title, frontmatter.category, frontmatter.keywords, frontmatter.description].filter(Boolean).join(' ');
-const relatedProducts = getRelatedProducts(topicText, mentionedAsins);
+// A guide that links products only shows those; topic matches are for articles that link none
+const linked = new Set(mentionedAsins.map(a => PRODUCT_SEARCH_FALLBACKS[a] || a));
+const relatedProducts = getRelatedProducts(topicText, mentionedAsins, linked.size ? 500 : 6)
+    .filter(p => !linked.size || linked.has(p.asin))
+    .slice(0, 6);
+// Buying guides open with the top pick; how-to articles answer first and show it afterwards
+const isBuyingGuide = /\b(best|top)\b|under ₹|\bvs\b/i.test(frontmatter.title);
 
 // Top pick shown above the fold and in the sticky bar. Live product data wins over frontmatter.
 // Guides without a named top pick feature the first reviewed product they link to instead.
@@ -112,7 +118,7 @@ const displayDate = rawDate && !isNaN(new Date(rawDate).getTime())
                     We earn a commission when you buy through Amazon links on this page, at no extra cost to you. <a href="/disclosure/">How we earn</a>
                 </p>
 
-                {topPick && topPick.title ? (
+                {isBuyingGuide && topPick && topPick.title ? (
                     <div class="top-pick-box" id="top-pick-box">
                         <span class="tp-label">{pickLabel}</span>
                         <div class="tp-main">
@@ -138,7 +144,7 @@ const displayDate = rawDate && !isNaN(new Date(rawDate).getTime())
                         </div>
                         {topPick.priceChecked && <p class="tp-note">Price last checked {topPick.priceChecked}. Amazon's price may have changed.</p>}
                     </div>
-                ) : frontmatter.image && (
+                ) : isBuyingGuide && frontmatter.image && (
                     <div class="hero-image-wrapper">
                         <img src={frontmatter.image} alt={frontmatter.title} class="article-hero-img" width="800" height="800" fetchpriority="high" />
                     </div>
@@ -148,6 +154,34 @@ const displayDate = rawDate && !isNaN(new Date(rawDate).getTime())
             <div class="article-content">
                 <slot />
             </div>
+
+            {!isBuyingGuide && topPick && topPick.title && (
+                <div class="top-pick-box" id="top-pick-box">
+                        <span class="tp-label">{pickLabel}</span>
+                        <div class="tp-main">
+                            {topPick.image && (
+                                <a href={topPick.url} target="_blank" rel="nofollow sponsored noopener" class="tp-img" data-placement="guide_top_pick_image" tabindex="-1" aria-hidden="true">
+                                    <img src={topPick.image} alt={`${topPick.brand} ${topPick.title}`} width="120" height="120" fetchpriority="high" />
+                                </a>
+                            )}
+                            <div class="tp-info">
+                                <span class="tp-brand">{topPick.brand}</span>
+                                <strong class="tp-title">{topPick.title}</strong>
+                                <div class="tp-meta">
+                                    {topPick.score && <span class="tp-score">OraeSkin Score {topPick.score.toFixed(1)}/10</span>}
+                                </div>
+                                {topPick.bestFor && <p class="tp-best"><strong>Best for:</strong> {topPick.bestFor}</p>}
+                            </div>
+                        </div>
+                        <div class="tp-actions">
+                            <a href={topPick.url} target="_blank" rel="nofollow sponsored noopener" class="btn-buy" data-placement="guide_top_pick">
+                                {topPick.price ? `Check price on Amazon · ${topPick.price}` : 'Check price on Amazon'}{'\u00a0→'}
+                            </a>
+                            {topPick.reviewUrl && <a href={topPick.reviewUrl} class="tp-review">Read our review</a>}
+                        </div>
+                        {topPick.priceChecked && <p class="tp-note">Price last checked {topPick.priceChecked}. Amazon's price may have changed.</p>}
+                    </div>
+            )}
 
             <RelatedProducts products={relatedProducts} />
 
@@ -426,6 +460,62 @@ const displayDate = rawDate && !isNaN(new Date(rawDate).getTime())
 
     .article-content :global(li) {
         margin-bottom: 8px;
+    }
+
+    .article-content :global(.guide-card) {
+        display: flex;
+        gap: 16px;
+        align-items: flex-start;
+        padding: 16px;
+        margin: 0 0 18px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        font-size: 0.92rem;
+    }
+
+    .article-content :global(.guide-card img) {
+        flex: 0 0 110px;
+        width: 110px;
+        height: 110px;
+        object-fit: contain;
+    }
+
+    .article-content :global(.pc-info) {
+        min-width: 0;
+    }
+
+    .article-content :global(.guide-card p) {
+        margin: 0 0 6px;
+        line-height: 1.5;
+    }
+
+    .article-content :global(.pc-score) {
+        color: var(--accent);
+        font-weight: 700;
+    }
+
+    .article-content :global(.guide-card a.pc-buy) {
+        display: inline-block;
+        margin-top: 6px;
+        padding: 11px 18px;
+        background: var(--buy);
+        color: var(--buy-ink);
+        border: 1px solid #8a4424;
+        border-radius: 10px;
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+    @media (max-width: 520px) {
+        .article-content :global(.guide-card) {
+            flex-direction: column;
+        }
+
+        .article-content :global(.guide-card a.pc-buy) {
+            display: block;
+            text-align: center;
+        }
     }
 
     .article-content :global(table) {

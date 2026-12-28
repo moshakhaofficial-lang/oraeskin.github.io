@@ -11,7 +11,7 @@ topPickTitle: "Minimalist 10% Vitamin C Face Serum"
 topPickBrand: "Minimalist"
 topPickAsin: "B08MVBF4P8"
 topPickPrice: "~₹575"
-updated: "2026-12-01"
+updated: "2026-12-28"
 ---
 
 **Vitamin C** is an antioxidant that helps fade **dark spots and acne marks**, evens tone and boosts the protection you get from sunscreen.
@@ -34,10 +34,9 @@ updated: "2026-12-01"
 | Product | Key Actives | Best For | Price | OraeSkin Score | Amazon Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/)** | 10% Ethyl Ascorbic Acid + 1% Centella Asiatica Extract | Dark Spots, Dullness | \~₹600 (30ml) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21) |
-| **[The Derma Co 10% Vitamin C Face Serum with 5% Niacinamide](/reviews/dermaco-vitc-10/)** | Ethyl Ascorbic Acid (10% Vitamin C) + Niacinamide (5%) | Dark Spots, Dullness | \~₹550 (30ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096MNYLWS?tag=oraeskin-21) |
 | **[Plum 15% Vitamin C Face Serum](/reviews/plum-vitc-mandarin/)** | 15% Ethyl Ascorbic Acid + Kakadu Plum Extract | Stubborn Sun Spots, Uneven Pigmentation | \~₹450 (20ml) | 8.4/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21) |
+| **[The Derma Co 10% Vitamin C Face Serum with 5% Niacinamide](/reviews/dermaco-vitc-10/)** | Ethyl Ascorbic Acid (10% Vitamin C) + Niacinamide (5%) | Dark Spots, Dullness | \~₹550 (30ml) | 8.3/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B096MNYLWS?tag=oraeskin-21) |
 | **[WishCare Super Bright C16 Vitamin C Serum](/reviews/wishcare-c16-vitc-serum/)** | Vitamin C (10%) + Niacinamide (4%) | Dark Spots, Dullness | \~₹550 (30ml) | 8.2/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B0DGGPFD1H?tag=oraeskin-21) |
-| **[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/)** | Uvinul A Plus + Avobenzone | Sun Protection, Tanning | \~₹350 (50g) | 8.6/10 | [Check Price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21) |
 
 *Prices were checked on Amazon.in in December 2026 and change often. Scores come from our [formulation-based scoring method](/how-we-review/).*
 
@@ -53,13 +52,29 @@ updated: "2026-12-01"
 - **Price**: \~₹600 for 30ml (\~₹19/ml)
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
-**Pros:** 86% pure Vitamin C content in a thermally stable, non-oxidizing molecule. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
+**Pros:** A more stable vitamin C form, usually gentler than L-ascorbic acid. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
 
 📖 **[Read our full Minimalist 10% Vitamin C Face Serum review](/reviews/minimalist-vitc-10/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21)**
 
 ---
 
-## 2. The Derma Co 10% Vitamin C Face Serum with 5% Niacinamide — *Best Vitamin C + Niacinamide*
+## 2. Plum 15% Vitamin C Face Serum — *Best Higher-Strength Option*
+
+15% ethyl ascorbic acid for those who already tolerate vitamin C.
+
+- **Key actives**: 15% Ethyl Ascorbic Acid, Kakadu Plum Extract, Japanese Mandarin Extract
+- **Texture & finish**: Lightweight Viscous Liquid — hydrated glow
+- **Fragrance**: Fragrance-Free
+- **Price**: \~₹450 for 20ml (\~₹22/ml)
+- **Skip it if**: you have inflamed active cystic breakouts or ultra-reactive skin.
+
+**Pros:** The highest vitamin C strength here (15%). **Cons:** May cause mild tingling for first-time users; best introduced 3 times weekly.
+
+📖 **[Read our full Plum 15% Vitamin C Face Serum review](/reviews/plum-vitc-mandarin/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21)**
+
+---
+
+## 3. The Derma Co 10% Vitamin C Face Serum with 5% Niacinamide — *Best Vitamin C + Niacinamide*
 
 10% ethyl ascorbic acid with 5% niacinamide and ferulic acid.
 
@@ -72,22 +87,6 @@ updated: "2026-12-01"
 **Pros:** Stable vitamin C form plus niacinamide. **Cons:** Fragrance status not stated on the listing.
 
 📖 **[Read our full The Derma Co 10% Vitamin C Face Serum with 5% Niacinamide review](/reviews/dermaco-vitc-10/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B096MNYLWS?tag=oraeskin-21)**
-
----
-
-## 3. Plum 15% Vitamin C Face Serum — *Best Higher-Strength Option*
-
-15% ethyl ascorbic acid for those who already tolerate vitamin C.
-
-- **Key actives**: 15% Ethyl Ascorbic Acid, Kakadu Plum Extract, Japanese Mandarin Extract
-- **Texture & finish**: Lightweight Viscous Liquid — hydrated glow
-- **Fragrance**: Fragrance-Free
-- **Price**: \~₹450 for 20ml (\~₹22/ml)
-- **Skip it if**: you have inflamed active cystic breakouts or ultra-reactive skin.
-
-**Pros:** Potent 15% active concentration speeds up hyperpigmentation reduction. **Cons:** May cause mild tingling for first-time users; best introduced 3 times weekly.
-
-📖 **[Read our full Plum 15% Vitamin C Face Serum review](/reviews/plum-vitc-mandarin/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B095PRGHDX?tag=oraeskin-21)**
 
 ---
 
@@ -107,31 +106,24 @@ Vitamin C with niacinamide, kojic acid and butylresorcinol.
 
 ---
 
-## 5. Minimalist SPF 50 Multi-Vitamin Sunscreen — *Best Sunscreen to Pair*
+## Pair It With a Sunscreen
 
-Vitamin C works best with daily SPF 50.
+Vitamin C works best with daily SPF 50. The [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) is fragrance-free with little white cast; compare others in our [best sunscreens for Indian skin](/blog/best-sunscreens-for-indian-skin/).
 
-- **Key actives**: Uvinul A Plus, Avobenzone, Niacinamide (Vitamin B3), Vitamin B5
-- **Texture & finish**: Lightweight Lotion — natural dewy
-- **Fragrance**: Fragrance-Free
-- **Price**: \~₹350 for 50g (\~₹7/g)
-- **Skip it if**: you have very oily skin and want an ultra-matte, powdery finish.
-
-**Pros:** Little or no white cast on most Indian skin tones. **Cons:** Dewy finish can feel slightly heavy on extremely oily skin in humid monsoons.
-
-📖 **[Read our full Minimalist SPF 50 Multi-Vitamin Sunscreen review](/reviews/minimalist-spf50/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21)**
+👉 **[Check the Minimalist SPF 50 price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21)**
 
 ---
+
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[The Derma Co 10% Vitamin C Face Serum with 5% Niacinamide](/reviews/dermaco-vitc-10/) works out cheapest at about ₹19 per ml (\~₹550 for 30ml). [WishCare Super Bright C16 Vitamin C Serum](/reviews/wishcare-c16-vitc-serum/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
+By price per ml, the Minimalist, The Derma Co and WishCare serums all work out at about ₹19, so they are level. Plum costs about ₹22 per ml but has the lowest price per bottle (\~₹450 for 20ml). Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
-[Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/), [Plum 15% Vitamin C Face Serum](/reviews/plum-vitc-mandarin/) and [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) are fragrance-free. The listings for The Derma Co 10% Vitamin C Face Serum with 5% Niacinamide and WishCare Super Bright C16 Vitamin C Serum do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
+[Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/) and [Plum 15% Vitamin C Face Serum](/reviews/plum-vitc-mandarin/) are fragrance-free. The listings for The Derma Co 10% Vitamin C Face Serum with 5% Niacinamide and WishCare Super Bright C16 Vitamin C Serum do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
 
 ### Which is best for sensitive skin?
-[Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/) and [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) are the picks here that suit sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
+[Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/) is the pick here that suits sensitive skin, going by each formula and its listing. Even gentle formulas can irritate, so patch-test a new product on your jaw for a few days first.
 
 ### Which suits oily or acne-prone skin?
 [The Derma Co 10% Vitamin C Face Serum with 5% Niacinamide](/reviews/dermaco-vitc-10/), [Plum 15% Vitamin C Face Serum](/reviews/plum-vitc-mandarin/) and [WishCare Super Bright C16 Vitamin C Serum](/reviews/wishcare-c16-vitc-serum/) are the picks here that suit oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.
