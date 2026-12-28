@@ -25,7 +25,9 @@ const topicText = [frontmatter.title, frontmatter.category, frontmatter.keywords
 // A guide that links products only shows those; topic matches are for articles that link none
 const linkOrder = mentionedAsins.map(a => PRODUCT_SEARCH_FALLBACKS[a] || a);
 const linked = new Set(linkOrder);
-const relatedProducts = getRelatedProducts(topicText, mentionedAsins, linked.size ? 500 : 6)
+// A shop module covering under half of a guide's products would look like a single-product push
+const covered = [...linked].filter(a => PRODUCTS.some(p => p.asin === a)).length;
+const relatedProducts = linked.size && covered * 2 < linked.size ? [] : getRelatedProducts(topicText, mentionedAsins, linked.size ? 500 : 6)
     .filter(p => !linked.size || linked.has(p.asin))
     // Linked products appear in the order the article introduces them
     .sort((a, b) => linked.size ? linkOrder.indexOf(a.asin) - linkOrder.indexOf(b.asin) : 0)
@@ -45,7 +47,7 @@ const topPick = pickAsin && frontmatter.noindex !== true ? {
     url: getAmazonAffiliateUrl(pickAsin),
     brand: pickProduct?.brand || frontmatter.topPickBrand || '',
     title: pickProduct?.name || frontmatter.topPickTitle || '',
-    image: pickProduct?.image,
+    image: pickProduct?.image || (fs.existsSync(`public/images/products/item-${pickAsin}.jpg`) ? `/images/products/item-${pickAsin}.jpg` : undefined),
     price: pickProduct?.priceEst || frontmatter.topPickPrice,
     priceChecked: pickProduct?.lastPriceChecked,
     score: pickProduct?.oraeSkinScore,

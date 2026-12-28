@@ -95,6 +95,8 @@ The [Minimalist 10% Vitamin C](/reviews/minimalist-vitc-10/) (\~₹600, 30ml) us
 
 The [WishCare Super Bright C16](/reviews/wishcare-c16-vitc-serum/) (\~₹550) packs vitamin C, niacinamide, kojic acid, ferulic acid and butylresorcinol into one serum for stubborn dark spots. More actives means more chance of irritation, and the listing doesn't give the full ingredient list. Patch-test it first.
 
+👉 **[Check the WishCare C16 price on Amazon.in](https://www.amazon.in/dp/B0DGGPFD1H?tag=oraeskin-21)**
+
 ---
 
 ## If Your Skin Stings or Flushes
