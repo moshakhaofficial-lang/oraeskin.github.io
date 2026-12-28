@@ -97,7 +97,7 @@ Encapsulated retinal with ceramide and niacinamide for crinkly under-eyes.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹7.5 per ml (\~₹400 for 50ml). [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) is next at about ₹18 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹8 per ml (\~₹400 for 50ml). [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) is next at about ₹18 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/), [Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/), [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) and [Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

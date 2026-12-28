@@ -37,7 +37,7 @@ When a pimple appears before an event, a targeted salicylic acid treatment can c
 - **Key actives**: 2% Salicylic Acid, 6% Nicotinamide (Niacinamide), Allantoin
 - **Texture & finish**: Targeted Clear Gel — quick-drying film
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹200 for 30g (\~₹7/g)
+- **Price**: ₹200 for 30g (\~₹6.7/g)
 - **Skip it if**: you plan to slather it across the entire face like a regular moisturizer.
 
 **Pros:** High 6% Nicotinamide concentration quickly subdues inflammatory redness. **Cons:** Can cause localized flaking if applied too aggressively more than twice daily.
@@ -56,7 +56,7 @@ A 10ml 2% salicylic serum that works well dabbed onto individual spots.
 - **Price**: \~₹200 for 10ml (\~₹20/ml)
 - **Skip it if**: your skin stings easily (witch hazel can irritate), or you want a large bottle for full-face daily use.
 
-**Pros:** 2% salicylic acid with a transparent full ingredient list. **Cons:** Only 10ml — about ₹18 per ml, more than Minimalist's 30ml.
+**Pros:** 2% salicylic acid with a transparent full ingredient list. **Cons:** Only 10ml — about ₹20 per ml, more than Minimalist's 30ml.
 
 📖 **[Read our full The Derma Co 2% Salicylic Acid Face Serum review](/reviews/dermaco-salicylic-serum-2/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B0C61Q7DM7?tag=oraeskin-21)**
 

@@ -4,6 +4,7 @@ title: "4 Best Sunscreens for Indian Skin With Minimal White Cast"
 image: "/images/products/minimalist-spf50.jpg"
 date: "2026-03-01"
 updated: "2026-12-28"
+topPickAsin: "B09FPS9D5T"
 category: "Sun Protection"
 rating: 4.9
 keywords: "best sunscreen for indian skin, sunscreen with no white cast, minimalist spf 50 amazon, best sunscreen for oily skin india, dermaco sunscreen"

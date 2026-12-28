@@ -84,7 +84,7 @@ Micro-tips that deliver actives into early spots. It costs more per patch.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) works out cheapest at about ₹3.7 per patch (\~₹150 for 36 Patches). [Deconstruct Pimple Patches (Salicylic Acid)](/reviews/deconstruct-pimple-patch/) is next at about ₹7.6 per patch. Prices were checked on Amazon.in in December 2026 and change often.
+[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) works out cheapest at about ₹4.2 per patch (\~₹150 for 36 Patches). [Deconstruct Pimple Patches (Salicylic Acid)](/reviews/deconstruct-pimple-patch/) is next at about ₹8.3 per patch. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/), [Deconstruct Pimple Patches (Salicylic Acid)](/reviews/deconstruct-pimple-patch/) and [The Derma Co Micro-Tip Salicylic Acid Pimple Patches](/reviews/dermaco-acne-patch/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

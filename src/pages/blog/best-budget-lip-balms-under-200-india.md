@@ -37,7 +37,7 @@ SPF 50 with vitamin C and resorcinol, unflavoured, for \~₹200.
 - **Key actives**: SPF 50, Vitamin C, Resorcinol, Murumuru & Cupuaçu Butter
 - **Texture & finish**: Smooth Stick — natural
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹200 for 4.5g (\~₹43/g)
+- **Price**: \~₹200 for 4.5g (\~₹44/g)
 - **Skip it if**: you are pregnant (the brand advises discretion) or your lips are cracked and stinging.
 
 **Pros:** SPF 50 with brightening vitamin C and resorcinol. **Cons:** Brightening is gradual — weeks of daily use.
@@ -69,7 +69,7 @@ A shea butter lip mask with vitamins C and E, for \~₹200.
 - **Key actives**: Vitamin C (Ascorbyl Palmitate), Vitamin E, Raw Shea Butter, Castor Oil
 - **Texture & finish**: Thick Velvety Butter — glossy moisture blanket
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: \~₹200 for 15ml (\~₹14/ml)
+- **Price**: \~₹200 for 15ml (\~₹13/ml)
 - **Skip it if**: you want a daytime matte balm that sits flat under matte liquid lipstick.
 
 **Pros:** A thick overnight layer that leaves lips softer by morning. **Cons:** Rich buttery consistency is too thick for daytime outdoor use.
@@ -80,7 +80,7 @@ A shea butter lip mask with vitamins C and E, for \~₹200.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Deconstruct Brightening Lip Balm SPF 50](/reviews/deconstruct-brightening-lip-balm-spf50/) works out cheapest at about ₹43 per g (\~₹200 for 4.5g). [Dot & Key Barrier Repair Hydrating Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/) is next at about ₹44 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Deconstruct Brightening Lip Balm SPF 50](/reviews/deconstruct-brightening-lip-balm-spf50/) works out cheapest at about ₹44 per g (\~₹200 for 4.5g). [Dot & Key Barrier Repair Hydrating Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/) is next at about ₹44 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Deconstruct Brightening Lip Balm SPF 50](/reviews/deconstruct-brightening-lip-balm-spf50/) is fragrance-free. [Dot & Key Barrier Repair Hydrating Lip Balm SPF 50](/reviews/dotkey-barrier-repair-lip-balm-spf50/) contains added fragrance or flavour. The listing for Dot & Key Vitamin C+E Lip Sleeping Mask does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

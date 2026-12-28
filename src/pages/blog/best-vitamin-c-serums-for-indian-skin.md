@@ -49,10 +49,10 @@ updated: "2026-12-28"
 - **Key actives**: 10% Ethyl Ascorbic Acid, 1% Centella Asiatica Extract, Polyhydroxy Acid (PHA)
 - **Texture & finish**: Silky Water Fluid — fast-absorbing satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹600 for 30ml (\~₹19/ml)
+- **Price**: \~₹600 for 30ml (\~₹20/ml)
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
-**Pros:** A more stable vitamin C form, usually gentler than L-ascorbic acid. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
+**Pros:** A more stable vitamin C form, usually gentler than L-ascorbic acid. **Cons:** Takes 8–12 weeks of consistent morning use to see noticeable fading of deep dark marks.
 
 📖 **[Read our full Minimalist 10% Vitamin C Face Serum review](/reviews/minimalist-vitc-10/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B08MVBF4P8?tag=oraeskin-21)**
 
@@ -65,7 +65,7 @@ updated: "2026-12-28"
 - **Key actives**: 15% Ethyl Ascorbic Acid, Kakadu Plum Extract, Japanese Mandarin Extract
 - **Texture & finish**: Lightweight Viscous Liquid — hydrated glow
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹450 for 20ml (\~₹22/ml)
+- **Price**: \~₹450 for 20ml (\~₹23/ml)
 - **Skip it if**: you have inflamed active cystic breakouts or ultra-reactive skin.
 
 **Pros:** The highest vitamin C strength here (15%). **Cons:** May cause mild tingling for first-time users; best introduced 3 times weekly.
@@ -81,7 +81,7 @@ updated: "2026-12-28"
 - **Key actives**: Ethyl Ascorbic Acid (10% Vitamin C), Niacinamide (5%), Ferulic Acid, Hyaluronic Acid
 - **Texture & finish**: Watery Serum — light
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹550 for 30ml (\~₹19/ml)
+- **Price**: \~₹550 for 30ml (\~₹18/ml)
 - **Skip it if**: your skin is reactive to niacinamide or vitamin C.
 
 **Pros:** Stable vitamin C form plus niacinamide. **Cons:** Fragrance status not stated on the listing.
@@ -97,7 +97,7 @@ Vitamin C with niacinamide, kojic acid and butylresorcinol.
 - **Key actives**: Vitamin C (10%), Niacinamide (4%), Kojic Acid (1%), Ferulic Acid (0.5%), 4-n-Butylresorcinol
 - **Texture & finish**: Serum — light
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹550 for 30ml (₹19.0/ml)
+- **Price**: \~₹550 for 30ml (\~₹18/ml)
 - **Skip it if**: you have sensitive skin; kojic acid and butylresorcinol can irritate.
 
 **Pros:** Several pigment-fighting actives. **Cons:** More actives means more chance of irritation.
@@ -110,14 +110,12 @@ Vitamin C with niacinamide, kojic acid and butylresorcinol.
 
 Vitamin C works best with daily SPF 50. The [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) is fragrance-free with little white cast; compare others in our [best sunscreens for Indian skin](/blog/best-sunscreens-for-indian-skin/).
 
-👉 **[Check the Minimalist SPF 50 price on Amazon.in](https://www.amazon.in/dp/B09FPS9D5T?tag=oraeskin-21)**
-
 ---
 
 ## Frequently Asked Questions
 
 ### Which is the best value?
-By price per ml, the Minimalist, The Derma Co and WishCare serums all work out at about ₹19, so they are level. Plum costs about ₹22 per ml but has the lowest price per bottle (\~₹450 for 20ml). Prices were checked on Amazon.in in December 2026 and change often.
+By price per ml, The Derma Co and WishCare serums are lowest at about ₹18, then Minimalist at about ₹20. Plum costs about ₹23 per ml but has the lowest price per bottle (\~₹450 for 20ml). Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/) and [Plum 15% Vitamin C Face Serum](/reviews/plum-vitc-mandarin/) are fragrance-free. The listings for The Derma Co 10% Vitamin C Face Serum with 5% Niacinamide and WishCare Super Bright C16 Vitamin C Serum do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

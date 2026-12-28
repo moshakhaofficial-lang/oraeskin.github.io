@@ -36,7 +36,7 @@ Niacinamide (vitamin B3) is a gentle multi-tasker: it can help with oiliness, th
 - **Key actives**: 10% Pure Niacinamide (Vitamin B3), 1% Zinc PCA, EUGROL G
 - **Texture & finish**: Water Gel Fluid — non-sticky clean
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 30ml (₹16.0/ml)
+- **Price**: \~₹500 for 30ml (\~₹17/ml)
 - **Skip it if**: your skin experiences temporary flushing from high-strength Vitamin B3 (start with 5% if sensitive).
 
 **Pros:** Helps reduce oiliness without drying the skin. **Cons:** 10% active concentration can cause mild flushing on ultra-dry, irritated skin.
@@ -63,7 +63,7 @@ Niacinamide (vitamin B3) is a gentle multi-tasker: it can help with oiliness, th
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out cheapest at about ₹16 per ml (\~₹500 for 30ml). [The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/) is next at about ₹17 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out cheapest at about ₹17 per ml (\~₹500 for 30ml). [The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/) is next at about ₹17 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) and [The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

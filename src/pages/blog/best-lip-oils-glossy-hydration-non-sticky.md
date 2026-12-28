@@ -47,7 +47,7 @@ Jojoba, apricot and avocado oils, non-sticky.
 - **Key actives**: Jojoba Oil, Apricot Oil, Avocado Oil, Pomegranate Oil
 - **Texture & finish**: Lip Oil — high-shine, non-sticky
 - **Fragrance**: Added Fragrance (mint)
-- **Price**: \~₹800 for 7.6ml (\~₹100/ml)
+- **Price**: \~₹800 for 7.6ml (\~₹105/ml)
 - **Skip it if**: you react to mint or fragrance on lips.
 
 **Pros:** Four plant oils with a high-shine, non-sticky finish. **Cons:** Mint scent; the listing does not show the full ingredient list.
@@ -63,7 +63,7 @@ A glossy tinted serum with peptides and ceramides.
 - **Key actives**: Polypeptides, Ceramides
 - **Texture & finish**: Glossy Serum — high-shine, plush
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹900 for 12g (\~₹77/g)
+- **Price**: \~₹900 for 12g (\~₹75/g)
 - **Skip it if**: you want a fragrance-free option or a budget pick.
 
 **Pros:** Peptides and ceramides in a gloss. **Cons:** \~₹1,000, the most expensive here.
@@ -79,7 +79,7 @@ A \~₹200 colour-changing gloss with its full ingredient list on the listing.
 - **Key actives**: Polyisobutene (gloss base), Caprylic/Capric Triglyceride, pH-Reactive Dyes
 - **Texture & finish**: Lip Oil — glossy
 - **Fragrance**: Added Fragrance
-- **Price**: \~₹200 for 3ml (\~₹70/ml)
+- **Price**: \~₹200 for 3ml (\~₹67/ml)
 - **Skip it if**: you want plant oils that condition the lips.
 
 **Pros:** Only \~₹200. **Cons:** Mostly synthetic gloss base, not nourishing plant oils.
@@ -95,7 +95,7 @@ A fragrance-free repair balm for lips that are too dry for oil alone.
 - **Key actives**: Shea Butter, Panthenol, Glycerin, Bisabolol, Castor Oil
 - **Texture & finish**: Soft Balm (tube) — glossy, cushioned
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹600 for 10ml (\~₹59/ml)
+- **Price**: \~₹600 for 10ml (\~₹60/ml)
 - **Skip it if**: you avoid beeswax.
 
 **Pros:** Fragrance-free, made for sensitive lips. **Cons:** No SPF, so pair with an SPF balm in the day.
@@ -106,7 +106,7 @@ A fragrance-free repair balm for lips that are too dry for oil alone.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) works out cheapest at about ₹59 per ml (\~₹600 for 10ml). [Swiss Beauty Dip Tint Lip Oil](/reviews/swiss-beauty-dip-tint-lip-oil/) is next at about ₹70 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) works out cheapest at about ₹60 per ml (\~₹600 for 10ml). [Swiss Beauty Dip Tint Lip Oil](/reviews/swiss-beauty-dip-tint-lip-oil/) is next at about ₹67 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) is fragrance-free. [e.l.f. Glow Reviver Lip Oil](/reviews/elf-glow-reviver-lip-oil/) and [Swiss Beauty Dip Tint Lip Oil](/reviews/swiss-beauty-dip-tint-lip-oil/) contain added fragrance or flavour. The listing for Laneige Glaze Craze Tinted Lip Serum does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

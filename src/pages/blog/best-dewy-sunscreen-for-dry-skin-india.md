@@ -101,7 +101,7 @@ Ceramides and hyaluronic acid in a fragrance-free lotion with a satin finish.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Aqualogica Radiance+ Dewy Sunscreen SPF 50+](/reviews/aqualogica-radiance-spf50/) works out cheapest at about ₹7.4 per g (\~₹350 for 50g). [Dot & Key Watermelon Hyaluronic Cooling Sunscreen](/reviews/dotkey-watermelon-spf50/) is next at about ₹7.7 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Aqualogica Radiance+ Dewy Sunscreen SPF 50+](/reviews/aqualogica-radiance-spf50/) works out cheapest at about ₹7 per g (\~₹350 for 50g). [Dot & Key Watermelon Hyaluronic Cooling Sunscreen](/reviews/dotkey-watermelon-spf50/) is next at about ₹8 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Dr. Sheth's Ceramide & Vitamin C Sunscreen](/reviews/drsheths-ceramide-vitc-spf50/) is fragrance-free. [Foxtale Glow Sunscreen SPF 50 PA++++](/reviews/foxtale-glow-sunscreen-spf50/) contains added fragrance or flavour. The listings for Aqualogica Radiance+ Dewy Sunscreen SPF 50+ and Dot & Key Watermelon Hyaluronic Cooling Sunscreen do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

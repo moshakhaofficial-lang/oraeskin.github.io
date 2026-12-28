@@ -58,7 +58,7 @@ An oil-based babchi serum. The listing does not give the exact bakuchiol content
 - **Key actives**: Bakuchi (Babchi) Oil, Ayurvedic Herb Blend
 - **Texture & finish**: Oil Serum — slightly oily
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹700 for 30ml (\~₹7003/ml)
+- **Price**: ₹700 for 30ml (\~₹23/ml)
 - **Skip it if**: you have acne-prone or sensitive skin, or want a fully disclosed formula.
 
 **Pros:** Much cheaper than other bakuchiol serums. **Cons:** The listing gives "10 Ayurvedic herbs" instead of a full ingredient list.
@@ -74,7 +74,7 @@ If you can tolerate a mild retinoid, granactive retinoid has stronger evidence.
 - **Key actives**: 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate), Dimethyl Isosorbide
 - **Texture & finish**: Silky Emulsion Fluid — featherlight satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹650 for 30ml (\~₹21/ml)
+- **Price**: \~₹650 for 30ml (\~₹22/ml)
 - **Skip it if**: you are pregnant or breastfeeding.
 
 **Pros:** Bypasses the enzymatic conversion cascade, binding directly to cellular receptors. **Cons:** Slightly higher price point than basic entry retinol serums.
@@ -90,7 +90,7 @@ A fragrance-free peptide serum that pairs well with bakuchiol.
 - **Key actives**: Matrixyl 3000 (7%), Bio-Placenta (plant peptides, 3%), Hyaluronic Acid
 - **Texture & finish**: Light Serum — smooth, slightly tacky
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹650 for 30ml (\~₹21/ml)
+- **Price**: \~₹650 for 30ml (\~₹22/ml)
 - **Skip it if**: you expect retinoid-level results; peptide evidence is more modest.
 
 **Pros:** Non-irritating, can be used daily. **Cons:** Peptide evidence is weaker than for retinoids.
@@ -101,7 +101,7 @@ A fragrance-free peptide serum that pairs well with bakuchiol.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) works out cheapest at about ₹21 per ml (\~₹650 for 30ml). [Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) works out cheapest at about ₹22 per ml (\~₹650 for 30ml). [Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [EQQUALBERRY Bakuchiol Plumping Serum](/reviews/eqqualberry-bakuchiol-serum/), [Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) and [Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/) are fragrance-free. The listing for Blue Nectar 5% Bakuchiol Serum does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

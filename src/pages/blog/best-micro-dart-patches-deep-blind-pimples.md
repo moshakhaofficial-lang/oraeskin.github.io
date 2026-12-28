@@ -66,7 +66,7 @@ Micro-tip patches with willow bark and glycolic acid, 24 per pack.
 - **Price**: \~₹500 for 24 Patches
 - **Skip it if**: you react to the preservatives methylisothiazolinone or DMDM hydantoin, or you're treating deep cysts that need a dermatologist.
 
-**Pros:** Hydrocolloid absorbs oil and pus and stops you picking. **Cons:** Around ₹20 per patch — plain hydrocolloid patches cost a fraction of that.
+**Pros:** Hydrocolloid absorbs oil and pus and stops you picking. **Cons:** Around ₹21 per patch — plain hydrocolloid patches cost a fraction of that.
 
 📖 **[Read our full The Derma Co Micro-Tip Salicylic Acid Pimple Patches review](/reviews/dermaco-acne-patch/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B09GGCWKR7?tag=oraeskin-21)**
 
@@ -106,7 +106,7 @@ Hydrocolloid and salicylic acid patches at about ₹3 each.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) works out cheapest at about ₹3.7 per patch (\~₹150 for 36 Patches). [Avarelle Clear Cover Patch with Tea Tree](/reviews/avarelle-clear-cover-patch/) is next at about ₹17 per patch. Prices were checked on Amazon.in in December 2026 and change often.
+[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) works out cheapest at about ₹4.2 per patch (\~₹150 for 36 Patches). [Avarelle Clear Cover Patch with Tea Tree](/reviews/avarelle-clear-cover-patch/) is next at about ₹18 per patch. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [The Derma Co Micro-Tip Salicylic Acid Pimple Patches](/reviews/dermaco-acne-patch/) and [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) are fragrance-free. [Avarelle Clear Cover Patch with Tea Tree](/reviews/avarelle-clear-cover-patch/) contains essential oils, which can also irritate. The listing for Conscious Chemist Self-Dissolving Microneedle Acne Patches does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

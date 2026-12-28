@@ -49,7 +49,7 @@ A fragrance-free repair balm with panthenol, shea butter and bisabolol.
 - **Key actives**: Shea Butter, Panthenol, Glycerin, Bisabolol, Castor Oil
 - **Texture & finish**: Soft Balm (tube) — glossy, cushioned
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹600 for 10ml (\~₹59/ml)
+- **Price**: \~₹600 for 10ml (\~₹60/ml)
 - **Skip it if**: you avoid beeswax.
 
 **Pros:** Fragrance-free, made for sensitive lips. **Cons:** No SPF, so pair with an SPF balm in the day.
@@ -65,7 +65,7 @@ Ceramides and hyaluronic acid with SPF 30 for daytime.
 - **Key actives**: Avobenzone & Uvinul Filters, Ceramide Complex, Hyaluronic Acid
 - **Texture & finish**: Non-Sticky Butter Balm — natural sheen
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹250 for 8g (\~₹34/g)
+- **Price**: \~₹250 for 8g (\~₹31/g)
 - **Skip it if**: you strictly prefer sweet flavored or strongly tinted colored lip glosses.
 
 **Pros:** Certified SPF 30 broad spectrum UV protection specifically for lips. **Cons:** Requires reapplication every 2 hours if drinking hot beverages.
@@ -81,7 +81,7 @@ A ceramide balm with SPF 50 PA++++.
 - **Key actives**: SPF 50 PA++++, Kojic Acid, Niacinamide
 - **Texture & finish**: Smooth Stick — natural, untinted
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹250 for 5g (\~₹48/g)
+- **Price**: \~₹250 for 5g (\~₹50/g)
 - **Skip it if**: you want a rich overnight treatment rather than a daytime balm.
 
 **Pros:** SPF 50 PA++++ in a lip balm. **Cons:** Despite the 'ceramide' product name, the listed ingredients mention only kojic acid and niacinamide.
@@ -97,7 +97,7 @@ A thick overnight layer while lips heal. It contains fragrance, so skip it if yo
 - **Key actives**: Shea Butter, Vitamin C, Berry Fruit Complex
 - **Texture & finish**: Thick, Balmy Mask — glossy overnight layer
 - **Fragrance**: Added Fragrance
-- **Price**: \~₹500 for 8g (\~₹60/g)
+- **Price**: \~₹500 for 8g (\~₹63/g)
 - **Skip it if**: your lips react to fragrance or flavouring.
 
 **Pros:** Thick texture seals in moisture overnight. **Cons:** Only 8g for \~₹500 — expensive per gram.
@@ -108,7 +108,7 @@ A thick overnight layer while lips heal. It contains fragrance, so skip it if yo
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/) works out cheapest at about ₹34 per g (\~₹250 for 8g). [WishCare Lip Balm SPF 50 (Untinted)](/reviews/wishcare-ceramide-lip-balm-spf50/) is next at about ₹48 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/) works out cheapest at about ₹31 per g (\~₹250 for 8g). [WishCare Lip Balm SPF 50 (Untinted)](/reviews/wishcare-ceramide-lip-balm-spf50/) is next at about ₹50 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/), [Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/) and [WishCare Lip Balm SPF 50 (Untinted)](/reviews/wishcare-ceramide-lip-balm-spf50/) are fragrance-free. [Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/) contains added fragrance or flavour. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

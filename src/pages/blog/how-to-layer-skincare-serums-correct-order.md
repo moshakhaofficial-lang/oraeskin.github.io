@@ -42,7 +42,7 @@ A gentle, stable 10% vitamin C derivative.
 - **Key actives**: 10% Ethyl Ascorbic Acid, 1% Centella Asiatica Extract, Polyhydroxy Acid (PHA)
 - **Texture & finish**: Silky Water Fluid — fast-absorbing satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹600 for 30ml (\~₹19/ml)
+- **Price**: \~₹600 for 30ml (\~₹20/ml)
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
 **Pros:** 86% pure Vitamin C content in a thermally stable, non-oxidizing molecule. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
@@ -58,7 +58,7 @@ A gentle, stable 10% vitamin C derivative.
 - **Key actives**: 10% Pure Niacinamide (Vitamin B3), 1% Zinc PCA, EUGROL G
 - **Texture & finish**: Water Gel Fluid — non-sticky clean
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 30ml (₹16.0/ml)
+- **Price**: \~₹500 for 30ml (\~₹17/ml)
 - **Skip it if**: your skin experiences temporary flushing from high-strength Vitamin B3 (start with 5% if sensitive).
 
 **Pros:** Helps reduce oiliness without drying the skin. **Cons:** 10% active concentration can cause mild flushing on ultra-dry, irritated skin.
@@ -74,7 +74,7 @@ A gentle, stable 10% vitamin C derivative.
 - **Key actives**: 2% Salicylic Acid (BHA)
 - **Texture & finish**: Light Serum — clean, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 30ml (\~₹16/ml)
+- **Price**: \~₹500 for 30ml (\~₹17/ml)
 - **Skip it if**: you have dry or sensitised skin, or already use another strong exfoliant or retinoid every night.
 
 **Pros:** Full 2% salicylic acid in a leave-on serum for blackheads and whiteheads. **Cons:** Can dry or irritate if used daily from the start — begin every other night.
@@ -101,7 +101,7 @@ A gentle, stable 10% vitamin C derivative.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) works out cheapest at about ₹16 per ml (\~₹500 for 30ml). [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) works out cheapest at about ₹17 per ml (\~₹500 for 30ml). [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/), [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/), [Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) and [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

@@ -41,7 +41,7 @@ A fragrance-free, sulphate-free glycolic cleanser with panthenol and allantoin.
 - **Key actives**: Glycolic Acid, Alpha Lipoic Acid, Panthenol, Allantoin
 - **Texture & finish**: Gel Cleanser — clean, non-stripping
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹350 for 100ml (\~₹4/ml)
+- **Price**: \~₹350 for 100ml (\~₹3.5/ml)
 - **Skip it if**: you already use a leave-on AHA or retinoid every night.
 
 **Pros:** Sulphate-free and fragrance-free. **Cons:** A wash-off acid has short contact time, so results are mild.
@@ -57,7 +57,7 @@ Glycolic and lactic acid in a larger 150ml tube.
 - **Key actives**: Glycolic Acid (fruit-derived), Lactic Acid (fruit-derived)
 - **Texture & finish**: Gel Cleanser — clean
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹300 for 150ml (₹2.1/ml)
+- **Price**: \~₹300 for 150ml (\~₹2/ml)
 - **Skip it if**: you want to check the full formula before buying.
 
 **Pros:** Glycolic plus lactic acid. **Cons:** The listing gives no full ingredient list or acid percentage.
@@ -73,7 +73,7 @@ Glycolic acid and niacinamide in a \~₹100 tube, an easy way to try one.
 - **Key actives**: Glycolic Acid, Niacinamide
 - **Texture & finish**: Foaming Cream — clean
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹150 for 50ml (₹3.0/ml)
+- **Price**: \~₹150 for 50ml (\~₹3/ml)
 - **Skip it if**: you have sensitive skin or avoid fragrance.
 
 **Pros:** Only \~₹100 to try. **Cons:** Small 50ml tube.
@@ -88,7 +88,7 @@ Glycolic acid and niacinamide in a \~₹100 tube, an easy way to try one.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Re'equil Fruit AHA Face Wash](/reviews/reequil-fruit-aha-facewash/) works out cheapest at about ₹2.1 per ml (\~₹300 for 150ml). [L'Oréal Paris Glycolic Bright Daily Foaming Cleanser](/reviews/loreal-glycolic-bright-cleanser/) is next at about ₹3 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Re'equil Fruit AHA Face Wash](/reviews/reequil-fruit-aha-facewash/) works out cheapest at about ₹2 per ml (\~₹300 for 150ml). [L'Oréal Paris Glycolic Bright Daily Foaming Cleanser](/reviews/loreal-glycolic-bright-cleanser/) is next at about ₹3 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 7% ALA + Glycolic Brightening Face Wash](/reviews/minimalist-ala-glycolic-facewash/) is fragrance-free. The listings for Re'equil Fruit AHA Face Wash and L'Oréal Paris Glycolic Bright Daily Foaming Cleanser do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

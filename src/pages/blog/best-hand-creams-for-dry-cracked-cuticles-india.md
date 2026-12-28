@@ -51,7 +51,7 @@ A concentrated, fragrance-free glycerin cream.
 - **Key actives**: Glycerin (high concentration)
 - **Texture & finish**: Thick, Concentrated Cream — slightly tacky, then soft
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹450 for 50ml (₹9.0/ml)
+- **Price**: \~₹450 for 50ml (\~₹9/ml)
 - **Skip it if**: you dislike a slightly tacky feel right after applying.
 
 **Pros:** Fragrance-free, suits sensitive and eczema-prone hands. **Cons:** Feels tacky for a minute or two.
@@ -83,7 +83,7 @@ A light, non-sticky everyday cream in a 150g tube for \~₹150.
 - **Key actives**: Vitamin C, Hyaluronic Acid
 - **Texture & finish**: Light Cream — non-sticky
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹150 for 150g (₹1.0/g)
+- **Price**: \~₹150 for 150g (\~₹1/g)
 - **Skip it if**: your hands are badly cracked; it is a light cream.
 
 **Pros:** 150g for \~₹150. **Cons:** The listing names only vitamin C and hyaluronic acid, not the full formula.
@@ -99,7 +99,7 @@ Cocoa butter and sea buckthorn oil in a small tube for knuckles and cuticles.
 - **Key actives**: Cocoa Butter, Sea Buckthorn Oil, Bakuchiol, Biotin
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹250 for 30g (\~₹8/g)
+- **Price**: \~₹250 for 30g (\~₹8.3/g)
 - **Skip it if**: you want a large tube; this is 30g.
 
 **Pros:** Cocoa butter for richer moisture. **Cons:** Only 30g.

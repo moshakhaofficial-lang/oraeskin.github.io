@@ -32,7 +32,7 @@ You don't need to spend much more than ₹300 on a good face wash. These are the
 
 ## 1. The Derma Co 1% Salicylic Acid Gel Face Wash — *Best Overall Around ₹300*
 
-A fragrance-free 1% salicylic acid wash at about ₹2 per ml. Gentle enough for daily use on oily and acne-prone skin.
+A fragrance-free 1% salicylic acid wash at about ₹2.5 per ml. Gentle enough for daily use on oily and acne-prone skin.
 
 - **Key actives**: 1% Salicylic Acid (BHA), Willow Bark Extract, Witch Hazel Extract
 - **Texture & finish**: Lightweight Clear Gel — fresh & lightly matte
@@ -53,7 +53,7 @@ A soap- and sulphate-free zinc wash in a generous 150ml tube. A good choice if f
 - **Key actives**: Zinc PCA
 - **Texture & finish**: Clear Gel — shine-free & soft
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹300 for 150ml (₹2.0/ml)
+- **Price**: \~₹300 for 150ml (\~₹2/ml)
 - **Skip it if**: you expect a single cleanser to clear active acne; there is no exfoliating acid here.
 
 **Pros:** Soap- and sulphate-free, non-comedogenic and paraben-free per the brand. **Cons:** No exfoliating acid, so blackheads need a separate BHA.
@@ -69,7 +69,7 @@ A stronger 2% BHA with LHA and zinc for congested pores, still under ₹300.
 - **Key actives**: 2% Salicylic Acid (BHA), Capryloyl Salicylic Acid (LHA), Zinc PCA
 - **Texture & finish**: Lightweight Gel — deeply clarified & matte
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹250 for 100ml (₹2.7/ml)
+- **Price**: \~₹250 for 100ml (\~₹2.5/ml)
 - **Skip it if**: you have dry, wind-chapped skin or an actively compromised stinging barrier.
 
 **Pros:** 2% Salicylic Acid dissolves stubborn oxidized sebum and dead keratin plugs. **Cons:** Daily 2x usage can be drying for combination skin; best used once daily at night.
@@ -84,7 +84,7 @@ A stronger 2% BHA with LHA and zinc for congested pores, still under ₹300.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/) works out cheapest at about ₹2 per ml (\~₹300 for 150ml). [The Derma Co 1% Salicylic Acid Gel Face Wash](/reviews/dermaco-1-salicylic-facewash/) is next at about ₹2.2 per ml. Prices were checked on Amazon.in in November 2026 and change often.
+[Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/) works out cheapest at about ₹2 per ml (\~₹300 for 150ml). [The Derma Co 1% Salicylic Acid Gel Face Wash](/reviews/dermaco-1-salicylic-facewash/) is next at about ₹2.5 per ml. Prices were checked on Amazon.in in November 2026 and change often.
 
 ### Are any of these fragrance-free?
 [The Derma Co 1% Salicylic Acid Gel Face Wash](/reviews/dermaco-1-salicylic-facewash/), [Re'equil Oil Control Face Wash](/reviews/reequil-oil-control-facewash/) and [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

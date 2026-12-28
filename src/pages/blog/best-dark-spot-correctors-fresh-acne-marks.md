@@ -40,7 +40,7 @@ These are the dark-spot serums on Amazon India we rate most highly.
 - **Key actives**: 2% Alpha Arbutin, 1% Hyaluronic Acid, Hydroxyphenoxy Propionic Acid (HPA)
 - **Texture & finish**: Featherlight Serum — bare-skin hydrated
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 30ml (₹16.0/ml)
+- **Price**: \~₹500 for 30ml (\~₹17/ml)
 - **Skip it if**: you are looking for active exfoliation or pore unclogging (use Salicylic Acid instead).
 
 **Pros:** One of the safest, most effective dark spot ingredients for melanin-rich skin. **Cons:** Requires strict daily sunscreen use to prevent UV from reversing fading progress.
@@ -56,7 +56,7 @@ These are the dark-spot serums on Amazon India we rate most highly.
 - **Key actives**: 10% Pure Niacinamide (Vitamin B3), 1% Zinc PCA, EUGROL G
 - **Texture & finish**: Water Gel Fluid — non-sticky clean
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 30ml (₹16.0/ml)
+- **Price**: \~₹500 for 30ml (\~₹17/ml)
 - **Skip it if**: your skin experiences temporary flushing from high-strength Vitamin B3 (start with 5% if sensitive).
 
 **Pros:** Helps reduce oiliness without drying the skin. **Cons:** 10% active concentration can cause mild flushing on ultra-dry, irritated skin.
@@ -72,7 +72,7 @@ A gentle 10% vitamin C derivative under sunscreen.
 - **Key actives**: 10% Ethyl Ascorbic Acid, 1% Centella Asiatica Extract, Polyhydroxy Acid (PHA)
 - **Texture & finish**: Silky Water Fluid — fast-absorbing satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹600 for 30ml (\~₹19/ml)
+- **Price**: \~₹600 for 30ml (\~₹20/ml)
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
 **Pros:** 86% pure Vitamin C content in a thermally stable, non-oxidizing molecule. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
@@ -103,7 +103,7 @@ A gentle 10% vitamin C derivative under sunscreen.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out cheapest at about ₹16 per ml (\~₹500 for 30ml). [Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out cheapest at about ₹17 per ml (\~₹500 for 30ml). [Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/), [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/), [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/) and [The Derma Co 10% Niacinamide Serum with Zinc](/reviews/dermaco-10-niacinamide/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

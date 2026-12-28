@@ -73,7 +73,7 @@ This is a syndet bar: its main cleanser is sodium cocoyl isethionate, not soap. 
 
 ## 3. Pears Pure & Gentle Body Wash — *Best Value Body Wash*
 
-A soap-free, paraben-free shower gel at about ₹0.38 per ml.
+A soap-free, paraben-free shower gel at about ₹0.3 per ml.
 
 - **Key ingredients**: Glycerin, Natural Oils
 - **Texture & finish**: Gel — clean

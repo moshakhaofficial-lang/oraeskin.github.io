@@ -42,10 +42,10 @@ A fragrance-free 2% BHA. This listing is the 30ml travel size.
 - **Key actives**: Salicylic Acid (2%), Green Tea Extract
 - **Texture & finish**: Thin Liquid — weightless
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹1,100 for 30ml (\~₹38/ml)
+- **Price**: \~₹1,100 for 30ml (\~₹37/ml)
 - **Skip it if**: your skin is dry, sensitive or already irritated by other exfoliants.
 
-**Pros:** 2% salicylic acid in a short, fragrance-free formula. **Cons:** This listing is the 30ml travel size, so \~₹40 per ml.
+**Pros:** 2% salicylic acid in a short, fragrance-free formula. **Cons:** This listing is the 30ml travel size, so \~₹37 per ml.
 
 📖 **[Read our full Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant review](/reviews/paulas-choice-2-bha-liquid/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B07C5SS6YD?tag=oraeskin-21)**
 
@@ -58,7 +58,7 @@ A 2% salicylic acid serum at a fraction of the price.
 - **Key actives**: 2% Salicylic Acid (BHA)
 - **Texture & finish**: Light Serum — clean, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 30ml (\~₹16/ml)
+- **Price**: \~₹500 for 30ml (\~₹17/ml)
 - **Skip it if**: you have dry or sensitised skin, or already use another strong exfoliant or retinoid every night.
 
 **Pros:** Full 2% salicylic acid in a leave-on serum for blackheads and whiteheads. **Cons:** Can dry or irritate if used daily from the start — begin every other night.
@@ -90,7 +90,7 @@ An oil-free gel to stop BHA drying your skin.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹250 for 30g (\~₹8/g)
+- **Price**: \~₹250 for 30g (\~₹8.3/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -101,7 +101,7 @@ An oil-free gel to stop BHA drying your skin.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[NIVEA Derma Skin Clear Toner](/reviews/nivea-derma-skin-clear-toner/) works out cheapest at about ₹1.8 per ml (\~₹350 for 200ml). [Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) is next at about ₹16 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[NIVEA Derma Skin Clear Toner](/reviews/nivea-derma-skin-clear-toner/) works out cheapest at about ₹1.8 per ml (\~₹350 for 200ml). [Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) is next at about ₹17 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant](/reviews/paulas-choice-2-bha-liquid/), [Minimalist 2% Salicylic Acid Serum](/reviews/minimalist-salicylic-serum-2/) and [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) are fragrance-free. The listing for NIVEA Derma Skin Clear Toner does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

@@ -36,7 +36,7 @@ Fragrance-free, oil-free gel with 10% vitamin B5 and zinc, under ₹250.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹250 for 30g (\~₹8/g)
+- **Price**: \~₹250 for 30g (\~₹8.3/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -63,7 +63,7 @@ A water-light gel with hyaluronic acid. It contains fragrance and is pricey per 
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) works out cheapest at about ₹7.9 per g (\~₹250 for 30g). [Dot & Key 72HR Hydrating Gel Moisturizer](/reviews/dotkey-72hr-hydrating-gel/) is next at about ₹12 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) works out cheapest at about ₹8.3 per g (\~₹250 for 30g). [Dot & Key 72HR Hydrating Gel Moisturizer](/reviews/dotkey-72hr-hydrating-gel/) is next at about ₹12 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) is fragrance-free. [Dot & Key 72HR Hydrating Gel Moisturizer](/reviews/dotkey-72hr-hydrating-gel/) contains added fragrance or flavour. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

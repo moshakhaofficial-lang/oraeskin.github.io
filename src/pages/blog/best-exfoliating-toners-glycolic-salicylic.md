@@ -51,7 +51,7 @@ A stronger glycolic acid toner for texture, dullness and body use.
 - **Key actives**: 8% Pure Glycolic Acid (AHA), Bamboo Water, Chamomile Extract
 - **Texture & finish**: Water Liquid — smooth glow
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹450 for 150ml (₹3.0/ml)
+- **Price**: \~₹450 for 150ml (\~₹3/ml)
 - **Skip it if**: you have sensitive, broken, or actively stinging skin.
 
 **Pros:** 8% Glycolic Acid dissolves cemented dead skin cells on surface layer. **Cons:** Potent AHA formulation requires wearing daily sunscreen to prevent photosensitivity.
@@ -83,10 +83,10 @@ A short, fragrance-free 2% salicylic acid exfoliant.
 - **Key actives**: Salicylic Acid (2%), Green Tea Extract
 - **Texture & finish**: Thin Liquid — weightless
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹1,100 for 30ml (\~₹38/ml)
+- **Price**: \~₹1,100 for 30ml (\~₹37/ml)
 - **Skip it if**: your skin is dry, sensitive or already irritated by other exfoliants.
 
-**Pros:** 2% salicylic acid in a short, fragrance-free formula. **Cons:** This listing is the 30ml travel size, so \~₹40 per ml.
+**Pros:** 2% salicylic acid in a short, fragrance-free formula. **Cons:** This listing is the 30ml travel size, so \~₹37 per ml.
 
 📖 **[Read our full Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant review](/reviews/paulas-choice-2-bha-liquid/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B07C5SS6YD?tag=oraeskin-21)**
 
@@ -99,7 +99,7 @@ A 3% PHA toner, the gentlest way to exfoliate.
 - **Key actives**: 3% Gluconolactone (PHA), Multi-Biotics (Pre & Probiotics), Polyglutamic Acid
 - **Texture & finish**: Hydrating Essence Water — plump dewy smoothness
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹350 for 150ml (₹2.4/ml)
+- **Price**: \~₹350 for 150ml (\~₹2.3/ml)
 - **Skip it if**: you require aggressive pore-clearing for deep cystic acne nodules.
 
 **Pros:** PHAs are among the gentlest acids, so stinging is less likely than with glycolic acid. **Cons:** Exfoliates more gradually compared to strong 8% Glycolic acid.
@@ -126,7 +126,7 @@ A mild salicylic acid and niacinamide toner in a large 200ml bottle.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[NIVEA Derma Skin Clear Toner](/reviews/nivea-derma-skin-clear-toner/) works out cheapest at about ₹1.8 per ml (\~₹350 for 200ml). [Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) is next at about ₹2.4 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[NIVEA Derma Skin Clear Toner](/reviews/nivea-derma-skin-clear-toner/) works out cheapest at about ₹1.8 per ml (\~₹350 for 200ml). [Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) is next at about ₹2.3 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 8% Glycolic Acid Exfoliating Liquid](/reviews/minimalist-glycolic-toner/), [The Ordinary Glycolic Acid 7% Exfoliating Toner](/reviews/the-ordinary-glycolic-7-toner/), [Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant](/reviews/paulas-choice-2-bha-liquid/) and [Minimalist PHA 3% Alcohol-Free Face Toner](/reviews/minimalist-pha-toner/) are fragrance-free. The listing for NIVEA Derma Skin Clear Toner does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

@@ -32,7 +32,7 @@ Corporate workers in Indian tech hubs (Bengaluru, Gurgaon, Hyderabad, Pune, Mumb
 
 ## 1. Dot & Key Rice Water & Ceramide Cream — *Editor's #1 Desk Hydrator*
 
-Five ceramides with hyaluronic acid, polyglutamic acid and rice water in a fragrance-free cream for about ₹3 per gram. That's a strong barrier formula at a budget price.
+Five ceramides with hyaluronic acid, polyglutamic acid and rice water in a fragrance-free cream for about ₹3.5 per gram. That's a strong barrier formula at a budget price.
 
 - **Locks in Water Against AC Drafts**: Ceramides form an invisible moisture shield preventing continuous water evaporation.
 - **Zero Afternoon Grease**: Weightless cloud texture hydrates deeply without turning into a shiny film by 3 PM.
@@ -61,7 +61,7 @@ A simple, fragrance-free water serum with a high 5% caffeine level and green tea
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (\~₹8000/ml)
+- **Price**: ₹900 for 30ml (\~₹30/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.

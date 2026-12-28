@@ -46,7 +46,7 @@ Petroleum jelly is one of the most effective ingredients for sealing moisture in
 - **Key ingredients**: Petroleum Jelly, Vitamin E
 - **Texture & finish**: Balm in a tin — sheer pink, dewy
 - **Fragrance**: Added fragrance (rosy floral)
-- **Price**: \~₹150 for 7g (\~₹23/g)
+- **Price**: \~₹150 for 7g (\~₹21/g)
 - **Skip it if**: you want daytime sun protection; it has no SPF.
 
 **Pros:** Seals in moisture very well, with a pretty tint. **Cons:** No SPF, fragranced, and the full ingredient list isn't on the listing.
@@ -62,7 +62,7 @@ A short, petroleum-free formula of sunflower oil, beeswax and shea butter, with 
 - **Key ingredients**: Sunflower Oil, Beeswax, Shea Butter, Vitamin E
 - **Texture & finish**: Stick — light shine
 - **Fragrance**: Added flavour (with linalool and citral)
-- **Price**: \~₹150 for 4.8g (\~₹27/g)
+- **Price**: \~₹150 for 4.8g (\~₹31/g)
 - **Skip it if**: you are outdoors a lot; it has no SPF.
 
 **Pros:** A simple formula, and cheap. **Cons:** No SPF, and the flavour contains fragrance allergens.
@@ -94,7 +94,7 @@ A glossy, sheer-tinted balm with shea and murumuru butters, from the brand of th
 - **Key ingredients**: Shea Butter, Murumuru Seed Butter
 - **Texture & finish**: Glossy balm — sheer tint
 - **Fragrance**: Not disclosed on the listing
-- **Price**: \~₹650 for 10g (\~₹64/g)
+- **Price**: \~₹650 for 10g (\~₹65/g)
 - **Skip it if**: you want value or sun protection.
 
 **Pros:** A lovely glossy finish, and highly rated. **Cons:** The most expensive per gram, with no SPF and no full ingredient list on the listing.
@@ -124,7 +124,7 @@ A petroleum-based balm such as [Vaseline Lip Therapy](/reviews/vaseline-lip-ther
 In India, yes, for daytime. Sun exposure contributes to darker lips. [Lakmé Lip Love](/reviews/lakme-lip-love-care-stick/) gives basic SPF 15, and SPF 30–50 balms protect better.
 
 ### Which is the best value?
-[Lakmé Lip Love](/reviews/lakme-lip-love-care-stick/) is cheapest at about ₹16 per gram and is also the only one here with SPF. [Vaseline Lip Therapy Rosy Lips](/reviews/vaseline-lip-therapy-rosy/) is next at about ₹23 per gram. Prices were checked on Amazon.in in December 2026 and change often.
+[Lakmé Lip Love](/reviews/lakme-lip-love-care-stick/) is cheapest at about ₹16 per gram and is also the only one here with SPF. [Vaseline Lip Therapy Rosy Lips](/reviews/vaseline-lip-therapy-rosy/) is next at about ₹21 per gram. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Is Laneige worth the price?
 It feels and looks lovely, but its moisturising ingredients are similar to cheaper balms. Buy it for the glossy finish, not because it heals lips better.

@@ -53,7 +53,7 @@ Five ceramides with hyaluronic acid and rice water, for around ₹330 per 100g.
 - **Key actives**: 5 Ceramides (1, 2, 3, 4, 6-II), Hyaluronic Acid, Japanese Rice Water
 - **Texture & finish**: Smooth Cream — soft & hydrated, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹350 for 100g (\~₹3/g)
+- **Price**: \~₹350 for 100g (\~₹3.5/g)
 - **Skip it if**: your skin is very oily or prone to clogging from coconut oil; try an oil-free gel moisturizer instead.
 
 **Pros:** Five ceramides plus hyaluronic and polyglutamic acid support a damaged barrier. **Cons:** Contains coconut oil, which some acne-prone skin finds clogging.
@@ -84,7 +84,7 @@ A rich, fragrance-free balm for severely dry, itchy patches.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹7.5 per ml (\~₹400 for 50ml). Prices were checked on Amazon.in in December 2026 and change often.
+[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹8 per ml (\~₹400 for 50ml). Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/), [Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/) and [Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

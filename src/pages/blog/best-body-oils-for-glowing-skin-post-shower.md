@@ -50,7 +50,7 @@ A plant-oil blend with vitamin E and a warm vanilla scent, ₹200 for 100ml.
 - **Key actives**: Sunflower Oil, Avocado Oil, Coconut Oil, Sweet Almond Oil, Vitamin E
 - **Texture & finish**: Light Oil — glowy, non-greasy
 - **Fragrance**: Added Fragrance (vanilla)
-- **Price**: \~₹250 for 100ml (₹2.4/ml)
+- **Price**: \~₹250 for 100ml (\~₹2.5/ml)
 - **Skip it if**: you are sensitive to fragrance, or have body acne (coconut oil can clog pores).
 
 **Pros:** ₹200 for 100ml. **Cons:** Added fragrance.
@@ -66,7 +66,7 @@ A light, fast-absorbing oil.
 - **Key actives**: Vitamin A Oil, Vitamin E, Plant Oils
 - **Texture & finish**: Light Oil — absorbs quickly
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹400 for 60ml (\~₹7/ml)
+- **Price**: \~₹400 for 60ml (\~₹6.7/ml)
 - **Skip it if**: you expect it to erase stretch marks; evidence for that is limited.
 
 **Pros:** Light and quick to absorb, with vitamins A and E. **Cons:** Evidence for fading stretch marks and scars is limited.
@@ -109,7 +109,7 @@ A luxurious, musky after-bath oil made to apply on wet skin.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Vaseline Intensive Care Cocoa Radiant Body Oil](/reviews/vaseline-cocoa-radiant-body-oil/) works out cheapest at about ₹2.3 per ml (\~₹450 for 200ml). [Plum BodyLovin' Vanilla Vibes Body Oil](/reviews/plum-vanilla-body-oil/) is next at about ₹2.4 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Vaseline Intensive Care Cocoa Radiant Body Oil](/reviews/vaseline-cocoa-radiant-body-oil/) works out cheapest at about ₹2.3 per ml (\~₹450 for 200ml). [Plum BodyLovin' Vanilla Vibes Body Oil](/reviews/plum-vanilla-body-oil/) is next at about ₹2.5 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 None of these picks is confirmed fragrance-free. [Plum BodyLovin' Vanilla Vibes Body Oil](/reviews/plum-vanilla-body-oil/), [Vaseline Intensive Care Cocoa Radiant Body Oil](/reviews/vaseline-cocoa-radiant-body-oil/) and [Forest Essentials After Bath Oil Lime Saffron Oudh](/reviews/forest-essentials-after-bath-oil/) contain added fragrance or flavour. The listing for Bio-Oil Skincare Oil does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

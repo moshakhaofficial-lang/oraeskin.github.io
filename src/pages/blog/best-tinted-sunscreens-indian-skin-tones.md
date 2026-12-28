@@ -69,7 +69,7 @@ A 100ml tinted sunscreen with niacinamide for under ₹300. It contains perfume.
 - **Key actives**: Octinoxate + Zinc Oxide + Titanium Dioxide, Niacinamide, Tint
 - **Texture & finish**: Light Tinted Lotion — even-toned, natural
 - **Fragrance**: Added Fragrance
-- **Price**: \~₹300 for 100ml (₹2.9/ml)
+- **Price**: \~₹300 for 100ml (\~₹3/ml)
 - **Skip it if**: you have sensitive skin or avoid fragrance, or want strong, modern UVA filters.
 
 **Pros:** 100ml for under ₹300 — easy to use generously. **Cons:** Contains perfume and an older filter mix (octinoxate).
@@ -84,7 +84,7 @@ A 100ml tinted sunscreen with niacinamide for under ₹300. It contains perfume.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Lakmē Sun Expert Tinted Sunscreen SPF 50](/reviews/lakme-tinted-sunscreen-spf50/) works out cheapest at about ₹2.9 per ml (\~₹300 for 100ml). [Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+](/reviews/dotkey-strawberry-dew-tinted-spf50/) is next at about ₹9.6 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Lakmē Sun Expert Tinted Sunscreen SPF 50](/reviews/lakme-tinted-sunscreen-spf50/) works out cheapest at about ₹3 per ml (\~₹300 for 100ml). [Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+](/reviews/dotkey-strawberry-dew-tinted-spf50/) is next at about ₹10 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Re'equil Sheer Zinc Tinted Sunscreen SPF 50](/reviews/reequil-sheer-zinc-tinted-spf50/) is fragrance-free. [Lakmē Sun Expert Tinted Sunscreen SPF 50](/reviews/lakme-tinted-sunscreen-spf50/) contains added fragrance or flavour. The listing for Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+ does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

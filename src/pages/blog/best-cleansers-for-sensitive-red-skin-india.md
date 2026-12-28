@@ -38,7 +38,7 @@ A soap-free, hydrating cleanser with niacinamide and panthenol for dry or reacti
 - **Key actives**: Niacinamide (Vitamin B3), Panthenol (Pro-Vitamin B5), Glycerin
 - **Texture & finish**: Non-Foaming Cream Lotion — ultra soft & calmed
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹350 for 118ml (₹3.0/ml)
+- **Price**: \~₹350 for 118ml (\~₹3/ml)
 - **Skip it if**: you want a squeaky clean foaming feeling to remove heavy grease.
 
 **Pros:** Sulphate-free, low-foaming and non-stripping. **Cons:** Cannot remove heavy waterproof silicone sunscreens on its own.
@@ -54,7 +54,7 @@ A fragrance-free foam with ceramides and niacinamide.
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Niacinamide, Hyaluronic Acid
 - **Texture & finish**: Clear Foaming Gel — fresh & clean without tightness
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹1,100 for 236ml (\~₹5/ml)
+- **Price**: \~₹1,100 for 236ml (\~₹4.7/ml)
 - **Skip it if**: you have extremely dry, parched skin that does not tolerate any foam.
 
 **Pros:** Contains 3 skin-identical ceramides that prevent moisture loss during washing. **Cons:** Larger bottle size has a higher upfront price, though cost-per-ml is excellent.
@@ -70,7 +70,7 @@ An unscented, soap-free foam for oily skin that reacts to stronger washes.
 - **Key actives**: Glycerin, Sunflower Seed Oil, Shea Butter
 - **Texture & finish**: Soft Foaming Gel — clean & comfortable, not stripped
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 118ml (\~₹4/ml)
+- **Price**: \~₹500 for 118ml (\~₹4.2/ml)
 - **Skip it if**: you want an acne-treating active in your cleanser; this one contains no salicylic acid.
 
 **Pros:** Unscented and soap-free, per the listing. **Cons:** No acne-treating active — breakouts need a separate BHA, benzoyl peroxide or retinoid.
@@ -86,7 +86,7 @@ A soap-free gel with no added perfume or colour, in a large 250ml bottle.
 - **Key actives**: Pro-Vitamin B5, Vitamin E, Triple Purified Water
 - **Texture & finish**: Crystal Clear Gel — pure clean refreshment
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 250ml (₹1.9/ml)
+- **Price**: \~₹500 for 250ml (\~₹2/ml)
 - **Skip it if**: you need strong active chemical exfoliation for deep stubborn cysts.
 
 **Pros:** Soap-free, gentle cleansing base. **Cons:** Does not contain active exfoliating acids for targeted acne treatment.
@@ -101,7 +101,7 @@ A soap-free gel with no added perfume or colour, in a large 250ml bottle.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Simple Kind to Skin Refreshing Facial Wash](/reviews/simple-refreshing-wash/) works out cheapest at about ₹1.9 per ml (\~₹500 for 250ml). [Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/) is next at about ₹3 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Simple Kind to Skin Refreshing Facial Wash](/reviews/simple-refreshing-wash/) works out cheapest at about ₹2 per ml (\~₹500 for 250ml). [Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/) is next at about ₹3 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Cetaphil Gentle Skin Hydrating Cleanser](/reviews/cetaphil-gentle-cleanser/), [CeraVe Foaming Facial Cleanser](/reviews/cerave-foaming-cleanser/), [Cetaphil Oily Skin Cleanser](/reviews/cetaphil-oily-skin-cleanser/) and [Simple Kind to Skin Refreshing Facial Wash](/reviews/simple-refreshing-wash/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

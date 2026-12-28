@@ -37,7 +37,7 @@ An oil-free B5 gel that won't make the T-zone shiny.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹250 for 30g (\~₹8/g)
+- **Price**: \~₹250 for 30g (\~₹8.3/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -69,7 +69,7 @@ A ceramide cream to layer only on drier areas.
 - **Key actives**: 5 Ceramides (1, 2, 3, 4, 6-II), Hyaluronic Acid, Japanese Rice Water
 - **Texture & finish**: Smooth Cream — soft & hydrated, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹350 for 100g (\~₹3/g)
+- **Price**: \~₹350 for 100g (\~₹3.5/g)
 - **Skip it if**: your skin is very oily or prone to clogging from coconut oil; try an oil-free gel moisturizer instead.
 
 **Pros:** Five ceramides plus hyaluronic and polyglutamic acid support a damaged barrier. **Cons:** Contains coconut oil, which some acne-prone skin finds clogging.
@@ -80,7 +80,7 @@ A ceramide cream to layer only on drier areas.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/) works out cheapest at about ₹3.4 per g (\~₹350 for 100g). [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) is next at about ₹7.9 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/) works out cheapest at about ₹3.5 per g (\~₹350 for 100g). [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) is next at about ₹8.3 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) and [Dot & Key Barrier Repair Moisturizer](/reviews/dotkey-rice-ceramide-cream/) are fragrance-free. [Dot & Key 72HR Hydrating Gel Moisturizer](/reviews/dotkey-72hr-hydrating-gel/) contains added fragrance or flavour. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

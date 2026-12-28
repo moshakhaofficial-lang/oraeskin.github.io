@@ -37,7 +37,7 @@ An 8% glycolic acid toner for smoother texture and clearer-looking pores.
 - **Key actives**: 8% Pure Glycolic Acid (AHA), Bamboo Water, Chamomile Extract
 - **Texture & finish**: Water Liquid — smooth glow
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹450 for 150ml (₹3.0/ml)
+- **Price**: \~₹450 for 150ml (\~₹3/ml)
 - **Skip it if**: you have sensitive, broken, or actively stinging skin.
 
 **Pros:** 8% Glycolic Acid dissolves cemented dead skin cells on surface layer. **Cons:** Potent AHA formulation requires wearing daily sunscreen to prevent photosensitivity.
@@ -53,7 +53,7 @@ An 8% glycolic acid toner for smoother texture and clearer-looking pores.
 - **Key actives**: 3% Niacinamide, Rice Extract & Sake Ferment, Rose Water, Oat Kernel Extract
 - **Texture & finish**: Watery Toner — fresh, non-sticky
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: \~₹350 for 150ml (₹2.5/ml)
+- **Price**: \~₹350 for 150ml (\~₹2.3/ml)
 - **Skip it if**: you expect exfoliation — this toner has no acids.
 
 **Pros:** 3% niacinamide for oil control and tone. **Cons:** Rose water adds a light natural scent.
@@ -69,7 +69,7 @@ A green tea and glycolic acid toner for oily, acne-prone skin.
 - **Key actives**: Green Tea Extract, 0.5% Glycolic Acid, Glycerin
 - **Texture & finish**: Refreshing Water — clean matte tone
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: \~₹400 for 200ml (₹1.9/ml)
+- **Price**: \~₹400 for 200ml (\~₹2/ml)
 - **Skip it if**: you want a fragrance-free formula.
 
 **Pros:** Alcohol-free toner that does not leave skin tight or dry. **Cons:** Contains mild fragrance that very sensitive skin may prefer to avoid.
@@ -80,7 +80,7 @@ A green tea and glycolic acid toner for oily, acne-prone skin.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Plum Green Tea Alcohol-Free Toner](/reviews/plum-greentea-toner/) works out cheapest at about ₹1.9 per ml (\~₹400 for 200ml). [Plum 3% Niacinamide & Rice Water Toner](/reviews/plum-niacinamide-rice-toner/) is next at about ₹2.5 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Plum Green Tea Alcohol-Free Toner](/reviews/plum-greentea-toner/) works out cheapest at about ₹2 per ml (\~₹400 for 200ml). [Plum 3% Niacinamide & Rice Water Toner](/reviews/plum-niacinamide-rice-toner/) is next at about ₹2.3 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 8% Glycolic Acid Exfoliating Liquid](/reviews/minimalist-glycolic-toner/) is fragrance-free. The listings for Plum 3% Niacinamide & Rice Water Toner and Plum Green Tea Alcohol-Free Toner do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

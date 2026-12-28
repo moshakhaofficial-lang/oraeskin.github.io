@@ -110,7 +110,7 @@ A low dose of encapsulated retinal in a cushioning base of ceramide, cholesterol
 - **Key actives**: 5% Caffeine, 1% Hyaluronic Acid, Retinol Peptide Blend
 - **Texture & finish**: Fluid gel — cooling
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹500 for 15ml (\~₹34/ml)
+- **Price**: \~₹500 for 15ml (\~₹33/ml)
 - **Skip it if**: you have broken or irritated skin around the eye.
 
 **Pros:** The cold roller gives an instant de-puffing feel. **Cons:** Only 15ml, so the cost per ml is high.
@@ -126,7 +126,7 @@ Retinol, caffeine and two peptides in an unscented gel cream with a cooling roll
 - **Key actives**: Retinol, Caffeine, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7
 - **Texture & finish**: Gel cream with roller — cooling
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹350 for 15ml (\~₹22/ml)
+- **Price**: \~₹350 for 15ml (\~₹23/ml)
 - **Skip it if**: you are pregnant or breastfeeding, or have very sensitive eyelids.
 
 **Pros:** The cheapest retinoid option here, and unscented. **Cons:** The retinol strength isn't stated.
@@ -142,7 +142,7 @@ A comfortable cream with two peptides and plant extracts, with the full ingredie
 - **Key actives**: Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Cucumber, Daisy Flower Extract
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Added fragrance (stated as allergen-free)
-- **Price**: \~₹350 for 20g (\~₹17/g)
+- **Price**: \~₹350 for 20g (\~₹18/g)
 - **Skip it if**: your circles are deep and hereditary, or fragrance irritates your eyes.
 
 **Pros:** Moisturising, and the ingredients are transparent. **Cons:** Contains fragrance, and the reviews are mixed.

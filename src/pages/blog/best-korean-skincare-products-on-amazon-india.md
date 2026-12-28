@@ -60,7 +60,7 @@ A short, fragrance-free formula built around snail mucin with hyaluronate, panth
 
 ## 3. Dot & Key Rice Water & Ceramide Hydrating Cream — *Best K-Beauty Inspired Barrier Cream*
 
-Five ceramides with hyaluronic acid, polyglutamic acid and rice water in a fragrance-free cream for about ₹3 per gram. That's a strong barrier formula at a budget price.
+Five ceramides with hyaluronic acid, polyglutamic acid and rice water in a fragrance-free cream for about ₹3.5 per gram. That's a strong barrier formula at a budget price.
 
 - **Fermented Rice Glow**: Delivers the deep nutritional benefits of fermented Korean rice water combined with modern triple ceramides.
 - **Cloud-Pudding Texture**: Melts effortlessly into the skin without greasy residue, ideal for Indian monsoons and summer nights.

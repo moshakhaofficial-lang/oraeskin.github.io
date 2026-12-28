@@ -47,7 +47,7 @@ KP can be controlled but not cured. **Expect improvement after 4–8 weeks of da
 - **Key actives**: Urea (10%), Ceramides, Kokum Butter, Mango Seed Butter
 - **Texture & finish**: Lotion — non-greasy
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹400 for 200ml (₹2.0/ml)
+- **Price**: \~₹400 for 200ml (\~₹2/ml)
 - **Skip it if**: you have broken skin or eczema flares, as urea can sting.
 
 **Pros:** 10% urea, a well-studied level for dry skin and KP. **Cons:** The listing names only the key ingredients.
@@ -63,7 +63,7 @@ KP can be controlled but not cured. **Expect improvement after 4–8 weeks of da
 - **Key actives**: Glycolic + Lactic Acid (10% AHA), Salicylic Acid (1%), Niacinamide, Ceramide
 - **Texture & finish**: Lotion — light
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹400 for 200ml (₹1.9/ml)
+- **Price**: \~₹400 for 200ml (\~₹2/ml)
 - **Skip it if**: you have sensitive skin or have just shaved.
 
 **Pros:** 10% AHA plus 1% BHA. **Cons:** Can sting on freshly shaved or broken skin.
@@ -79,7 +79,7 @@ A stronger 20% urea lotion for stubborn patches.
 - **Key actives**: Urea (20%), Ceramides, Kokum Butter, Mango Seed Butter
 - **Texture & finish**: Lotion — non-greasy
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹600 for 300ml (₹2.0/ml)
+- **Price**: \~₹600 for 300ml (\~₹2/ml)
 - **Skip it if**: your skin is sensitive; start with 10% urea.
 
 **Pros:** 20% urea for stronger softening. **Cons:** A newer product with fewer buyer reviews so far.
@@ -95,7 +95,7 @@ A 1% salicylic acid body wash to use in the shower before your lotion.
 - **Key actives**: Salicylic Acid (1%), Chamomile Extract
 - **Texture & finish**: Gel Wash — clean
 - **Fragrance**: Added Fragrance
-- **Price**: \~₹700 for 700ml (₹1.0/ml)
+- **Price**: \~₹700 for 700ml (\~₹1/ml)
 - **Skip it if**: you are sensitive to fragrance.
 
 **Pros:** 700ml, very good value. **Cons:** Contains fragrance and blue dye.
@@ -106,7 +106,7 @@ A 1% salicylic acid body wash to use in the shower before your lotion.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Be Bodywise 1% Salicylic Acid Body Wash](/reviews/bebodywise-salicylic-bodywash/) works out cheapest at about ₹1 per ml (\~₹700 for 700ml). [WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/) is next at about ₹1.9 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Be Bodywise 1% Salicylic Acid Body Wash](/reviews/bebodywise-salicylic-bodywash/) works out cheapest at about ₹1 per ml (\~₹700 for 700ml). [WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/) is next at about ₹2 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [WishCare AHA BHA Body Lotion](/reviews/wishcare-aha-bha-body-lotion/) is fragrance-free. [Be Bodywise 1% Salicylic Acid Body Wash](/reviews/bebodywise-salicylic-bodywash/) contains added fragrance or flavour. The listings for Be Bodywise 10% Urea Body Lotion and Be Bodywise 20% Urea Body Lotion do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

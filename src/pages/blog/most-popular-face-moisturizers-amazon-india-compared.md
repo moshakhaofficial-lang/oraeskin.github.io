@@ -45,7 +45,7 @@ Three ceramides plus phytosphingosine, squalane, panthenol and hyaluronic acid. 
 - **Key actives**: Ceramides AP, NP & EOP, Sodium Hyaluronate, Panthenol, Squalane, Mango Seed Butter
 - **Texture & finish**: Light cream — soft, non-greasy
 - **Fragrance**: Added fragrance (listed last)
-- **Price**: \~₹300 for 100g (₹2.9/g)
+- **Price**: \~₹300 for 100g (\~₹3/g)
 - **Skip it if**: you must be completely fragrance-free.
 
 **Pros:** The barrier ingredients with the strongest evidence, with the full list on the listing. **Cons:** A small amount of fragrance, and the oils may feel heavy on very oily skin in summer.
@@ -77,7 +77,7 @@ A very light, oil-free gel in a big 200g jar, and one of the most popular gel mo
 - **Key actives**: Hyaluronic Acid, Vitamin E, Cera-Hyamino (the brand's own complex)
 - **Texture & finish**: Light gel — non-oily, fresh
 - **Fragrance**: Added fragrance (musk)
-- **Price**: \~₹350 for 200g (₹1.7/g)
+- **Price**: \~₹350 for 200g (\~₹1.8/g)
 - **Skip it if**: your skin is very dry, or you need to check every ingredient.
 
 **Pros:** Ideal texture for humid cities, at a low price per gram. **Cons:** The listing doesn't print the full ingredient list. It is also fragranced and comes in a jar.
@@ -88,12 +88,12 @@ A very light, oil-free gel in a big 200g jar, and one of the most popular gel mo
 
 ## 4. NIVEA Soft Light Moisturising Cream — *Best All-Over Cream*
 
-This one tub covers face, hands and body, and costs about ₹1.1 per ml.
+This one tub covers face, hands and body, and costs about ₹1.2 per ml.
 
 - **Key moisturisers**: Glycerin, Mineral Oil, Jojoba Oil, Vitamin E
 - **Texture & finish**: Light cream — soft, slightly dewy
 - **Fragrance**: Added fragrance; also contains denatured alcohol
-- **Price**: \~₹350 for 300ml (₹1.1/ml)
+- **Price**: \~₹350 for 300ml (\~₹1.2/ml)
 - **Skip it if**: your face is acne-prone or sensitive.
 
 **Pros:** Glycerin is high in the list, and it is very good value for hands and body. **Cons:** Denatured alcohol, lanolin alcohol and perfume make it a poor match for reactive faces.
@@ -136,7 +136,7 @@ Use your moisturizer on slightly damp skin after washing, and follow it with sun
 For normal skin that isn't acne-prone or sensitive, yes. It contains denatured alcohol, lanolin alcohol and perfume, so people with breakouts or reactive skin are better off with a dedicated face moisturizer such as [Re'equil](/reviews/reequil-ceramide-ha-moisturiser/) or [Pond's Super Light Gel](/reviews/ponds-super-light-gel/).
 
 ### Which is the best value?
-[NIVEA Soft](/reviews/nivea-soft-cream/) is cheapest at about ₹1.1 per ml, followed by [Pond's Super Light Gel](/reviews/ponds-super-light-gel/) at about ₹1.7 per gram. Prices were checked on Amazon.in in December 2026 and change often.
+[NIVEA Soft](/reviews/nivea-soft-cream/) is cheapest at about ₹1.2 per ml, followed by [Pond's Super Light Gel](/reviews/ponds-super-light-gel/) at about ₹1.8 per gram. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 Only [Cetaphil Moisturising Cream](/reviews/cetaphil-moisturising-cream/). The other four list added fragrance.

@@ -73,7 +73,7 @@ A fragrance-free hyaluronic acid serum if you prefer to avoid snail.
 - **Key actives**: Hyaluronic Acid (multi-weight, 2%), Polyglutamic Acid (PGA)
 - **Texture & finish**: Light Watery Serum — dewy, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹550 for 30ml (₹18.0/ml)
+- **Price**: \~₹550 for 30ml (\~₹18/ml)
 - **Skip it if**: you expect it to replace a moisturiser on dry skin.
 
 **Pros:** Fragrance-free and oil-free. **Cons:** Needs a moisturiser on top, or it can feel tight in dry air.

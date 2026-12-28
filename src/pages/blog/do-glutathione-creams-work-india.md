@@ -48,7 +48,7 @@ The real active is **10% 3-O-ethyl ascorbic acid**, a stable form of vitamin C t
 - **Key actives**: 10% Ethyl Ascorbic Acid, Glutathione, Squalane, Undecylenoyl Phenylalanine
 - **Texture**: Light serum — non-sticky
 - **Fragrance**: The spec table says fragrance-free, but the ingredient list includes allergen-free fragrance
-- **Price**: \~₹200 for 10ml (\~₹22/ml)
+- **Price**: \~₹200 for 10ml (\~₹20/ml)
 - **Skip it if**: you need a strictly fragrance-free serum.
 
 **Pros:** A stable, beginner-friendly vitamin C at a low price, with the full ingredient list printed. **Cons:** The glutathione strength isn't stated, and the bottle is small.
@@ -64,7 +64,7 @@ Four brightening ingredients with their strengths printed: **2% kojic acid, 2% n
 - **Key actives**: Kojic Acid, Niacinamide, Alpha Arbutin, Glutathione, Mulberry and Liquorice Extracts
 - **Texture**: Cream
 - **Fragrance**: Not disclosed on the listing
-- **Price**: \~₹150 for 15g (\~₹9/g)
+- **Price**: \~₹150 for 15g (\~₹10/g)
 - **Skip it if**: you have sensitive skin; kojic acid can irritate.
 
 **Pros:** Strong on paper, and cheap. **Cons:** Some buyers report irritation, and only key ingredients are listed. Patch-test first and use it at night.

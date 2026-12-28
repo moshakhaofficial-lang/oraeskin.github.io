@@ -52,7 +52,7 @@ Zinc oxide as the only UV filter, in a fragrance-free silicone gel with a matte 
 - **Key actives**: Zinc Oxide (100% mineral), Silicone Matte Base, Vitamin E
 - **Texture & finish**: Silicone Gel — matte
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹600 for 50g (₹12.0/g)
+- **Price**: ₹600 for 50g (\~₹12/g)
 - **Skip it if**: you have deep skin and dislike any white cast, or very dry skin.
 
 **Pros:** Zinc oxide is the only UV filter — gentle for reactive skin. **Cons:** Can leave a mild white cast on deeper skin.

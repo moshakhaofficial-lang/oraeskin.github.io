@@ -46,7 +46,7 @@ A leave-on 5% PHA lip serum that smooths flakes without scrubbing.
 - **Key actives**: Gluconolactone (PHA, 5%)
 - **Texture & finish**: Lip Serum — soft, hydrated
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹700 for 15ml (\~₹45/ml)
+- **Price**: \~₹700 for 15ml (\~₹47/ml)
 - **Skip it if**: your lips are cracked, bleeding or have cold sores.
 
 **Pros:** Gentle 5% PHA, no scrubbing. **Cons:** The Amazon listing does not show the full ingredient list.
@@ -62,7 +62,7 @@ A sugar scrub in an oil and wax base, much gentler than shell scrubs.
 - **Key actives**: Sugar (Sucrose), Jojoba Oil, Shea Butter, Avocado Oil
 - **Texture & finish**: Sugar Scrub Stick — smooth
 - **Fragrance**: Added Fragrance
-- **Price**: \~₹700 for 3g (\~₹250/g)
+- **Price**: \~₹700 for 3g (\~₹233/g)
 - **Skip it if**: your lips are cracked or sensitive to fragrance.
 
 **Pros:** Sugar dissolves, so it is gentler than shell scrubs. **Cons:** Contains added fragrance.
@@ -78,7 +78,7 @@ A rich overnight mask to apply after exfoliating.
 - **Key actives**: Shea Butter, Vitamin C, Berry Fruit Complex
 - **Texture & finish**: Thick, Balmy Mask — glossy overnight layer
 - **Fragrance**: Added Fragrance
-- **Price**: \~₹500 for 8g (\~₹60/g)
+- **Price**: \~₹500 for 8g (\~₹63/g)
 - **Skip it if**: your lips react to fragrance or flavouring.
 
 **Pros:** Thick texture seals in moisture overnight. **Cons:** Only 8g for \~₹500 — expensive per gram.
@@ -94,7 +94,7 @@ A shea butter and castor oil overnight lip mask for under ₹200.
 - **Key actives**: Vitamin C (Ascorbyl Palmitate), Vitamin E, Raw Shea Butter, Castor Oil
 - **Texture & finish**: Thick Velvety Butter — glossy moisture blanket
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: \~₹200 for 15ml (\~₹14/ml)
+- **Price**: \~₹200 for 15ml (\~₹13/ml)
 - **Skip it if**: you want a daytime matte balm that sits flat under matte liquid lipstick.
 
 **Pros:** A thick overnight layer that leaves lips softer by morning. **Cons:** Rich buttery consistency is too thick for daytime outdoor use.
@@ -105,7 +105,7 @@ A shea butter and castor oil overnight lip mask for under ₹200.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/) works out cheapest at about ₹14 per ml (\~₹200 for 15ml). [The Ordinary PHA 5% Exfoliating Lip Serum](/reviews/the-ordinary-pha-lip-serum/) is next at about ₹45 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Dot & Key Vitamin C+E Lip Sleeping Mask](/reviews/dotkey-lip-mask/) works out cheapest at about ₹13 per ml (\~₹200 for 15ml). [The Ordinary PHA 5% Exfoliating Lip Serum](/reviews/the-ordinary-pha-lip-serum/) is next at about ₹47 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 None of these picks is confirmed fragrance-free. [e.l.f. Lip Exfoliator](/reviews/elf-lip-exfoliator/) and [Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/) contain added fragrance or flavour. The listings for The Ordinary PHA 5% Exfoliating Lip Serum and Dot & Key Vitamin C+E Lip Sleeping Mask do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

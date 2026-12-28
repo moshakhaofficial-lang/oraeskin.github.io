@@ -42,7 +42,7 @@ A smooth azelaic serum with centella and hyaluronic acid.
 - **Key actives**: Azelaic Acid (10%, brand claim), Hyaluronic Acid, Centella Asiatica
 - **Texture & finish**: Light Gel Serum — hydrated, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹1,800 for 30ml (\~₹59/ml)
+- **Price**: \~₹1,800 for 30ml (\~₹60/ml)
 - **Skip it if**: you have diagnosed rosacea; see a dermatologist, as prescription azelaic acid (15–20%) is usually stronger.
 
 **Pros:** Azelaic acid and centella together, fragrance-free. **Cons:** Premium price for 30ml.
@@ -74,7 +74,7 @@ A light centella and ceramide cream to buffer azelaic acid.
 - **Key actives**: Centella Asiatica Extract (72%), 4 Ceramides, Tranexamic Acid (<2%)
 - **Texture & finish**: Light Gel-Cream — soft, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹1,100 for 75ml (₹15.0/ml)
+- **Price**: \~₹1,100 for 75ml (\~₹15/ml)
 - **Skip it if**: you react to peppermint extract.
 
 **Pros:** 72% centella extract. **Cons:** Contains peppermint and ginger extracts, which can bother very sensitive skin.

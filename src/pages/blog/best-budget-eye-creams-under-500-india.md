@@ -53,7 +53,7 @@ An Indian 5% caffeine serum with a cooling roller, for puffiness.
 - **Key actives**: 5% Caffeine, 1% Hyaluronic Acid, Retinol Peptide Blend
 - **Texture & finish**: Fluid Gel — cooling fresh
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 15ml (\~₹34/ml)
+- **Price**: \~₹500 for 15ml (\~₹33/ml)
 - **Skip it if**: you prefer using clean ring fingers or have broken skin around the eye.
 
 **Pros:** Metal roller-ball applicator provides immediate chilled depuffing benefits. **Cons:** 15ml volume runs out faster than standard 30ml dropper bottles.
@@ -69,7 +69,7 @@ A light, fragrance-free 5% caffeine serum with green tea EGCG, if you want to av
 - **Key actives**: 5% Caffeine, EGCG (Green Tea), Hyaluronic Acid
 - **Texture & finish**: Light Water-Based Serum — absorbs quickly, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (\~₹8000/ml)
+- **Price**: ₹900 for 30ml (\~₹30/ml)
 - **Skip it if**: your main concern is fine lines or brown pigment-type dark circles; caffeine mainly helps puffiness and bluish shadows.
 
 **Pros:** High 5% caffeine for visible de-puffing. **Cons:** Can feel slightly tacky before it sinks in.
@@ -84,7 +84,7 @@ A light, fragrance-free 5% caffeine serum with green tea EGCG, if you want to av
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/) works out cheapest at about ₹27 per ml (\~₹800 for 30ml). [The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/) is next at about ₹34 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/) works out cheapest at about ₹27 per ml (\~₹800 for 30ml). [The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/) is next at about ₹33 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist Vitamin K + Retinal 0.1% Under Eye Cream](/reviews/minimalist-caffeine-eye-serum/), [The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/) and [The Ordinary Caffeine Solution 5% + EGCG](/reviews/theordinary-caffeine-egcg/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

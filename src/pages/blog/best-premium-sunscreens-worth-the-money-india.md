@@ -47,7 +47,7 @@ Mexoryl 400 is a newer filter that protects against the longest UVA rays, which 
 - **Key filters**: Mexoryl 400 plus broad-spectrum UVA/UVB filters
 - **Texture & finish**: Gel cream — matte
 - **Fragrance**: Not disclosed; the listing doesn't print the full ingredient list
-- **Price**: \~₹1,300 for 50ml (\~₹27/ml)
+- **Price**: \~₹1,300 for 50ml (\~₹26/ml)
 - **Skip it if**: the price would make you apply less than you should.
 
 **Pros:** Long-UVA protection, and a matte finish for oily skin. **Cons:** About four times the price of a good Indian sunscreen, and the full ingredient list isn't on Amazon.
@@ -63,7 +63,7 @@ Modern filters (Tinosorb M and Uvinul A Plus), SPF 56 confirmed in an independen
 - **Key filters**: Tinosorb M, Uvinul A Plus, Octinoxate
 - **Texture & finish**: Light fluid — non-greasy
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹450 for 50ml (₹9.0/ml)
+- **Price**: \~₹450 for 50ml (\~₹9/ml)
 - **Skip it if**: you want a strongly matte finish.
 
 **Pros:** Premium-level filters at a fraction of the price, and unscented. **Cons:** The listing names only the UV filters, and it is newer than older bestsellers.
@@ -79,7 +79,7 @@ The most complete formula here. It combines several modern UV filters with Fernb
 - **Key filters & actives**: Tinosorb S, Uvinul A Plus, Neo Heliopan AP, Uvinul T 150, Titanium Dioxide, Fernblock, Ferulic Acid, 3-O-Ethyl Ascorbic Acid
 - **Texture & finish**: Light gel — dry-touch matte
 - **Fragrance**: Citrus scent listed
-- **Price**: \~₹2,000 for 50ml (\~₹41/ml)
+- **Price**: \~₹2,000 for 50ml (\~₹40/ml)
 - **Skip it if**: you can't afford to use a full quarter-teaspoon daily.
 
 **Pros:** Strongest all-round formula for pigmentation-prone skin. **Cons:** The most expensive here, and the listing gives a citrus scent.
@@ -95,7 +95,7 @@ Five well-regarded UV filters in a fragrance-free gel that resists water and swe
 - **Key filters**: Tinosorb S, Tinosorb M, Uvinul A Plus, Uvinul T 150, Octinoxate
 - **Texture & finish**: Light gel — non-sticky
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹900 for 50ml (₹18.0/ml)
+- **Price**: \~₹900 for 50ml (\~₹18/ml)
 - **Skip it if**: you want to see the full ingredient list before buying.
 
 **Pros:** Fragrance-free, sweat-resistant, with a strong filter mix. **Cons:** The listing prints only the UV filters and shows no PA rating.

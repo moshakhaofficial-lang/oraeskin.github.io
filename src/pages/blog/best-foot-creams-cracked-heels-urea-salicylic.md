@@ -50,7 +50,7 @@ Cracked heels happen when the thick skin on your heels gets **too dry and hard t
 - **Key actives**: Urea (20%), Lactic Acid (2%), Salicylic Acid, Olive Oil
 - **Texture & finish**: Roll-On Cream — absorbs quickly
 - **Fragrance**: Added Fragrance
-- **Price**: \~₹400 for 50ml (₹8.0/ml)
+- **Price**: \~₹400 for 50ml (\~₹8/ml)
 - **Skip it if**: your heel cracks are deep and bleeding; let them heal first.
 
 **Pros:** 20% urea plus lactic acid. **Cons:** Contains perfume and menthol, which can sting open cracks.
@@ -82,7 +82,7 @@ Lactic acid and shea butter.
 - **Key actives**: Urea (10%), Lactic Acid, Salicylic Acid, Shea Butter
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹150 for 50g (₹2.9/g)
+- **Price**: \~₹150 for 50g (\~₹3/g)
 - **Skip it if**: you have very thick calluses that need a stronger urea cream.
 
 **Pros:** Only \~₹150. **Cons:** A newer product with fewer buyer reviews so far.
@@ -93,7 +93,7 @@ Lactic acid and shea butter.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Cureskin 10% Urea Foot Cream](/reviews/cureskin-urea-foot-cream/) works out cheapest at about ₹2.9 per g (\~₹150 for 50g). [Fixderma Foobetik Foot Cream](/reviews/fixderma-foobetik-cream/) is next at about ₹6.3 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Cureskin 10% Urea Foot Cream](/reviews/cureskin-urea-foot-cream/) works out cheapest at about ₹3 per g (\~₹150 for 50g). [Fixderma Foobetik Foot Cream](/reviews/fixderma-foobetik-cream/) is next at about ₹6 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 None of these picks is confirmed fragrance-free. [Be Bodywise 20% Urea Foot Cream Roll-On](/reviews/bebodywise-urea-foot-roll-on/) contains added fragrance or flavour. [Fixderma Foobetik Foot Cream](/reviews/fixderma-foobetik-cream/) contains essential oils, which can also irritate. The listing for Cureskin 10% Urea Foot Cream does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

@@ -56,7 +56,7 @@ A gentle vitamin C derivative for even tone.
 - **Key actives**: 10% Ethyl Ascorbic Acid, 1% Centella Asiatica Extract, Polyhydroxy Acid (PHA)
 - **Texture & finish**: Silky Water Fluid — fast-absorbing satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹600 for 30ml (\~₹19/ml)
+- **Price**: \~₹600 for 30ml (\~₹20/ml)
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
 **Pros:** 86% pure Vitamin C content in a thermally stable, non-oxidizing molecule. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
@@ -72,7 +72,7 @@ A gentle vitamin C derivative for even tone.
 - **Key actives**: 10% Pure Niacinamide (Vitamin B3), 1% Zinc PCA, EUGROL G
 - **Texture & finish**: Water Gel Fluid — non-sticky clean
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 30ml (₹16.0/ml)
+- **Price**: \~₹500 for 30ml (\~₹17/ml)
 - **Skip it if**: your skin experiences temporary flushing from high-strength Vitamin B3 (start with 5% if sensitive).
 
 **Pros:** Helps reduce oiliness without drying the skin. **Cons:** 10% active concentration can cause mild flushing on ultra-dry, irritated skin.
@@ -88,7 +88,7 @@ A low-irritation retinoid to start 2–3 nights a week.
 - **Key actives**: 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate), Dimethyl Isosorbide
 - **Texture & finish**: Silky Emulsion Fluid — featherlight satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹650 for 30ml (\~₹21/ml)
+- **Price**: \~₹650 for 30ml (\~₹22/ml)
 - **Skip it if**: you are pregnant or breastfeeding.
 
 **Pros:** Bypasses the enzymatic conversion cascade, binding directly to cellular receptors. **Cons:** Slightly higher price point than basic entry retinol serums.
@@ -99,7 +99,7 @@ A low-irritation retinoid to start 2–3 nights a week.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out cheapest at about ₹16 per ml (\~₹500 for 30ml). [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/) is next at about ₹19 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) works out cheapest at about ₹17 per ml (\~₹500 for 30ml). [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/) is next at about ₹20 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/), [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/), [Minimalist 10% Niacinamide Face Serum](/reviews/minimalist-niacinamide-10/) and [Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

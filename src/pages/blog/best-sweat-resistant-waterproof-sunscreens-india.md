@@ -138,7 +138,7 @@ A long-running water-resistant sunscreen with a dry-touch finish.
 - **UV filters**: Homosalate, Octisalate, Oxybenzone, Octocrylene, Avobenzone (SPF 50+ PA++++)
 - **Texture & finish**: Light lotion — dry-touch
 - **Fragrance**: Added fragrance
-- **Price**: \~₹600 for 80ml (\~₹7/ml)
+- **Price**: \~₹600 for 80ml (\~₹7.5/ml)
 - **Skip it if**: you're sensitive to fragrance or prefer to avoid oxybenzone.
 
 **Pros:** Trusted, and a generous 80ml tube. **Cons:** Older filters that can sting if sweat carries them into your eyes, and it contains fragrance.
@@ -210,4 +210,4 @@ Yes, if you like the texture, but it can feel heavier and needs a thorough clean
 [Re'equil Ultra Matte](/reviews/reequil-ultra-matte-spf50/), [Cetaphil Sun](/reviews/cetaphil-sun-spf50-gel/), [Dr. Sheth's](/reviews/drsheths-ceramide-vitc-spf50/) and [La Shield Fisico](/reviews/lashield-fisico-mineral-spf50/). [Neutrogena Ultra Sheer](/reviews/neutrogena-ultra-sheer-spf50/) contains fragrance.
 
 ### Which is the best value?
-[Neutrogena Ultra Sheer](/reviews/neutrogena-ultra-sheer-spf50/) at about ₹7.2 per ml and [Dr. Sheth's](/reviews/drsheths-ceramide-vitc-spf50/) at about ₹8.2 per gram. Prices were checked on Amazon.in in December 2026 and change often.
+[Neutrogena Ultra Sheer](/reviews/neutrogena-ultra-sheer-spf50/) at about ₹7.5 per ml and [Dr. Sheth's](/reviews/drsheths-ceramide-vitc-spf50/) at about ₹8 per gram. Prices were checked on Amazon.in in December 2026 and change often.

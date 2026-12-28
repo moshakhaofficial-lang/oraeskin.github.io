@@ -84,7 +84,7 @@ A water-burst gel with a weightless semi-matte finish, for oily skin that still 
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) works out cheapest at about ₹7.3 per g (\~₹350 for 50g). [The Derma Co 1% Hyaluronic Sunscreen Aqua Gel](/reviews/dermaco-hyaluronic-spf50/) is next at about ₹10 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) works out cheapest at about ₹7 per g (\~₹350 for 50g). [The Derma Co 1% Hyaluronic Sunscreen Aqua Gel](/reviews/dermaco-hyaluronic-spf50/) is next at about ₹10 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Re'equil Ultra Matte Dry Touch Sunscreen Gel](/reviews/reequil-ultra-matte-spf50/), [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) and [The Derma Co 1% Hyaluronic Sunscreen Aqua Gel](/reviews/dermaco-hyaluronic-spf50/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

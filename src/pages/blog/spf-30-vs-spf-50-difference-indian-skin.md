@@ -84,7 +84,7 @@ Adds visible-light protection from tint, which is useful for pigmentation.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) works out cheapest at about ₹7.2 per g (\~₹350 for 50g). [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) is next at about ₹7.3 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) works out cheapest at about ₹7 per g (\~₹350 for 50g). [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) is next at about ₹7 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Deconstruct Gel Sunscreen SPF 50 PA++++](/reviews/deconstruct-gel-sunscreen-spf50/) and [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) are fragrance-free. The listing for Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+ does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

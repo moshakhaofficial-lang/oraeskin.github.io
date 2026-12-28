@@ -71,7 +71,7 @@ Salicylic acid and nicotinamide gel to calm spots faster.
 - **Key actives**: 2% Salicylic Acid, 6% Nicotinamide (Niacinamide), Allantoin
 - **Texture & finish**: Targeted Clear Gel — quick-drying film
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹200 for 30g (\~₹7/g)
+- **Price**: ₹200 for 30g (\~₹6.7/g)
 - **Skip it if**: you plan to slather it across the entire face like a regular moisturizer.
 
 **Pros:** High 6% Nicotinamide concentration quickly subdues inflammatory redness. **Cons:** Can cause localized flaking if applied too aggressively more than twice daily.
@@ -82,7 +82,7 @@ Salicylic acid and nicotinamide gel to calm spots faster.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) works out cheapest at about ₹3.7 per patch (\~₹150 for 36 Patches). [Deconstruct Pimple Patches (Salicylic Acid)](/reviews/deconstruct-pimple-patch/) is next at about ₹7.6 per patch. Prices were checked on Amazon.in in December 2026 and change often.
+[Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) works out cheapest at about ₹4.2 per patch (\~₹150 for 36 Patches). [Deconstruct Pimple Patches (Salicylic Acid)](/reviews/deconstruct-pimple-patch/) is next at about ₹8.3 per patch. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/), [Deconstruct Pimple Patches (Salicylic Acid)](/reviews/deconstruct-pimple-patch/) and [Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

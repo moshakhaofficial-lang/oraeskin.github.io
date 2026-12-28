@@ -71,7 +71,7 @@ Five ceramides with hyaluronic acid, polyglutamic acid and rice water in a fragr
 - **Key ingredients**: 5 Ceramides (1, 2, 3, 4, 6-II), Hyaluronic Acid, Polyglutamic Acid, Rice Water
 - **Texture & finish**: Smooth cream — soft, non-greasy
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹350 for 100g (\~₹3/g)
+- **Price**: \~₹350 for 100g (\~₹3.5/g)
 - **Skip it if**: your skin clogs easily with coconut oil, or is very oily.
 
 **Pros:** A strong ceramide formula at a budget price, and unscented. **Cons:** Contains coconut oil, and comes in a tub.
@@ -103,7 +103,7 @@ Three ceramides with phytosphingosine, squalane, panthenol and hyaluronic acid, 
 - **Key ingredients**: Ceramides AP, NP & EOP, Phytosphingosine, Panthenol, Squalane
 - **Texture & finish**: Light cream — soft, non-greasy
 - **Fragrance**: Small amount of added fragrance (last on the ingredient list)
-- **Price**: \~₹300 for 100g (₹2.9/g)
+- **Price**: \~₹300 for 100g (\~₹3/g)
 - **Skip it if**: you need a strictly fragrance-free cream.
 
 **Pros:** Well-supported barrier ingredients at a low price. **Cons:** Contains fragrance, and can feel rich on very oily skin.
@@ -119,7 +119,7 @@ An oil-free gel with 10% panthenol, which helps skin hold water and calms irrita
 - **Key ingredients**: 10% Panthenol (Vitamin B5), Zinc, Copper, Magnesium
 - **Texture & finish**: Light gel cream — matte
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹250 for 30g (\~₹8/g)
+- **Price**: \~₹250 for 30g (\~₹8.3/g)
 - **Skip it if**: your skin is very dry or cracked.
 
 **Pros:** Light, quick to absorb, and suits acne-prone skin. **Cons:** No ceramides, and not enough on its own for dry winter skin.
@@ -151,7 +151,7 @@ Colloidal oat with petrolatum, glycerin and dimethicone. It is a well-supported 
 - **Key ingredients**: 72% Centella Asiatica Extract, 4 Ceramides
 - **Texture & finish**: Light gel-cream — soft, non-greasy
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹1,100 for 75ml (₹15.0/ml)
+- **Price**: \~₹1,100 for 75ml (\~₹15/ml)
 - **Skip it if**: your skin is very sensitive; it contains peppermint and ginger extracts.
 
 **Pros:** Calming and light. **Cons:** The most expensive per ml here.
@@ -219,4 +219,4 @@ Yes, if the texture is light. Ceramides don't clog pores by themselves, but rich
 Dot & Key has more ceramides and is cheaper per gram. CeraVe adds cholesterol and fatty acids and is richer, which suits very dry skin. See our full [CeraVe vs Dot & Key comparison](/comparisons/cerave-moisturizing-cream-vs-dot-and-key-rice-ceramide/).
 
 ### Which is the best value?
-[Re'equil](/reviews/reequil-ceramide-ha-moisturiser/) costs about ₹2.9 per gram and [Dot & Key](/reviews/dotkey-rice-ceramide-cream/) about ₹3.4 per gram for strong ceramide formulas. Prices were checked on Amazon.in in December 2026 and change often.
+[Re'equil](/reviews/reequil-ceramide-ha-moisturiser/) costs about ₹3 per gram and [Dot & Key](/reviews/dotkey-rice-ceramide-cream/) about ₹3.5 per gram for strong ceramide formulas. Prices were checked on Amazon.in in December 2026 and change often.

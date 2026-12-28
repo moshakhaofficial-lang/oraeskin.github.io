@@ -147,7 +147,7 @@ A large 100ml tube for about ₹3 per ml, with a light tint that hides white cas
 - **UV filters & extras**: Octinoxate, Zinc Oxide, Titanium Dioxide, Niacinamide, tint
 - **Texture & finish**: Light tinted lotion — even, natural
 - **Fragrance**: The ingredient list we reviewed includes perfume, though the listing's spec table says unscented
-- **Price**: \~₹300 for 100ml (₹2.9/ml)
+- **Price**: \~₹300 for 100ml (\~₹3/ml)
 - **Skip it if**: you have sensitive skin, or want the strongest UVA protection (it's PA+++).
 
 **Pros:** Half the price per ml of most picks, with no white cast. **Cons:** Older filter mix, and likely contains fragrance.
@@ -214,4 +214,4 @@ Often, yes. Protection depends on the UV filters, the SPF and PA rating, and how
 All the chemical-filter picks here go on clear on most Indian skin tones. [Lakmé Tinted](/reviews/lakme-tinted-sunscreen-spf50/) adds a light tint, and the [Fixderma stick](/reviews/fixderma-sunscreen-stick/) is clear.
 
 ### Which is the best value?
-[Lakmé Tinted](/reviews/lakme-tinted-sunscreen-spf50/) at about ₹2.9 per ml, then [Foxtale](/reviews/foxtale-glow-sunscreen-spf50/) at about ₹6.2 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Lakmé Tinted](/reviews/lakme-tinted-sunscreen-spf50/) at about ₹3 per ml, then [Foxtale](/reviews/foxtale-glow-sunscreen-spf50/) at about ₹6 per ml. Prices were checked on Amazon.in in December 2026 and change often.

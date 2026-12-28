@@ -47,7 +47,7 @@ The salon de-tan many parlours use, in six single-use sachets. It's the only pac
 - **Key ingredients**: Kojic Acid, Milk (only these are named on the listing)
 - **Texture**: Cream pack, left on for 10–15 minutes
 - **Fragrance**: Not disclosed on the listing
-- **Price**: \~₹400 for 6 x 12g sachets (\~₹6/g)
+- **Price**: \~₹400 for 6 x 12g sachets (\~₹5.6/g)
 - **Skip it if**: your skin is sensitive or broken, or you already use strong acids or retinoids.
 
 **Pros:** Kojic acid, in hygienic sachets that also work on hands and feet. **Cons:** The kojic acid strength and full ingredient list aren't shown, and rinse-off contact time is short.
@@ -79,7 +79,7 @@ Kaolin clay with glycerin, betaine and xylitol, so it cleans without the tight, 
 - **Key ingredients**: Kaolin, Glycerin, Betaine, Lactic Acid (low in the list)
 - **Texture**: Clay mask — soft, not tight
 - **Fragrance**: Added fragrance, plus menthol
-- **Price**: \~₹250 for 12g (\~₹20/g)
+- **Price**: \~₹250 for 12g (\~₹21/g)
 - **Skip it if**: you react to fragrance or menthol.
 
 **Pros:** Kind to drier skin, with transparent ingredients. **Cons:** Lactic acid is near the end of the list, so exfoliation is mild. The 12g size is expensive per gram; a 75g size is also listed.
@@ -139,4 +139,4 @@ Once a week at most. Overusing packs with acids or clay can irritate skin, and i
 Yes. Hands and feet tan heavily. Raaga's sachets are easy to use there; follow with sunscreen on exposed hands.
 
 ### Which is the best value?
-[Biotique Fruit](/reviews/biotique-fruit-detan-face-pack/) at about ₹1.8 per gram. [Raaga](/reviews/raaga-professional-detan-cream/) at about ₹5.8 per gram is the best value with a proven ingredient. Prices were checked on Amazon.in on 1 December 2026 and change often.
+[Biotique Fruit](/reviews/biotique-fruit-detan-face-pack/) at about ₹1.8 per gram. [Raaga](/reviews/raaga-professional-detan-cream/) at about ₹5.6 per gram is the best value with a proven ingredient. Prices were checked on Amazon.in on 1 December 2026 and change often.

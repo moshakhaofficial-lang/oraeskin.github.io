@@ -58,7 +58,7 @@ It states 10% ethyl ascorbic acid and 5% niacinamide, is fragrance-free, and pri
 - **Key actives**: 3-O-Ethyl Ascorbic Acid (10%), Acetyl Glucosamine (2%), Sodium Hyaluronate, Rice Ceramide
 - **Texture & finish**: Watery serum — light
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹250 for 10ml (\~₹24/ml)
+- **Price**: \~₹250 for 10ml (\~₹25/ml)
 - **Skip it if**: you would rather buy from a bigger brand with more reviews.
 
 **Pros:** Two pigment-targeting ingredients at stated strengths, and fragrance-free. **Cons:** Small bottle.

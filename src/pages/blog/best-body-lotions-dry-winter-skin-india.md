@@ -46,7 +46,7 @@ Glycerin is the second ingredient, followed by shea butter, cocoa butter and coc
 - **Key moisturisers**: Glycerin, Shea Butter, Cocoa Butter, Coconut Oil, Mineral Oil
 - **Texture & finish**: Rich lotion — soft, lightly dewy
 - **Fragrance**: Added fragrance (cocoa butter scent)
-- **Price**: \~₹350 for 400ml (₹0.8/ml)
+- **Price**: \~₹350 for 400ml (\~₹0.9/ml)
 - **Skip it if**: you have fragrance-sensitive skin or get acne on your back and chest.
 
 **Pros:** Butters and glycerin high in the list; no denatured alcohol. **Cons:** Contains perfume and parabens. The listing copy mentions hyaluronic acid, but the printed ingredient list does not show it.
@@ -78,7 +78,7 @@ A mineral oil and glycerin lotion with almond oil and a strong almond scent. It 
 - **Key moisturisers**: Mineral Oil, Glycerin, Almond Oil
 - **Texture & finish**: Milky lotion — non-greasy
 - **Fragrance**: Added fragrance (almond), with several listed fragrance allergens
-- **Price**: \~₹300 for 400ml (₹0.7/ml)
+- **Price**: \~₹300 for 400ml (\~₹0.8/ml)
 - **Skip it if**: your skin is sensitive or eczema-prone.
 
 **Pros:** Seals in moisture well and absorbs quickly. **Cons:** Contains 3.66% denatured alcohol and perfume. As with Cocoa Nourish, the listing mentions hyaluronic acid but the printed ingredient list does not show it.
@@ -110,7 +110,7 @@ This has the best formula of the five and our highest score, but the bottle is s
 - **Key moisturisers**: Glycerin, Panthenol (Vitamin B5), Niacinamide, Avocado Oil, Sunflower Seed Oil
 - **Texture & finish**: Light lotion — non-greasy
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹600 for 118ml (₹5.0/ml)
+- **Price**: \~₹600 for 118ml (\~₹5.1/ml)
 - **Skip it if**: you need one bottle to cover your whole body all winter.
 
 **Pros:** No fragrance, parabens or sulphates. **Cons:** Roughly seven to fifteen times the price per ml of the other four.
@@ -133,7 +133,7 @@ This has the best formula of the five and our highest score, but the bottle is s
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Parachute Advansed Coco Nourish](/reviews/parachute-coco-nourish-lotion/) is cheapest at about ₹0.47 per ml (\~₹200 for 400ml). [Vaseline Deep Moisture](/reviews/vaseline-deep-moisture-lotion/) is next at about ₹0.53 per ml and is the better choice if you get body acne. Prices were checked on Amazon.in in December 2026 and change often.
+[Parachute Advansed Coco Nourish](/reviews/parachute-coco-nourish-lotion/) is cheapest at about ₹0.5 per ml (\~₹200 for 400ml). [Vaseline Deep Moisture](/reviews/vaseline-deep-moisture-lotion/) is next at about ₹0.5 per ml and is the better choice if you get body acne. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 Only [Cetaphil Moisturising Lotion](/reviews/cetaphil-moisturising-lotion/) is clearly fragrance-free. Both NIVEA lotions and the Parachute lotion list perfume, and the Vaseline listing does not print its full ingredients.

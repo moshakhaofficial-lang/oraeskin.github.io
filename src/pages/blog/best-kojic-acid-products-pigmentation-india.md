@@ -47,7 +47,7 @@ A leave-on cream with a kojic acid ester, niacinamide and alpha arbutin. At \~�
 - **Key actives**: Kojic Acid Dipalmitate (2%), Niacinamide, Alpha Arbutin, Tyrostat
 - **Texture & finish**: Light cream — non-greasy
 - **Fragrance**: Added fragrance (citrus)
-- **Price**: \~₹100 for 15g (\~₹7/g)
+- **Price**: \~₹100 for 15g (\~₹6.7/g)
 - **Skip it if**: you have very oily, acne-prone skin (it contains almond oil) or avoid fragranced face products.
 
 **Pros:** Stays on the skin, and combines three pigment-targeting ingredients. **Cons:** Uses the dipalmitate ester rather than pure kojic acid.
@@ -62,7 +62,7 @@ This serum lists pure kojic acid at 1% alongside 10% vitamin C and 4% niacinamid
 
 - **Key actives**: Vitamin C (10%), Niacinamide (4%), Kojic Acid (1%), Ferulic Acid (0.5%)
 - **Texture & finish**: Light serum
-- **Price**: \~₹550 for 30ml (₹19.0/ml)
+- **Price**: \~₹550 for 30ml (\~₹18/ml)
 - **Skip it if**: you only want to spot-treat a few marks, as a \~₹100 cream is enough for that.
 
 **Pros:** Pure kojic acid at a stated strength, with well-studied partners. **Cons:** The most expensive option here.
@@ -78,7 +78,7 @@ Lactic, mandelic and salicylic acids exfoliate and lower underarm pH, which limi
 - **Key actives**: Lactic Acid (4%), Mandelic Acid (1%), Salicylic Acid (1%), Kojic Acid
 - **Texture & finish**: Liquid roll-on — dries clear
 - **Fragrance**: Added fragrance (Flora)
-- **Price**: \~₹400 for 50ml (₹8.0/ml)
+- **Price**: \~₹400 for 50ml (\~₹8/ml)
 - **Skip it if**: you have just shaved or waxed. Wait a day, as the acids will sting.
 
 **Pros:** Treats odour and darkening in one step, with no alcohol or aluminium. **Cons:** It is a deodorant, not an antiperspirant, so it will not reduce sweating. The full ingredient list is not on the listing.

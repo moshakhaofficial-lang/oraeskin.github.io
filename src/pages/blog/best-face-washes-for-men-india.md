@@ -44,7 +44,7 @@ It isn't marketed to men, but this is the best face wash here for oily, breakout
 - **Key actives**: Salicylic Acid (2%), LHA, Zinc
 - **Texture & finish**: Gel — clean, not stripping
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹250 for 100ml (₹2.7/ml)
+- **Price**: \~₹250 for 100ml (\~₹2.5/ml)
 - **Skip it if**: your skin is dry or sensitive. Use it once a day to start.
 
 **Pros:** The ingredient with the best evidence for blackheads and acne, at a stated strength. **Cons:** It can feel drying at first, so follow it with a moisturiser.
@@ -60,7 +60,7 @@ One of the most popular face wash on Amazon India. It is a soap-free gel that cl
 - **Key actives**: Neem Extract, Turmeric Extract
 - **Texture & finish**: Gel — fresh, clean
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹300 for 400ml (₹0.75/ml)
+- **Price**: ₹300 for 400ml (\~₹0.8/ml)
 - **Skip it if**: you have active acne and want something proven to treat it.
 
 **Pros:** Cheap per ml and gentle enough for twice-daily use. **Cons:** The listing names only neem and turmeric, not the full ingredient list. Neem has much weaker evidence for acne than salicylic acid.
@@ -129,7 +129,7 @@ No. Men's skin tends to be oilier, so a wash for oily or acne-prone skin usually
 [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/). Salicylic acid clears clogged pores and has the strongest evidence of anything here. For painful, cystic acne, see a dermatologist.
 
 ### Which is the best value?
-[Himalaya Purifying Neem](/reviews/himalaya-neem-facewash/) is cheapest at about ₹0.75 per ml in the 400ml size, followed by [Muuchstac](/reviews/muuchstac-ocean-facewash/) at about ₹0.93 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Himalaya Purifying Neem](/reviews/himalaya-neem-facewash/) is cheapest at about ₹0.8 per ml in the 400ml size, followed by [Muuchstac](/reviews/muuchstac-ocean-facewash/) at about ₹1 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 2% Salicylic Acid Face Wash](/reviews/minimalist-salicylic-cleanser/) is fragrance-free. Garnier Men and Muuchstac add fragrance, and the Himalaya listing doesn't say.

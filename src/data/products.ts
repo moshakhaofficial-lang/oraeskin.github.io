@@ -22580,7 +22580,7 @@ export const PRODUCTS: SkincareProduct[] = [
         "whyWeLikeIt": "Three styles in one tool for less than buying a separate straightener and curler.",
         "pros": [
             "Three tools in one",
-            "₹1,499"
+            "Lower price than buying separate tools"
         ],
         "cons": [
             "The specification table lists a maximum temperature of 55°C, which looks like a listing error",
@@ -24486,8 +24486,11 @@ export function approxPrice(n: number): string {
     const step = n < 100 ? 10 : n < 1000 ? 50 : 100;
     return `~₹${(Math.round(n / step) * step).toLocaleString('en-IN')}`;
 }
+// The rounded figure pages display; per-unit prices use it so readers can check the sum
+export const shownPrice = (p: { priceEst: string }) => Number(p.priceEst.replace(/[^\d]/g, ''));
 export function approxUnitPrice(perUnit: number): string {
-    return `~₹${perUnit >= 3 ? Math.round(perUnit) : perUnit.toFixed(1)}`;
+    // One decimal below ₹10, where whole-rupee rounding would be visibly off
+    return `~₹${perUnit >= 10 ? Math.round(perUnit) : Number(perUnit.toFixed(1))}`;
 }
 
 // Live Amazon image links (hotlinked, never stored). scripts/refresh-amazon-images.mjs fills this file during the

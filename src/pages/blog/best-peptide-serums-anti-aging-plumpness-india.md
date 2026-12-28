@@ -42,7 +42,7 @@ Peptides are short chains of amino acids. **Signal peptides** such as Matrixyl 3
 - **Key actives**: Matrixyl 3000 (7%), Bio-Placenta (plant peptides, 3%), Hyaluronic Acid
 - **Texture & finish**: Light Serum — smooth, slightly tacky
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹650 for 30ml (\~₹21/ml)
+- **Price**: \~₹650 for 30ml (\~₹22/ml)
 - **Skip it if**: you expect retinoid-level results; peptide evidence is more modest.
 
 **Pros:** Non-irritating, can be used daily. **Cons:** Peptide evidence is weaker than for retinoids.
@@ -58,7 +58,7 @@ Copper peptides plus several signal peptides, at a premium price.
 - **Key actives**: Copper Tripeptide-1 (1%), Matrixyl peptides, Hyaluronic Acid
 - **Texture & finish**: Light Serum (blue tint from copper) — smooth
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹2,700 for 30ml (\~₹89/ml)
+- **Price**: \~₹2,700 for 30ml (\~₹90/ml)
 - **Skip it if**: you use strong acids or vitamin C (L-ascorbic acid) in the same routine; copper peptides are best kept apart from them.
 
 **Pros:** Copper peptides plus Matrixyl peptides, fragrance-free. **Cons:** About five times the Minimalist price.
@@ -101,7 +101,7 @@ A fragrance-free ceramide cream to seal the routine.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹7.5 per ml (\~₹400 for 50ml). [Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/) is next at about ₹21 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹8 per ml (\~₹400 for 50ml). [Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/) is next at about ₹22 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist Multi Peptide Serum (7% Matrixyl 3000)](/reviews/minimalist-multi-peptide/), [The Ordinary Multi-Peptide + Copper Peptides 1%](/reviews/the-ordinary-multi-peptide-copper/), [EQQUALBERRY Bakuchiol Plumping Serum](/reviews/eqqualberry-bakuchiol-serum/) and [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

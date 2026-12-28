@@ -42,7 +42,7 @@ Alpha arbutin slows **tyrosinase**, the enzyme skin uses to make melanin. That m
 - **Key actives**: 2% Alpha Arbutin, 1% Hyaluronic Acid, Hydroxyphenoxy Propionic Acid (HPA)
 - **Texture & finish**: Featherlight Serum — bare-skin hydrated
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 30ml (₹16.0/ml)
+- **Price**: \~₹500 for 30ml (\~₹17/ml)
 - **Skip it if**: you are looking for active exfoliation or pore unclogging (use Salicylic Acid instead).
 
 **Pros:** One of the safest, most effective dark spot ingredients for melanin-rich skin. **Cons:** Requires strict daily sunscreen use to prevent UV from reversing fading progress.
@@ -74,7 +74,7 @@ Arbutin plus niacinamide in a hydrating rice-water base.
 - **Key actives**: Rice Bran Water, Alpha Arbutin (2%), Niacinamide
 - **Texture & finish**: Light Essence-Serum — dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹1,100 for 30ml (\~₹38/ml)
+- **Price**: \~₹1,100 for 30ml (\~₹37/ml)
 - **Skip it if**: you want the strongest single-active spot treatment.
 
 **Pros:** Arbutin and niacinamide together. **Cons:** \~₹1,100 for 30ml.
@@ -105,7 +105,7 @@ Arbutin will not work without daily sun protection.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/) works out cheapest at about ₹16 per ml (\~₹500 for 30ml). [The Ordinary Alpha Arbutin 2% + HA](/reviews/the-ordinary-alpha-arbutin-2/) is next at about ₹32 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/) works out cheapest at about ₹17 per ml (\~₹500 for 30ml). [The Ordinary Alpha Arbutin 2% + HA](/reviews/the-ordinary-alpha-arbutin-2/) is next at about ₹32 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist 2% Alpha Arbutin Face Serum](/reviews/minimalist-alpha-arbutin/), [The Ordinary Alpha Arbutin 2% + HA](/reviews/the-ordinary-alpha-arbutin-2/), [Beauty of Joseon Glow Deep Serum Rice + Arbutin](/reviews/boj-glow-deep-serum/) and [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

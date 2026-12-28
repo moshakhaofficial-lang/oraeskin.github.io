@@ -41,7 +41,7 @@ A gentle granactive retinoid for prevention and texture with low irritation.
 - **Key actives**: 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate), Dimethyl Isosorbide
 - **Texture & finish**: Silky Emulsion Fluid — featherlight satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹650 for 30ml (\~₹21/ml)
+- **Price**: \~₹650 for 30ml (\~₹22/ml)
 - **Skip it if**: you are pregnant or breastfeeding.
 
 **Pros:** Bypasses the enzymatic conversion cascade, binding directly to cellular receptors. **Cons:** Slightly higher price point than basic entry retinol serums.
@@ -84,7 +84,7 @@ Retinal 0.1% eye cream with caffeine and peptides, for early lines around the ey
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) works out cheapest at about ₹18 per ml (\~₹550 for 30ml). [Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) is next at about ₹21 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) works out cheapest at about ₹18 per ml (\~₹550 for 30ml). [Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) is next at about ₹22 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/), [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) and [Minimalist Vitamin K + Retinal 0.1% Under Eye Cream](/reviews/minimalist-caffeine-eye-serum/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

@@ -57,7 +57,7 @@ A gentle 10% vitamin C derivative to support even tone.
 - **Key actives**: 10% Ethyl Ascorbic Acid, 1% Centella Asiatica Extract, Polyhydroxy Acid (PHA)
 - **Texture & finish**: Silky Water Fluid — fast-absorbing satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹600 for 30ml (\~₹19/ml)
+- **Price**: \~₹600 for 30ml (\~₹20/ml)
 - **Skip it if**: you require an intense 20% L-Ascorbic Acid formula and your skin is already resilient.
 
 **Pros:** 86% pure Vitamin C content in a thermally stable, non-oxidizing molecule. **Cons:** Takes 4-6 weeks of consistent morning use to see noticeable fading of deep dark marks.
@@ -116,7 +116,7 @@ Retinal, caffeine and peptides for the eye area.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹7.5 per ml (\~₹400 for 50ml). [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) is next at about ₹18 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹8 per ml (\~₹400 for 50ml). [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) is next at about ₹18 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist SPF 50 Multi-Vitamin Sunscreen](/reviews/minimalist-spf50/), [Minimalist 10% Vitamin C Face Serum](/reviews/minimalist-vitc-10/), [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/), [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) and [Minimalist Vitamin K + Retinal 0.1% Under Eye Cream](/reviews/minimalist-caffeine-eye-serum/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

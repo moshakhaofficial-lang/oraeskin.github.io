@@ -48,7 +48,7 @@ Retinol, caffeine and two peptides in one unscented gel cream, with a cooling me
 - **Key actives**: Retinol, Caffeine, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7
 - **Texture & finish**: Gel cream with roller — cooling
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹350 for 15ml (\~₹22/ml)
+- **Price**: \~₹350 for 15ml (\~₹23/ml)
 - **Skip it if**: you are pregnant or breastfeeding, or your eyelids are very sensitive.
 
 **Pros:** The most useful combination of actives here, and unscented. **Cons:** The retinol strength isn't stated, and it is less established than the big brands. If you are new to retinol, start every other night.
@@ -64,7 +64,7 @@ A comfortable cream with two peptides and plant extracts, with the full ingredie
 - **Key actives**: Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Daisy Flower Extract, Cucumber Extract
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Allergen-free fragrance (as stated on the listing)
-- **Price**: \~₹350 for 20g (\~₹17/g)
+- **Price**: \~₹350 for 20g (\~₹18/g)
 - **Skip it if**: your dark circles are deep and hereditary.
 
 **Pros:** Peptides plus a moisturising base, and full transparency. **Cons:** Fragrance isn't ideal near the eyes.
@@ -80,7 +80,7 @@ Caffeine can briefly tighten puffy under-eyes, which makes this the most sensibl
 - **Key actives**: Caffeine, Coffee Extract, Hyaluronic Acid, Vitamin E
 - **Texture & finish**: Cream gel — light
 - **Fragrance**: Added fragrance (coffee)
-- **Price**: \~₹250 for 15ml (\~₹18/ml)
+- **Price**: \~₹250 for 15ml (\~₹17/ml)
 - **Skip it if**: your circles are mainly brown pigment rather than puffiness.
 
 **Pros:** Caffeine in a light gel. **Cons:** The caffeine strength isn't stated, and the full ingredient list isn't on the listing.
@@ -96,7 +96,7 @@ A nourishing herbal cream with wheat germ oil and vitamin E for dry under-eye sk
 - **Key actives**: Wheat Germ Oil, Vitamin E, Cipadessa Baccifera, Winter Begonia
 - **Texture & finish**: Cream — soft
 - **Fragrance**: Added fragrance (floral)
-- **Price**: \~₹150 for 15ml (\~₹12/ml)
+- **Price**: \~₹150 for 15ml (\~₹10/ml)
 - **Skip it if**: you want proven ingredients for dark circles, or have a wheat allergy.
 
 **Pros:** Very cheap, and fine for dryness. **Cons:** Its herbal actives have little evidence for dark circles, and the full ingredient list isn't on the listing.
@@ -112,7 +112,7 @@ The most popular eye product of the five. It is a cucumber and aloe gel that fee
 - **Key actives**: Cucumber, Aloe Vera, Almond Oil
 - **Texture & finish**: Gel — cooling
 - **Fragrance**: Added fragrance (cucumber)
-- **Price**: \~₹200 for 20ml (\~₹9/ml)
+- **Price**: \~₹200 for 20ml (\~₹10/ml)
 - **Skip it if**: you want a real treatment for lines or dark circles.
 
 **Pros:** Cheap and soothing. **Cons:** The listing names retinol as an active, but its description mentions only cucumber, aloe and almond oil, and the full ingredient list isn't printed. It has the lowest rating here.

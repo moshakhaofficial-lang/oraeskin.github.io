@@ -55,7 +55,7 @@ An oil-free B5 gel that hydrates and seals lightly.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹250 for 30g (\~₹8/g)
+- **Price**: \~₹250 for 30g (\~₹8.3/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -82,7 +82,7 @@ Ceramides and hyaluronic acid to repair the barrier.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹7.5 per ml (\~₹400 for 50ml). [COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/) is next at about ₹14 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹8 per ml (\~₹400 for 50ml). [COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/) is next at about ₹14 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [COSRX Advanced Snail 96 Mucin Power Essence](/reviews/cosrx-snail-96-essence/), [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) and [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

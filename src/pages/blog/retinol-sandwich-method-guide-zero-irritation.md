@@ -74,7 +74,7 @@ A lower-irritation retinoid if retinol still stings when sandwiched.
 - **Key actives**: 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate), Dimethyl Isosorbide
 - **Texture & finish**: Silky Emulsion Fluid — featherlight satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹650 for 30ml (\~₹21/ml)
+- **Price**: \~₹650 for 30ml (\~₹22/ml)
 - **Skip it if**: you are pregnant or breastfeeding.
 
 **Pros:** Bypasses the enzymatic conversion cascade, binding directly to cellular receptors. **Cons:** Slightly higher price point than basic entry retinol serums.
@@ -90,7 +90,7 @@ An oil-free B5 gel if a rich cream feels too heavy.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹250 for 30g (\~₹8/g)
+- **Price**: \~₹250 for 30g (\~₹8.3/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -101,7 +101,7 @@ An oil-free B5 gel if a rich cream feels too heavy.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹7.5 per ml (\~₹400 for 50ml). [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) is next at about ₹18 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) works out cheapest at about ₹8 per ml (\~₹400 for 50ml). [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/) is next at about ₹18 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/), [Minimalist 0.3% Retinol Face Serum in Squalane](/reviews/minimalist-retinol-03/), [Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) and [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

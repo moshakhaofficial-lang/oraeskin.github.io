@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogPost.astro
-title: "Best Sunscreen for Men in India: Sweat-Resistant, Zero White Cast SPF 50 Picks"
+title: "Best Sunscreen for Men in India: Sweat-Resistant, Low White Cast SPF 50 Picks"
 image: "/images/products/minimalist-spf50.jpg"
 date: "2026-09-10"
 updated: "2026-11-01"

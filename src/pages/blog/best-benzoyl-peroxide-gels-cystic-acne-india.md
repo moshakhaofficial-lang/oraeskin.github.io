@@ -48,7 +48,7 @@ Plain 2.5% benzoyl peroxide in a glycerin gel, with the full formula on the list
 - **Key actives**: Benzoyl Peroxide (2.5%)
 - **Texture & finish**: Water-Based Gel — dries clear
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹150 for 20g (\~₹8/g)
+- **Price**: ₹150 for 20g (\~₹7.5/g)
 - **Skip it if**: you have very dry or eczema-prone skin, or are pregnant and have not checked with your doctor.
 
 **Pros:** 2.5% benzoyl peroxide, the gentlest effective strength. **Cons:** Bleaches towels, pillowcases and clothes.
@@ -64,7 +64,7 @@ Plain 2.5% benzoyl peroxide in a glycerin gel, with the full formula on the list
 - **Key actives**: Benzoyl Peroxide (2.5%)
 - **Texture & finish**: Gel — dries clear
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹100 for 30g (\~₹3/g)
+- **Price**: \~₹100 for 30g (\~₹3.3/g)
 - **Skip it if**: you have very dry or sensitive skin.
 
 **Pros:** 2.5% benzoyl peroxide. **Cons:** The listing gives only the active ingredient, not the full formula.
@@ -80,7 +80,7 @@ Salicylic acid and niacinamide, for skin that cannot tolerate benzoyl peroxide.
 - **Key actives**: 2% Salicylic Acid, 6% Nicotinamide (Niacinamide), Allantoin
 - **Texture & finish**: Targeted Clear Gel — quick-drying film
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹200 for 30g (\~₹7/g)
+- **Price**: ₹200 for 30g (\~₹6.7/g)
 - **Skip it if**: you plan to slather it across the entire face like a regular moisturizer.
 
 **Pros:** High 6% Nicotinamide concentration quickly subdues inflammatory redness. **Cons:** Can cause localized flaking if applied too aggressively more than twice daily.
@@ -96,7 +96,7 @@ A light, oil-free gel moisturiser to offset benzoyl peroxide dryness.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹250 for 30g (\~₹8/g)
+- **Price**: \~₹250 for 30g (\~₹8.3/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.
@@ -107,7 +107,7 @@ A light, oil-free gel moisturiser to offset benzoyl peroxide dryness.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Persol AC 2.5 Benzoyl Peroxide Gel](/reviews/persol-ac-2-5-gel/) works out cheapest at about ₹3.4 per g (\~₹100 for 30g). [Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/) is next at about ₹6.7 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Persol AC 2.5 Benzoyl Peroxide Gel](/reviews/persol-ac-2-5-gel/) works out cheapest at about ₹3.3 per g (\~₹100 for 30g). [Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/) is next at about ₹6.7 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Benzac AC 2.5% Benzoyl Peroxide Gel](/reviews/benzac-ac-2-5-gel/), [Sebogel Salicylic Acid & Nicotinamide Blemish Gel](/reviews/sebogel-spot-gel/) and [Minimalist Vitamin B5 10% Moisturizer](/reviews/minimalist-b5-moisturizer/) are fragrance-free. The listing for Persol AC 2.5 Benzoyl Peroxide Gel does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

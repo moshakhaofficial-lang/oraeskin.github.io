@@ -42,7 +42,7 @@ Melts water-resistant sunscreen and rinses clean.
 - **Key actives**: Kokum Butter, Sunflower Seed Oil, Argan Oil, Vitamin E
 - **Texture & finish**: Solid Balm, Melts to Oil — soft, non-drying
 - **Fragrance**: Added Fragrance
-- **Price**: \~₹500 for 90g (\~₹6/g)
+- **Price**: \~₹500 for 90g (\~₹5.6/g)
 - **Skip it if**: you avoid fragrance, or have very acne-prone skin that reacts to rich oils and waxes.
 
 **Pros:** Melts sunscreen and makeup quickly. **Cons:** Contains fragrance.
@@ -74,7 +74,7 @@ A gentle, fragrance-free foam.
 - **Key actives**: 3 Essential Ceramides (1, 3, 6-II), Niacinamide, Hyaluronic Acid
 - **Texture & finish**: Clear Foaming Gel — fresh & clean without tightness
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹1,100 for 236ml (\~₹5/ml)
+- **Price**: \~₹1,100 for 236ml (\~₹4.7/ml)
 - **Skip it if**: you have extremely dry, parched skin that does not tolerate any foam.
 
 **Pros:** Contains 3 skin-identical ceramides that prevent moisture loss during washing. **Cons:** Larger bottle size has a higher upfront price, though cost-per-ml is excellent.
@@ -90,7 +90,7 @@ A soap-free, hydrating cleanser.
 - **Key actives**: Niacinamide (Vitamin B3), Panthenol (Pro-Vitamin B5), Glycerin
 - **Texture & finish**: Non-Foaming Cream Lotion — ultra soft & calmed
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹350 for 118ml (₹3.0/ml)
+- **Price**: \~₹350 for 118ml (\~₹3/ml)
 - **Skip it if**: you want a squeaky clean foaming feeling to remove heavy grease.
 
 **Pros:** Sulphate-free, low-foaming and non-stripping. **Cons:** Cannot remove heavy waterproof silicone sunscreens on its own.

@@ -44,7 +44,7 @@ Plant oils and butters with carnauba wax instead of beeswax or petroleum.
 - **Key actives**: Castor Oil, Cocoa Butter, Shea Butter, Olive Oil, Carnauba Wax
 - **Texture & finish**: Tinted Balm Stick — soft tint
 - **Fragrance**: Added Flavour
-- **Price**: \~₹250 for 12g (\~₹22/g)
+- **Price**: \~₹250 for 12g (\~₹21/g)
 - **Skip it if**: you need sun protection; carrot seed oil is not an SPF.
 
 **Pros:** Vegan: no beeswax or petroleum. **Cons:** Contains added flavour.
@@ -60,7 +60,7 @@ Certified-organic oils and butters, petroleum-free, but it contains beeswax.
 - **Key actives**: Apricot Kernel Oil, Castor Oil, Rosehip Oil, Jojoba Oil, Cocoa Butter, Shea Butter
 - **Texture & finish**: Balm — glossy
 - **Fragrance**: Essential Oil (blood orange)
-- **Price**: \~₹250 for 5g (\~₹48/g)
+- **Price**: \~₹250 for 5g (\~₹50/g)
 - **Skip it if**: you are vegan (it has beeswax) or react to citrus oils.
 
 **Pros:** Petroleum-free, certified-organic oils. **Cons:** Contains beeswax, so not vegan.
@@ -76,7 +76,7 @@ Petroleum-free and fragrance-free, made for sensitive lips. It contains beeswax.
 - **Key actives**: Shea Butter, Panthenol, Glycerin, Bisabolol, Castor Oil
 - **Texture & finish**: Soft Balm (tube) — glossy, cushioned
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹600 for 10ml (\~₹59/ml)
+- **Price**: \~₹600 for 10ml (\~₹60/ml)
 - **Skip it if**: you avoid beeswax.
 
 **Pros:** Fragrance-free, made for sensitive lips. **Cons:** No SPF, so pair with an SPF balm in the day.
@@ -92,10 +92,10 @@ An Ayurvedic kokum butter and rose balm. It contains honey, and the full ingredi
 - **Key actives**: Kokum Butter, Rose Petal Concentrate, Honey
 - **Texture & finish**: Balm (tin) — soft sheen
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: ₹850 for 4g (\~₹8500/g)
+- **Price**: ₹850 for 4g (\~₹213/g)
 - **Skip it if**: you are vegan (it contains honey) or on a budget.
 
-**Pros:** Petroleum-free. **Cons:** ₹850 for 4g, over ₹200 per gram.
+**Pros:** Petroleum-free. **Cons:** ₹850 for 4g, over \~₹213 per gram.
 
 📖 **[Read our full Forest Essentials Rose Lip Balm review](/reviews/forest-essentials-rose-lip-balm/)** · 👉 **[Check live price on Amazon.in](https://www.amazon.in/dp/B00V4JP4PM?tag=oraeskin-21)**
 
@@ -103,7 +103,7 @@ An Ayurvedic kokum butter and rose balm. It contains honey, and the full ingredi
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Plum Candy Melts Vegan Lip Balm](/reviews/plum-candy-melts-lip-balm/) works out cheapest at about ₹22 per g (\~₹250 for 12g). [Juicy Chemistry Organic Lip Balm with Blood Orange & Rosehip](/reviews/juicy-chemistry-lip-balm/) is next at about ₹48 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Plum Candy Melts Vegan Lip Balm](/reviews/plum-candy-melts-lip-balm/) works out cheapest at about ₹21 per g (\~₹250 for 12g). [Juicy Chemistry Organic Lip Balm with Blood Orange & Rosehip](/reviews/juicy-chemistry-lip-balm/) is next at about ₹50 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Aquaphor Lip Repair](/reviews/aquaphor-lip-repair/) is fragrance-free. [Plum Candy Melts Vegan Lip Balm](/reviews/plum-candy-melts-lip-balm/) contains added fragrance or flavour. [Juicy Chemistry Organic Lip Balm with Blood Orange & Rosehip](/reviews/juicy-chemistry-lip-balm/) contains essential oils, which can also irritate. The listing for Forest Essentials Rose Lip Balm does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

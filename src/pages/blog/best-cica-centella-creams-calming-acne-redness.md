@@ -42,7 +42,7 @@ Look for centella high in the ingredient list, plus barrier ingredients such as 
 - **Key actives**: Centella Asiatica Extract (72%), 4 Ceramides, Tranexamic Acid (<2%)
 - **Texture & finish**: Light Gel-Cream — soft, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹1,100 for 75ml (₹15.0/ml)
+- **Price**: \~₹1,100 for 75ml (\~₹15/ml)
 - **Skip it if**: you react to peppermint extract.
 
 **Pros:** 72% centella extract. **Cons:** Contains peppermint and ginger extracts, which can bother very sensitive skin.
@@ -58,7 +58,7 @@ Fermented centella and ceramides in a soothing ampoule.
 - **Key actives**: Fermented Centella Asiatica, Probiotic Ferments, Ceramides
 - **Texture & finish**: Light Ampoule — dewy
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹1,700 for 50ml (\~₹35/ml)
+- **Price**: \~₹1,700 for 50ml (\~₹34/ml)
 - **Skip it if**: you prefer to see a full ingredient list before buying.
 
 **Pros:** Fragrance-free, with fermented centella and ceramides for calming. **Cons:** Premium price, and only key ingredients are listed.
@@ -74,7 +74,7 @@ Azelaic acid with centella, for red, acne-prone skin.
 - **Key actives**: Azelaic Acid (10%, brand claim), Hyaluronic Acid, Centella Asiatica
 - **Texture & finish**: Light Gel Serum — hydrated, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹1,800 for 30ml (\~₹59/ml)
+- **Price**: \~₹1,800 for 30ml (\~₹60/ml)
 - **Skip it if**: you have diagnosed rosacea; see a dermatologist, as prescription azelaic acid (15–20%) is usually stronger.
 
 **Pros:** Azelaic acid and centella together, fragrance-free. **Cons:** Premium price for 30ml.
@@ -101,7 +101,7 @@ A rich, fragrance-free balm when a light cream isn't enough.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[SKIN1004 Madagascar Centella Soothing Cream](/reviews/skin1004-centella-soothing-cream/) works out cheapest at about ₹15 per ml (\~₹1,100 for 75ml). [SKIN1004 Centella Probio-Cica Intensive Ampoule](/reviews/skin1004-probio-cica-ampoule/) is next at about ₹35 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[SKIN1004 Madagascar Centella Soothing Cream](/reviews/skin1004-centella-soothing-cream/) works out cheapest at about ₹15 per ml (\~₹1,100 for 75ml). [SKIN1004 Centella Probio-Cica Intensive Ampoule](/reviews/skin1004-probio-cica-ampoule/) is next at about ₹34 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [SKIN1004 Madagascar Centella Soothing Cream](/reviews/skin1004-centella-soothing-cream/), [SKIN1004 Centella Probio-Cica Intensive Ampoule](/reviews/skin1004-probio-cica-ampoule/), [Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum](/reviews/anua-azelaic-10-serum/) and [Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

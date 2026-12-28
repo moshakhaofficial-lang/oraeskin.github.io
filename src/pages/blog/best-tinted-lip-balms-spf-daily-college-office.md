@@ -46,7 +46,7 @@ SPF 50 with three UV filters named on the listing, plus 1% vitamin C, at \~₹25
 - **Key actives**: SPF 50 (Octocrylene, Octinoxate, Avobenzone), Vitamin C (1%), Shea & Cocoa Butter
 - **Texture & finish**: Tinted Balm Stick — sheer tint
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹250 for 4g (\~₹57/g)
+- **Price**: \~₹250 for 4g (\~₹63/g)
 - **Skip it if**: you want a strong colour payoff.
 
 **Pros:** SPF 50 with filters named on the listing. **Cons:** Sheer tint, so not a lipstick replacement.
@@ -62,7 +62,7 @@ SPF 50 PA++++ in a sheer tint.
 - **Key actives**: SPF 50 PA++++, Kojic Acid, Niacinamide
 - **Texture & finish**: Smooth Stick — natural pink tint
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: \~₹250 for 5g (\~₹48/g)
+- **Price**: \~₹250 for 5g (\~₹50/g)
 - **Skip it if**: your lips react to flavoured balms.
 
 **Pros:** Natural pink tint with SPF 50 PA++++. **Cons:** Watermelon flavouring.
@@ -78,7 +78,7 @@ A berry-tinted SPF 50+ balm with kojic acid and vitamin C.
 - **Key actives**: SPF 50+, Kojic Acid (2%), Vitamin C
 - **Texture & finish**: Tinted Balm Stick — sheer berry tint
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹250 for 4g (\~₹59/g)
+- **Price**: \~₹250 for 4g (\~₹63/g)
 - **Skip it if**: you want to check the UV filters before buying.
 
 **Pros:** SPF 50+. **Cons:** The listing does not show the ingredient list or UV filters.
@@ -94,7 +94,7 @@ A clear SPF 30 balm with ceramides, if you prefer no colour.
 - **Key actives**: Avobenzone & Uvinul Filters, Ceramide Complex, Hyaluronic Acid
 - **Texture & finish**: Non-Sticky Butter Balm — natural sheen
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹250 for 8g (\~₹34/g)
+- **Price**: \~₹250 for 8g (\~₹31/g)
 - **Skip it if**: you strictly prefer sweet flavored or strongly tinted colored lip glosses.
 
 **Pros:** Certified SPF 30 broad spectrum UV protection specifically for lips. **Cons:** Requires reapplication every 2 hours if drinking hot beverages.
@@ -105,7 +105,7 @@ A clear SPF 30 balm with ceramides, if you prefer no colour.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/) works out cheapest at about ₹34 per g (\~₹250 for 8g). [WishCare Tinted Lip Balm SPF 50](/reviews/wishcare-tinted-lip-balm-spf50/) is next at about ₹48 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/) works out cheapest at about ₹31 per g (\~₹250 for 8g). [WishCare Tinted Lip Balm SPF 50](/reviews/wishcare-tinted-lip-balm-spf50/) is next at about ₹50 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist SPF 30 Lip Balm with Ceramides](/reviews/minimalist-spf30-lipbalm/) is fragrance-free. The listings for Deconstruct Brightening Tinted Lip Balm SPF 50, WishCare Tinted Lip Balm SPF 50 and Dot & Key Meltie Lip Balm SPF 50+ do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

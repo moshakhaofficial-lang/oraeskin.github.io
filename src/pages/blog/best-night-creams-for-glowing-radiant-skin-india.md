@@ -46,7 +46,7 @@ Niacinamide and hyaluronic acid in a fragrance-free cream, with ingredients list
 - **Key actives**: Niacinamide, Hyaluronic Acid, Glycerin
 - **Texture & finish**: Rich Cream — comfortable, non-greasy
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹1,100 for 50g (\~₹21/g)
+- **Price**: \~₹1,100 for 50g (\~₹22/g)
 - **Skip it if**: you have very oily skin, or are on a tight budget.
 
 **Pros:** Niacinamide is third on the ingredient list. **Cons:** \~₹1,100 for 50g.
@@ -62,7 +62,7 @@ A gentle retinoid for smoother texture over time.
 - **Key actives**: 2% Granactive Retinoid (0.2% Hydroxypinacolone Retinoate), Dimethyl Isosorbide
 - **Texture & finish**: Silky Emulsion Fluid — featherlight satin
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹650 for 30ml (\~₹21/ml)
+- **Price**: \~₹650 for 30ml (\~₹22/ml)
 - **Skip it if**: you are pregnant or breastfeeding.
 
 **Pros:** Bypasses the enzymatic conversion cascade, binding directly to cellular receptors. **Cons:** Slightly higher price point than basic entry retinol serums.
@@ -94,7 +94,7 @@ A small glycolic acid night cream to try for \~₹300.
 - **Key actives**: Glycolic Acid
 - **Texture & finish**: Light Cream — soft
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹300 for 15ml (\~₹19/ml)
+- **Price**: \~₹300 for 15ml (\~₹20/ml)
 - **Skip it if**: you already use a retinoid or strong acid at night.
 
 **Pros:** Glycolic acid for gentle exfoliation. **Cons:** Only 15ml.
@@ -105,7 +105,7 @@ A small glycolic acid night cream to try for \~₹300.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Pilgrim Korean Retinol Night Cream](/reviews/pilgrim-retinol-night-cream/) works out cheapest at about ₹9.8 per g (\~₹500 for 50g). [Cetaphil Bright Healthy Radiance Night Comfort Cream](/reviews/cetaphil-brightening-night-cream/) is next at about ₹21 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Pilgrim Korean Retinol Night Cream](/reviews/pilgrim-retinol-night-cream/) works out cheapest at about ₹10 per g (\~₹500 for 50g). [Cetaphil Bright Healthy Radiance Night Comfort Cream](/reviews/cetaphil-brightening-night-cream/) is next at about ₹22 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Cetaphil Bright Healthy Radiance Night Comfort Cream](/reviews/cetaphil-brightening-night-cream/) and [Minimalist Granactive Retinoid 2% (0.2% HPR)](/reviews/minimalist-granactive-retinoid-2/) are fragrance-free. [Pilgrim Korean Retinol Night Cream](/reviews/pilgrim-retinol-night-cream/) contains added fragrance or flavour. The listing for L'Oréal Paris Glycolic Bright Glowing Night Cream does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

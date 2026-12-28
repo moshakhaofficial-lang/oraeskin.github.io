@@ -32,7 +32,7 @@ During hot Indian summers and monsoons, sleeping with air conditioning is essent
 
 ## 1. Dot & Key Rice Water & Ceramide Cream — *Editor's #1 Overnight Sleeping Gel*
 
-Five ceramides with hyaluronic acid, polyglutamic acid and rice water in a fragrance-free cream for about ₹3 per gram. That's a strong barrier formula at a budget price.
+Five ceramides with hyaluronic acid, polyglutamic acid and rice water in a fragrance-free cream for about ₹3.5 per gram. That's a strong barrier formula at a budget price.
 
 - **Overnight Moisture Shield**: Acts like a breathable moisture blanket that halts overnight air-conditioner dehydration.
 - **Pillow-Safe Non-Greasy Jelly**: Melts into the skin in 60 seconds with zero greasy transfer onto pillowcases.

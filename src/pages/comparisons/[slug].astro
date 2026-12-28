@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import { COMPARISONS, type ComparisonItem } from '../../data/comparisons';
-import { getProductById, approxPrice, approxUnitPrice, type SkincareProduct } from '../../data/products';
+import { getProductById, approxPrice, approxUnitPrice, shownPrice, type SkincareProduct } from '../../data/products';
 import { getAmazonAffiliateUrl, SITE_CONFIG } from '../../config/site';
 
 export async function getStaticPaths() {
@@ -35,7 +35,7 @@ const affiliateUrlB = getAmazonAffiliateUrl(productB.amazonUrl || productB.affil
 // Value verdict from live prices so it never goes stale
 function unitPrice(p: SkincareProduct) {
     const m = p.size.match(/(\d+(?:\.\d+)?)\s*(ml|g)/i);
-    return m ? { per: p.price / parseFloat(m[1]), unit: m[2].toLowerCase() } : null;
+    return m ? { per: shownPrice(p) / parseFloat(m[1]), unit: m[2].toLowerCase() } : null;
 }
 const unitA = unitPrice(productA);
 const unitB = unitPrice(productB);

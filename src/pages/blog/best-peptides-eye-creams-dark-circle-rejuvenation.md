@@ -69,7 +69,7 @@ A caffeine serum with a retinol-peptide blend and a cooling roller.
 - **Key actives**: 5% Caffeine, 1% Hyaluronic Acid, Retinol Peptide Blend
 - **Texture & finish**: Fluid Gel — cooling fresh
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹500 for 15ml (\~₹34/ml)
+- **Price**: \~₹500 for 15ml (\~₹33/ml)
 - **Skip it if**: you prefer using clean ring fingers or have broken skin around the eye.
 
 **Pros:** Metal roller-ball applicator provides immediate chilled depuffing benefits. **Cons:** 15ml volume runs out faster than standard 30ml dropper bottles.
@@ -87,7 +87,7 @@ A caffeine serum with a retinol-peptide blend and a cooling roller.
 Peptides are gentle and well tolerated, so they suit sensitive eyes and can be used morning and night. The evidence for visible change is modest compared with retinoids, so think of them as a comfortable everyday option rather than a dramatic fix.
 
 ### Which is the best value?
-[The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/) works out cheapest at about ₹34 per ml (\~₹500 for 15ml). [Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/) is next at about ₹43 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/) works out cheapest at about ₹33 per ml (\~₹500 for 15ml). [Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/) is next at about ₹43 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Minimalist Vitamin K + Retinal 0.1% Under Eye Cream](/reviews/minimalist-caffeine-eye-serum/), [Beauty of Joseon Revive Eye Serum: Ginseng + Retinal](/reviews/boj-revive-eye-serum/) and [The Derma Co 5% Caffeine Under-Eye Serum with Roller](/reviews/dermaco-5-caffeine-serum/) are fragrance-free. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

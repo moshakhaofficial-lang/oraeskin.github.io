@@ -23,9 +23,12 @@ const bodyText = rawContent.replace(/^---[\s\S]*?\n---\n/, '').replace(/\]\([^)]
 const readMinutes = Math.max(2, Math.round(bodyText.split(/\s+/).filter(Boolean).length / 200));
 const topicText = [frontmatter.title, frontmatter.category, frontmatter.keywords, frontmatter.description].filter(Boolean).join(' ');
 // A guide that links products only shows those; topic matches are for articles that link none
-const linked = new Set(mentionedAsins.map(a => PRODUCT_SEARCH_FALLBACKS[a] || a));
+const linkOrder = mentionedAsins.map(a => PRODUCT_SEARCH_FALLBACKS[a] || a);
+const linked = new Set(linkOrder);
 const relatedProducts = getRelatedProducts(topicText, mentionedAsins, linked.size ? 500 : 6)
     .filter(p => !linked.size || linked.has(p.asin))
+    // Linked products appear in the order the article introduces them
+    .sort((a, b) => linked.size ? linkOrder.indexOf(a.asin) - linkOrder.indexOf(b.asin) : 0)
     .slice(0, 6);
 // Buying guides open with the top pick; how-to articles answer first and show it afterwards
 const isBuyingGuide = /\b(best|top)\b|under ₹|\bvs\b/i.test(frontmatter.title);

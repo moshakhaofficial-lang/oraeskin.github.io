@@ -66,7 +66,7 @@ Lactic acid and 1% salicylic acid in a mild, sulphate-free base with ceramides a
 - **Key actives**: Lactic Acid, 1% Salicylic Acid, Rice & Konjac Phytoceramides, Sodium Hyaluronate
 - **Texture**: Creamy gel — soft, not stripped
 - **Fragrance**: Strong vanilla-caramel fragrance
-- **Price**: \~₹350 for 236ml (₹1.4/ml)
+- **Price**: \~₹350 for 236ml (\~₹1.5/ml)
 - **Skip it if**: you react to fragrance.
 
 **Pros:** Gentle, with barrier-friendly extras. **Cons:** Milder on heavy tan, and the scent is strong.
@@ -82,7 +82,7 @@ Glycolic and lactic acid to exfoliate, plus niacinamide and an azelaic acid deri
 - **Key actives**: Glycolic Acid, Lactic Acid, Niacinamide, Potassium Azeloyl Diglycinate, Calendula
 - **Texture**: Gel — clean rinse
 - **Fragrance**: Added fragrance and colours
-- **Price**: \~₹300 for 250ml (₹1.3/ml)
+- **Price**: \~₹300 for 250ml (\~₹1.2/ml)
 - **Skip it if**: your skin is dry or sensitive; the base contains a sulphate surfactant.
 
 **Pros:** The most pigment-focused formula. **Cons:** Sulphate base, and only the 8% total is stated, not each acid.
@@ -98,7 +98,7 @@ Mild glycolic acid with 2% niacinamide and kojic acid in a large 300ml bottle, a
 - **Key actives**: 1% Glycolic Acid, 2% Niacinamide, Kojic Acid, Glutathione, Caffeine
 - **Texture**: Gel — fresh
 - **Fragrance**: Guava fragrance (the spec table says fragrance-free, but fragrance is on the ingredient list)
-- **Price**: \~₹300 for 300ml (₹1.05/ml)
+- **Price**: \~₹300 for 300ml (\~₹1/ml)
 - **Skip it if**: you need a fragrance-free wash.
 
 **Pros:** Cheapest per ml, with useful extras. **Cons:** Only 1% glycolic acid, and glutathione does little in a rinse-off wash.
@@ -114,7 +114,7 @@ If you like a scrub, choose one with **round beads**, not crushed shells. This o
 - **Key actives**: Lactic Acid (10% as claimed), Jojoba Beads, Centella Water, Aloe Vera
 - **Texture**: Cream scrub
 - **Fragrance**: Not disclosed on the listing
-- **Price**: \~₹300 for 200g (₹1.6/g)
+- **Price**: \~₹300 for 200g (\~₹1.5/g)
 - **Skip it if**: you have body acne, eczema, or freshly shaved or waxed skin.
 
 **Pros:** Round beads, plus lactic acid. **Cons:** Only key ingredients are listed, and any scrub can darken skin if you rub hard.

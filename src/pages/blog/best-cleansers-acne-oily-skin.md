@@ -50,7 +50,7 @@ Salicylic acid dissolves in oil, so it gets into pores and loosens blackheads an
 - **Key actives**: 2% Salicylic Acid, Capryloyl Salicylic Acid (LHA), Zinc PCA
 - **Texture & finish**: Light gel — clean, matte
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹250 for 100ml (₹2.7/ml)
+- **Price**: \~₹250 for 100ml (\~₹2.5/ml)
 - **Skip it if**: your skin is dry, flaky or stinging.
 
 **Pros:** The strongest salicylic acid level sold over the counter, at a low price. **Cons:** Twice a day can be drying, so many people use it at night only.
@@ -66,7 +66,7 @@ A gel-to-foam wash that removes oil and sunscreen but leaves ceramides and niaci
 - **Key actives**: 3 Ceramides (1, 3, 6-II), Niacinamide, Hyaluronic Acid
 - **Texture & finish**: Clear foaming gel — fresh, not tight
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹1,100 for 236ml (\~₹5/ml)
+- **Price**: \~₹1,100 for 236ml (\~₹4.7/ml)
 - **Skip it if**: your skin is very dry; a cream cleanser suits you better.
 
 **Pros:** Gentle, barrier-friendly and a popular wash. **Cons:** A high upfront price, and no acne active.
@@ -98,7 +98,7 @@ Benzoyl peroxide kills the bacteria behind red, swollen pimples. 2.5% works abou
 - **Key actives**: 2.5% Benzoyl Peroxide, 5 Ceramides, Aloe Vera
 - **Texture & finish**: Gel — clean, not stripping
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹250 for 100ml (₹2.7/ml)
+- **Price**: \~₹250 for 100ml (\~₹2.5/ml)
 - **Skip it if**: your skin is very dry, or you can't keep it off coloured towels and pillowcases.
 
 **Pros:** Proven against inflamed acne, and works on chest and back too. **Cons:** Bleaches fabric. Leave it on for 1–2 minutes before rinsing so it has time to work.
@@ -114,7 +114,7 @@ An acid-free foaming gel with zinc PCA. Because it doesn't exfoliate, it's safe 
 - **Key actives**: Zinc PCA, thermal spring water
 - **Texture & finish**: Clear foaming gel — clean, oil-free
 - **Fragrance**: Added fragrance
-- **Price**: \~₹1,300 for 200ml (\~₹7/ml)
+- **Price**: \~₹1,300 for 200ml (\~₹6.5/ml)
 - **Skip it if**: you're on a budget or react to fragrance.
 
 **Pros:** Pairs safely with strong treatments. **Cons:** Expensive, and doesn't unclog pores by itself.
@@ -130,7 +130,7 @@ An unscented, soap-free foam with glycerin, sunflower oil and shea butter. Skin 
 - **Key actives**: Glycerin, Sunflower Seed Oil, Shea Butter
 - **Texture & finish**: Soft foaming gel — clean, comfortable
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹500 for 118ml (\~₹4/ml)
+- **Price**: \~₹500 for 118ml (\~₹4.2/ml)
 - **Skip it if**: you want a wash that treats acne.
 
 **Pros:** Gentle and unscented. **Cons:** No acne active, and a small bottle for the price.
@@ -146,7 +146,7 @@ A soap- and sulphate-free gel with zinc PCA to control shine without the strippe
 - **Key actives**: Zinc PCA
 - **Texture & finish**: Clear gel — shine-free, soft
 - **Fragrance**: Fragrance-free
-- **Price**: \~₹300 for 150ml (₹2.1/ml)
+- **Price**: \~₹300 for 150ml (\~₹2/ml)
 - **Skip it if**: you need a wash for blackheads or pimples.
 
 **Pros:** Gentle oil control at a low price per ml. **Cons:** Low foam, no exfoliating acid, and the full ingredient list isn't on the listing.
@@ -157,12 +157,12 @@ A soap- and sulphate-free gel with zinc PCA to control shine without the strippe
 
 ## 8. Himalaya Purifying Neem Face Wash — *Cheapest per ml*
 
-A soap-free gel at about ₹0.75 per ml in the 400ml family size.
+A soap-free gel at about ₹0.8 per ml in the 400ml family size.
 
 - **Key actives**: Neem, Turmeric
 - **Texture & finish**: Gel — fresh, clean
 - **Fragrance**: Not disclosed on the listing
-- **Price**: ₹300 for 400ml (₹0.75/ml)
+- **Price**: ₹300 for 400ml (\~₹0.8/ml)
 - **Skip it if**: you have active acne; neem has much weaker evidence than salicylic acid or benzoyl peroxide.
 
 **Pros:** Very cheap and well liked. **Cons:** The full ingredient list isn't on the listing.
@@ -223,4 +223,4 @@ Yes, as long as it's soap-free and doesn't leave your skin tight. All eight pick
 Salicylic acid is better for blackheads, whiteheads and oily pores. Benzoyl peroxide is better for red, inflamed pimples. Don't use both washes on the same day when you're starting out.
 
 ### Which is the best value?
-[Himalaya Neem](/reviews/himalaya-neem-facewash/) is cheapest at about ₹0.75 per ml, and [Re'equil](/reviews/reequil-oil-control-facewash/) costs about ₹2 per ml. For acne, [The Derma Co 1%](/reviews/dermaco-1-salicylic-facewash/) at about ₹2.5 per ml is the best value. Prices were checked on Amazon.in on 27 November 2026 and change often.
+[Himalaya Neem](/reviews/himalaya-neem-facewash/) is cheapest at about ₹0.8 per ml, and [Re'equil](/reviews/reequil-oil-control-facewash/) costs about ₹2 per ml. For acne, [The Derma Co 1%](/reviews/dermaco-1-salicylic-facewash/) at about ₹2.5 per ml is the best value. Prices were checked on Amazon.in on 27 November 2026 and change often.

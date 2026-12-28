@@ -46,7 +46,7 @@ A clear SPF 50 PA+++ stick with Uvinul A Plus.
 - **Key actives**: SPF 50 PA+++ (Uvinul A Plus, Octocrylene), Vitamin E, Avocado & Jojoba Oil
 - **Texture & finish**: Clear Stick — natural, no white cast
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹350 for 15g (\~₹24/g)
+- **Price**: \~₹350 for 15g (\~₹23/g)
 - **Skip it if**: you plan to use it as your only morning sunscreen layer.
 
 **Pros:** Clear stick with no white cast, easy to reapply. **Cons:** The listing names only some ingredients.
@@ -94,7 +94,7 @@ SPF 50+ PA++++ with modern UVA filters in a \~₹250 pocket stick.
 - **Key actives**: SPF 50+ PA++++ (Octinoxate, Uvinul A Plus, Octisalate, Tinosorb S)
 - **Texture & finish**: Silicone Stick — invisible
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹300 for 8g (\~₹35/g)
+- **Price**: \~₹300 for 8g (\~₹38/g)
 - **Skip it if**: you need enough to cover arms; 8g runs out fast.
 
 **Pros:** PA++++ UVA rating. **Cons:** Only 8g.
@@ -109,7 +109,7 @@ SPF 50+ PA++++ with modern UVA filters in a \~₹250 pocket stick.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Earth Rhythm Glow Surge Vitamin C & E Sunstick SPF 50](/reviews/earth-rhythm-vitc-sunstick/) works out cheapest at about ₹20 per g (\~₹400 for 20g). [Fixderma Shadow Invisible Sunscreen Stick SPF 50](/reviews/fixderma-sunscreen-stick/) is next at about ₹24 per g. Prices were checked on Amazon.in in December 2026 and change often.
+[Earth Rhythm Glow Surge Vitamin C & E Sunstick SPF 50](/reviews/earth-rhythm-vitc-sunstick/) works out cheapest at about ₹20 per g (\~₹400 for 20g). [Fixderma Shadow Invisible Sunscreen Stick SPF 50](/reviews/fixderma-sunscreen-stick/) is next at about ₹23 per g. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Which suits oily or acne-prone skin?
 [Beauty of Joseon Matte Sun Stick Mugwort + Camellia](/reviews/beauty-of-joseon-matte-sun-stick/) is the pick here that suits oily or acne-prone skin, going by each formula and its listing. Introduce one new product at a time so you can tell what helps and what causes breakouts.

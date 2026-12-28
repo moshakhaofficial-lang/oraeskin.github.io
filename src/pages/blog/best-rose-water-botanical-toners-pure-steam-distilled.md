@@ -41,7 +41,7 @@ Lists only steam-distilled rose water, in a spray bottle.
 - **Key actives**: Steam-Distilled Rose Water
 - **Texture & finish**: Fine Mist — fresh
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: \~₹300 for 200ml (₹1.4/ml)
+- **Price**: \~₹300 for 200ml (\~₹1.5/ml)
 - **Skip it if**: you expect it to treat acne or pigmentation.
 
 **Pros:** Single-ingredient formula. **Cons:** Rose water has limited evidence beyond soothing and hydration.
@@ -73,7 +73,7 @@ A fine Ayurvedic mist, at about ₹12 per ml.
 - **Key actives**: Rose Oil, Fragrance (Rooh Gulab)
 - **Texture & finish**: Watery — fresh
 - **Fragrance**: Added Fragrance
-- **Price**: \~₹100 for 400ml (₹0.2/ml)
+- **Price**: \~₹100 for 400ml (\~₹0.3/ml)
 - **Skip it if**: you want pure steam-distilled rose water, or have sensitive skin.
 
 **Pros:** \~₹100 for 400ml. **Cons:** Contains added fragrance.
@@ -84,7 +84,7 @@ A fine Ayurvedic mist, at about ₹12 per ml.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Dabur Gulabari Premium Rose Water](/reviews/dabur-gulabari-rose-water/) works out cheapest at about ₹0.2 per ml (\~₹100 for 400ml). [UrbanBotanics Steam Distilled Rose Water Spray](/reviews/urbanbotanics-rose-water/) is next at about ₹1.4 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[Dabur Gulabari Premium Rose Water](/reviews/dabur-gulabari-rose-water/) works out cheapest at about ₹0.3 per ml (\~₹100 for 400ml). [UrbanBotanics Steam Distilled Rose Water Spray](/reviews/urbanbotanics-rose-water/) is next at about ₹1.5 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 None of these picks is confirmed fragrance-free. [Dabur Gulabari Premium Rose Water](/reviews/dabur-gulabari-rose-water/) contains added fragrance or flavour. The listings for UrbanBotanics Steam Distilled Rose Water Spray and Forest Essentials Facial Tonic Mist Pure Rosewater do not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

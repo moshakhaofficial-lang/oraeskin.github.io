@@ -109,7 +109,7 @@ A rich restorative balm for very dry, rough patches.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Aveeno Baby Soothing Relief Moisture Cream](/reviews/aveeno-baby-soothing-cream/) works out cheapest at about ₹4.8 per g (\~₹500 for 100g). [Aquaoat Aqua Oat Moisturizing Cream](/reviews/aquaoat-moisturizing-cream/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
+[Aveeno Baby Soothing Relief Moisture Cream](/reviews/aveeno-baby-soothing-cream/) works out cheapest at about ₹5 per g (\~₹500 for 100g). [Aquaoat Aqua Oat Moisturizing Cream](/reviews/aquaoat-moisturizing-cream/) works out about the same. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [Aveeno Baby Soothing Relief Moisture Cream](/reviews/aveeno-baby-soothing-cream/), [CeraVe Moisturizing Cream with Ceramides](/reviews/cerave-moisturizing-cream/) and [Bioderma Atoderm Intensive Baume](/reviews/bioderma-atoderm-baume/) are fragrance-free. The listing for Aquaoat Aqua Oat Moisturizing Cream does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

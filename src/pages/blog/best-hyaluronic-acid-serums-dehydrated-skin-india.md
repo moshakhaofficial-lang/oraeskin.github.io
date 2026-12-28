@@ -42,7 +42,7 @@ Multi-weight hyaluronic acid with polyglutamic acid, fragrance-free and under �
 - **Key actives**: Hyaluronic Acid (multi-weight, 2%), Polyglutamic Acid (PGA)
 - **Texture & finish**: Light Watery Serum — dewy, non-sticky
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹550 for 30ml (₹18.0/ml)
+- **Price**: \~₹550 for 30ml (\~₹18/ml)
 - **Skip it if**: you expect it to replace a moisturiser on dry skin.
 
 **Pros:** Fragrance-free and oil-free. **Cons:** Needs a moisturiser on top, or it can feel tight in dry air.
@@ -58,7 +58,7 @@ Adds vitamin B5 and ceramides.
 - **Key actives**: Hyaluronic Acid (multi-depth), Panthenol (Vitamin B5), Ceramides
 - **Texture & finish**: Slightly Gel-like Serum — plump, slightly tacky
 - **Fragrance**: Fragrance-Free
-- **Price**: ₹900 for 30ml (\~₹9000/ml)
+- **Price**: ₹900 for 30ml (\~₹30/ml)
 - **Skip it if**: you dislike a slightly tacky feel before moisturiser.
 
 **Pros:** Adds panthenol and ceramides to multi-depth hyaluronic acid. **Cons:** Nearly twice the Minimalist price.
@@ -90,7 +90,7 @@ A light, oil-free gel to lock in the serum, even on oily skin.
 - **Key actives**: 10% Vitamin B5 (Panthenol), Zinc Gluconate, Copper Gluconate, Magnesium Aspartate
 - **Texture & finish**: Featherlight Gel Cream — matte clean hydration
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹250 for 30g (\~₹8/g)
+- **Price**: \~₹250 for 30g (\~₹8.3/g)
 - **Skip it if**: you suffer from severely cracked skin and need thick occlusive waxes.
 
 **Pros:** Oil-free gel that suits most oily and acne-prone skin. **Cons:** May feel insufficient in severe winter conditions for dry cheek zones.

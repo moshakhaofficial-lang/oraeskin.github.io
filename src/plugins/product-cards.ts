@@ -1,6 +1,6 @@
 // Adds a product card under each guide heading that reviews a product we have data for,
 // so image, score, price and pros/cons come from src/data/products.ts and cannot disagree.
-import { PRODUCTS, approxUnitPrice } from '../data/products.ts';
+import { PRODUCTS, approxUnitPrice, shownPrice } from '../data/products.ts';
 import { getAmazonAffiliateUrl } from '../config/site.ts';
 
 const el = (tagName: string, properties: any, ...children: any[]) => ({
@@ -20,7 +20,7 @@ const plain = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').
 
 function card(p: (typeof PRODUCTS)[number], withProsCons: boolean) {
     const unit = p.size.match(/^([\d.]+)\s*(ml|g)\b/i);
-    const price = `${p.priceEst} · ${p.size}` + (unit ? ` · ${approxUnitPrice(p.price / Number(unit[1]))}/${unit[2]}` : '');
+    const price = `${p.priceEst} · ${p.size}` + (unit ? ` · ${approxUnitPrice(shownPrice(p) / Number(unit[1]))}/${unit[2]}` : '');
     const row = (label: string, value: string) => el('p', { className: ['pc-row'] }, el('strong', {}, `${label}: `), value);
     return el('div', { className: ['guide-card'] },
         el('img', { src: p.image, alt: `${p.brand} ${p.name}`, width: 120, height: 120, loading: 'lazy' }),

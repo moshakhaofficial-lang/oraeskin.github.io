@@ -36,7 +36,7 @@ A thick, cult-favourite mask with shea butter and vitamin C. Expensive per gram,
 - **Key actives**: Shea Butter, Vitamin C, Berry Fruit Complex
 - **Texture & finish**: Thick, Balmy Mask — glossy overnight layer
 - **Fragrance**: Added Fragrance
-- **Price**: \~₹500 for 8g (\~₹60/g)
+- **Price**: \~₹500 for 8g (\~₹63/g)
 - **Skip it if**: your lips react to fragrance or flavouring.
 
 **Pros:** Thick texture seals in moisture overnight. **Cons:** Only 8g for \~₹500 — expensive per gram.
@@ -52,7 +52,7 @@ A shea butter and vitamin C + E lip mask for under ₹200.
 - **Key actives**: Vitamin C (Ascorbyl Palmitate), Vitamin E, Raw Shea Butter, Castor Oil
 - **Texture & finish**: Thick Velvety Butter — glossy moisture blanket
 - **Fragrance**: Subtle Natural Fragrance
-- **Price**: \~₹200 for 15ml (\~₹14/ml)
+- **Price**: \~₹200 for 15ml (\~₹13/ml)
 - **Skip it if**: you want a daytime matte balm that sits flat under matte liquid lipstick.
 
 **Pros:** A thick overnight layer that leaves lips softer by morning. **Cons:** Rich buttery consistency is too thick for daytime outdoor use.
@@ -67,7 +67,7 @@ A shea butter and vitamin C + E lip mask for under ₹200.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/) works out cheapest at about ₹60 per g (\~₹500 for 8g). Prices were checked on Amazon.in in December 2026 and change often.
+[Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/) works out cheapest at about ₹63 per g (\~₹500 for 8g). Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [WishCare Lip Balm SPF 50 (Untinted)](/reviews/wishcare-ceramide-lip-balm-spf50/) is fragrance-free. [Laneige Lip Sleeping Mask](/reviews/laneige-lip-sleeping-mask/) contains added fragrance or flavour. The listing for Dot & Key Vitamin C+E Lip Sleeping Mask does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.

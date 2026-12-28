@@ -47,7 +47,7 @@ Sulfur, calamine and salicylic acid with the full ingredient list, at about a fi
 - **Key actives**: Sulfur, Salicylic Acid, Calamine, Zinc Oxide
 - **Texture & finish**: Two-Layer Liquid (pink sediment) — dries to a pink dot
 - **Fragrance**: No Added Fragrance (contains camphor)
-- **Price**: \~₹450 for 15ml (\~₹31/ml)
+- **Price**: \~₹450 for 15ml (\~₹30/ml)
 - **Skip it if**: you have sensitive or dry skin, as it is alcohol-based.
 
 **Pros:** Full ingredient list on the listing. **Cons:** Isopropyl alcohol is the first ingredient, so it is drying.
@@ -63,7 +63,7 @@ The original pink drying lotion.
 - **Key actives**: Sulfur, Salicylic Acid (1%), Calamine, Zinc Oxide
 - **Texture & finish**: Two-Layer Liquid (pink sediment) — dries to a pink dot
 - **Fragrance**: Not Disclosed on Listing
-- **Price**: \~₹2,100 for 29ml (\~₹74/ml)
+- **Price**: \~₹2,100 for 29ml (\~₹72/ml)
 - **Skip it if**: you have deep, under-the-skin pimples or very dry skin.
 
 **Pros:** The original sulfur and calamine formula, with salicylic acid. **Cons:** Pricey for an imported 29ml bottle.
@@ -79,7 +79,7 @@ The original pink drying lotion.
 - **Key actives**: Sulfur (10%)
 - **Texture & finish**: Ointment — matte, yellowish
 - **Fragrance**: Fragrance-Free
-- **Price**: \~₹800 for 6g (\~₹150/g)
+- **Price**: \~₹800 for 6g (\~₹133/g)
 - **Skip it if**: you dislike the smell of sulfur.
 
 **Pros:** 10% sulfur, no alcohol. **Cons:** Only 6g for \~₹800, as it is imported.
@@ -106,7 +106,7 @@ A hydrocolloid patch to cover a whitehead during the day.
 ## Frequently Asked Questions
 
 ### Which is the best value?
-[The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/) works out cheapest at about ₹31 per ml (\~₹450 for 15ml). [Mario Badescu Drying Lotion](/reviews/mario-badescu-drying-lotion/) is next at about ₹74 per ml. Prices were checked on Amazon.in in December 2026 and change often.
+[The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/) works out cheapest at about ₹30 per ml (\~₹450 for 15ml). [Mario Badescu Drying Lotion](/reviews/mario-badescu-drying-lotion/) is next at about ₹72 per ml. Prices were checked on Amazon.in in December 2026 and change often.
 
 ### Are any of these fragrance-free?
 [De La Cruz 10% Sulfur Ointment](/reviews/de-la-cruz-sulfur-ointment/) and [Nua Pimple Patch (Hydrocolloid + Salicylic Acid)](/reviews/nua-pimple-patch/) are fragrance-free. [The Pink Foundry Acne Spot Corrector](/reviews/pink-foundry-spot-corrector/) contains added fragrance or flavour. The listing for Mario Badescu Drying Lotion does not say either way. Fragrance is a common cause of irritation, so choose a fragrance-free option if your skin is sensitive or broken.
