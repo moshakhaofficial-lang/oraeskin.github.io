@@ -72,6 +72,7 @@
     "neutrogena-oilfree-acne-wash",
     "nivea-nourishing-body-milk",
     "persol-ac-2-5-gel",
+    "pilgrim-10-vitc-serum",
     "pink-foundry-spot-corrector",
     "plum-bodylovin-vanilla-lotion",
     "plum-greentea-toner",
@@ -165,6 +166,7 @@
     "complete-body-skincare-routine-indian-monsoon",
     "do-kojic-acid-soaps-work-seoulskin-vs-kozicare",
     "do-nose-strips-work-best-nose-strips-india",
+    "facial-steamer-vs-ice-roller-india",
     "how-to-fix-hair-oil-acne-forehead-temples-india",
     "how-to-fix-hard-water-hairline-acne-scalp-buildup-india",
     "how-to-heal-skin-barrier-after-salon-bleach-facial-burns",
@@ -204,26 +206,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "winter-smog-pollution-skincare-routine-delhi-ncr-india",
-      "type": "blog",
-      "title": "Winter Smog & PM2.5 Pollution Skincare: Protecting Your Skin Barrier in Delhi-NCR & North India",
-      "date": "2026-11-13T12:25:38.325837+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "mcaffeine-salicylic-acne-pads",
-      "type": "product",
-      "title": "2% Salicylic Acid Acne Pads",
-      "date": "2026-11-14T11:38:42.587260+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-tinted-sunscreens-indian-skin-tones",
       "type": "blog",
@@ -1206,6 +1188,26 @@
       "title": "Sensibio H2O Micellar Water",
       "date": "2026-12-27T11:18:56.038129+00:00",
       "channels": [
+        "instagram"
+      ]
+    },
+    {
+      "id": "pilgrim-10-vitc-serum",
+      "type": "product",
+      "title": "10% Vitamin C Face Serum with Niacinamide",
+      "date": "2026-12-28T13:31:32.383617+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "facial-steamer-vs-ice-roller-india",
+      "type": "blog",
+      "title": "Facial Steamer vs Ice Roller: Which Is Better for Your Skin? (India Guide)",
+      "date": "2026-12-28T13:31:34.190650+00:00",
+      "channels": [
+        "twitter",
         "instagram"
       ]
     }
