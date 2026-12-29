@@ -69,6 +69,7 @@
     "minimalist-spf30-lipbalm",
     "minimalist-spf50",
     "minimalist-vitc-10",
+    "mizon-snail-gold-eye-patch",
     "neutrogena-oilfree-acne-wash",
     "nivea-nourishing-body-milk",
     "persol-ac-2-5-gel",
@@ -125,6 +126,7 @@
     "best-fermented-rice-kombucha-toners-india",
     "best-foaming-face-washes-oily-skin-india",
     "best-foot-creams-cracked-heels-urea-salicylic",
+    "best-fungal-acne-safe-cleansers-india",
     "best-gentle-cleansers-for-dry-skin-india",
     "best-hand-creams-for-dry-cracked-cuticles-india",
     "best-hot-air-brushes-india",
@@ -195,6 +197,7 @@
   "published_reels": [
     "aegon-ice-roller",
     "bebodywise-aha-bha-detan-bodywash",
+    "bella-vita-eyelift-cream",
     "bioderma-sensibio-h2o",
     "boj-revive-eye-serum",
     "cetaphil-moisturising-lotion",
@@ -206,36 +209,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "best-tinted-sunscreens-indian-skin-tones",
-      "type": "blog",
-      "title": "Best Tinted Sunscreens for Indian Skin Tones",
-      "date": "2026-11-14T11:38:43.280351+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "seoulskin-kojic-rice-soap",
-      "type": "product",
-      "title": "Kojic & Rice Water Brightening Soap",
-      "date": "2026-11-15T12:05:44.995854+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-mineral-physical-sunscreens-india",
-      "type": "blog",
-      "title": "Best Mineral (Physical) Sunscreens in India for Sensitive Skin",
-      "date": "2026-11-15T12:05:46.127923+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "fixderma-foobetik-cream",
       "type": "product",
@@ -1208,6 +1181,35 @@
       "date": "2026-12-28T13:31:34.190650+00:00",
       "channels": [
         "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "mizon-snail-gold-eye-patch",
+      "type": "product",
+      "title": "Snail Intensive Gold Eye Gel Patch",
+      "date": "2026-12-29T12:53:51.793431+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-fungal-acne-safe-cleansers-india",
+      "type": "blog",
+      "title": "Best Fungal Acne Safe Cleansers in India: Malassezia-Proof Facial Washes",
+      "date": "2026-12-29T12:53:53.377055+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "bella-vita-eyelift-cream",
+      "type": "reel",
+      "title": "EyeLift Under Eye Cream",
+      "date": "2026-12-29T12:54:02.898479+00:00",
+      "channels": [
         "instagram"
       ]
     }
