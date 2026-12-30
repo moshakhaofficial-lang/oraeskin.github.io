@@ -72,6 +72,7 @@
     "mizon-snail-gold-eye-patch",
     "neutrogena-oilfree-acne-wash",
     "nivea-nourishing-body-milk",
+    "nivea-soft-cream",
     "persol-ac-2-5-gel",
     "pilgrim-10-vitc-serum",
     "pink-foundry-spot-corrector",
@@ -157,6 +158,7 @@
     "best-sunscreen-for-rosacea-and-redness-india",
     "best-sunscreens-post-derma-procedure-india",
     "best-sweat-resistant-waterproof-sunscreens-india",
+    "best-swimming-pool-skincare-routine-chlorine-rash-india",
     "best-tinted-lip-balms-spf-daily-college-office",
     "best-tinted-sunscreens-indian-skin-tones",
     "best-tranexamic-acid-serums-stubborn-pigmentation-india",
@@ -209,26 +211,6 @@
     "neutrogena-hydro-boost"
   ],
   "history": [
-    {
-      "id": "fixderma-foobetik-cream",
-      "type": "product",
-      "title": "Foobetik Foot Cream",
-      "date": "2026-11-16T12:59:02.076886+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-pcos-hormonal-acne-skincare-routine-india",
-      "type": "blog",
-      "title": "Best PCOS & Hormonal Acne Skincare Routine for Indian Women",
-      "date": "2026-11-16T12:59:02.824693+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "the-ordinary-squalane-cleanser",
       "type": "product",
@@ -1211,6 +1193,26 @@
       "date": "2026-12-29T12:54:02.898479+00:00",
       "channels": [
         "instagram"
+      ]
+    },
+    {
+      "id": "nivea-soft-cream",
+      "type": "product",
+      "title": "Soft Light Moisturising Cream",
+      "date": "2026-12-30T12:04:03.750283+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-swimming-pool-skincare-routine-chlorine-rash-india",
+      "type": "blog",
+      "title": "Best Swimming Pool Skincare Routine: Healing Chlorine Rash & Severe Dryness in India",
+      "date": "2026-12-30T12:04:05.178779+00:00",
+      "channels": [
+        "twitter"
       ]
     }
   ]
