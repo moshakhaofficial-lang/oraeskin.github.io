@@ -57,7 +57,14 @@
       "searchIndex": "Beauty",
       "cardCategory": "hair-tools",
       "cardSub": "hair curler",
-      "status": "pending"
+      "status": "published",
+      "date": "2026-12-30",
+      "asins": [
+        "B07W11P8P9",
+        "B0B21PFSBL",
+        "B0C73R8ZMT",
+        "B098L53MN7"
+      ]
     },
     {
       "slug": "best-ionic-hair-dryers-india",
