@@ -24,6 +24,7 @@
     "de-la-cruz-sulfur-ointment",
     "deconstruct-brightening-lip-balm-spf50",
     "deconstruct-gel-sunscreen-spf50",
+    "deconstruct-pimple-patch",
     "deconstruct-tinted-lip-balm-spf50",
     "dermaco-10-niacinamide",
     "dermaco-5-caffeine-serum",
@@ -180,6 +181,7 @@
     "how-to-prevent-post-waxing-bumps-strawberry-skin-india",
     "how-to-prevent-under-eye-milia-seeds-skincare",
     "how-to-treat-hereditary-dark-circles-south-asian-skin",
+    "how-to-use-glycolic-acid-for-dark-underarms-knees",
     "how-to-use-glycolic-acid-toner-safely-melanin-skin",
     "loofah-vs-silicone-body-scrubber-india",
     "morning-vs-night-cleanser-should-you-wash-twice",
@@ -208,39 +210,10 @@
     "kroywen-silicone-body-scrubber-set",
     "minimalist-ala-glycolic-facewash",
     "minimalist-salicylic-cleanser",
-    "neutrogena-hydro-boost"
+    "neutrogena-hydro-boost",
+    "parachute-coco-nourish-lotion"
   ],
   "history": [
-    {
-      "id": "the-ordinary-squalane-cleanser",
-      "type": "product",
-      "title": "Squalane Cleanser",
-      "date": "2026-11-17T13:41:13.645577+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "best-spf-lip-balms-prevent-dark-lips-india",
-      "type": "blog",
-      "title": "Best SPF Lip Balms in India to Prevent Dark Lips",
-      "date": "2026-11-17T13:41:14.615105+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "de-la-cruz-sulfur-ointment",
-      "type": "product",
-      "title": "10% Sulfur Ointment",
-      "date": "2026-11-18T13:15:26.340639+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-hyaluronic-acid-serums-dehydrated-skin-india",
       "type": "blog",
@@ -1213,6 +1186,36 @@
       "date": "2026-12-30T12:04:05.178779+00:00",
       "channels": [
         "twitter"
+      ]
+    },
+    {
+      "id": "deconstruct-pimple-patch",
+      "type": "product",
+      "title": "Pimple Patches (Salicylic Acid)",
+      "date": "2026-12-31T12:38:36.563577+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "how-to-use-glycolic-acid-for-dark-underarms-knees",
+      "type": "blog",
+      "title": "How to Use Glycolic Acid for Dark Underarms, Knees & Elbows",
+      "date": "2026-12-31T12:38:38.201581+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "parachute-coco-nourish-lotion",
+      "type": "reel",
+      "title": "Advansed Coco Nourish Body Lotion",
+      "date": "2026-12-31T12:38:48.131570+00:00",
+      "channels": [
+        "instagram"
       ]
     }
   ]
