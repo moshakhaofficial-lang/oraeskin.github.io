@@ -73,7 +73,14 @@
       "searchIndex": "Beauty",
       "cardCategory": "hair-tools",
       "cardSub": "hair dryer",
-      "status": "pending"
+      "status": "published",
+      "date": "2027-01-01",
+      "asins": [
+        "B0FDQ83CR3",
+        "B0DC68SDV7",
+        "B0776WJDBC",
+        "B0CW9J2RCL"
+      ]
     },
     {
       "slug": "best-hair-straightening-brushes-india",
