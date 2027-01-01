@@ -8,6 +8,7 @@
     "bebodywise-urea-10-lotion",
     "benzac-ac-2-5-gel",
     "benzac-ac-5-wash",
+    "bio-oil-skincare-oil",
     "bioderma-atoderm-baume",
     "biotique-fruit-detan-face-pack",
     "biotique-morning-nectar-lotion",
@@ -136,6 +137,7 @@
     "best-hydrating-eye-gels-screen-fatigue-india",
     "best-hydrating-milky-toners-glass-skin-india",
     "best-lactic-acid-lotions-rough-elbows-knees-india",
+    "best-lip-oils-glossy-hydration-non-sticky",
     "best-lip-sleeping-masks-chapped-peeling-lips",
     "best-micro-dart-patches-deep-blind-pimples",
     "best-mineral-physical-sunscreens-india",
@@ -214,26 +216,6 @@
     "parachute-coco-nourish-lotion"
   ],
   "history": [
-    {
-      "id": "best-hyaluronic-acid-serums-dehydrated-skin-india",
-      "type": "blog",
-      "title": "Best Hyaluronic Acid Serums for Dehydrated Skin in India",
-      "date": "2026-11-18T13:15:27.621220+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "dotkey-barrier-repair-lip-balm-spf50",
-      "type": "product",
-      "title": "Barrier Repair Hydrating Lip Balm SPF 50",
-      "date": "2026-11-19T13:38:13.167616+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-sunscreen-for-bike-commuters-traffic-pollution",
       "type": "blog",
@@ -1216,6 +1198,26 @@
       "date": "2026-12-31T12:38:48.131570+00:00",
       "channels": [
         "instagram"
+      ]
+    },
+    {
+      "id": "bio-oil-skincare-oil",
+      "type": "product",
+      "title": "Skincare Oil",
+      "date": "2027-01-01T13:01:26.737107+00:00",
+      "channels": [
+        "facebook",
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "best-lip-oils-glossy-hydration-non-sticky",
+      "type": "blog",
+      "title": "Best Non-Sticky Lip Oils for Glossy, Hydrated Lips in India",
+      "date": "2027-01-01T13:01:28.324241+00:00",
+      "channels": [
+        "twitter"
       ]
     }
   ]
