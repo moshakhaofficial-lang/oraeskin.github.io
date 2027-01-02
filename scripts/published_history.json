@@ -75,6 +75,7 @@
     "neutrogena-oilfree-acne-wash",
     "nivea-nourishing-body-milk",
     "nivea-soft-cream",
+    "o3-plus-dtan-pack",
     "persol-ac-2-5-gel",
     "pilgrim-10-vitc-serum",
     "pink-foundry-spot-corrector",
@@ -171,6 +172,7 @@
     "best-vitamin-c-serums-for-indian-skin",
     "best-vitamin-c-under-eye-creams-brightening",
     "complete-body-skincare-routine-indian-monsoon",
+    "difference-between-hydrating-and-moisturizing",
     "do-kojic-acid-soaps-work-seoulskin-vs-kozicare",
     "do-nose-strips-work-best-nose-strips-india",
     "facial-steamer-vs-ice-roller-india",
@@ -216,26 +218,6 @@
     "parachute-coco-nourish-lotion"
   ],
   "history": [
-    {
-      "id": "best-sunscreen-for-bike-commuters-traffic-pollution",
-      "type": "blog",
-      "title": "Best Sunscreens for Two-Wheeler Bike Commuters in Indian Traffic & Pollution",
-      "date": "2026-11-19T13:38:14.160418+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
-    {
-      "id": "cetaphil-moisturising-cream",
-      "type": "product",
-      "title": "Moisturising Cream",
-      "date": "2026-11-20T13:18:49.262016+00:00",
-      "channels": [
-        "twitter",
-        "instagram"
-      ]
-    },
     {
       "id": "best-salicylic-acid-body-washes-bacne-india",
       "type": "blog",
@@ -1216,6 +1198,25 @@
       "type": "blog",
       "title": "Best Non-Sticky Lip Oils for Glossy, Hydrated Lips in India",
       "date": "2027-01-01T13:01:28.324241+00:00",
+      "channels": [
+        "twitter"
+      ]
+    },
+    {
+      "id": "o3-plus-dtan-pack",
+      "type": "product",
+      "title": "D-TAN Pack for Instant Tan Removal",
+      "date": "2027-01-02T11:39:27.410143+00:00",
+      "channels": [
+        "twitter",
+        "instagram"
+      ]
+    },
+    {
+      "id": "difference-between-hydrating-and-moisturizing",
+      "type": "blog",
+      "title": "Hydrating vs Moisturizing: What's the Difference?",
+      "date": "2027-01-02T11:39:28.565857+00:00",
       "channels": [
         "twitter"
       ]
